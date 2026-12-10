@@ -1,0 +1,9 @@
+b339c3dbb0c1d40a4bcae4dc528a037594be5ad0
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+0d run exit=1 stdout=b'' stderr=b'<source>:16..29: RUN002: decimal overflow or division by zero\n'
+0d run-mir exit=1 stdout=b'' stderr=b'<source>:16..29: RUN002: decimal overflow or division by zero\n'
+1e-6176d run exit=0 stdout=b'1\n' stderr=b''
+1e-6176d run-mir exit=0 stdout=b'1\n' stderr=b''
+Divisor boundary replay exit code 0
