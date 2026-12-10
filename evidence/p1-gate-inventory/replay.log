@@ -1,0 +1,18 @@
+Both exact historical 298-ID archives pass CTR Fix1 validation.
+Candidate release replay: 30/30 mode outcomes match the debug evidence exactly.
+Projected inventory: 298 historical + 24 new = 322 distinct IDs.
+Missing, duplicate and unexpected ID controls rejected.
+Historical CTR validator rejected the expanded inventory as expected.
+Release evidence binary matches migration evidence: False
+852 protected source bindings and the four affected inputs across three predecessors verified.
+P1_INVENTORY_REPLAY_EXIT_CODE=0
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.291s
+
+OK
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.724s
+
+OK

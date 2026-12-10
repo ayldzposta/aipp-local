@@ -1,0 +1,6 @@
+$ cargo build --release --locked --offline --bin aiplus
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+    Finished release [optimized] target(s) in 19.83s
+P1_RELEASE_BUILD_EXIT_CODE=0
+aiplus 0.1.29-rc.7.2.5.119
+5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2  target/release/aiplus
