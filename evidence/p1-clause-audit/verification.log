@@ -1,0 +1,15 @@
+GC freeze and feature isolation: PASS
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+17 clause IDs, 450 indexed rows, six observations and 852 protected source bindings verified
+P1_CLAUSE_REVIEW_EXIT_CODE=0
