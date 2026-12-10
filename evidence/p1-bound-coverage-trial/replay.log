@@ -1,0 +1,13 @@
+298 historical and 24 candidate rows bound to the same executable.
+56 criterion group checks: 11 evidence-ready baseline, 15 evidence-ready in the trial.
+All four unsigned library candidates remain PARTIAL.
+Missing boundary and binary mismatch negative controls rejected.
+P1_BOUND_COVERAGE_TRIAL_EXIT_CODE=0
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.666s
+
+OK
+Review digest, references and exact four-criterion readiness delta verified
+GC freeze and feature isolation: PASS
+P1_BOUND_TRIAL_PACKAGE_EXIT_CODE=0

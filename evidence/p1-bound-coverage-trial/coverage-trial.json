@@ -1,0 +1,812 @@
+{
+  "kind": "P1_REVIEW_TRIAL",
+  "approval_authority": "NONE",
+  "binary_sha256": "5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2",
+  "inputs": {
+    "evidence/p1-unified-functional-replay/legacy-producer/report.json": "2a6b72525cdc8fe5a0d245900676fcb335e85eb8833f5adc08f2c6ebfcd892f6",
+    "evidence/p1-unified-functional-replay/legacy-producer/source-results.json": "2a4c14f3cd60790549d8703265906af9e88826c6062ed20d003f32c895810c40",
+    "evidence/p1-unified-functional-replay/candidate-observations.json": "ec0398fa5d51f2f3738ade650955723653cff860070e6d0c8ac9b6f9ad28fa0a",
+    "evidence/p1-api-fixture-proposal/fixture-proposal.json": "c1d6acd9c92c2fe483c38563fa8f6ebcfdf77264d2a7d8dd8e13cff9c5c4da13"
+  },
+  "attestation_binding": null,
+  "criteria": [
+    {
+      "criterion": "FR-001-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "source:syntax_lf",
+        "source:syntax_crlf",
+        "source:if_block"
+      ],
+      "outcomes": {
+        "source:syntax_lf": "PASS",
+        "source:syntax_crlf": "PASS",
+        "source:if_block": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-001-B",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "source:missing_brace",
+        "source:field_separator"
+      ],
+      "outcomes": {
+        "source:missing_brace": "PASS",
+        "source:field_separator": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-002-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "source:type_ok"
+      ],
+      "outcomes": {
+        "source:type_ok": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-002-B",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "source:type_bad"
+      ],
+      "outcomes": {
+        "source:type_bad": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-003-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_infer:run",
+        "differential:frc_infer:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_infer:run": "PASS",
+        "differential:frc_infer:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-003-B",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "source:infer_none"
+      ],
+      "outcomes": {
+        "source:infer_none": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-004-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_mutable:run",
+        "differential:frc_mutable:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_mutable:run": "PASS",
+        "differential:frc_mutable:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-004-B",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "source:let_reassign"
+      ],
+      "outcomes": {
+        "source:let_reassign": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-005-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:scalar_call:run",
+        "differential:scalar_call:run-mir",
+        "differential:frc_add:run",
+        "differential:frc_add:run-mir"
+      ],
+      "outcomes": {
+        "differential:scalar_call:run": "PASS",
+        "differential:scalar_call:run-mir": "PASS",
+        "differential:frc_add:run": "PASS",
+        "differential:frc_add:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-005-B",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_wrong_arg:run",
+        "differential:frc_wrong_arg:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_wrong_arg:run": "PASS",
+        "differential:frc_wrong_arg:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-007-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "source:record_ok"
+      ],
+      "outcomes": {
+        "source:record_ok": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-007-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "source:record_missing",
+        "source:record_duplicate"
+      ],
+      "outcomes": {
+        "source:record_missing": "PASS",
+        "source:record_duplicate": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-012-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:optional_lazy:run",
+        "differential:optional_lazy:run-mir"
+      ],
+      "outcomes": {
+        "differential:optional_lazy:run": "PASS",
+        "differential:optional_lazy:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-012-B",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "source:infer_none"
+      ],
+      "outcomes": {
+        "source:infer_none": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-013-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:result_try_ok:run",
+        "differential:result_try_ok:run-mir"
+      ],
+      "outcomes": {
+        "differential:result_try_ok:run": "PASS",
+        "differential:result_try_ok:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-013-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:result_try_err:run",
+        "differential:result_try_err:run-mir"
+      ],
+      "outcomes": {
+        "differential:result_try_err:run": "PASS",
+        "differential:result_try_err:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-014-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "runtime:fac_modules_linked_execution"
+      ],
+      "outcomes": {
+        "runtime:fac_modules_linked_execution": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-014-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "runtime:fac_modules_escape"
+      ],
+      "outcomes": {
+        "runtime:fac_modules_escape": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-015-A",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "runtime:heap_cycle_roots",
+        "runtime:fac_precise_gc_call_live",
+        "runtime:fac_precise_gc_cleanup_live",
+        "runtime:fac_mir_cleanup_mir_gc_pressure"
+      ],
+      "outcomes": {
+        "runtime:heap_cycle_roots": "PASS",
+        "runtime:fac_precise_gc_call_live": "PASS",
+        "runtime:fac_precise_gc_cleanup_live": "PASS",
+        "runtime:fac_mir_cleanup_mir_gc_pressure": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-015-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "runtime:rcs_stale_and_foreign_handles",
+        "runtime:rcs_forged_mir_handle"
+      ],
+      "outcomes": {
+        "runtime:rcs_stale_and_foreign_handles": "PASS",
+        "runtime:rcs_forged_mir_handle": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-016-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:list_index:run",
+        "differential:list_index:run-mir"
+      ],
+      "outcomes": {
+        "differential:list_index:run": "PASS",
+        "differential:list_index:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-016-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:list_bounds:run",
+        "differential:list_bounds:run-mir"
+      ],
+      "outcomes": {
+        "differential:list_bounds:run": "PASS",
+        "differential:list_bounds:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-018-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_utf8:run",
+        "differential:frc_utf8:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_utf8:run": "PASS",
+        "differential:frc_utf8:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-018-B",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "source:frc_invalid_utf8"
+      ],
+      "outcomes": {
+        "source:frc_invalid_utf8": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-032-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:decimal_round:run",
+        "differential:decimal_round:run-mir",
+        "differential:frc_decimal_add:run",
+        "differential:frc_decimal_add:run-mir"
+      ],
+      "outcomes": {
+        "differential:decimal_round:run": "PASS",
+        "differential:decimal_round:run-mir": "PASS",
+        "differential:frc_decimal_add:run": "PASS",
+        "differential:frc_decimal_add:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-032-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:decimal_zero:run",
+        "differential:decimal_zero:run-mir"
+      ],
+      "outcomes": {
+        "differential:decimal_zero:run": "PASS",
+        "differential:decimal_zero:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-035-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:defer_lifo:run",
+        "differential:defer_lifo:run-mir",
+        "differential:defer_return:run",
+        "differential:defer_return:run-mir",
+        "runtime:fac_mir_cleanup_defer_return"
+      ],
+      "outcomes": {
+        "differential:defer_lifo:run": "PASS",
+        "differential:defer_lifo:run-mir": "PASS",
+        "differential:defer_return:run": "PASS",
+        "differential:defer_return:run-mir": "PASS",
+        "runtime:fac_mir_cleanup_defer_return": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-035-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:panic_defer:run",
+        "differential:panic_defer:run-mir",
+        "differential:panic_frames:run",
+        "differential:panic_frames:run-mir",
+        "runtime:fac_ecf284_recursive_unwind",
+        "runtime:fac_ecf284_nested_cleanup"
+      ],
+      "outcomes": {
+        "differential:panic_defer:run": "PASS",
+        "differential:panic_defer:run-mir": "PASS",
+        "differential:panic_frames:run": "PASS",
+        "differential:panic_frames:run-mir": "PASS",
+        "runtime:fac_ecf284_recursive_unwind": "PASS",
+        "runtime:fac_ecf284_nested_cleanup": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-040-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:file_alias:run",
+        "differential:file_alias:run-mir"
+      ],
+      "outcomes": {
+        "differential:file_alias:run": "PASS",
+        "differential:file_alias:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-040-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:file_closed_read:run",
+        "differential:file_closed_read:run-mir"
+      ],
+      "outcomes": {
+        "differential:file_closed_read:run": "PASS",
+        "differential:file_closed_read:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "AIR-005-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [],
+      "outcomes": {}
+    },
+    {
+      "criterion": "AIR-005-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "crs:missing"
+      ],
+      "outcomes": {
+        "crs:missing": "PASS"
+      }
+    },
+    {
+      "criterion": "AIR-006-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [],
+      "outcomes": {}
+    },
+    {
+      "criterion": "AIR-006-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [],
+      "outcomes": {}
+    },
+    {
+      "criterion": "AIF-005-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "crs:grammar_valid"
+      ],
+      "outcomes": {
+        "crs:grammar_valid": "PASS"
+      }
+    },
+    {
+      "criterion": "AIF-005-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "crs:grammar_invalid"
+      ],
+      "outcomes": {
+        "crs:grammar_invalid": "PASS"
+      }
+    },
+    {
+      "criterion": "NFR-017-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:list_bounds:run",
+        "differential:list_bounds:run-mir"
+      ],
+      "outcomes": {
+        "differential:list_bounds:run": "PASS",
+        "differential:list_bounds:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "NFR-017-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [],
+      "outcomes": {}
+    },
+    {
+      "criterion": "NFR-019-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "runtime:fac_parser_invalid",
+        "runtime:fac_parser_nesting_limit"
+      ],
+      "outcomes": {
+        "runtime:fac_parser_invalid": "PASS",
+        "runtime:fac_parser_nesting_limit": "PASS"
+      }
+    },
+    {
+      "criterion": "NFR-019-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [],
+      "outcomes": {}
+    },
+    {
+      "criterion": "NFR-020-A",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "crs:correct"
+      ],
+      "outcomes": {
+        "crs:correct": "PASS"
+      }
+    },
+    {
+      "criterion": "NFR-020-B",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "crs:tamper"
+      ],
+      "outcomes": {
+        "crs:tamper": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-007-3",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "source:enum_ok"
+      ],
+      "outcomes": {
+        "source:enum_ok": "PASS"
+      }
+    },
+    {
+      "criterion": "FR-007-4",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "source:enum_bad"
+      ],
+      "outcomes": {
+        "source:enum_bad": "PASS"
+      }
+    },
+    {
+      "criterion": "LIB-001",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_hello:run",
+        "differential:frc_hello:run-mir",
+        "differential:p1_print_list:run",
+        "differential:p1_print_list:run-mir",
+        "differential:p1_print_arity:run",
+        "differential:p1_print_arity:run-mir",
+        "differential:p1_print_empty:run",
+        "differential:p1_print_empty:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_hello:run": "PASS",
+        "differential:frc_hello:run-mir": "PASS",
+        "differential:p1_print_list:run": "PASS",
+        "differential:p1_print_list:run-mir": "PASS",
+        "differential:p1_print_arity:run": "PASS",
+        "differential:p1_print_arity:run-mir": "PASS",
+        "differential:p1_print_empty:run": "PASS",
+        "differential:p1_print_empty:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "LIB-006",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "differential:p1_length_nonempty:run",
+        "differential:p1_length_nonempty:run-mir",
+        "differential:p1_length_string:run",
+        "differential:p1_length_string:run-mir",
+        "differential:frc_empty:run",
+        "differential:frc_empty:run-mir"
+      ],
+      "outcomes": {
+        "differential:p1_length_nonempty:run": "PASS",
+        "differential:p1_length_nonempty:run-mir": "PASS",
+        "differential:p1_length_string:run": "PASS",
+        "differential:p1_length_string:run-mir": "PASS",
+        "differential:frc_empty:run": "PASS",
+        "differential:frc_empty:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "LIB-007",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_utf8:run",
+        "differential:frc_utf8:run-mir",
+        "differential:p1_byte_length_int:run",
+        "differential:p1_byte_length_int:run-mir",
+        "differential:p1_byte_length_empty:run",
+        "differential:p1_byte_length_empty:run-mir",
+        "differential:p1_byte_length_mixed:run",
+        "differential:p1_byte_length_mixed:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_utf8:run": "PASS",
+        "differential:frc_utf8:run-mir": "PASS",
+        "differential:p1_byte_length_int:run": "PASS",
+        "differential:p1_byte_length_int:run-mir": "PASS",
+        "differential:p1_byte_length_empty:run": "PASS",
+        "differential:p1_byte_length_empty:run-mir": "PASS",
+        "differential:p1_byte_length_mixed:run": "PASS",
+        "differential:p1_byte_length_mixed:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "LIB-008",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "differential:p1_abs_negative_three:run",
+        "differential:p1_abs_negative_three:run-mir",
+        "differential:p1_abs_string:run",
+        "differential:p1_abs_string:run-mir",
+        "differential:p1_abs_zero:run",
+        "differential:p1_abs_zero:run-mir",
+        "differential:p1_abs_int_min:run",
+        "differential:p1_abs_int_min:run-mir"
+      ],
+      "outcomes": {
+        "differential:p1_abs_negative_three:run": "PASS",
+        "differential:p1_abs_negative_three:run-mir": "PASS",
+        "differential:p1_abs_string:run": "PASS",
+        "differential:p1_abs_string:run-mir": "PASS",
+        "differential:p1_abs_zero:run": "PASS",
+        "differential:p1_abs_zero:run-mir": "PASS",
+        "differential:p1_abs_int_min:run": "PASS",
+        "differential:p1_abs_int_min:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "NFR-018-R1-A",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_worker:run",
+        "differential:frc_worker:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_worker:run": "PASS",
+        "differential:frc_worker:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "NFR-018-R1-B",
+      "baseline_evidence_ready": true,
+      "candidate_evidence_ready": true,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_message:run",
+        "differential:frc_message:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_message:run": "PASS",
+        "differential:frc_message:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "NUM-001-01",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_decimal_sub:run",
+        "differential:frc_decimal_sub:run-mir",
+        "runtime:fac_decimal_ties_even"
+      ],
+      "outcomes": {
+        "differential:frc_decimal_sub:run": "PASS",
+        "differential:frc_decimal_sub:run-mir": "PASS",
+        "runtime:fac_decimal_ties_even": "PASS"
+      }
+    },
+    {
+      "criterion": "NUM-001-02",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "runtime:fac_decimal_exponent_bounds",
+        "runtime:fac_decimal_subnormal"
+      ],
+      "outcomes": {
+        "runtime:fac_decimal_exponent_bounds": "PASS",
+        "runtime:fac_decimal_subnormal": "PASS"
+      }
+    },
+    {
+      "criterion": "NUM-001-03",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_decimal_overflow:run",
+        "differential:frc_decimal_overflow:run-mir",
+        "runtime:fac_decimal_zero_rejected"
+      ],
+      "outcomes": {
+        "differential:frc_decimal_overflow:run": "PASS",
+        "differential:frc_decimal_overflow:run-mir": "PASS",
+        "runtime:fac_decimal_zero_rejected": "PASS"
+      }
+    },
+    {
+      "criterion": "NUM-001-04",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_decimal_float:run",
+        "differential:frc_decimal_float:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_decimal_float:run": "PASS",
+        "differential:frc_decimal_float:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "CON-001-01",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [
+        "differential:frc_worker:run",
+        "differential:frc_worker:run-mir",
+        "differential:frc_message:run",
+        "differential:frc_message:run-mir"
+      ],
+      "outcomes": {
+        "differential:frc_worker:run": "PASS",
+        "differential:frc_worker:run-mir": "PASS",
+        "differential:frc_message:run": "PASS",
+        "differential:frc_message:run-mir": "PASS"
+      }
+    },
+    {
+      "criterion": "CON-001-02",
+      "baseline_evidence_ready": false,
+      "candidate_evidence_ready": false,
+      "review_status": "PENDING",
+      "references": [],
+      "outcomes": {}
+    }
+  ],
+  "production_approval": "BLOCKED",
+  "review_packet_sha256": "02044d1b2cbeb10dc023dea414007b5deea15f1f432784864774d98c66550b53"
+}
