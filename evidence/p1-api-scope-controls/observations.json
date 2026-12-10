@@ -1,0 +1,767 @@
+{
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "library_sha256": "7f94943ea5be85be82fe61b1687dd5e949dee16c5a14beab950a2d0993c70ca6",
+  "observations": [
+    {
+      "criterion": "LIB-006",
+      "case": "length-context-empty",
+      "source": "fn main(){let x:List[Int]=[];print(length(x))}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-006",
+      "case": "length-context-empty",
+      "source": "fn main(){let x:List[Int]=[];print(length(x))}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-006",
+      "case": "length-string-rejected",
+      "source": "fn main(){print(length(\"é\"))}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "stderr": "case.aipp:16..28: SEM003: expected list or supported string\n",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-006",
+      "case": "length-string-rejected",
+      "source": "fn main(){print(length(\"é\"))}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "stderr": "case.aipp:16..28: SEM003: expected list or supported string\n",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-007",
+      "case": "byte-length-empty",
+      "source": "fn main(){print(byte_length(\"\"))}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-007",
+      "case": "byte-length-empty",
+      "source": "fn main(){print(byte_length(\"\"))}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-007",
+      "case": "byte-length-mixed",
+      "source": "fn main(){print(byte_length(\"aé🙂\"))}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "7\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "7\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-007",
+      "case": "byte-length-mixed",
+      "source": "fn main(){print(byte_length(\"aé🙂\"))}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "7\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "7\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-007",
+      "case": "byte-length-int-rejected",
+      "source": "fn main(){print(byte_length(1))}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "stderr": "case.aipp:28..29: SEM003: type mismatch\n",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-007",
+      "case": "byte-length-int-rejected",
+      "source": "fn main(){print(byte_length(1))}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "stderr": "case.aipp:28..29: SEM003: type mismatch\n",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-008",
+      "case": "abs-zero",
+      "source": "fn main(){print(abs(0))}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-008",
+      "case": "abs-zero",
+      "source": "fn main(){print(abs(0))}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-008",
+      "case": "abs-string-rejected",
+      "source": "fn main(){print(abs(\"1\"))}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "stderr": "case.aipp:20..23: SEM003: type mismatch\n",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-008",
+      "case": "abs-string-rejected",
+      "source": "fn main(){print(abs(\"1\"))}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "stderr": "case.aipp:20..23: SEM003: type mismatch\n",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-008",
+      "case": "abs-int-min-overflow",
+      "source": "fn main(){let x = 0 - 9223372036854775807 - 1; print(abs(x))}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "stderr": "case.aipp:53..59: RUN002: integer overflow\n",
+      "matched": true
+    },
+    {
+      "criterion": "LIB-008",
+      "case": "abs-int-min-overflow",
+      "source": "fn main(){let x = 0 - 9223372036854775807 - 1; print(abs(x))}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "stderr": "case.aipp:53..59: RUN002: integer overflow\n",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-01",
+      "case": "decimal-add-even-tie",
+      "source": "fn main(){print(1.000000000000000000000000000000002d+5e-34d)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "1.000000000000000000000000000000002\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "1.000000000000000000000000000000002\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-01",
+      "case": "decimal-add-even-tie",
+      "source": "fn main(){print(1.000000000000000000000000000000002d+5e-34d)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "1.000000000000000000000000000000002\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "1.000000000000000000000000000000002\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-01",
+      "case": "decimal-add-odd-tie",
+      "source": "fn main(){print(1.000000000000000000000000000000003d+5e-34d)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "1.000000000000000000000000000000004\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "1.000000000000000000000000000000004\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-01",
+      "case": "decimal-add-odd-tie",
+      "source": "fn main(){print(1.000000000000000000000000000000003d+5e-34d)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "1.000000000000000000000000000000004\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "1.000000000000000000000000000000004\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-02",
+      "case": "decimal-smallest-subnormal",
+      "source": "fn main(){print(1e-6176d)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "1e-6176\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "1e-6176\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-02",
+      "case": "decimal-smallest-subnormal",
+      "source": "fn main(){print(1e-6176d)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "1e-6176\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "1e-6176\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-03",
+      "case": "decimal-half-min-rounds-even-zero",
+      "source": "fn main(){print(1e-6176d/2d)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-03",
+      "case": "decimal-half-min-rounds-even-zero",
+      "source": "fn main(){print(1e-6176d/2d)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "0\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-03",
+      "case": "decimal-division-zero",
+      "source": "fn main(){print(1.25d / 0d)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "stderr": "case.aipp:16..26: RUN002: decimal overflow or division by zero\n",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-03",
+      "case": "decimal-division-zero",
+      "source": "fn main(){print(1.25d / 0d)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "stderr": "case.aipp:16..26: RUN002: decimal overflow or division by zero\n",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-03",
+      "case": "decimal-overflow",
+      "source": "fn main(){print(1e6144d*10d)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "stderr": "case.aipp:16..27: RUN002: decimal overflow or division by zero\n",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-03",
+      "case": "decimal-overflow",
+      "source": "fn main(){print(1e6144d*10d)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "RUN002"
+        ]
+      },
+      "stderr": "case.aipp:16..27: RUN002: decimal overflow or division by zero\n",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-04",
+      "case": "decimal-int-conversion",
+      "source": "fn main(){print(0.1d*9223372036854775807)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "922337203685477580.7\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "922337203685477580.7\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-04",
+      "case": "decimal-int-conversion",
+      "source": "fn main(){print(0.1d*9223372036854775807)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "922337203685477580.7\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "922337203685477580.7\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-04",
+      "case": "decimal-float-rejected",
+      "source": "fn main(){let value:Decimal=1.5}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "stderr": "case.aipp:28..31: SEM003: type mismatch\n",
+      "matched": true
+    },
+    {
+      "criterion": "NUM-001-04",
+      "case": "decimal-float-rejected",
+      "source": "fn main(){let value:Decimal=1.5}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM003"
+        ]
+      },
+      "stderr": "case.aipp:28..31: SEM003: type mismatch\n",
+      "matched": true
+    },
+    {
+      "criterion": "CON-001-01",
+      "case": "undefined-worker",
+      "source": "fn main(){worker()}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM001"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM001"
+        ]
+      },
+      "stderr": "case.aipp:10..18: SEM001: unknown function\n",
+      "matched": true
+    },
+    {
+      "criterion": "CON-001-01",
+      "case": "undefined-worker",
+      "source": "fn main(){worker()}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM001"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM001"
+        ]
+      },
+      "stderr": "case.aipp:10..18: SEM001: unknown function\n",
+      "matched": true
+    },
+    {
+      "criterion": "CON-001-01",
+      "case": "undefined-send",
+      "source": "fn main(){send(1)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM001"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM001"
+        ]
+      },
+      "stderr": "case.aipp:10..17: SEM001: unknown function\n",
+      "matched": true
+    },
+    {
+      "criterion": "CON-001-01",
+      "case": "undefined-send",
+      "source": "fn main(){send(1)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM001"
+        ]
+      },
+      "observed": {
+        "exit_code": 1,
+        "stdout": "",
+        "diagnostics": [
+          "SEM001"
+        ]
+      },
+      "stderr": "case.aipp:10..17: SEM001: unknown function\n",
+      "matched": true
+    },
+    {
+      "criterion": "CON-001-01",
+      "case": "local-worker-and-send",
+      "source": "fn worker(){print(1)}\nfn send(x:Int){print(x)}\nfn main(){worker();send(2)}",
+      "mode": "run",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "1\n2\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "1\n2\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "criterion": "CON-001-01",
+      "case": "local-worker-and-send",
+      "source": "fn worker(){print(1)}\nfn send(x:Int){print(x)}\nfn main(){worker();send(2)}",
+      "mode": "run-mir",
+      "expected": {
+        "exit_code": 0,
+        "stdout": "1\n2\n",
+        "diagnostics": []
+      },
+      "observed": {
+        "exit_code": 0,
+        "stdout": "1\n2\n",
+        "diagnostics": []
+      },
+      "stderr": "",
+      "matched": true
+    }
+  ],
+  "writer_control": {
+    "exit_code": 0,
+    "stdout": "runtime::run RUN005 attempts=1\nmir::run RUN005 attempts=1\n",
+    "stderr": ""
+  }
+}

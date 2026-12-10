@@ -1,0 +1,62 @@
+$ cargo test --locked --offline --test decimal --test stdlib --test frc293
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+    Finished test [unoptimized + debuginfo] target(s) in 1.98s
+     Running tests/decimal.rs (target/debug/deps/decimal-88ed4c4c233417ba)
+
+running 14 tests
+test boundary_carry ... ok
+test exponent_bounds ... ok
+test exponent_literal ... ok
+test exact_add ... ok
+test negative_subnormal_tie ... ok
+test division ... ok
+test ties_even ... ok
+test multiply ... ok
+test wide_intermediate ... ok
+test nonterminating_rounded ... ok
+test subnormal ... ok
+test zero_rejected ... ok
+test wide_alignment ... ok
+test reference_corpus ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/frc293.rs (target/debug/deps/frc293-49fffdd65fcd7e47)
+
+running 1 test
+test independent_decimal_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/stdlib.rs (target/debug/deps/stdlib-d7ab222ccc5c3da7)
+
+running 7 tests
+test assertion ... ok
+test panic ... ok
+test bad_types ... ok
+test strings ... ok
+test example ... ok
+test lists ... ok
+test math ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TARGETED_RUST_EXIT_CODE=0
+$ python3 evidence/p1-api-scope-controls/replay.py
+REPLAY_MATCH_EXIT_CODE=0
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+GC freeze and feature isolation: PASS
+Initial build-and-observation wrapper exited 1 after reporting 38 matches. Direct replay and the recorded verification replay each exited 0 with byte-identical observations.
+19 paired CLI cases, 2 output-refusal controls, 852 source bindings and report links verified
+P1_API_SCOPE_VERIFICATION_EXIT_CODE=0
