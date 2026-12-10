@@ -1,0 +1,31 @@
+5d6cb2ecce657581b8685d0178e6b499312f1152
+rustc 1.75.0 (82e1608df 2023-12-21)
+strace -- version 6.8
+Copyright (c) 1991-2024 The strace developers <https://strace.io>.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Optional features enabled: stack-trace=libunwind stack-demangle m32-mpers mx32-mpers
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+aiplus 0.1.29-rc.7.2.5.119
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+thread-control exit=0 stdout=b'' stderr=b''
+thread-control task creation trace='2442518 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x76e7a47ff990, parent_tid=0x76e7a47ff990, exit_signal=0, stack=0x76e7a3fff000, stack_size=0x7fff80, tls=0x76e7a47ff6c0} => {parent_tid=[2442519]}, 88) = 2442519\n'
+run exit=0 stdout=b'3\n' stderr=b''
+run task creation trace=''
+run-mir exit=0 stdout=b'3\n' stderr=b''
+run-mir task creation trace=''
+Thread observation replay exit code 0
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+Historical evidence archive and 852 protected source hashes match
