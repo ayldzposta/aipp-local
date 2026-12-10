@@ -1,0 +1,8 @@
+Accepted archive paths, bytes and executable modes: 1198/1198 PASS
+Accepted inventory and Phase A bindings: 852/852 and 15/15 PASS
+GAP_CLOSURE.md: 12 unique historical identifiers PASS
+PRODUCTION_PO_CLOSURE.md: 12 unique historical identifiers PASS
+PRODUCTION_BLOCKERS.md: 10 unique historical identifiers PASS
+Traceability export matches 450 RTM rows and all 56 criterion records (six support rows)
+Nine package effort ranges and 182 relative reference targets PASS
+FCA_DELIVERABLE_VALIDATION_EXIT_CODE=0
