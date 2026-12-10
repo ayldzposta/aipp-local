@@ -1,0 +1,30 @@
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+aiplus 0.1.29-rc.7.2.5.119
+abs-literal run exit=0 stdout=b'3\n' stderr=b''
+abs-literal run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+abs-subtraction run exit=0 stdout=b'3\n' stderr=b''
+abs-subtraction run-mir exit=0 stdout=b'3\n' stderr=b''
+math-qualified run exit=1 stdout=b'' stderr=b'<source>:16..33: SEM009: call target not implemented\n'
+math-qualified run-mir exit=1 stdout=b'' stderr=b'<source>:16..33: SEM009: call target not implemented\n'
+nested-lists run exit=0 stdout=b'2\n' stderr=b''
+nested-lists run-mir exit=0 stdout=b'2\n' stderr=b''
+bool-list run exit=0 stdout=b'2\n' stderr=b''
+bool-list run-mir exit=0 stdout=b'2\n' stderr=b''
+unicode-counts run exit=0 stdout=b'2\n1\n3\n2\n' stderr=b''
+unicode-counts run-mir exit=0 stdout=b'2\n1\n3\n2\n' stderr=b''
+API call form replay exit code 0
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+Accepted evidence archive and 852 protected source hashes match
