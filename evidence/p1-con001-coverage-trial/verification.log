@@ -1,0 +1,63 @@
+9b56e6c33d2f6bce1e8c9ad1cbe88b9931f44976
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+thread-control exit=0 stdout=b'' stderr=b''
+thread-control task creation trace='2443460 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7c6c502ff990, parent_tid=0x7c6c502ff990, exit_signal=0, stack=0x7c6c4faff000, stack_size=0x7fff80, tls=0x7c6c502ff6c0} => {parent_tid=[2443461]}, 88) = 2443461\n'
+run exit=0 stdout=b'3\n' stderr=b''
+run task creation trace=''
+run-mir exit=0 stdout=b'3\n' stderr=b''
+run-mir task creation trace=''
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+worker-relay check exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+worker-relay run exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+worker-relay run-mir exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+message-relay check exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+message-relay run exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+message-relay run-mir exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+worker-user-function check exit=0 stdout=b'semantic OK\n' stderr=b''
+worker-user-function run exit=0 stdout=b'started\n1\n' stderr=b''
+worker-user-function run-mir exit=0 stdout=b'started\n1\n' stderr=b''
+message-user-function check exit=0 stdout=b'semantic OK\n' stderr=b''
+message-user-function run exit=0 stdout=b'started\n1\n' stderr=b''
+message-user-function run-mir exit=0 stdout=b'started\n1\n' stderr=b''
+{
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion": "CON-001-01",
+  "groups": {
+    "positive": [
+      "candidate:sequential-trace:run",
+      "candidate:sequential-trace:run-mir"
+    ],
+    "negative": [
+      "differential:frc_worker:run",
+      "differential:frc_worker:run-mir",
+      "differential:frc_message:run",
+      "differential:frc_message:run-mir"
+    ],
+    "boundary": [
+      "candidate:worker-relay:run",
+      "candidate:worker-relay:run-mir",
+      "candidate:message-relay:run",
+      "candidate:message-relay:run-mir"
+    ]
+  },
+  "candidate_grouping_complete": true,
+  "single_observation_removal_controls": 10,
+  "unsigned_state": "PARTIAL"
+}
+Candidate grouping replay exit code 0
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
