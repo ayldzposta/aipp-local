@@ -1,0 +1,50 @@
+e6793e75674f3b27d7ae77c0e757fae79d599113
+rustc 1.75.0 (82e1608df 2023-12-21)
+Python 3.12.3
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+aiplus 0.1.29-rc.7.2.5.119
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+sum-numeric run exit=0 expected=3.50 stdout=b'3.5\n' stderr=b'' match=True
+sum-numeric run-mir exit=0 expected=3.50 stdout=b'3.5\n' stderr=b'' match=True
+subtract-even run exit=0 expected=1000000000000000000000000000000002 stdout=b'1000000000000000000000000000000002\n' stderr=b'' match=True
+subtract-even run-mir exit=0 expected=1000000000000000000000000000000002 stdout=b'1000000000000000000000000000000002\n' stderr=b'' match=True
+subtract-odd run exit=0 expected=1000000000000000000000000000000002 stdout=b'1000000000000000000000000000000002\n' stderr=b'' match=True
+subtract-odd run-mir exit=0 expected=1000000000000000000000000000000002 stdout=b'1000000000000000000000000000000002\n' stderr=b'' match=True
+multiply-even run exit=0 expected=2500000000000000000000000000000002 stdout=b'2500000000000000000000000000000002\n' stderr=b'' match=True
+multiply-even run-mir exit=0 expected=2500000000000000000000000000000002 stdout=b'2500000000000000000000000000000002\n' stderr=b'' match=True
+multiply-odd run exit=0 expected=2500000000000000000000000000000008 stdout=b'2500000000000000000000000000000008\n' stderr=b'' match=True
+multiply-odd run-mir exit=0 expected=2500000000000000000000000000000008 stdout=b'2500000000000000000000000000000008\n' stderr=b'' match=True
+divide-even run exit=0 expected=1000000000000000000000000000000002 stdout=b'1000000000000000000000000000000002\n' stderr=b'' match=True
+divide-even run-mir exit=0 expected=1000000000000000000000000000000002 stdout=b'1000000000000000000000000000000002\n' stderr=b'' match=True
+divide-odd run exit=0 expected=1000000000000000000000000000000004 stdout=b'1000000000000000000000000000000004\n' stderr=b'' match=True
+divide-odd run-mir exit=0 expected=1000000000000000000000000000000004 stdout=b'1000000000000000000000000000000004\n' stderr=b'' match=True
+divide-subnormal-odd run exit=0 expected=2E-6176 stdout=b'2e-6176\n' stderr=b'' match=True
+divide-subnormal-odd run-mir exit=0 expected=2E-6176 stdout=b'2e-6176\n' stderr=b'' match=True
+multiply-subnormal-below-half run exit=0 expected=1E-6176 stdout=b'1e-6176\n' stderr=b'' match=True
+multiply-subnormal-below-half run-mir exit=0 expected=1E-6176 stdout=b'1e-6176\n' stderr=b'' match=True
+multiply-subnormal-above-half run exit=0 expected=2E-6176 stdout=b'2e-6176\n' stderr=b'' match=True
+multiply-subnormal-above-half run-mir exit=0 expected=2E-6176 stdout=b'2e-6176\n' stderr=b'' match=True
+cross-normal-threshold run exit=0 expected=9.99999999999999999999999999999999E-6144 stdout=b'999999999999999999999999999999999e-6176\n' stderr=b'' match=True
+cross-normal-threshold run-mir exit=0 expected=9.99999999999999999999999999999999E-6144 stdout=b'999999999999999999999999999999999e-6176\n' stderr=b'' match=True
+upper-rounds-finite run exit=0 expected=9.999999999999999999999999999999999E+6144 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b'' match=True
+upper-rounds-finite run-mir exit=0 expected=9.999999999999999999999999999999999E+6144 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b'' match=True
+upper-tie-overflows run exit=1 expected=Overflow stdout=b'' stderr=b'<source>:16..67: RUN002: decimal overflow or division by zero\n' match=True
+upper-tie-overflows run-mir exit=1 expected=Overflow stdout=b'' stderr=b'<source>:16..67: RUN002: decimal overflow or division by zero\n' match=True
+zero-divisor run exit=1 expected=DivisionByZero stdout=b'' stderr=b'<source>:16..23: RUN002: decimal overflow or division by zero\n' match=True
+zero-divisor run-mir exit=1 expected=DivisionByZero stdout=b'' stderr=b'<source>:16..23: RUN002: decimal overflow or division by zero\n' match=True
+mismatches=[]
+Decimal oracle replay exit code 0
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
