@@ -1,0 +1,12 @@
+missing_brace check case.aipp:25..25: PAR001: expected statement separator positive control exit 0
+field_separator check case.aipp:18..19: PAR001: expected member separator positive control exit 0
+type_bad check case.aipp:26..29: SEM003: type mismatch positive control exit 0
+infer_none check case.aipp:21..25: SEM005: none requires optional context positive control exit 0
+let_reassign check case.aipp:24..29: SEM004: immutable binding positive control exit 0
+frc_invalid_utf8 check case.aipp:17..18: LEX001: invalid UTF-8 positive control exit 0
+enum_bad check case.aipp:46..49: SEM003: type mismatch positive control exit 0
+frc_wrong_arg run case.aipp:26..29: SEM003: type mismatch positive control exit 0
+frc_wrong_arg run-mir case.aipp:26..29: SEM003: type mismatch positive control exit 0
+P1_CRITERION_PAIR_REPLAY_EXIT_CODE=0
+11 review targets, 9 paired controls and 852 protected bindings verified
+P1_CRITERION_REVIEW_PACKAGE_EXIT_CODE=0
