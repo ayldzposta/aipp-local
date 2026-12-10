@@ -1,0 +1,27 @@
+68e83827ef07c7b2c067cee102ee1656455b4635
+RC-01 blocker policy: {"complete": false, "id": "RC-01", "remaining": "Independent review and complete evidence", "requirements": ["FR-032-A", "FR-032-B"]}
+FR-032-A missing: boundary, negative criterion: PARTIAL
+FR-032-B missing: boundary, positive criterion: PARTIAL
+NUM-001-01 missing: boundary, negative criterion: PARTIAL
+NUM-001-02 missing: boundary, negative criterion: PARTIAL
+NUM-001-03 missing: positive criterion: PARTIAL
+NUM-001-04 missing: boundary, positive criterion: PARTIAL
+Verified six RC-01 criterion mappings and eleven empty required groups
+Verified p1-api-scope-controls manifest
+Verified p1-decimal-rounding-matrix manifest
+Verified p1-decimal-type-boundary manifest
+Verified p1-decimal-representation manifest
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
