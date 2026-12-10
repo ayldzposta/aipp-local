@@ -1,0 +1,453 @@
+{
+  "status": "REVIEW_CANDIDATE",
+  "source_packet_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "proposed_differential_cases": [
+    {
+      "id": "p1_print_empty",
+      "source": "fn main(){print(\"\")}",
+      "exit": 0,
+      "stdout": "\n",
+      "diagnostic": null
+    },
+    {
+      "id": "p1_print_list",
+      "source": "fn main(){print([1])}",
+      "exit": 1,
+      "stdout": "",
+      "diagnostic": "SEM003"
+    },
+    {
+      "id": "p1_print_arity",
+      "source": "fn main(){print()}",
+      "exit": 1,
+      "stdout": "",
+      "diagnostic": "SEM007"
+    },
+    {
+      "id": "p1_length_nonempty",
+      "source": "fn main(){print(length([1,2]))}",
+      "exit": 0,
+      "stdout": "2\n",
+      "diagnostic": null
+    },
+    {
+      "id": "p1_length_string",
+      "source": "fn main(){print(length(\"ab\"))}",
+      "exit": 1,
+      "stdout": "",
+      "diagnostic": "SEM003"
+    },
+    {
+      "id": "p1_byte_length_empty",
+      "source": "fn main(){print(byte_length(\"\"))}",
+      "exit": 0,
+      "stdout": "0\n",
+      "diagnostic": null
+    },
+    {
+      "id": "p1_byte_length_mixed",
+      "source": "fn main(){print(byte_length(\"aé🙂\"))}",
+      "exit": 0,
+      "stdout": "7\n",
+      "diagnostic": null
+    },
+    {
+      "id": "p1_byte_length_int",
+      "source": "fn main(){print(byte_length(1))}",
+      "exit": 1,
+      "stdout": "",
+      "diagnostic": "SEM003"
+    },
+    {
+      "id": "p1_abs_negative_three",
+      "source": "fn main(){print(abs(0-3))}",
+      "exit": 0,
+      "stdout": "3\n",
+      "diagnostic": null
+    },
+    {
+      "id": "p1_abs_zero",
+      "source": "fn main(){print(abs(0))}",
+      "exit": 0,
+      "stdout": "0\n",
+      "diagnostic": null
+    },
+    {
+      "id": "p1_abs_int_min",
+      "source": "fn main(){let x = 0 - 9223372036854775807 - 1; print(abs(x))}",
+      "exit": 1,
+      "stdout": "",
+      "diagnostic": "RUN002"
+    },
+    {
+      "id": "p1_abs_string",
+      "source": "fn main(){print(abs(\"1\"))}",
+      "exit": 1,
+      "stdout": "",
+      "diagnostic": "SEM003"
+    }
+  ],
+  "candidate_criterion_mappings": [
+    {
+      "id": "LIB-001",
+      "authority": "REVIEW_CANDIDATE",
+      "existing_contract": "stdout hello newline",
+      "old_link_references": [
+        "differential:frc_hello:run",
+        "differential:frc_hello:run-mir"
+      ],
+      "proposed_link_references": [
+        "differential:frc_hello:run",
+        "differential:frc_hello:run-mir",
+        "differential:p1_print_list:run",
+        "differential:p1_print_list:run-mir",
+        "differential:p1_print_arity:run",
+        "differential:p1_print_arity:run-mir",
+        "differential:p1_print_empty:run",
+        "differential:p1_print_empty:run-mir"
+      ],
+      "proposed_groups": {
+        "positive": [
+          "differential:frc_hello:run",
+          "differential:frc_hello:run-mir"
+        ],
+        "negative": [
+          "differential:p1_print_list:run",
+          "differential:p1_print_list:run-mir",
+          "differential:p1_print_arity:run",
+          "differential:p1_print_arity:run-mir"
+        ],
+        "boundary": [
+          "differential:p1_print_empty:run",
+          "differential:p1_print_empty:run-mir"
+        ]
+      },
+      "current_bound_gate_status": "PARTIAL",
+      "candidate_groups_complete": true,
+      "unsigned_candidate_state": "PARTIAL"
+    },
+    {
+      "id": "LIB-006",
+      "authority": "REVIEW_CANDIDATE",
+      "existing_contract": "0",
+      "old_link_references": [
+        "differential:frc_empty:run",
+        "differential:frc_empty:run-mir"
+      ],
+      "proposed_link_references": [
+        "differential:p1_length_nonempty:run",
+        "differential:p1_length_nonempty:run-mir",
+        "differential:p1_length_string:run",
+        "differential:p1_length_string:run-mir",
+        "differential:frc_empty:run",
+        "differential:frc_empty:run-mir"
+      ],
+      "proposed_groups": {
+        "positive": [
+          "differential:p1_length_nonempty:run",
+          "differential:p1_length_nonempty:run-mir"
+        ],
+        "negative": [
+          "differential:p1_length_string:run",
+          "differential:p1_length_string:run-mir"
+        ],
+        "boundary": [
+          "differential:frc_empty:run",
+          "differential:frc_empty:run-mir"
+        ]
+      },
+      "current_bound_gate_status": "PARTIAL",
+      "candidate_groups_complete": true,
+      "unsigned_candidate_state": "PARTIAL"
+    },
+    {
+      "id": "LIB-007",
+      "authority": "REVIEW_CANDIDATE",
+      "existing_contract": "2",
+      "old_link_references": [
+        "differential:frc_utf8:run",
+        "differential:frc_utf8:run-mir"
+      ],
+      "proposed_link_references": [
+        "differential:frc_utf8:run",
+        "differential:frc_utf8:run-mir",
+        "differential:p1_byte_length_int:run",
+        "differential:p1_byte_length_int:run-mir",
+        "differential:p1_byte_length_empty:run",
+        "differential:p1_byte_length_empty:run-mir",
+        "differential:p1_byte_length_mixed:run",
+        "differential:p1_byte_length_mixed:run-mir"
+      ],
+      "proposed_groups": {
+        "positive": [
+          "differential:frc_utf8:run",
+          "differential:frc_utf8:run-mir"
+        ],
+        "negative": [
+          "differential:p1_byte_length_int:run",
+          "differential:p1_byte_length_int:run-mir"
+        ],
+        "boundary": [
+          "differential:p1_byte_length_empty:run",
+          "differential:p1_byte_length_empty:run-mir",
+          "differential:p1_byte_length_mixed:run",
+          "differential:p1_byte_length_mixed:run-mir"
+        ]
+      },
+      "current_bound_gate_status": "PARTIAL",
+      "candidate_groups_complete": true,
+      "unsigned_candidate_state": "PARTIAL"
+    },
+    {
+      "id": "LIB-008",
+      "authority": "REVIEW_CANDIDATE",
+      "existing_contract": "3",
+      "old_link_references": [
+        "differential:v22_math_abs:run",
+        "differential:v22_math_abs:run-mir"
+      ],
+      "proposed_link_references": [
+        "differential:p1_abs_negative_three:run",
+        "differential:p1_abs_negative_three:run-mir",
+        "differential:p1_abs_string:run",
+        "differential:p1_abs_string:run-mir",
+        "differential:p1_abs_zero:run",
+        "differential:p1_abs_zero:run-mir",
+        "differential:p1_abs_int_min:run",
+        "differential:p1_abs_int_min:run-mir"
+      ],
+      "proposed_groups": {
+        "positive": [
+          "differential:p1_abs_negative_three:run",
+          "differential:p1_abs_negative_three:run-mir"
+        ],
+        "negative": [
+          "differential:p1_abs_string:run",
+          "differential:p1_abs_string:run-mir"
+        ],
+        "boundary": [
+          "differential:p1_abs_zero:run",
+          "differential:p1_abs_zero:run-mir",
+          "differential:p1_abs_int_min:run",
+          "differential:p1_abs_int_min:run-mir"
+        ]
+      },
+      "current_bound_gate_status": "PARTIAL",
+      "candidate_groups_complete": true,
+      "unsigned_candidate_state": "PARTIAL"
+    }
+  ],
+  "observations": {
+    "frc_hello": {
+      "run": {
+        "exit": 0,
+        "stdout": "hello\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "hello\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "p1_print_list": {
+      "run": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:10..20: SEM003: unsupported builtin value type\n",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:10..20: SEM003: unsupported builtin value type\n",
+        "status": "PASS"
+      }
+    },
+    "p1_print_arity": {
+      "run": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:10..17: SEM007: builtin argument count mismatch\n",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:10..17: SEM007: builtin argument count mismatch\n",
+        "status": "PASS"
+      }
+    },
+    "p1_print_empty": {
+      "run": {
+        "exit": 0,
+        "stdout": "\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "p1_length_nonempty": {
+      "run": {
+        "exit": 0,
+        "stdout": "2\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "2\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "p1_length_string": {
+      "run": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:16..28: SEM003: expected list or supported string\n",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:16..28: SEM003: expected list or supported string\n",
+        "status": "PASS"
+      }
+    },
+    "frc_empty": {
+      "run": {
+        "exit": 0,
+        "stdout": "0\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "0\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "frc_utf8": {
+      "run": {
+        "exit": 0,
+        "stdout": "2\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "2\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "p1_byte_length_int": {
+      "run": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:28..29: SEM003: type mismatch\n",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:28..29: SEM003: type mismatch\n",
+        "status": "PASS"
+      }
+    },
+    "p1_byte_length_empty": {
+      "run": {
+        "exit": 0,
+        "stdout": "0\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "0\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "p1_byte_length_mixed": {
+      "run": {
+        "exit": 0,
+        "stdout": "7\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "7\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "p1_abs_negative_three": {
+      "run": {
+        "exit": 0,
+        "stdout": "3\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "3\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "p1_abs_string": {
+      "run": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:20..23: SEM003: type mismatch\n",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:20..23: SEM003: type mismatch\n",
+        "status": "PASS"
+      }
+    },
+    "p1_abs_zero": {
+      "run": {
+        "exit": 0,
+        "stdout": "0\n",
+        "stderr": "",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 0,
+        "stdout": "0\n",
+        "stderr": "",
+        "status": "PASS"
+      }
+    },
+    "p1_abs_int_min": {
+      "run": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:53..59: RUN002: integer overflow\n",
+        "status": "PASS"
+      },
+      "run-mir": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "case.aipp:53..59: RUN002: integer overflow\n",
+        "status": "PASS"
+      }
+    }
+  }
+}

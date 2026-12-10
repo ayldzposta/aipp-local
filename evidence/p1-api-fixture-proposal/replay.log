@@ -1,0 +1,11 @@
+15 CLI cases in both modes. 4 candidate mappings verified.
+Boundary-removal negative controls: 4/4 rejected by coverage_complete.
+Unsigned criterion state: PARTIAL for all candidate mappings.
+LIB-008 current positive oracle mismatch: criterion 3, registered linked stdout 42.
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.715s
+
+OK
+30 CLI outcomes, 4 candidate mappings, and 852 protected source bindings verified
+P1_API_PROPOSAL_EXIT_CODE=0
