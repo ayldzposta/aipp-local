@@ -1,0 +1,36 @@
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+aiplus 0.1.29-rc.7.2.5.119
+int-negation check exit=0 stdout=b'semantic OK\n' stderr=b''
+int-negation run exit=0 stdout=b'-3\n' stderr=b''
+int-negation run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+bool-not check exit=0 stdout=b'semantic OK\n' stderr=b''
+bool-not run exit=0 stdout=b'true\n' stderr=b''
+bool-not run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+decimal-negation check exit=0 stdout=b'semantic OK\n' stderr=b''
+decimal-negation run exit=0 stdout=b'-1.25\n' stderr=b''
+decimal-negation run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+int-negation-overflow check exit=0 stdout=b'semantic OK\n' stderr=b''
+int-negation-overflow run exit=1 stdout=b'' stderr=b'<source>:53..55: RUN002: integer overflow\n'
+int-negation-overflow run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+binary-control check exit=0 stdout=b'semantic OK\n' stderr=b''
+binary-control run exit=0 stdout=b'-3\n' stderr=b''
+binary-control run-mir exit=0 stdout=b'-3\n' stderr=b''
+type-error-control check exit=1 stdout=b'' stderr=b'<source>:17..18: SEM003: type mismatch\n'
+type-error-control run exit=1 stdout=b'' stderr=b'<source>:17..18: SEM003: type mismatch\n'
+type-error-control run-mir exit=1 stdout=b'' stderr=b'<source>:17..18: SEM003: type mismatch\n'
+Unary lowering replay exit code 0
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+Accepted evidence archive and 852 protected source hashes match
