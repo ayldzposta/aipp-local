@@ -1,0 +1,145 @@
+{
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "strace_version": "strace -- version 6.8",
+  "inputs": {
+    "lf_sha256": "9a16d50d2bbe444d0e780e203dc806060e1e292500c32b1d585527292f98ffe1",
+    "crlf_sha256": "38b953aac8368ce84ba0435a5e10b7bc4ff47c35297c595f45291354ec1c3b47",
+    "source": "fn main(){\n  let x = 41\n  print(x + 1)\n}\n"
+  },
+  "line_endings": [
+    {
+      "mode": "ast",
+      "lf": {
+        "exit_code": 0,
+        "stdout": "Node {\n    kind: \"program\",\n    text: \"\",\n    start: 0,\n    end: 40,\n    children: [\n        Node {\n            kind: \"function\",\n            text: \"\",\n            start: 0,\n            end: 40,\n            children: [\n                Node {\n                    kind: \"identifier\",\n                    text: \"main\",\n                    start: 3,\n                    end: 7,\n                    children: [],\n                },\n                Node {\n                    kind: \"generics\",\n                    text: \"\",\n                    start: 7,\n                    end: 7,\n                    children: [],\n                },\n                Node {\n                    kind: \"parameters\",\n                    text: \"\",\n                    start: 8,\n                    end: 9,\n                    children: [],\n                },\n                Node {\n                    kind: \"block\",\n                    text: \"\",\n                    start: 9,\n                    end: 40,\n                    children: [\n                        Node {\n                            kind: \"binding\",\n                            text: \"\",\n                            start: 13,\n                            end: 23,\n                            children: [\n                                Node {\n                                    kind: \"token\",\n                                    text: \"let\",\n                                    start: 13,\n                                    end: 16,\n                                    children: [],\n                                },\n                                Node {\n                                    kind: \"identifier\",\n                                    text: \"x\",\n                                    start: 17,\n                                    end: 18,\n                                    children: [],\n                                },\n                                Node {\n                                    kind: \"integer\",\n                                    text: \"41\",\n                                    start: 21,\n                                    end: 23,\n                                    children: [],\n                                },\n                            ],\n                        },\n                        Node {\n                            kind: \"call\",\n                            text: \"\",\n                            start: 26,\n                            end: 38,\n                            children: [\n                                Node {\n                                    kind: \"identifier\",\n                                    text: \"print\",\n                                    start: 26,\n                                    end: 31,\n                                    children: [],\n                                },\n                                Node {\n                                    kind: \"binary\",\n                                    text: \"\",\n                                    start: 32,\n                                    end: 37,\n                                    children: [\n                                        Node {\n                                            kind: \"identifier\",\n                                            text: \"x\",\n                                            start: 32,\n                                            end: 33,\n                                            children: [],\n                                        },\n                                        Node {\n                                            kind: \"token\",\n                                            text: \"+\",\n                                            start: 34,\n                                            end: 35,\n                                            children: [],\n                                        },\n                                        Node {\n                                            kind: \"integer\",\n                                            text: \"1\",\n                                            start: 36,\n                                            end: 37,\n                                            children: [],\n                                        },\n                                    ],\n                                },\n                            ],\n                        },\n                    ],\n                },\n            ],\n        },\n    ],\n}\n",
+        "stderr": ""
+      },
+      "crlf": {
+        "exit_code": 0,
+        "stdout": "Node {\n    kind: \"program\",\n    text: \"\",\n    start: 0,\n    end: 43,\n    children: [\n        Node {\n            kind: \"function\",\n            text: \"\",\n            start: 0,\n            end: 43,\n            children: [\n                Node {\n                    kind: \"identifier\",\n                    text: \"main\",\n                    start: 3,\n                    end: 7,\n                    children: [],\n                },\n                Node {\n                    kind: \"generics\",\n                    text: \"\",\n                    start: 7,\n                    end: 7,\n                    children: [],\n                },\n                Node {\n                    kind: \"parameters\",\n                    text: \"\",\n                    start: 8,\n                    end: 9,\n                    children: [],\n                },\n                Node {\n                    kind: \"block\",\n                    text: \"\",\n                    start: 9,\n                    end: 43,\n                    children: [\n                        Node {\n                            kind: \"binding\",\n                            text: \"\",\n                            start: 14,\n                            end: 24,\n                            children: [\n                                Node {\n                                    kind: \"token\",\n                                    text: \"let\",\n                                    start: 14,\n                                    end: 17,\n                                    children: [],\n                                },\n                                Node {\n                                    kind: \"identifier\",\n                                    text: \"x\",\n                                    start: 18,\n                                    end: 19,\n                                    children: [],\n                                },\n                                Node {\n                                    kind: \"integer\",\n                                    text: \"41\",\n                                    start: 22,\n                                    end: 24,\n                                    children: [],\n                                },\n                            ],\n                        },\n                        Node {\n                            kind: \"call\",\n                            text: \"\",\n                            start: 28,\n                            end: 40,\n                            children: [\n                                Node {\n                                    kind: \"identifier\",\n                                    text: \"print\",\n                                    start: 28,\n                                    end: 33,\n                                    children: [],\n                                },\n                                Node {\n                                    kind: \"binary\",\n                                    text: \"\",\n                                    start: 34,\n                                    end: 39,\n                                    children: [\n                                        Node {\n                                            kind: \"identifier\",\n                                            text: \"x\",\n                                            start: 34,\n                                            end: 35,\n                                            children: [],\n                                        },\n                                        Node {\n                                            kind: \"token\",\n                                            text: \"+\",\n                                            start: 36,\n                                            end: 37,\n                                            children: [],\n                                        },\n                                        Node {\n                                            kind: \"integer\",\n                                            text: \"1\",\n                                            start: 38,\n                                            end: 39,\n                                            children: [],\n                                        },\n                                    ],\n                                },\n                            ],\n                        },\n                    ],\n                },\n            ],\n        },\n    ],\n}\n",
+        "stderr": ""
+      },
+      "matched": true
+    },
+    {
+      "mode": "check",
+      "lf": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": ""
+      },
+      "crlf": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": ""
+      },
+      "matched": true
+    },
+    {
+      "mode": "run",
+      "lf": {
+        "exit_code": 0,
+        "stdout": "42\n",
+        "stderr": ""
+      },
+      "crlf": {
+        "exit_code": 0,
+        "stdout": "42\n",
+        "stderr": ""
+      },
+      "matched": true
+    },
+    {
+      "mode": "run-mir",
+      "lf": {
+        "exit_code": 0,
+        "stdout": "42\n",
+        "stderr": ""
+      },
+      "crlf": {
+        "exit_code": 0,
+        "stdout": "42\n",
+        "stderr": ""
+      },
+      "matched": true
+    }
+  ],
+  "negative_cases": [
+    {
+      "case": "invalid-utf8",
+      "input_hex": "666e206d61696e28297b7072696e742822ff22297d",
+      "diagnostic": [
+        "LEX001"
+      ],
+      "expected": "LEX001",
+      "matched": true,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "case.aipp:17..18: LEX001: invalid UTF-8\n"
+    },
+    {
+      "case": "unterminated-block",
+      "input_hex": "666e206d61696e28297b7072696e74283129",
+      "diagnostic": [
+        "PAR001"
+      ],
+      "expected": "PAR001",
+      "matched": true,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "case.aipp:18..18: PAR001: expected statement separator\n"
+    }
+  ],
+  "network": [
+    {
+      "mode": "check",
+      "trace": "",
+      "matched": false,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "/usr/bin/strace: test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted\n/usr/bin/strace: ptrace(PTRACE_TRACEME, ...): Operation not permitted\n/usr/bin/strace: PTRACE_SETOPTIONS: Operation not permitted\n/usr/bin/strace: cleanup: waitpid(-1, __WALL): No child processes\n"
+    },
+    {
+      "mode": "run",
+      "trace": "",
+      "matched": false,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "/usr/bin/strace: test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted\n/usr/bin/strace: ptrace(PTRACE_TRACEME, ...): Operation not permitted\n/usr/bin/strace: PTRACE_SETOPTIONS: Operation not permitted\n/usr/bin/strace: cleanup: waitpid(-1, __WALL): No child processes\n"
+    },
+    {
+      "mode": "run-mir",
+      "trace": "",
+      "matched": false,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "/usr/bin/strace: test_ptrace_get_syscall_info: PTRACE_TRACEME: Operation not permitted\n/usr/bin/strace: ptrace(PTRACE_TRACEME, ...): Operation not permitted\n/usr/bin/strace: PTRACE_SETOPTIONS: Operation not permitted\n/usr/bin/strace: cleanup: waitpid(-1, __WALL): No child processes\n"
+    }
+  ],
+  "network_host_retry": [
+    {
+      "mode": "check",
+      "exit_code": 0,
+      "stdout": "semantic OK\n",
+      "stderr": "",
+      "trace": "",
+      "matched": true
+    },
+    {
+      "mode": "run",
+      "exit_code": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "trace": "",
+      "matched": true
+    },
+    {
+      "mode": "run-mir",
+      "exit_code": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "trace": "",
+      "matched": true
+    }
+  ]
+}

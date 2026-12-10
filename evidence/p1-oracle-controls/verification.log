@@ -1,0 +1,14 @@
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+4 paired CLI controls, 2 negative controls, 3 host traces and 852 protected sources verified
+P1_ORACLE_CONTROLS_EXIT_CODE=0
