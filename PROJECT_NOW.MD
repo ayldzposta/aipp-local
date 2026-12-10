@@ -11,6 +11,7 @@
 | P1 closure | BLOCKED pending signed reviews and the scope decisions below |
 | Migration Full Gate | Recorded exit 0, with 852 source hashes, 15 Phase A bindings and 303 manifest entries verified |
 | Historical PRP audits and replays | 148 public and 169 extended axiom-free records, 4,202 production and 4,458 historical cases |
+| Fresh P1 regression | 780 Rust tests, 3 PRP Python tests, 169 extended Lean axiom records, and source, evidence, and freeze integrity checks passed. See the [regression package](evidence/p1-regression-refresh/README.md). |
 | Current bound R1 gate | Exit 2, APPROVAL BLOCKED. 450 requirement rows, 56 criteria, 11 evidence-ready, zero signed approvals. |
 | P1 candidate observations | 322 same-binary functional outcomes in the technical dossier. The coverage trial reached 15 evidence-ready criteria of 56. Later scope evidence is listed in the addendum. |
 | Closure and promotion | 0/12 GAPs, 0/12 production POs, 0/10 blockers and zero normative promotions |
