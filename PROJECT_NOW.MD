@@ -10,7 +10,7 @@
 | P1 technical dossier | Independently ACCEPTED_SCOPED for dossier commit `ab38ae1`, recorded at `9323bec` |
 | P1 closure | BLOCKED pending signed reviews and the scope decisions below |
 | Migration Full Gate | Recorded exit 0, with 852 source hashes, 15 Phase A bindings and 303 manifest entries verified |
-| Fresh P1 Full Gate replay | Running against the protected .119 sources at P1 commit `ea50ca4`. The output-only runner uses the unique directory [p1-full-gate.fMvNkx7g](evidence/p1-full-gate.fMvNkx7g/full-gate.log). Exit status is pending. |
+| Fresh P1 Full Gate replay | PASS, exit 0, against protected source at `ea50ca4`. Verified 303 manifest entries, 852 source hashes, 298 functional checks, and 780 tests per Rust configuration. The fresh atomic gate remains BLOCKED at exit 2. See the [fresh Full Gate report](evidence/p1-full-gate.fMvNkx7g/README.md). |
 | Historical PRP audits and replays | 148 public and 169 extended axiom-free records, 4,202 production and 4,458 historical cases |
 | Fresh P1 regression | 780 Rust tests, 3 PRP Python tests, 169 extended Lean axiom records, and source, evidence, and freeze integrity checks passed. See the [regression package](evidence/p1-regression-refresh/README.md). |
 | Current bound R1 gate | Exit 2, APPROVAL BLOCKED. 450 requirement rows, 56 criteria, 11 evidence-ready, zero signed approvals. |
