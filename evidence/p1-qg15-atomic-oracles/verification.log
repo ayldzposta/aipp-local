@@ -1,0 +1,60 @@
+    Finished dev [unoptimized + debuginfo] target(s) in 0.02s
+FR-001-A: identical syntax tree after removing source byte spans
+FR-001-B: missing delimiter rejected at EOF with PAR001
+FR-015-A retention: both cycle handles remain with one explicit root
+FR-015-A reclaim: both cycle handles are absent with no roots
+bb4b27e2b39da64fea6f8acb1ed6b372155749d4
+rustc 1.75.0 (82e1608df 2023-12-21)
+Standalone atomic-oracle probe exit code 0
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test invalid_enum_layout ... ok
+test defer_capture ... ok
+test defer_lifo ... ok
+test defer_loop ... ok
+test defer_return ... ok
+test defer_scope ... ok
+test invalid_field_layout ... ok
+test invalid_record_layout ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/precise_gc.rs (target/debug/deps/precise_gc-1ffdd29cb96c1a90)
+
+running 5 tests
+test branch_live ... ok
+test overwrite_live ... ok
+test loop_live ... ok
+test cleanup_live ... ok
+test call_live ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/rsc294.rs (target/debug/deps/rsc294-e83e5528bac37516)
+
+running 3 tests
+test byte_budget ... ok
+test heap_cycle_roots ... ok
+test invalid_root_atomic ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+Targeted runtime suites exit code 0
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
