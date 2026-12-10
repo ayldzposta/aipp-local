@@ -4,19 +4,41 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Assessment branch | `assessment/29725120-fca` |
-| Current work package | .120 Final Closure Assessment ready for independent review |
-| Local migration | ACCEPTED_SCOPED for isolated FCA |
-| Source integrity and Phase A bindings | 852/852 and 15/15 PASS |
-| Migration Full Gate and evidence manifest | Exit 0 and 303/303 PASS |
-| FCA verification | 46 Rust tests, 25 Python tests, RTM structure, freeze and offline Cargo check PASS |
-| PRP axiom audits | 148 public and 169 extended records |
-| PRP production and historical replay | 4,202 and 4,458 cases |
-| Closure status | 0/12 GAPs, 0/12 POs and 0/10 production blockers closed |
-| Normative promotions | 0 |
-| Universal Rust proof | OPEN |
+| Active branch | `assessment/29725120-p1` |
+| Approved objective | P1 assessment of R1 applicability, API contracts, ADRs and proof, safety and performance scope |
+| Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
+| P1 technical dossier | Independently ACCEPTED_SCOPED for dossier commit `ab38ae1`, recorded at `9323bec` |
+| P1 closure | BLOCKED pending signed reviews and the scope decisions below |
+| Migration Full Gate | Recorded exit 0, with 852 source hashes, 15 Phase A bindings and 303 manifest entries verified |
+| Historical PRP audits and replays | 148 public and 169 extended axiom-free records, 4,202 production and 4,458 historical cases |
+| Current bound R1 gate | Exit 2, APPROVAL BLOCKED. 450 requirement rows, 56 criteria, 11 evidence-ready, zero signed approvals. |
+| P1 candidate observations | 322 same-binary functional outcomes in the technical dossier. The coverage trial reached 15 evidence-ready criteria of 56. Later scope evidence is listed in the addendum. |
+| Closure and promotion | 0/12 GAPs, 0/12 production POs, 0/10 blockers and zero normative promotions |
 | GC Freeze and Feature Freeze | ACTIVE |
+| Universal Rust proof | OPEN |
 | Production approval | BLOCKED |
-| Next permitted action | Independent FCA review and explicit owner approval of the first closure package |
 
-[Independent migration review](evidence/fca-29725120/independent-migration-review.md) · [FCA report](docs/FCA29725120.md) · [Roadmap](FINAL_ROADMAP.md)
+## Pending dependencies
+
+| Work | Verified evidence | Dependency |
+|---|---|---|
+| Signed review of already-bound criteria | The first batch consists of 11 targets and 33 role statements. Unsigned preflight verifies the exact migration binding. | Authorized independent Ed25519 registry with a verified pin and matching technical, QA and security statements. |
+| RC-01 and SCOPE-CON | Owner scope allocations are recorded. NFR-018 R1 rows are evidence-ready at criterion level. CON-001-01 lacks bound positive and boundary groups. CON-001-02 has no bound evidence. | Technical dispositions, CON-001-02 applicability decision and reviewed support fixtures. |
+| QG-10 API scope | LIB-001 has owner approval for the minimum signature. LIB-006/007/008 have proposed contracts and oracles. The LIB-008 literal sample fails MIR lowering. | Approve the remaining contracts and required call forms before gate mapping or an authorized compiler correction. |
+| QG-11, QG-15 and R1-SCOPE | P1 dossier records the ADR queue and bounded language, proof, safety and performance assessments. | Review the applicable ADRs, clause allocations and prospective PERF criteria. |
+| P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
+
+## Recovery actions
+
+Run the following from the P1 worktree after receiving independently provided review material. Current preflight is `PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-approval-intake/check.py --preflight`.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-approval-intake/check.py \
+  --registry /path/to/reviewers.json \
+  --registry-pin VERIFIED_SHA256 \
+  --approvals /path/to/signed-approvals.json
+```
+
+Verify the FCA acceptance manifest against its historical snapshot at `263a0a024aa83b32ed0849a144cf1df0a14c1a9c`. That snapshot contains the original state document bound by the manifest. The active branch carries this later checkpoint.
+
+[Independent FCA review](evidence/p1-start/INDEPENDENT_FCA_REVIEW.md) · [P1 technical decision](evidence/p1-independent-review/DECISION.md) · [P1 review addendum](evidence/p1-review-addendum/README.md) · [Attestation matrix](evidence/p1-attestation-matrix/README.md) · [Roadmap](FINAL_ROADMAP.md)
