@@ -1,0 +1,146 @@
+{
+  "scope": "P1 review only",
+  "rustc": "rustc 1.75.0 (82e1608df 2023-12-21)\nbinary: rustc\ncommit-hash: 82e1608dfa6e0b5569232559e3d385fea5a93112\ncommit-date: 2023-12-21\nhost: x86_64-unknown-linux-gnu\nrelease: 1.75.0\nLLVM version: 17.0.6\n",
+  "cargo": "cargo 1.75.0 (1d8b05cdd 2023-11-20)",
+  "source_path": "/tmp/aipp-p1-29725120.ewkarmFG",
+  "builds": [
+    {
+      "label": "clean-a",
+      "sha256": "5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2",
+      "size_bytes": 5476808,
+      "exit_code": 0
+    },
+    {
+      "label": "clean-b",
+      "sha256": "5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2",
+      "size_bytes": 5476808,
+      "exit_code": 0
+    }
+  ],
+  "byte_identical": true,
+  "network_or_provider_observation": "NOT RUN",
+  "performance_threshold_controls": [
+    {
+      "case": "ab_tail_exceeds_limit",
+      "calibration": "A/B",
+      "intervals_pct": {
+        "median": [
+          1,
+          2
+        ],
+        "p95": [
+          2,
+          4
+        ],
+        "p99": [
+          6,
+          8
+        ]
+      },
+      "current_harness": "FAIL",
+      "median_p95_only_counterfactual": "PASS"
+    },
+    {
+      "case": "ab_tail_crosses_limit",
+      "calibration": "A/B",
+      "intervals_pct": {
+        "median": [
+          1,
+          2
+        ],
+        "p95": [
+          2,
+          4
+        ],
+        "p99": [
+          4,
+          7
+        ]
+      },
+      "current_harness": "INCONCLUSIVE",
+      "median_p95_only_counterfactual": "PASS"
+    },
+    {
+      "case": "ab_p95_exceeds_limit",
+      "calibration": "A/B",
+      "intervals_pct": {
+        "median": [
+          1,
+          2
+        ],
+        "p95": [
+          6,
+          7
+        ],
+        "p99": [
+          2,
+          3
+        ]
+      },
+      "current_harness": "FAIL",
+      "median_p95_only_counterfactual": "FAIL"
+    },
+    {
+      "case": "ab_all_inside_limit",
+      "calibration": "A/B",
+      "intervals_pct": {
+        "median": [
+          1,
+          2
+        ],
+        "p95": [
+          3,
+          4
+        ],
+        "p99": [
+          4,
+          5
+        ]
+      },
+      "current_harness": "PASS",
+      "median_p95_only_counterfactual": "PASS"
+    },
+    {
+      "case": "aa_tail_crosses_limit",
+      "calibration": "A/A",
+      "intervals_pct": {
+        "median": [
+          -1,
+          1
+        ],
+        "p95": [
+          -1,
+          1
+        ],
+        "p99": [
+          1,
+          4
+        ]
+      },
+      "current_harness": "INCONCLUSIVE",
+      "median_p95_only_counterfactual": "PASS"
+    },
+    {
+      "case": "aa_tail_outside_limit",
+      "calibration": "A/A",
+      "intervals_pct": {
+        "median": [
+          -1,
+          1
+        ],
+        "p95": [
+          -1,
+          1
+        ],
+        "p99": [
+          4,
+          5
+        ]
+      },
+      "current_harness": "FAIL",
+      "median_p95_only_counterfactual": "PASS"
+    }
+  ],
+  "perf_blocker_required_ids": [],
+  "blocker_ready_with_empty_requirements": false
+}
