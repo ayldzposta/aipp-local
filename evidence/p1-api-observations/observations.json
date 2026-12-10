@@ -1,0 +1,521 @@
+{
+  "build_command": "cargo build --locked --offline --bin aiplus",
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "version": "aiplus 0.1.29-rc.7.2.5.119",
+  "observations": [
+    {
+      "case": "frc_hello",
+      "origin": "registered_fixture",
+      "source": "fn main(){print(\"hello\")}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "hello\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "frc_hello",
+      "origin": "registered_fixture",
+      "source": "fn main(){print(\"hello\")}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "hello\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "frc_empty",
+      "origin": "registered_fixture",
+      "source": "fn main(){let x:List[Int]=[];print(length(x))}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "frc_empty",
+      "origin": "registered_fixture",
+      "source": "fn main(){let x:List[Int]=[];print(length(x))}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "frc_utf8",
+      "origin": "registered_fixture",
+      "source": "fn main(){print(byte_length(\"é\"))}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "frc_utf8",
+      "origin": "registered_fixture",
+      "source": "fn main(){print(byte_length(\"é\"))}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "v22_math_abs",
+      "origin": "registered_fixture",
+      "source": "fn main(){print(abs(0-42))}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "v22_math_abs",
+      "origin": "registered_fixture",
+      "source": "fn main(){print(abs(0-42))}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "frc_worker",
+      "origin": "registered_fixture",
+      "source": "fn main(){worker()}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..18: SEM001: unknown function\n",
+      "diagnostics": [
+        "SEM001"
+      ],
+      "registered_match": true
+    },
+    {
+      "case": "frc_worker",
+      "origin": "registered_fixture",
+      "source": "fn main(){worker()}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..18: SEM001: unknown function\n",
+      "diagnostics": [
+        "SEM001"
+      ],
+      "registered_match": true
+    },
+    {
+      "case": "frc_decimal_add",
+      "origin": "registered_fixture",
+      "source": "fn main(){print(1.25d+2.25d)}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "3.5\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "frc_decimal_add",
+      "origin": "registered_fixture",
+      "source": "fn main(){print(1.25d+2.25d)}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "3.5\n",
+      "stderr": "",
+      "diagnostics": [],
+      "registered_match": true
+    },
+    {
+      "case": "print-empty",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(\"\")}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "print-empty",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(\"\")}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "print-int",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(42)}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "print-int",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(42)}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "print-list",
+      "origin": "candidate_probe",
+      "source": "fn main(){print([1])}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..20: SEM003: unsupported builtin value type\n",
+      "diagnostics": [
+        "SEM003"
+      ]
+    },
+    {
+      "case": "print-list",
+      "origin": "candidate_probe",
+      "source": "fn main(){print([1])}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..20: SEM003: unsupported builtin value type\n",
+      "diagnostics": [
+        "SEM003"
+      ]
+    },
+    {
+      "case": "print-arity",
+      "origin": "candidate_probe",
+      "source": "fn main(){print()}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..17: SEM007: builtin argument count mismatch\n",
+      "diagnostics": [
+        "SEM007"
+      ]
+    },
+    {
+      "case": "print-arity",
+      "origin": "candidate_probe",
+      "source": "fn main(){print()}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..17: SEM007: builtin argument count mismatch\n",
+      "diagnostics": [
+        "SEM007"
+      ]
+    },
+    {
+      "case": "length-list",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(length([1,2]))}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "length-list",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(length([1,2]))}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "length-string",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(length(\"ab\"))}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:16..28: SEM003: expected list or supported string\n",
+      "diagnostics": [
+        "SEM003"
+      ]
+    },
+    {
+      "case": "length-string",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(length(\"ab\"))}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:16..28: SEM003: expected list or supported string\n",
+      "diagnostics": [
+        "SEM003"
+      ]
+    },
+    {
+      "case": "byte-length-empty",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(byte_length(\"\"))}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "byte-length-empty",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(byte_length(\"\"))}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "byte-length-mixed",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(byte_length(\"aé🙂\"))}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "byte-length-mixed",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(byte_length(\"aé🙂\"))}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "byte-length-type",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(byte_length(1))}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:28..29: SEM003: type mismatch\n",
+      "diagnostics": [
+        "SEM003"
+      ]
+    },
+    {
+      "case": "byte-length-type",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(byte_length(1))}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:28..29: SEM003: type mismatch\n",
+      "diagnostics": [
+        "SEM003"
+      ]
+    },
+    {
+      "case": "abs-zero",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(abs(0))}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "abs-zero",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(abs(0))}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "abs-type",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(abs(\"1\"))}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:20..23: SEM003: type mismatch\n",
+      "diagnostics": [
+        "SEM003"
+      ]
+    },
+    {
+      "case": "abs-type",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(abs(\"1\"))}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:20..23: SEM003: type mismatch\n",
+      "diagnostics": [
+        "SEM003"
+      ]
+    },
+    {
+      "case": "abs-min",
+      "origin": "candidate_probe",
+      "source": "fn main(){let x = -9223372036854775807 - 1; print(abs(x))}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:50..56: RUN002: integer overflow\n",
+      "diagnostics": [
+        "RUN002"
+      ]
+    },
+    {
+      "case": "abs-min",
+      "origin": "candidate_probe",
+      "source": "fn main(){let x = -9223372036854775807 - 1; print(abs(x))}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:0..0: MIR001: unsupported MIR construct\n",
+      "diagnostics": [
+        "MIR001"
+      ]
+    },
+    {
+      "case": "message-missing",
+      "origin": "candidate_probe",
+      "source": "fn main(){send(1)}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..17: SEM001: unknown function\n",
+      "diagnostics": [
+        "SEM001"
+      ]
+    },
+    {
+      "case": "message-missing",
+      "origin": "candidate_probe",
+      "source": "fn main(){send(1)}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..17: SEM001: unknown function\n",
+      "diagnostics": [
+        "SEM001"
+      ]
+    },
+    {
+      "case": "decimal-zero",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(1.25d / 0d)}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:16..26: RUN002: decimal overflow or division by zero\n",
+      "diagnostics": [
+        "RUN002"
+      ]
+    },
+    {
+      "case": "decimal-zero",
+      "origin": "candidate_probe",
+      "source": "fn main(){print(1.25d / 0d)}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:16..26: RUN002: decimal overflow or division by zero\n",
+      "diagnostics": [
+        "RUN002"
+      ]
+    },
+    {
+      "case": "abs-min-binary",
+      "origin": "candidate_probe",
+      "source": "fn main(){let x = 0 - 9223372036854775807 - 1; print(abs(x))}",
+      "mode": "run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:53..59: RUN002: integer overflow\n",
+      "diagnostics": [
+        "RUN002"
+      ]
+    },
+    {
+      "case": "abs-min-binary",
+      "origin": "candidate_probe",
+      "source": "fn main(){let x = 0 - 9223372036854775807 - 1; print(abs(x))}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:53..59: RUN002: integer overflow\n",
+      "diagnostics": [
+        "RUN002"
+      ]
+    },
+    {
+      "case": "unary-min-control",
+      "origin": "candidate_probe",
+      "source": "fn main(){let x = -9223372036854775807 - 1; print(x)}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "-9223372036854775808\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "unary-min-control",
+      "origin": "candidate_probe",
+      "source": "fn main(){let x = -9223372036854775807 - 1; print(x)}",
+      "mode": "run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:0..0: MIR001: unsupported MIR construct\n",
+      "diagnostics": [
+        "MIR001"
+      ]
+    },
+    {
+      "case": "binary-min-control",
+      "origin": "candidate_probe",
+      "source": "fn main(){let x = 0 - 9223372036854775807 - 1; print(x)}",
+      "mode": "run",
+      "exit": 0,
+      "stdout": "-9223372036854775808\n",
+      "stderr": "",
+      "diagnostics": []
+    },
+    {
+      "case": "binary-min-control",
+      "origin": "candidate_probe",
+      "source": "fn main(){let x = 0 - 9223372036854775807 - 1; print(x)}",
+      "mode": "run-mir",
+      "exit": 0,
+      "stdout": "-9223372036854775808\n",
+      "stderr": "",
+      "diagnostics": []
+    }
+  ]
+}

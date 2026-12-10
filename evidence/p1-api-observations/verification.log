@@ -1,0 +1,16 @@
+rustc 1.75.0 (82e1608df 2023-12-21)
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+GC freeze and feature isolation: PASS
+852 protected sources, 12 ADRs, document links and 46 observations verified
+P1_PACKET_VERIFICATION_EXIT_CODE=0
