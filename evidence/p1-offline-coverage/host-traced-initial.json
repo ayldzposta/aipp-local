@@ -1,0 +1,84 @@
+{
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "traced": true,
+  "observations": [
+    {
+      "case": "grammar_valid",
+      "exit_code": 0,
+      "stdout": "CRS OK grammar_valid\n",
+      "stderr": "",
+      "network_trace": "2394166 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394166 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394166 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394166 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": false
+    },
+    {
+      "case": "grammar_invalid",
+      "exit_code": 0,
+      "stdout": "CRS OK grammar_invalid\n",
+      "stderr": "",
+      "network_trace": "2394170 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394170 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394170 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394170 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": false
+    },
+    {
+      "case": "missing",
+      "exit_code": 0,
+      "stdout": "CRS OK missing\n",
+      "stderr": "",
+      "network_trace": "2394174 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394174 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394174 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394174 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394175 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394175 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394175 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394175 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394175 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394176, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---\n2394174 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394175, si_uid=1000, si_status=1, si_utime=18 /* 0.18 s */, si_stime=7 /* 0.07 s */} ---\n",
+      "matches": false
+    },
+    {
+      "case": "correct",
+      "exit_code": 0,
+      "stdout": "CRS OK correct\n",
+      "stderr": "",
+      "network_trace": "2394180 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394180 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394180 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394180 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394181 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394181 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394181 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394181 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394181 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394182, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---\n2394180 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394181, si_uid=1000, si_status=0, si_utime=17 /* 0.17 s */, si_stime=6 /* 0.06 s */} ---\n",
+      "matches": false
+    },
+    {
+      "case": "tamper",
+      "exit_code": 0,
+      "stdout": "CRS OK tamper\n",
+      "stderr": "",
+      "network_trace": "2394186 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394186 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394186 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394186 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394187 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394187 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394187 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394187 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394186 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394187, si_uid=1000, si_status=1, si_utime=5 /* 0.05 s */, si_stime=1 /* 0.01 s */} ---\n",
+      "matches": false
+    },
+    {
+      "case": "direct",
+      "exit_code": 0,
+      "stdout": "CRS OK direct\n",
+      "stderr": "",
+      "network_trace": "2394191 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394191 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394191 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394191 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394191 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394192, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---\n",
+      "matches": false
+    },
+    {
+      "case": "locked-dependency-absent",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "TBC001: [Errno 2] No such file or directory: 'util.aipp'\n",
+      "network_trace": "2394196 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394196 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394196 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394196 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": false,
+      "lock_entries": 2,
+      "lock_sha256": "7f3d2e34845bdb652d23934ad5ae71f94f19cc90c6abd22e845fa3d7b2e3c97c"
+    },
+    {
+      "case": "inventory-256",
+      "exit_code": 0,
+      "stdout": "project semantic OK\n",
+      "stderr": "",
+      "network_trace": "2394200 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394200 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394200 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394200 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394200 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394201, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---\n",
+      "matches": false,
+      "lock_entries": 256,
+      "lock_sha256": "706ab634a3fa0829071655f953a1ac2cfb2bf8720ead3a98c7c604051d835d1b"
+    },
+    {
+      "case": "inventory-257",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "TBC001: lock inventory\n",
+      "network_trace": "2394205 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394205 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394205 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394205 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": false,
+      "lock_entries": 257,
+      "lock_sha256": "a103ce5bb92f4860076a1cbf5bf235903df18588f638dadd92bb2d949e43809c"
+    }
+  ]
+}

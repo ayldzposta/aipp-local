@@ -1,0 +1,84 @@
+{
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "traced": false,
+  "observations": [
+    {
+      "case": "grammar_valid",
+      "exit_code": 0,
+      "stdout": "CRS OK grammar_valid\n",
+      "stderr": "",
+      "network_trace": null,
+      "matches": true
+    },
+    {
+      "case": "grammar_invalid",
+      "exit_code": 0,
+      "stdout": "CRS OK grammar_invalid\n",
+      "stderr": "",
+      "network_trace": null,
+      "matches": true
+    },
+    {
+      "case": "missing",
+      "exit_code": 0,
+      "stdout": "CRS OK missing\n",
+      "stderr": "",
+      "network_trace": null,
+      "matches": true
+    },
+    {
+      "case": "correct",
+      "exit_code": 0,
+      "stdout": "CRS OK correct\n",
+      "stderr": "",
+      "network_trace": null,
+      "matches": true
+    },
+    {
+      "case": "tamper",
+      "exit_code": 0,
+      "stdout": "CRS OK tamper\n",
+      "stderr": "",
+      "network_trace": null,
+      "matches": true
+    },
+    {
+      "case": "direct",
+      "exit_code": 0,
+      "stdout": "CRS OK direct\n",
+      "stderr": "",
+      "network_trace": null,
+      "matches": true
+    },
+    {
+      "case": "locked-dependency-absent",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "TBC001: [Errno 2] No such file or directory: 'util.aipp'\n",
+      "network_trace": null,
+      "matches": true,
+      "lock_entries": 2,
+      "lock_sha256": "7f3d2e34845bdb652d23934ad5ae71f94f19cc90c6abd22e845fa3d7b2e3c97c"
+    },
+    {
+      "case": "inventory-256",
+      "exit_code": 0,
+      "stdout": "project semantic OK\n",
+      "stderr": "",
+      "network_trace": null,
+      "matches": true,
+      "lock_entries": 256,
+      "lock_sha256": "706ab634a3fa0829071655f953a1ac2cfb2bf8720ead3a98c7c604051d835d1b"
+    },
+    {
+      "case": "inventory-257",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "TBC001: lock inventory\n",
+      "network_trace": null,
+      "matches": true,
+      "lock_entries": 257,
+      "lock_sha256": "a103ce5bb92f4860076a1cbf5bf235903df18588f638dadd92bb2d949e43809c"
+    }
+  ]
+}

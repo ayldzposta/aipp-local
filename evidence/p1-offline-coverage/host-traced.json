@@ -1,0 +1,172 @@
+{
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "traced": true,
+  "observations": [
+    {
+      "case": "python-startup",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "",
+      "network_trace": "2394343 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"-O\", \"-c\", \"pass\"], 0x7ffe80d9a970 /* 4 vars */) = 0\n2394343 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394343 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394343 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394343 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 2,
+        "python_nscd_socket_calls": 2,
+        "compiler_network_calls": 0,
+        "compiler_execs": 0,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true
+    },
+    {
+      "case": "grammar_valid",
+      "exit_code": 0,
+      "stdout": "CRS OK grammar_valid\n",
+      "stderr": "",
+      "network_trace": "2394347 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"-O\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"grammar_valid\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"...], 0x7ffe88145f98 /* 4 vars */) = 0\n2394347 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394347 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394347 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394347 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 2,
+        "python_nscd_socket_calls": 2,
+        "compiler_network_calls": 0,
+        "compiler_execs": 0,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true
+    },
+    {
+      "case": "grammar_invalid",
+      "exit_code": 0,
+      "stdout": "CRS OK grammar_invalid\n",
+      "stderr": "",
+      "network_trace": "2394351 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"-O\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"grammar_invalid\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"...], 0x7ffc692e1b68 /* 4 vars */) = 0\n2394351 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394351 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394351 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394351 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 2,
+        "python_nscd_socket_calls": 2,
+        "compiler_network_calls": 0,
+        "compiler_execs": 0,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true
+    },
+    {
+      "case": "missing",
+      "exit_code": 0,
+      "stdout": "CRS OK missing\n",
+      "stderr": "",
+      "network_trace": "2394355 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"-O\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"missing\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"...], 0x7ffd1ad2d108 /* 4 vars */) = 0\n2394355 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394355 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394355 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394355 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394356 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"check\", \"--binary\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"..., \"--root\", \"/tmp/tmpva2j2w5r\", \"--lock-sha256\", \"ee7dfc16cddf3ebbeb33a48d1e54fe6c\"..., \"--binary-sha256\", \"8ca110df1c1c7a08feda367abcd20a86\"...], 0x7ffc1e72d2b8 /* 4 vars */) = 0\n2394356 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394356 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394356 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394356 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394357 execve(\"/tmp/aiplus-locked-wxhnte4u/compiler\", [\"/tmp/aiplus-locked-wxhnte4u/comp\"..., \"check-project\", \"/tmp/aiplus-locked-wxhnte4u/main\"...], 0x73b0e66783d0 /* 2 vars */) = 0\n2394356 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394357, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---\n2394355 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394356, si_uid=1000, si_status=1, si_utime=19 /* 0.19 s */, si_stime=7 /* 0.07 s */} ---\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 4,
+        "python_nscd_socket_calls": 4,
+        "compiler_network_calls": 0,
+        "compiler_execs": 1,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true
+    },
+    {
+      "case": "correct",
+      "exit_code": 0,
+      "stdout": "CRS OK correct\n",
+      "stderr": "",
+      "network_trace": "2394361 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"-O\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"correct\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"...], 0x7ffc9991e3d8 /* 4 vars */) = 0\n2394361 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394361 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394361 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394361 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394362 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"check\", \"--binary\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"..., \"--root\", \"/tmp/tmpm1n7ncet\", \"--lock-sha256\", \"297e76a35402ccc08c725f927d11db2f\"..., \"--binary-sha256\", \"8ca110df1c1c7a08feda367abcd20a86\"...], 0x7ffff9a6d1a8 /* 4 vars */) = 0\n2394362 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394362 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394362 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394362 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394363 execve(\"/tmp/aiplus-locked-rt0bz330/compiler\", [\"/tmp/aiplus-locked-rt0bz330/comp\"..., \"check-project\", \"/tmp/aiplus-locked-rt0bz330/main\"...], 0x7f24a08bc410 /* 2 vars */) = 0\n2394362 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394363, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---\n2394361 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394362, si_uid=1000, si_status=0, si_utime=18 /* 0.18 s */, si_stime=7 /* 0.07 s */} ---\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 4,
+        "python_nscd_socket_calls": 4,
+        "compiler_network_calls": 0,
+        "compiler_execs": 1,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true
+    },
+    {
+      "case": "tamper",
+      "exit_code": 0,
+      "stdout": "CRS OK tamper\n",
+      "stderr": "",
+      "network_trace": "2394367 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"-O\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"tamper\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"...], 0x7ffd0c6fb918 /* 4 vars */) = 0\n2394367 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394367 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394367 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394367 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394368 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"check\", \"--binary\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"..., \"--root\", \"/tmp/tmp0d6c2ebz\", \"--lock-sha256\", \"297e76a35402ccc08c725f927d11db2f\"..., \"--binary-sha256\", \"8ca110df1c1c7a08feda367abcd20a86\"...], 0x7ffd967b4358 /* 4 vars */) = 0\n2394368 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394368 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394368 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394368 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394367 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394368, si_uid=1000, si_status=1, si_utime=4 /* 0.04 s */, si_stime=1 /* 0.01 s */} ---\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 4,
+        "python_nscd_socket_calls": 4,
+        "compiler_network_calls": 0,
+        "compiler_execs": 0,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true
+    },
+    {
+      "case": "direct",
+      "exit_code": 0,
+      "stdout": "CRS OK direct\n",
+      "stderr": "",
+      "network_trace": "2394372 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"-O\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"direct\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"...], 0x7fffdcb3a228 /* 4 vars */) = 0\n2394372 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394372 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394372 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394372 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394373 execve(\"/tmp/aipp-p1-29725120.ewkarmFG/target/debug/aiplus\", [\"/tmp/aipp-p1-29725120.ewkarmFG/t\"..., \"check-project\", \"/tmp/tmpl3fj4bn3/main.aipp\"], 0x7fffb3519298 /* 4 vars */) = 0\n2394372 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394373, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 2,
+        "python_nscd_socket_calls": 2,
+        "compiler_network_calls": 0,
+        "compiler_execs": 1,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true
+    },
+    {
+      "case": "locked-dependency-absent",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "TBC001: [Errno 2] No such file or directory: 'util.aipp'\n",
+      "network_trace": "2394377 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"check\", \"--binary\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"..., \"--root\", \"/tmp/aipp-p1-offline-m8pqdgfl/lo\"..., \"--lock-sha256\", \"7f3d2e34845bdb652d23934ad5ae71f9\"..., \"--binary-sha256\", \"8ca110df1c1c7a08feda367abcd20a86\"...], 0x7fffa0dae0f8 /* 4 vars */) = 0\n2394377 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394377 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394377 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394377 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 2,
+        "python_nscd_socket_calls": 2,
+        "compiler_network_calls": 0,
+        "compiler_execs": 0,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true,
+      "lock_entries": 2,
+      "lock_sha256": "7f3d2e34845bdb652d23934ad5ae71f94f19cc90c6abd22e845fa3d7b2e3c97c"
+    },
+    {
+      "case": "inventory-256",
+      "exit_code": 0,
+      "stdout": "project semantic OK\n",
+      "stderr": "",
+      "network_trace": "2394381 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"check\", \"--binary\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"..., \"--root\", \"/tmp/aipp-p1-offline-m8pqdgfl/in\"..., \"--lock-sha256\", \"706ab634a3fa0829071655f953a1ac2c\"..., \"--binary-sha256\", \"8ca110df1c1c7a08feda367abcd20a86\"...], 0x7ffe2ae13bd8 /* 4 vars */) = 0\n2394381 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394381 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394381 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394381 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394382 execve(\"/tmp/aiplus-locked-k9icfnxw/compiler\", [\"/tmp/aiplus-locked-k9icfnxw/comp\"..., \"check-project\", \"/tmp/aiplus-locked-k9icfnxw/main\"...], 0x7b5b875ca3f0 /* 2 vars */) = 0\n2394381 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2394382, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 2,
+        "python_nscd_socket_calls": 2,
+        "compiler_network_calls": 0,
+        "compiler_execs": 1,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true,
+      "lock_entries": 256,
+      "lock_sha256": "706ab634a3fa0829071655f953a1ac2cfb2bf8720ead3a98c7c604051d835d1b"
+    },
+    {
+      "case": "inventory-257",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "TBC001: lock inventory\n",
+      "network_trace": "2394386 execve(\"/usr/bin/python3\", [\"/usr/bin/python3\", \"/tmp/aipp-p1-29725120.ewkarmFG/c\"..., \"check\", \"--binary\", \"/tmp/aipp-p1-29725120.ewkarmFG/t\"..., \"--root\", \"/tmp/aipp-p1-offline-m8pqdgfl/in\"..., \"--lock-sha256\", \"a103ce5bb92f4860076a1cbf5bf23590\"..., \"--binary-sha256\", \"8ca110df1c1c7a08feda367abcd20a86\"...], 0x7fff793c7e38 /* 4 vars */) = 0\n2394386 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394386 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n2394386 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3\n2394386 connect(3, {sa_family=AF_UNIX, sun_path=\"/var/run/nscd/socket\"}, 110) = -1 ENOENT (No such file or directory)\n",
+      "matches": true,
+      "trace_summary": {
+        "python_nscd_attempts": 2,
+        "python_nscd_socket_calls": 2,
+        "compiler_network_calls": 0,
+        "compiler_execs": 0,
+        "other_network_calls": 0
+      },
+      "network_observation_matches": true,
+      "lock_entries": 257,
+      "lock_sha256": "a103ce5bb92f4860076a1cbf5bf235903df18588f638dadd92bb2d949e43809c"
+    }
+  ]
+}

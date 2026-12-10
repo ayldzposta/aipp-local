@@ -1,0 +1,703 @@
+{
+  "source": "requirements/NORMATIVE_TRACEABILITY.csv",
+  "criteria": 56,
+  "evidence_ready": 11,
+  "missing_group_counts": {
+    "negative": 32,
+    "boundary": 40,
+    "positive": 18
+  },
+  "queue": [
+    {
+      "criterion": "FR-001-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-oracle-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-001-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-oracle-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-002-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-002-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-003-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-003-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-004-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-004-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-005-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-005-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-007-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-007-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-007-B",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-007-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-012-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-012-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-013-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-013-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-013-B",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-013-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-014-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-014-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-014-B",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-014-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-015-B",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-015-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-016-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-016-B",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-018-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-018-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-032-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-032-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-032-B",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-032-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-035-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-035-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-035-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-040-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-040-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-040-B",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-040-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-005-A",
+      "group": "positive",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [
+        "evidence/p1-oracle-controls/observations.json",
+        "evidence/p1-offline-coverage/host-traced.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-005-A",
+      "group": "negative",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [
+        "evidence/p1-oracle-controls/observations.json",
+        "evidence/p1-offline-coverage/host-traced.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-005-A",
+      "group": "boundary",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [
+        "evidence/p1-oracle-controls/observations.json",
+        "evidence/p1-offline-coverage/host-traced.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-005-B",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-offline-coverage/observations.json",
+        "evidence/p1-offline-coverage/host-traced.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-005-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-offline-coverage/observations.json",
+        "evidence/p1-offline-coverage/host-traced.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-006-A",
+      "group": "positive",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-006-A",
+      "group": "negative",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-006-A",
+      "group": "boundary",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-006-B",
+      "group": "positive",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-006-B",
+      "group": "negative",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIR-006-B",
+      "group": "boundary",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIF-005-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIF-005-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIF-005-B",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "AIF-005-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-017-A",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-017-B",
+      "group": "positive",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-017-B",
+      "group": "negative",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-017-B",
+      "group": "boundary",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-019-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-019-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-019-B",
+      "group": "positive",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-019-B",
+      "group": "negative",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-019-B",
+      "group": "boundary",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-020-A",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-020-A",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-020-B",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NFR-020-B",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-007-3",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "FR-007-3",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "LIB-001",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-lib001/observations.json",
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "LIB-001",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-lib001/observations.json",
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "LIB-006",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "LIB-007",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "LIB-007",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "LIB-008",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "LIB-008",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "CON-001-01",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "CON-001-01",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "CON-001-02",
+      "group": "positive",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "CON-001-02",
+      "group": "negative",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "CON-001-02",
+      "group": "boundary",
+      "gate_status": "NOT RUN",
+      "proposed_candidate_context": [],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NUM-001-01",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NUM-001-01",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NUM-001-02",
+      "group": "negative",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NUM-001-02",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NUM-001-03",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NUM-001-04",
+      "group": "positive",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    },
+    {
+      "criterion": "NUM-001-04",
+      "group": "boundary",
+      "gate_status": "PARTIAL",
+      "proposed_candidate_context": [
+        "evidence/p1-api-scope-controls/observations.json"
+      ],
+      "review_status": "PENDING"
+    }
+  ]
+}
