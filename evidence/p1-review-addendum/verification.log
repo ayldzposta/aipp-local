@@ -1,0 +1,38 @@
+a7c7762f45e276cce88ab9a4cfa02cd61212e28e
+evidence/p1-api-call-forms/README.md
+evidence/p1-api-call-forms/SHA256SUMS
+evidence/p1-api-call-forms/replay.py
+evidence/p1-api-call-forms/verification.log
+evidence/p1-parent-alignment/README.md
+evidence/p1-parent-alignment/SHA256SUMS
+evidence/p1-parent-alignment/alignment.csv
+evidence/p1-parent-alignment/replay.py
+evidence/p1-parent-alignment/verification.log
+evidence/p1-typ003-abi/README.md
+evidence/p1-typ003-abi/SHA256SUMS
+evidence/p1-typ003-abi/replay.py
+evidence/p1-typ003-abi/verification.log
+evidence/p1-typ003/README.md
+evidence/p1-typ003/SHA256SUMS
+evidence/p1-typ003/replay.py
+evidence/p1-typ003/verification.log
+evidence/p1-unary-lowering/README.md
+evidence/p1-unary-lowering/SHA256SUMS
+evidence/p1-unary-lowering/replay.py
+evidence/p1-unary-lowering/verification.log
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
+Preflight process exit 2
+Verified 25 prior P1 evidence manifests
