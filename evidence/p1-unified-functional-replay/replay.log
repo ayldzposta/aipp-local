@@ -1,0 +1,6 @@
+$ bash verify.sh --out /tmp/aipp-p1-29725120.ewkarmFG/evidence/p1-unified-functional-replay/legacy-producer
+LEGACY_PRODUCER_EXIT_CODE=1
+Common release binary SHA-256: 5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2
+298 historical producer results and 24 additional API outcomes passed on one binary.
+The legacy producer report retains its APPROVAL BLOCKED decision.
+P1_UNIFIED_FUNCTIONAL_REPLAY_EXIT_CODE=0
