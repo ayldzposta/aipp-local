@@ -1,0 +1,26 @@
+b0a6ea10e6506e64635257fc8da579886861781f
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+some run exit=0 stdout=b'8\n' stderr=b''
+some run-mir exit=0 stdout=b'8\n' stderr=b''
+none run exit=0 stdout=b'9\n4\n' stderr=b''
+none run-mir exit=0 stdout=b'9\n4\n' stderr=b''
+ok-continues run exit=0 stdout=b'7\n3\n' stderr=b''
+ok-continues run-mir exit=0 stdout=b'7\n3\n' stderr=b''
+err-returns run exit=0 stdout=b'3\n' stderr=b''
+err-returns run-mir exit=0 stdout=b'3\n' stderr=b''
+incompatible-error run exit=1 stdout=b'' stderr=b'<source>:77..81: SEM006: incompatible Result propagation\n'
+incompatible-error run-mir exit=1 stdout=b'' stderr=b'<source>:77..81: SEM006: incompatible Result propagation\n'
+non-result-context run exit=1 stdout=b'' stderr=b'<source>:55..59: SEM006: incompatible Result propagation\n'
+non-result-context run-mir exit=1 stdout=b'' stderr=b'<source>:55..59: SEM006: incompatible Result propagation\n'
+Optional and Result replay exit code 0
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/parser.rs (target/debug/deps/parser-bc83611cb019d259)
+
+running 1 test
+test right_assoc ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+Parser right-associativity test exit code 0
