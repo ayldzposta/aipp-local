@@ -4,12 +4,12 @@
 
 - Baseline `0.1.29.7.2.5.119-Fix1`, root commit `9bec66887555cf2b536c910904c1181c0298b27e`.
 - PRP Phases A and B ACCEPTED_SCOPED. The migration and Full Gate evidence verify 852/852 source entries, 15/15 Phase A bindings, 303/303 evidence entries, 148 public and 169 extended axiom-free records, 4,202 production cases and 4,458 historical cases.
-- Local migration ACCEPTED_SCOPED for .120 FCA following independent review. The assessment is ready for review.
+- Local migration and .120 FCA received independent scoped acceptance. The owner's conditional authorization opened P1, and the P1 technical dossier received scoped technical acceptance. Signed P1 closure remains blocked.
 - GC Freeze and Feature Freeze ACTIVE. Production approval BLOCKED, with 12 GAPs, 12 production POs and 10 blockers open.
 
 [Independent migration decision](evidence/fca-29725120/independent-migration-review.md) · [FCA assessment](docs/FCA29725120.md)
 
-## Proposed engineering work packages
+## Engineering work packages
 
 Effort is in engineer-weeks. Estimates cover the currently identified R1 closure work and assume access to Lean and Rust expertise plus independent reviewers. They reflect the complexity of the gaps, the scope of existing bounded evidence and verification effort. Owner-approved changes in R1 applicability, tooling work or backend scope require re-estimation. [GAP register](requirements/GAP_CLOSURE.md) · [PO register](requirements/PRODUCTION_PO_CLOSURE.md) · [Blocker register](requirements/PRODUCTION_BLOCKERS.md)
 
@@ -25,7 +25,7 @@ Effort is in engineer-weeks. Estimates cover the currently identified R1 closure
 | P8 Prospective performance | Ratify measurable gate and registry binding. Calibrate and reproduce approved candidate/reference benchmarks, including required Loop MIR and platform scope, and retain raw results. | P1 calibration scope. Final measurements follow P3/P4/P6/P5/P7 stabilization. | 2–5 |
 | P9 Integrated verification and acceptance | Complete FR-035-A/B and the rest of the approved profile requirements, run Full Gate and independently verify all proof manifests and source bindings. Obtain exact required technical, QA, security, owner and release signatures. | P1–P8 evidence complete | 2–4 |
 
-P1 is the first proposed package. Its approved transition scope unblocks P2 and prevents proof engineering against an unratified domain. P2 is the critical technical feasibility checkpoint. A failure to bind real executor transitions is reported before more model-only work is commissioned.
+P1 is active on `assessment/29725120-p1`. P2 depends on ratified P1 scope and separate authorization. [Current checkpoint](PROJECT_NOW.MD) · [Independent FCA review](evidence/p1-start/INDEPENDENT_FCA_REVIEW.md) · [P1 technical review](evidence/p1-independent-review/DECISION.md) P2 is the critical technical feasibility checkpoint. A failure to bind real executor transitions is reported before more model-only work is commissioned.
 
 ## Dependency graph
 
@@ -51,7 +51,7 @@ The preliminary critical chain is P1 → P2 → P3 → P5 → P6 → P8 → P9. 
 
 ## Accelerated schedule and completion estimate
 
-1. **Start after FCA approval.** Deliver P1 in an estimated 2–4 engineer-weeks. Secure a Lean reviewer, QA/security review capacity and a reproducible performance host. Preserve both freezes until specifically approved otherwise.
+1. **Complete P1 review.** Obtain signed decisions against the reviewed evidence and resolve the remaining scope and oracle decisions. The original 2–4 engineer-week estimate describes the package effort. Preserve both freezes until specifically approved otherwise.
 2. **Prove the first production slice.** P2 requires an estimated 5–9 engineer-weeks after P1. Reuse accepted proofs where the inputs and assumptions match. In parallel, P7 can review and exercise the actual R1 security controls, and P8 can design and calibrate its measurement lane once applicability and measurement criteria are approved.
 3. **Close the dependent proof lanes.** P3 and P4 can progress in parallel after the transition relation stabilizes. Sequence P5 after root/collection effects and finish P6 after its failure contract. Use separate worktrees and follow each proof addition with targeted checks.
 4. **Freeze a candidate and verify it.** Run approved prospective P8 measurements on the pinned candidate. P9 runs G4 and prepares G5 evidence and signed review. Apply exact source and evidence bindings to the approved release scope.
