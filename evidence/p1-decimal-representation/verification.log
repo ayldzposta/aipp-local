@@ -1,0 +1,40 @@
+82abd10407fe9317ceede9c52ee19212f8fb9bbb
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+parse rejected "NaNd"
+parse rejected "nand"
+parse rejected "Infinityd"
+parse rejected "-Infinityd"
+parse rejected "infd"
+parse rejected "1e6145d"
+finite parse/display roundtrip 0d
+finite parse/display roundtrip 1e-6176d
+finite parse/display roundtrip 9.999999999999999999999999999999999e6144d
+exact Int constructor -9223372036854775808
+exact Int constructor 9223372036854775807
+overflow returned None
+division by zero returned None
+Public API probe exit code 0
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/decimal.rs (target/debug/deps/decimal-88ed4c4c233417ba)
+
+running 14 tests
+test boundary_carry ... ok
+test negative_subnormal_tie ... ok
+test exponent_bounds ... ok
+test exponent_literal ... ok
+test subnormal ... ok
+test exact_add ... ok
+test division ... ok
+test ties_even ... ok
+test multiply ... ok
+test wide_intermediate ... ok
+test nonterminating_rounded ... ok
+test zero_rejected ... ok
+test wide_alignment ... ok
+test reference_corpus ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+Decimal test target exit code 0
+Accepted evidence archive and 852 protected source hashes match
