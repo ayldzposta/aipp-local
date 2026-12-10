@@ -1,0 +1,41 @@
+21bb00ae001d89790aabdebfca23c240b6f2ccf6
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+{"active_features": [], "declared_features": {"arena-backend": [], "control": [], "experimental-all-dead": ["arena-backend"], "experimental-reserve": ["arena-backend"]}, "dependencies": [], "version": "0.1.29-rc.7.2.5.119"}
+ai-module check-project exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n'
+ai-module run-project exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n'
+ai-module run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n'
+ai-call check-project exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n'
+ai-call run-project exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n'
+ai-call run-project-mir exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n'
+math-control check-project exit=0 stdout=b'project semantic OK\n' stderr=b''
+math-control run-project exit=0 stdout=b'3\n' stderr=b''
+math-control run-project-mir exit=0 stdout=b'3\n' stderr=b''
+Provider applicability replay exit code 0
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
