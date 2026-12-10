@@ -1,0 +1,4 @@
+use aiplus::mir::{lower,PreparedMir};
+#[test] fn cached_managed(){let m=lower(b"fn main(){let x=[42];defer{print(x[0])}}").unwrap();let p=PreparedMir::new(&m).unwrap();p.prepare_metadata();for _ in 0..20{let mut out=Vec::new();p.run(&mut out).unwrap();assert_eq!(out,b"42\n");}}
+#[test] fn scalar_calls(){let m=lower(b"fn add(x:Int)->Int{return x+1};fn main(){var i=0;while i<1000{i=add(i)};print(i)}").unwrap();let p=PreparedMir::new(&m).unwrap();let(mut a,mut b)=(Vec::new(),Vec::new());p.run(&mut a).unwrap();p.run_general(&mut b).unwrap();assert_eq!(a,b);assert_eq!(a,b"1000\n");}
+#[test] fn managed_frame_reuse(){let m=lower(b"fn f(x:Int)->Int{let a=[x];return a[0]};fn main(){var i=0;while i<1000{i=f(i+1)};print(i)}").unwrap();let p=PreparedMir::new(&m).unwrap();let mut out=Vec::new();p.run(&mut out).unwrap();assert_eq!(out,b"1000\n");}

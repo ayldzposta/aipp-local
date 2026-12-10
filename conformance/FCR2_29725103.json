@@ -1,0 +1,1025 @@
+[
+  {
+    "theorem": "AIpp.EWR.stepPreserve",
+    "status": "PARTIAL_MAPPING",
+    "property": "Per-frame event accounting",
+    "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+    "references": [
+      {
+        "path": "formal/ewr/EWR.lean",
+        "anchor": "theorem stepPreserve ",
+        "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "lifecycle_events",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/ewr2972595.rs",
+        "anchor": "export_ewr_witness",
+        "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "ewr-witness.tsv",
+        "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+      },
+      {
+        "path": "ewr-review.json",
+        "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.EWR.runPreserve",
+    "status": "PARTIAL_MAPPING",
+    "property": "Connected per-frame event replay",
+    "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+    "references": [
+      {
+        "path": "formal/ewr/EWR.lean",
+        "anchor": "theorem runPreserve ",
+        "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "lifecycle_events",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/ewr2972595.rs",
+        "anchor": "export_ewr_witness",
+        "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "ewr-witness.tsv",
+        "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+      },
+      {
+        "path": "ewr-review.json",
+        "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.EWR.terminalAccounting",
+    "status": "PARTIAL_MAPPING",
+    "property": "Drained fixture ledgers",
+    "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+    "references": [
+      {
+        "path": "formal/ewr/EWR.lean",
+        "anchor": "theorem terminalAccounting ",
+        "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "lifecycle_events",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/ewr2972595.rs",
+        "anchor": "export_ewr_witness",
+        "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "ewr-witness.tsv",
+        "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+      },
+      {
+        "path": "ewr-review.json",
+        "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.EWR.dispatchLifo",
+    "status": "PARTIAL_MAPPING",
+    "property": "Observed dispatch order",
+    "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+    "references": [
+      {
+        "path": "formal/ewr/EWR.lean",
+        "anchor": "theorem dispatchLifo ",
+        "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "lifecycle_events",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/ewr2972595.rs",
+        "anchor": "export_ewr_witness",
+        "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "ewr-witness.tsv",
+        "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+      },
+      {
+        "path": "ewr-review.json",
+        "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.EWR.registrationFresh",
+    "status": "PARTIAL_MAPPING",
+    "property": "Registration identity in exported events",
+    "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+    "references": [
+      {
+        "path": "formal/ewr/EWR.lean",
+        "anchor": "theorem registrationFresh ",
+        "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "lifecycle_events",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/ewr2972595.rs",
+        "anchor": "export_ewr_witness",
+        "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "ewr-witness.tsv",
+        "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+      },
+      {
+        "path": "ewr-review.json",
+        "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.MIT.stepPreserve",
+    "status": "PARTIAL_MAPPING",
+    "property": "Normalized binding ordinal bound",
+    "limitation": "Straight-line snapshots; ordinal bounds do not prove runtime identity or GC behavior.",
+    "references": [
+      {
+        "path": "formal/mit/MIT.lean",
+        "anchor": "theorem stepPreserve ",
+        "sha256": "7607f3b749e0656465e1f945a185893069f6cfe7c4c7127fa37c16486179bd4a"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "frame_handles",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mit2972596.rs",
+        "anchor": "fn audit",
+        "sha256": "b6eb5a2630c84f7feb96c1a39356469c0ece0693b45ff37d8cae2b19ae19bc7f"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mit-witness.tsv",
+        "sha256": "6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17"
+      },
+      {
+        "path": "mit-review.json",
+        "sha256": "222f37882fe2002fd453035f27496debc267f91220559de06f89e4a4cded9bdb"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.MIT.runPreserve",
+    "status": "PARTIAL_MAPPING",
+    "property": "Connected snapshot bounds",
+    "limitation": "Straight-line snapshots; ordinal bounds do not prove runtime identity or GC behavior.",
+    "references": [
+      {
+        "path": "formal/mit/MIT.lean",
+        "anchor": "theorem runPreserve ",
+        "sha256": "7607f3b749e0656465e1f945a185893069f6cfe7c4c7127fa37c16486179bd4a"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "frame_handles",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mit2972596.rs",
+        "anchor": "fn audit",
+        "sha256": "b6eb5a2630c84f7feb96c1a39356469c0ece0693b45ff37d8cae2b19ae19bc7f"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mit-witness.tsv",
+        "sha256": "6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17"
+      },
+      {
+        "path": "mit-review.json",
+        "sha256": "222f37882fe2002fd453035f27496debc267f91220559de06f89e4a4cded9bdb"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.MIT.allocationFresh",
+    "status": "PARTIAL_MAPPING",
+    "property": "Distinct observed allocation handles",
+    "limitation": "Straight-line snapshots; ordinal bounds do not prove runtime identity or GC behavior.",
+    "references": [
+      {
+        "path": "formal/mit/MIT.lean",
+        "anchor": "theorem allocationFresh ",
+        "sha256": "7607f3b749e0656465e1f945a185893069f6cfe7c4c7127fa37c16486179bd4a"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "frame_handles",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mit2972596.rs",
+        "anchor": "fn audit",
+        "sha256": "b6eb5a2630c84f7feb96c1a39356469c0ece0693b45ff37d8cae2b19ae19bc7f"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mit-witness.tsv",
+        "sha256": "6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17"
+      },
+      {
+        "path": "mit-review.json",
+        "sha256": "222f37882fe2002fd453035f27496debc267f91220559de06f89e4a4cded9bdb"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.MLR.retirementLength",
+    "status": "PARTIAL_MAPPING",
+    "property": "Retirement retains historical ordinal count",
+    "limitation": "Direct heap fixture; history is external to heap; not a runtime refinement.",
+    "references": [
+      {
+        "path": "formal/mlr/MLR.lean",
+        "anchor": "theorem retirementLength ",
+        "sha256": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn collect",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "mlr-review.json",
+        "sha256": "d4506c3a80d6d661025d10d3130533ae756815208ed73dc71cec96dd35402bad"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.MLR.stepMonotone",
+    "status": "PARTIAL_MAPPING",
+    "property": "Allocation history length across fixture steps",
+    "limitation": "Direct heap fixture; history is external to heap; not a runtime refinement.",
+    "references": [
+      {
+        "path": "formal/mlr/MLR.lean",
+        "anchor": "theorem stepMonotone ",
+        "sha256": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn collect",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "mlr-review.json",
+        "sha256": "d4506c3a80d6d661025d10d3130533ae756815208ed73dc71cec96dd35402bad"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.MLR.runMonotone",
+    "status": "PARTIAL_MAPPING",
+    "property": "Allocation history length across fixture run",
+    "limitation": "Direct heap fixture; history is external to heap; not a runtime refinement.",
+    "references": [
+      {
+        "path": "formal/mlr/MLR.lean",
+        "anchor": "theorem runMonotone ",
+        "sha256": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn collect",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "mlr-review.json",
+        "sha256": "d4506c3a80d6d661025d10d3130533ae756815208ed73dc71cec96dd35402bad"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LCP98.prepend",
+    "status": "PARTIAL_MAPPING",
+    "property": "Generated connected step chain",
+    "limitation": "Generated fixed fixture proof; Python decoder trusted.",
+    "references": [
+      {
+        "path": "formal/lcp98/LCP.lean",
+        "anchor": "theorem prepend ",
+        "sha256": "04f9ac553b38dac37c43f5211479832dd1a363aeb9346cad2a66dd8d8121a94c"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn collect",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lcp98-review.json",
+        "sha256": "5f16381f652b81aad7c7c76e8de2cf55b786d4a91a91e3be0cccd078b59c76eb"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LCP98.two",
+    "status": "PARTIAL_MAPPING",
+    "property": "Composition of primitive retirement and allocation steps",
+    "limitation": "Generated fixed fixture proof; Python decoder trusted.",
+    "references": [
+      {
+        "path": "formal/lcp98/LCP.lean",
+        "anchor": "theorem two ",
+        "sha256": "04f9ac553b38dac37c43f5211479832dd1a363aeb9346cad2a66dd8d8121a94c"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn collect",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lcp98-review.json",
+        "sha256": "5f16381f652b81aad7c7c76e8de2cf55b786d4a91a91e3be0cccd078b59c76eb"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.disjoint",
+    "status": "PARTIAL_MAPPING",
+    "property": "Observed membership versus retired ordinal",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem disjoint ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.deadAppend",
+    "status": "PARTIAL_MAPPING",
+    "property": "Retired handle remains absent after allocation",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem deadAppend ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.retirePermanent",
+    "status": "PARTIAL_MAPPING",
+    "property": "Retired handle remains absent after collection",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem retirePermanent ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.stepPermanent",
+    "status": "PARTIAL_MAPPING",
+    "property": "Retired membership across fixture steps",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem stepPermanent ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.runPermanent",
+    "status": "PARTIAL_MAPPING",
+    "property": "Retired membership across fixture run",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem runPermanent ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.noResurrection",
+    "status": "PARTIAL_MAPPING",
+    "property": "Stale handles rejected and new handles distinct",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem noResurrection ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.conservation",
+    "status": "PARTIAL_MAPPING",
+    "property": "Observed live count and historical ordinal count",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem conservation ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.freshLive",
+    "status": "PARTIAL_MAPPING",
+    "property": "New allocation present in heap",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem freshLive ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.deadBound",
+    "status": "PARTIAL_MAPPING",
+    "property": "Retired ordinal belongs to history",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem deadBound ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.LIP99.freshNotDead",
+    "status": "PARTIAL_MAPPING",
+    "property": "New ordinal distinct from retired history",
+    "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+    "references": [
+      {
+        "path": "formal/lip99/LIP.lean",
+        "anchor": "theorem freshNotDead ",
+        "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+      },
+      {
+        "path": "src/heap.rs",
+        "anchor": "pub fn alloc_value",
+        "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+      },
+      {
+        "path": "tests/mlr2972597.rs",
+        "anchor": "connected_lifetime",
+        "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mlr-witness.tsv",
+        "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+      },
+      {
+        "path": "lip99-review.json",
+        "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.FTC.rowSound",
+    "status": "PARTIAL_MAPPING",
+    "property": "Canonical trace row equality",
+    "limitation": "Fuel inferred from sequence; canonical string equality not typed runtime semantics.",
+    "references": [
+      {
+        "path": "formal/ftc/FTC.lean",
+        "anchor": "theorem rowSound ",
+        "sha256": "d9b294ef1953b61def5db90355f98c5d463badb8f59b9c0d2b4b1f6651dfcdd2"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "fuel.checked_sub(1)",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mcb2972587.rs",
+        "anchor": "export_mcb_witnesses",
+        "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mcb-witness.tsv",
+        "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+      },
+      {
+        "path": "ftc-review.json",
+        "sha256": "54dc56b9be80c018b0d780ea766b5ca1efe30a76f8403068df099a2bcdee2417"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.FTC.tickSound",
+    "status": "PARTIAL_MAPPING",
+    "property": "Observed scalar loop progress",
+    "limitation": "Fuel inferred from sequence; canonical string equality not typed runtime semantics.",
+    "references": [
+      {
+        "path": "formal/ftc/FTC.lean",
+        "anchor": "theorem tickSound ",
+        "sha256": "d9b294ef1953b61def5db90355f98c5d463badb8f59b9c0d2b4b1f6651dfcdd2"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "fuel.checked_sub(1)",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mcb2972587.rs",
+        "anchor": "export_mcb_witnesses",
+        "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mcb-witness.tsv",
+        "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+      },
+      {
+        "path": "ftc-review.json",
+        "sha256": "54dc56b9be80c018b0d780ea766b5ca1efe30a76f8403068df099a2bcdee2417"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.FTC.rejectSound",
+    "status": "PARTIAL_MAPPING",
+    "property": "Observed fuel exhaustion",
+    "limitation": "Fuel inferred from sequence; canonical string equality not typed runtime semantics.",
+    "references": [
+      {
+        "path": "formal/ftc/FTC.lean",
+        "anchor": "theorem rejectSound ",
+        "sha256": "d9b294ef1953b61def5db90355f98c5d463badb8f59b9c0d2b4b1f6651dfcdd2"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "fuel.checked_sub(1)",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mcb2972587.rs",
+        "anchor": "export_mcb_witnesses",
+        "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mcb-witness.tsv",
+        "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+      },
+      {
+        "path": "ftc-review.json",
+        "sha256": "54dc56b9be80c018b0d780ea766b5ca1efe30a76f8403068df099a2bcdee2417"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.FTS.sound",
+    "status": "PARTIAL_MAPPING",
+    "property": "Canonical chunk equality",
+    "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+    "references": [
+      {
+        "path": "formal/fts/FTS.lean",
+        "anchor": "theorem sound ",
+        "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "fuel.checked_sub(1)",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mcb2972587.rs",
+        "anchor": "export_mcb_witnesses",
+        "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mcb-witness.tsv",
+        "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+      },
+      {
+        "path": "fts-review.json",
+        "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.FTS.complete",
+    "status": "PARTIAL_MAPPING",
+    "property": "Canonical chunk accepted",
+    "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+    "references": [
+      {
+        "path": "formal/fts/FTS.lean",
+        "anchor": "theorem complete ",
+        "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "fuel.checked_sub(1)",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mcb2972587.rs",
+        "anchor": "export_mcb_witnesses",
+        "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mcb-witness.tsv",
+        "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+      },
+      {
+        "path": "fts-review.json",
+        "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.FTS.canonicalLength",
+    "status": "PARTIAL_MAPPING",
+    "property": "Canonical chunk size",
+    "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+    "references": [
+      {
+        "path": "formal/fts/FTS.lean",
+        "anchor": "theorem canonicalLength ",
+        "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "fuel.checked_sub(1)",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mcb2972587.rs",
+        "anchor": "export_mcb_witnesses",
+        "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mcb-witness.tsv",
+        "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+      },
+      {
+        "path": "fts-review.json",
+        "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.FTS.lengthSound",
+    "status": "PARTIAL_MAPPING",
+    "property": "Accepted chunk size",
+    "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+    "references": [
+      {
+        "path": "formal/fts/FTS.lean",
+        "anchor": "theorem lengthSound ",
+        "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "fuel.checked_sub(1)",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mcb2972587.rs",
+        "anchor": "export_mcb_witnesses",
+        "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mcb-witness.tsv",
+        "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+      },
+      {
+        "path": "fts-review.json",
+        "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+      }
+    ]
+  },
+  {
+    "theorem": "AIpp.FTS.runSound",
+    "status": "PARTIAL_MAPPING",
+    "property": "Canonical fixture associated with abstract drain",
+    "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+    "references": [
+      {
+        "path": "formal/fts/FTS.lean",
+        "anchor": "theorem runSound ",
+        "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+      },
+      {
+        "path": "src/mir.rs",
+        "anchor": "fuel.checked_sub(1)",
+        "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+      },
+      {
+        "path": "tests/mcb2972587.rs",
+        "anchor": "export_mcb_witnesses",
+        "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+      }
+    ],
+    "evidence": [
+      {
+        "path": "mcb-witness.tsv",
+        "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+      },
+      {
+        "path": "fts-review.json",
+        "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+      }
+    ]
+  }
+]

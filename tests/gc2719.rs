@@ -1,0 +1,6 @@
+#[cfg(not(feature="arena-backend"))]
+use aiplus::arena_heap::{GraphHeap,ReclaimMode};
+#[cfg(feature="arena-backend")]
+use aiplus::heap::{GraphHeap,ReclaimMode};
+#[test]fn variants(){use ReclaimMode::*;for mode in [Reference,ReserveOnly,DispatchOnly,AllDead,PanicSafe]{for mask in 0..256u32{let mut h=GraphHeap::new(8);let keys:Vec<_>=(0..8).map(|i|h.alloc_value(vec![],i,i).unwrap()).collect();let roots:Vec<_>=(0..8).filter(|i|mask&(1<<i)!=0).map(|i|keys[i]).collect();assert_eq!(h.collect_ablation(&roots,mode),Ok(8-roots.len()));for i in 0..8{assert_eq!(h.contains(keys[i]),mask&(1<<i)!=0);}for _ in 0..8-roots.len(){assert!(!keys.contains(&h.alloc_value(vec![],0,99).unwrap()));}assert_eq!(h.collect_ablation(&[],mode),Ok(8));assert_eq!(h.bytes(),0);}}}
+#[test]fn destructor_panic(){struct Bomb(bool);impl Drop for Bomb{fn drop(&mut self){if self.0{panic!("test destructor");}}}let mut h=GraphHeap::new(4);let a=h.alloc_value(vec![],0,Bomb(true)).unwrap();let b=h.alloc_value(vec![],0,Bomb(false)).unwrap();let c=h.alloc_value(vec![],0,Bomb(false)).unwrap();let r=std::panic::catch_unwind(std::panic::AssertUnwindSafe(||h.collect_ablation(&[c],ReclaimMode::PanicSafe)));assert!(r.is_err());assert!(!h.contains(a));assert!(!h.contains(b));assert!(h.contains(c));assert_eq!(h.live(),1);assert_eq!(h.collect(&[]),Ok(1));assert_eq!(h.bytes(),0);}

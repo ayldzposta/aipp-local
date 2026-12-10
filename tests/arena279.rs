@@ -1,0 +1,6 @@
+#[cfg(not(feature="arena-backend"))] use aiplus::arena_heap::{Heap,HeapError};
+#[cfg(feature="arena-backend")] use aiplus::heap::{Heap,HeapError};
+#[test]fn cycle(){let mut h=Heap::new(3);let a=h.alloc(vec![]).unwrap();let b=h.alloc(vec![a]).unwrap();h.set_edges(a,vec![b]).unwrap();assert_eq!(h.collect(&[a]),Ok(0));assert_eq!(h.collect(&[]),Ok(2));assert_eq!(h.bytes(),0);}
+#[test]fn stale_and_foreign(){let mut h=Heap::new(1);let mut other=Heap::new(1);let a=h.alloc(vec![]).unwrap();assert_eq!(other.alloc(vec![a]),Err(HeapError::InvalidHandle));h.collect(&[]).unwrap();let b=h.alloc(vec![]).unwrap();assert_ne!(a,b);assert_eq!(h.collect(&[a]),Err(HeapError::InvalidHandle));assert!(h.contains(b));}
+#[test]fn budget_atomic(){let mut h=Heap::with_budget(4,1024);let a=h.alloc(vec![]).unwrap();let before=h.bytes();assert_eq!(h.alloc_sized(vec![],usize::MAX),Err(HeapError::Limit));assert_eq!(h.set_edges(a,vec![a;1024]),Err(HeapError::Limit));assert_eq!(h.bytes(),before);assert_eq!(h.collect(&[]),Ok(1));}
+#[test]fn pressure(){let mut h=Heap::new(2);for _ in 0..10000{let a=h.alloc(vec![]).unwrap();let b=h.alloc(vec![a]).unwrap();assert_eq!(h.collect(&[b]),Ok(0));assert_eq!(h.collect(&[]),Ok(2));assert!(!h.contains(a));assert_eq!(h.bytes(),0);}}

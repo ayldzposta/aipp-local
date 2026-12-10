@@ -1,0 +1,129 @@
+{
+  "formal_baseline": 88,
+  "gaps_closed": 0,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "CPR-01",
+      "name": "ECR6 acceptance binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "CPR-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "CPR-03",
+      "name": "Documentation overlay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "CPR-04",
+      "name": "Frame projection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-05",
+      "name": "Sequence continuity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-06",
+      "name": "Frame path oracle",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-07",
+      "name": "Normal return",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-08",
+      "name": "Panic edge",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-09",
+      "name": "Nested unwind",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-10",
+      "name": "Double panic abort",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-11",
+      "name": "Transfer value",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-12",
+      "name": "Coordinated frame mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-13",
+      "name": "Transfer mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-14",
+      "name": "Missing terminal",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-15",
+      "name": "Wrong terminal",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-16",
+      "name": "Abstract edge model",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-17",
+      "name": "Abstract simulation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-18",
+      "name": "Terminal exclusion",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-19",
+      "name": "Nonvacuity witness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-20",
+      "name": "Exact Lean audit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-21",
+      "name": "Full regression and freeze",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "CPR-22",
+      "name": "Universal production refinement",
+      "status": "OPEN"
+    },
+    {
+      "id": "CPR-23",
+      "name": "Exceptional edge completeness",
+      "status": "OPEN"
+    },
+    {
+      "id": "CPR-24",
+      "name": "Residual closure decision",
+      "status": "OPEN"
+    }
+  ]
+}

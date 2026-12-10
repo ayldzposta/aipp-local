@@ -1,0 +1,7 @@
+fn identity[T](x: T) -> T { return x }
+fn main() {
+    print(identity(42))
+    print(identity("AI++"))
+    let b: Byte = 250
+    print(b + 5)
+}

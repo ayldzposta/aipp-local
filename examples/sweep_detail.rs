@@ -1,0 +1,5 @@
+#[cfg(not(feature="arena-backend"))]
+use aiplus::arena_heap::GraphHeap;
+#[cfg(feature="arena-backend")]
+use aiplus::heap::GraphHeap;
+fn main(){for n in [8usize,24,31,32,33,128]{for pct in [0usize,25,50,75,100]{for round in 0..110{for batch in [round%2==1,round%2==0]{let mut h=GraphHeap::new(n);let mut keys=Vec::new();for i in 0..n{keys.push(h.alloc_value(vec![],i,vec![i;4]).unwrap());}let roots=&keys[..n*pct/100];let (removed,_,_,total,c)=h.collect_detailed(roots,batch).unwrap();assert_eq!(removed,n-roots.len());assert_eq!(h.live(),roots.len());for (i,k) in keys.iter().enumerate(){assert_eq!(h.contains(*k),i<roots.len());}if round>=10{println!("{{\"size\":{},\"keep_pct\":{},\"round\":{},\"batch\":{},\"sweep_ns\":{},\"predicate_ns\":{},\"index_ns\":{},\"take_ns\":{},\"generation_ns\":{},\"free_ns\":{},\"account_ns\":{},\"drop_ns\":{}}}",n,pct,round,batch,total,c.predicate_ns,c.index_ns,c.take_ns,c.generation_ns,c.free_ns,c.account_ns,c.drop_ns);}assert_eq!(h.collect(&[]),Ok(roots.len()));assert_eq!(h.bytes(),0);}}}}}

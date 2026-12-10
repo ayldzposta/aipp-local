@@ -1,0 +1,29 @@
+{
+  "theorems": [
+    "decomposition",
+    "decimalAppend",
+    "positiveAppend",
+    "quotientSmaller",
+    "spellingRepresentationExists",
+    "spellingExistsUnique",
+    "decimalExists",
+    "nonemptyExists",
+    "zeroExists",
+    "positiveExists",
+    "successorExists",
+    "parserWitness"
+  ],
+  "axiom_records": 88,
+  "source_sha256": {
+    "formal/mlr/MLR.lean": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8",
+    "formal/gld/GLD.lean": "70dbda66088926fd2594fcc079a180f887fc0d0ad0005d127832807e92c29c51",
+    "formal/dcp/DCP.lean": "a08e5859d59b64dffa4dcb05c8e08c7d7ef55a84cd313b0655efb25cd1d501c1",
+    "formal/idg/IDG.lean": "86f908f5b9b7049f660c030adc03df02f280aab325205ac95bc07675523b58c5",
+    "formal/dge/DGE.lean": "fdc14ba2885429d13c324c6036324ba75b582815b262d75f164f458715600609",
+    "formal/csg/CSG.lean": "3dc951b825bd5f65e4a0c2878586e467b512cb03f7222899a418ac1ee2219582",
+    "formal/cru/CRU.lean": "0d3a76b1c7a512dfbda9f66c8793a5d69cedffbff86641df3ffa7017c97eb3eb",
+    "formal/cre/CRE.lean": "cfc4debd45c5179f13a57bb5df75d0e58d1b22138bdd5daa1983487c1247d77e"
+  },
+  "replay_cases": 4101,
+  "production_approval": "BLOCKED"
+}

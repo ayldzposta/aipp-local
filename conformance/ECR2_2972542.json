@@ -1,0 +1,563 @@
+{
+  "version": "0.1.29-rc.7.2.5.42",
+  "baseline": "0.1.29-rc.7.2.5.41",
+  "decision": "ECF OPEN — REMEDIATION REQUIRED",
+  "complete": false,
+  "independent_approval": "PENDING",
+  "normative_promotion": "NONE",
+  "baseline_replay": "exit 2; byte-identical",
+  "baseline_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  },
+  "baseline_evidence_ready": 11,
+  "baseline_functional": {
+    "PASS": 290
+  },
+  "baseline_source_sha256": "5a4b5a016e4d03decdcd8845a634ddc0a592adbaed72d4cf080206990207bcea",
+  "baseline_evidence_sha256": "403e660056d68af5b9659313bb8a35c02d3268e6979da7c7f14871473532f1aa",
+  "msrv_logs": {
+    "msrv-all_dead": {
+      "passed": 555,
+      "failed": 0,
+      "ignored": 0,
+      "ecp_pass": 2,
+      "warning_lines": 0
+    },
+    "msrv-arena": {
+      "passed": 555,
+      "failed": 0,
+      "ignored": 0,
+      "ecp_pass": 2,
+      "warning_lines": 0
+    },
+    "msrv-combined": {
+      "passed": 555,
+      "failed": 0,
+      "ignored": 0,
+      "ecp_pass": 2,
+      "warning_lines": 0
+    },
+    "msrv-default": {
+      "passed": 555,
+      "failed": 0,
+      "ignored": 0,
+      "ecp_pass": 2,
+      "warning_lines": 0
+    },
+    "msrv-reserve": {
+      "passed": 555,
+      "failed": 0,
+      "ignored": 0,
+      "ecp_pass": 2,
+      "warning_lines": 0
+    }
+  },
+  "historical_archives": [
+    {
+      "path": "evidence-v0.1.29.7.2.5-uploaded/evidence.zip",
+      "sha256": "6d1daba1ec8db5bddee7517cf7d80972e296b17bf080fab40d356865b2534d65",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-29725(1).zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.1-uploaded/evidence.zip",
+      "sha256": "a03257733a7d853aa259723197432aae4e83d66505206c62d889a5f0099fb2fe",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297251.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.10-uploaded/evidence.zip",
+      "sha256": "8d51127bc9e66dfcf030e9c21292c3257be59f5f6a9663eec98da8484f67cfdc",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972510.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.11-uploaded/evidence.zip",
+      "sha256": "29e689a2213b763f998c6f706048bfde8eaf8860d1213d7645919c349a1baeed",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972511.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.12-uploaded/evidence.zip",
+      "sha256": "5ce5718038719c076d19251ea5cdc128155fa206aa659f16b950316a3233fb06",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972512.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.13-uploaded/evidence.zip",
+      "sha256": "62925a6d9745072b2fef53d8a300e0a5af6c677f24ef67e5245904f646b88f6d",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972513.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.14-uploaded/evidence.zip",
+      "sha256": "c9523dfa503fff700ca4a0f64fcb51f1809f126ffe4c9024e2640952c0c69111",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972514.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.2-uploaded/evidence.zip",
+      "sha256": "560a27ce8ab73fdd7f5910b039933b4957b422afb20429523e66fe80e06088bd",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297252.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.20-uploaded/evidence.zip",
+      "sha256": "56343f8c4d7454330365e81162f0768a9ae5891795050a9f74d129e10ec028f1",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972520.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.22-uploaded/evidence.zip",
+      "sha256": "e2310f6439af04b905bc562af001f6d16fec82fb363db660f0e96890ece98a66",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972522.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.23-uploaded/evidence.zip",
+      "sha256": "fbb86e66e8518c545230961f5580e2effdde52badf848135b0043de077ea8663",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972523.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.25-uploaded/evidence.zip",
+      "sha256": "e00ab3ae3686f695b0471f52d46abdaf74cbcc70ab1e448d85b42725b114ea4b",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972525-fix1.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.26-uploaded/evidence.zip",
+      "sha256": "2401770c4c1b38fda2a2a46ee0e7708517d478d70ac80d4c425d836cfde39012",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972526.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.27-uploaded/evidence.zip",
+      "sha256": "bf4ac2f4a6f2e5be993f7fae70981057efb68f94b4291636df3a2ffcc72e1e48",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972527.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.28-uploaded/evidence.zip",
+      "sha256": "7034259aabe21876114c3f14b7bc6df2796ae3685ea37d50c64f65a6b2179475",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972528-fix1.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.29-uploaded/evidence.zip",
+      "sha256": "b32d73f04e40e616de0d08db253ae07f002a98f881c8478d6947440c518144fc",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972529.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.3-uploaded/evidence.zip",
+      "sha256": "5811c946137dbf3f457f0857605b6cd9499d08e2439e7abbffeff2fb1b7ae0b9",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297253.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.30-uploaded/evidence.zip",
+      "sha256": "b060e1cd0dcaf4359fa4315d938a363c5ee64f8406d07398b10a51f902fea3bb",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972530.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.31-uploaded/evidence.zip",
+      "sha256": "f082003a4b00512d96e6af937593bbbe614027c94a41b961f8debfac2d326e79",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972531.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.32-uploaded/evidence.zip",
+      "sha256": "e9c50200c2cbdcd1636b310788c3385fc975784af21f87de23cf5559cb94bdfb",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972532.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.33-uploaded/evidence.zip",
+      "sha256": "24755ed8151982aba378e7ba9463142bcabd184f362eb3744ef06c23580fa86e",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972533.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.34-uploaded/evidence.zip",
+      "sha256": "2d9e24c3c4920e4fa713550227df10e5ad9758a9e1522dd37f0c55883c78ceb6",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972534-fix1.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.35-uploaded/evidence.zip",
+      "sha256": "e9fdabef997cd609db7e79e23d2c25fbe18ff7cd705eca7801a9a783d40a9920",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972535.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.36-uploaded/evidence.zip",
+      "sha256": "ac77de034092ce6a11abd6117c763b6c0a3590414bbdb3911aa717f20b990e6e",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972536.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.37-uploaded/evidence.zip",
+      "sha256": "b54e04ab553ac42f77495b125dbfe2dc5d0e62e3c2d834c1c8da48f02ed86feb",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972537.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.37.1-uploaded/evidence.zip",
+      "sha256": "c97b1fe8c7130a7ae5d4cb8dbf78e03992c18f347a83669e2d6b3fe7e89273db",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-29725371.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.38-uploaded/evidence.zip",
+      "sha256": "ec21f54fe1067d8a90a55fb1c62146c73ad65bc9cd16948f6afee88738349c12",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972538.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.39-uploaded/evidence.zip",
+      "sha256": "d2ce898dbf7b4c89011b95f42b9adb5324d66c58bf3079cb306facdf5aabe555",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972539.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.39.1-uploaded/evidence.zip",
+      "sha256": "b57c12114ed0067577c6c93eae07fe36bbd58cd7170a087123777859b635a17f",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-29725391.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.4-uploaded/evidence.zip",
+      "sha256": "5172e010d119b3ad0a66aa1165245ccf21ad91509e418df6d50360fc43a5236d",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297254.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.40-uploaded/evidence.zip",
+      "sha256": "69342c64abb63318019923ac5d98ef0cca07786228008493209995017ab667da",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972540.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.5-uploaded/evidence.zip",
+      "sha256": "0e77aaa01b15b77e520462f30bd2c7fa57eddf3417cc3c6d22c049a8b2898f62",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297255.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.5.1-uploaded/evidence.zip",
+      "sha256": "67d3ed145be528978b5cc9d88a3284d7de2aae18940daaa8256f4f027d585062",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-2972551.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.6-uploaded/evidence.zip",
+      "sha256": "eb2c033f910d6cdba1d9982424c472de04fde2e6cfa513311721b8af4d3075ca",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297256.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.7-uploaded/evidence.zip",
+      "sha256": "77f0350c14be5bda10c5cfd091d1d4b4aedc8bdbed01bc770ccc7e5535969b4d",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297257.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.8-uploaded/evidence.zip",
+      "sha256": "bbec0a402a84d007361e2844e6c9863c0791aa322941571194069760e2adfabf",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297258.zip"
+      ]
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.9-uploaded/evidence.zip",
+      "sha256": "ccce0a7a54688ac4d4f2a8bb0d42e76d059c1ccd5778a732727e25a6e1267e75",
+      "crc": "PASS",
+      "matching_uploads": [
+        "aiplus-evidence-297259.zip"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "FR-035-A",
+      "status": "PARTIAL",
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:defer_lifo:run": "PASS",
+        "differential:defer_lifo:run-mir": "PASS",
+        "differential:defer_return:run": "PASS",
+        "differential:defer_return:run-mir": "PASS",
+        "runtime:fac_mir_cleanup_defer_return": "PASS"
+      },
+      "missing_groups": [
+        "negative",
+        "boundary"
+      ]
+    },
+    {
+      "id": "FR-035-B",
+      "status": "PARTIAL",
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:panic_defer:run": "PASS",
+        "differential:panic_defer:run-mir": "PASS",
+        "differential:panic_frames:run": "PASS",
+        "differential:panic_frames:run-mir": "PASS",
+        "runtime:fac_ecf284_recursive_unwind": "PASS",
+        "runtime:fac_ecf284_nested_cleanup": "PASS"
+      },
+      "missing_groups": [
+        "boundary"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "GAP-01",
+      "title": "Scalar payload authentication",
+      "status": "PARTIAL",
+      "source": "PVA/RTA/ACA; semantic_correspondence.rs check_payloads",
+      "remaining": "Legacy failure scope and same-type coordinated mutations remain",
+      "acceptance": "Authenticate scalar payloads on every supported audit path; targeted Int/Bool mutations."
+    },
+    {
+      "id": "GAP-02",
+      "title": "Return destination overwrite",
+      "status": "PARTIAL",
+      "source": "HDA; semantic_correspondence.rs:26,51,176,384",
+      "remaining": "Exact BEFORE only on opt-in success path",
+      "acceptance": "Remove legacy exception in strict supported scope; test aliased and failed transfers."
+    },
+    {
+      "id": "GAP-03",
+      "title": "Interrupted return continuation",
+      "status": "PARTIAL",
+      "source": "NCI; mir.rs nci_interrupted_return",
+      "remaining": "Scalar interruption tested; managed and result propagation missing",
+      "acceptance": "Test managed return and result propagation interrupted by panic and resource failure."
+    },
+    {
+      "id": "GAP-04",
+      "title": "Panic during nested cleanup",
+      "status": "PARTIAL",
+      "source": "NCI; mir.rs nci_nested_double_panic",
+      "remaining": "Finite double-panic test, no general transition proof",
+      "acceptance": "Prove interruption/abort conservation and terminal uniqueness for arbitrary nesting."
+    },
+    {
+      "id": "GAP-05",
+      "title": "Nested cleanup LIFO",
+      "status": "PARTIAL",
+      "source": "NCI; ECP esl.rs:170-175",
+      "remaining": "Local normal dispatch only; no universal dynamic proof",
+      "acceptance": "Prove stack order on all normal and exceptional transitions."
+    },
+    {
+      "id": "GAP-06",
+      "title": "Independent collection history",
+      "status": "PARTIAL",
+      "source": "ICH/HDA/ACA; semantic_correspondence.rs:347-390",
+      "remaining": "Restricted opt-in history, legacy trace-dependent replay",
+      "acceptance": "Bind all supported collection events and failure histories independently."
+    },
+    {
+      "id": "GAP-07",
+      "title": "Historical periodic rollback",
+      "status": "PARTIAL",
+      "source": "ICH/HSR; semantic_correspondence.rs",
+      "remaining": "Finite pressure and periodic cases; no complete matrix",
+      "acceptance": "Test earlier periodic pruning, same-step periodic/pressure and rollback aliases."
+    },
+    {
+      "id": "GAP-08",
+      "title": "Runtime root-map fallback",
+      "status": "OPEN",
+      "source": "mir.rs:135-148",
+      "remaining": "File instructions and bounded analysis fallback not independently modeled",
+      "acceptance": "Force both fallback triggers and prove conservative root inclusion."
+    },
+    {
+      "id": "GAP-09",
+      "title": "Coordinated adversarial coverage",
+      "status": "PARTIAL",
+      "source": "ACA; mir.rs aca_ tests",
+      "remaining": "Rejection not isolated; same-type forgery absent",
+      "acceptance": "Isolate checks with authentic controls; mutate same-type identities and coordinated records."
+    },
+    {
+      "id": "GAP-10",
+      "title": "Successful recursive return",
+      "status": "PARTIAL",
+      "source": "ACA; mir.rs aca_recursive_identity_and_payload",
+      "remaining": "Finite depth and shared object only",
+      "acceptance": "Cover recursive aliases, destination overwrite and cleanup interruption."
+    },
+    {
+      "id": "GAP-11",
+      "title": "Universal root soundness and exceptional CFG completeness",
+      "status": "OPEN",
+      "source": "esl.rs:148-200; cleanup_audit.rs",
+      "remaining": "Shared saturation, normal local checks, no concrete refinement",
+      "acceptance": "Independent transition kernel; inductive simulation, root inclusion and exactly-once proof."
+    },
+    {
+      "id": "GAP-12",
+      "title": "Allocator-independent contract",
+      "status": "OPEN",
+      "source": "semantic_correspondence.rs predictor; resource_accounting.rs",
+      "remaining": "Host ABI/capacity and shared ledger assumptions",
+      "acceptance": "Specify portable logical charge or explicitly constrain ABI and allocator scope."
+    }
+  ],
+  "blockers": [
+    {
+      "id": "QG-10",
+      "status": "OPEN",
+      "detail": "API contracts and fixtures approval",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "QG-11",
+      "status": "OPEN",
+      "detail": "Independent approval and ADR decisions",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "QG-15",
+      "status": "OPEN",
+      "detail": "Atomicity and oracle review; normative clauses beyond RTM",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "RC-01",
+      "status": "OWNER_APPROVED_TECHNICAL_PENDING",
+      "detail": "Decimal R1/R8 conflict",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "SCOPE-CON",
+      "status": "OWNER_APPROVED_TECHNICAL_PENDING",
+      "detail": "NFR-018 worker scenario vs single-thread MVP",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "VAL-05",
+      "status": "OPEN",
+      "detail": "Production isolation not established",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "RSS-13",
+      "status": "OPEN",
+      "detail": "Static analysis resource limits",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "ECF",
+      "status": "OPEN",
+      "detail": "Exceptional CFG and exactly-once proof",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "PERF",
+      "status": "OPEN",
+      "detail": "Full performance gate not run",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "R1-SCOPE",
+      "status": "OPEN",
+      "detail": "Reconcile normative clauses, proposed release allocations and API scope",
+      "evaluated_status": "OPEN"
+    }
+  ],
+  "current_rust": "NOT RUN",
+  "current_performance": "NOT RUN",
+  "limitations": [
+    "Historical nested ZIP CRC and upload hash matching only; not independent replay of every historical version.",
+    "Local logs are not signed independent execution evidence.",
+    "No universal proof or normative promotion."
+  ]
+}

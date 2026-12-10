@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ulimit -c 0
+cd "$(dirname "$0")"
+python3 - <<'PREFLIGHT'
+import pathlib,sys
+sys.path.insert(0,'conformance')
+from source_inventory import release_version
+v=release_version(pathlib.Path('.'))
+if v!='0.1.29-rc.7.2.5.31': raise SystemExit('verification script version mismatch')
+print('Version preflight: '+v)
+PREFLIGHT
+E="$HOME/Desktop/aiplus-evidence-2972531"; mkdir -p "$E"; rm -f "$E/REQUIREMENT_STATUS.json"
+T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
+python3 conformance/stb_check.py | tee "$E/freeze.txt"
+for mode in default arena reserve all_dead combined; do
+ case $mode in default) args=();; arena) args=(--features arena-backend);; reserve) args=(--features experimental-reserve);; all_dead) args=(--features experimental-all-dead);; combined) args=(--features experimental-reserve,experimental-all-dead);; esac
+ cargo +1.75.0 test --locked --offline "${args[@]}" --target-dir "$T/$mode" 2>&1 | tee "$E/msrv-$mode.txt"
+done
+rm -f "$E/gate/report.json"
+rc=0; bash verify.sh --out "$E/gate" 2>&1 | tee "$E/verification.log" || rc=$?
+code=0
+python3 conformance/atomic_gate.py --evidence "$E/gate" --out "$E/REQUIREMENT_STATUS.json" || code=$?
+if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+python3 - "$E/gate/report.json" <<'CHECK'
+import json,sys
+with open(sys.argv[1]) as f: r=json.load(f)
+if not r['results'] or not all(x['status']=='PASS' for x in r['results']): raise SystemExit(1)
+CHECK
+exit "$rc"

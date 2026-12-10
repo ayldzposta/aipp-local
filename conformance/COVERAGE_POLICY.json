@@ -1,0 +1,1775 @@
+[
+  {
+    "id": "FR-001-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "source:syntax_lf",
+        "source:syntax_crlf",
+        "source:if_block"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-001-B",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "source:missing_brace",
+        "source:field_separator"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "FR-002-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "source:type_ok"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-002-B",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "source:type_bad"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "FR-003-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:frc_infer:run",
+        "differential:frc_infer:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-003-B",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "source:infer_none"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "FR-004-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:frc_mutable:run",
+        "differential:frc_mutable:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-004-B",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "source:let_reassign"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "FR-005-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:scalar_call:run",
+        "differential:scalar_call:run-mir",
+        "differential:frc_add:run",
+        "differential:frc_add:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-005-B",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:frc_wrong_arg:run",
+        "differential:frc_wrong_arg:run-mir"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "FR-007-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "source:record_ok"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-007-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "source:record_missing",
+        "source:record_duplicate"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-012-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:optional_lazy:run",
+        "differential:optional_lazy:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-012-B",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "source:infer_none"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "FR-013-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:result_try_ok:run",
+        "differential:result_try_ok:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-013-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:result_try_err:run",
+        "differential:result_try_err:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-014-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "runtime:fac_modules_linked_execution"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-014-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "runtime:fac_modules_escape"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-015-A",
+    "required": [
+      "positive",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "runtime:heap_cycle_roots",
+        "runtime:fac_precise_gc_call_live",
+        "runtime:fac_precise_gc_cleanup_live",
+        "runtime:fac_mir_cleanup_mir_gc_pressure"
+      ],
+      "negative": [],
+      "boundary": [
+        "runtime:heap_cycle_roots"
+      ]
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "NOT APPLICABLE",
+        "reason": "Reachability/reclamation scenario; invalid references are separate FR-015-B."
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-015-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "runtime:rcs_stale_and_foreign_handles",
+        "runtime:rcs_forged_mir_handle"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-016-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:list_index:run",
+        "differential:list_index:run-mir"
+      ],
+      "negative": [],
+      "boundary": [
+        "differential:list_index:run",
+        "differential:list_index:run-mir"
+      ]
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-016-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:list_bounds:run",
+        "differential:list_bounds:run-mir"
+      ],
+      "boundary": [
+        "differential:list_bounds:run",
+        "differential:list_bounds:run-mir"
+      ]
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-018-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:frc_utf8:run",
+        "differential:frc_utf8:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-018-B",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "source:frc_invalid_utf8"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "FR-032-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:decimal_round:run",
+        "differential:decimal_round:run-mir",
+        "differential:frc_decimal_add:run",
+        "differential:frc_decimal_add:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-032-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:decimal_zero:run",
+        "differential:decimal_zero:run-mir"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-035-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:defer_lifo:run",
+        "differential:defer_lifo:run-mir",
+        "differential:defer_return:run",
+        "differential:defer_return:run-mir",
+        "runtime:fac_mir_cleanup_defer_return"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-035-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "runtime:fac_ecf284_recursive_unwind",
+        "runtime:fac_ecf284_nested_cleanup"
+      ],
+      "negative": [
+        "differential:panic_defer:run",
+        "differential:panic_defer:run-mir",
+        "differential:panic_frames:run",
+        "differential:panic_frames:run-mir"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-040-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:file_alias:run",
+        "differential:file_alias:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-040-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:file_closed_read:run",
+        "differential:file_closed_read:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "AIR-005-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "AIR-005-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "crs:missing"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "AIR-006-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "AIR-006-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "AIF-005-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "crs:grammar_valid"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "AIF-005-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "crs:grammar_invalid"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NFR-017-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:list_bounds:run",
+        "differential:list_bounds:run-mir"
+      ],
+      "boundary": [
+        "differential:list_bounds:run",
+        "differential:list_bounds:run-mir"
+      ]
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NFR-017-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NFR-019-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "runtime:fac_parser_invalid",
+        "runtime:fac_parser_nesting_limit"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NFR-019-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NFR-020-A",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "crs:correct"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NFR-020-B",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "crs:tamper"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-007-3",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "source:enum_ok"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "FR-007-4",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "source:enum_bad"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "LIB-001",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:frc_hello:run",
+        "differential:frc_hello:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "LIB-006",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:frc_empty:run",
+        "differential:frc_empty:run-mir"
+      ],
+      "negative": [],
+      "boundary": [
+        "differential:frc_empty:run",
+        "differential:frc_empty:run-mir"
+      ]
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "LIB-007",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:frc_utf8:run",
+        "differential:frc_utf8:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "LIB-008",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:v22_math_abs:run",
+        "differential:v22_math_abs:run-mir"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NFR-018-R1-A",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:frc_worker:run",
+        "differential:frc_worker:run-mir"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "NFR-018-R1-B",
+    "required": [
+      "negative"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:frc_message:run",
+        "differential:frc_message:run-mir"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "NOT APPLICABLE",
+        "reason": "This atomic scenario specifies rejection of a particular invalid input, not acceptance or a numeric boundary; broader parent coverage remains separate."
+      }
+    }
+  },
+  {
+    "id": "NUM-001-01",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "differential:frc_decimal_sub:run",
+        "differential:frc_decimal_sub:run-mir",
+        "runtime:fac_decimal_ties_even"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NUM-001-02",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [
+        "runtime:fac_decimal_exponent_bounds",
+        "runtime:fac_decimal_subnormal"
+      ],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NUM-001-03",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:frc_decimal_overflow:run",
+        "differential:frc_decimal_overflow:run-mir",
+        "runtime:fac_decimal_zero_rejected"
+      ],
+      "boundary": [
+        "differential:frc_decimal_overflow:run",
+        "differential:frc_decimal_overflow:run-mir"
+      ]
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "NUM-001-04",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:frc_decimal_float:run",
+        "differential:frc_decimal_float:run-mir"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "CON-001-01",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [
+        "differential:frc_worker:run",
+        "differential:frc_worker:run-mir",
+        "differential:frc_message:run",
+        "differential:frc_message:run-mir"
+      ],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  },
+  {
+    "id": "CON-001-02",
+    "required": [
+      "positive",
+      "negative",
+      "boundary"
+    ],
+    "groups": {
+      "positive": [],
+      "negative": [],
+      "boundary": []
+    },
+    "status": "DRAFT",
+    "note": "Conservative default; reviewer must approve applicability and exact oracle coverage. Missing groups prevent PASS.",
+    "applicability": {
+      "positive": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "negative": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      },
+      "boundary": {
+        "status": "REQUIRED",
+        "reason": "Default pending criterion review"
+      }
+    }
+  }
+]

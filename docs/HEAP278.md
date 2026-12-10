@@ -1,0 +1,3 @@
+# HEAP278 experimental candidate
+Baseline: 91 source hashes matched. Existing VM and heap algorithms unchanged except cfg exclusion of public profiling entry points in control build. Control is a separate CLI build, not proof of zero instrumentation in machine code. Arena is a bounded generic slot storage PoC, not a tracing GC or byte-budget implementation. Benchmark compares unequal lifecycle operations (sweep versus remove); diagnostic only. No production arena integration.
+01 partial; 02 partial; 03–05 open; 06 implemented unverified; 07 open; 08–09 preserved unverified; 10–11 open; 12 preserved unverified; 13 open; 14 partial; 15 partial. No CLOSED. Rust compilation and performance not run in author environment.

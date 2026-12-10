@@ -1,0 +1,136 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "open_targets": [
+    "GAP-07",
+    "GAP-12",
+    "PO-10",
+    "PO-11"
+  ],
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "AFR-01",
+      "name": "ILC acceptance",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "AFR-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "AFR-03",
+      "name": "Independent fixture oracle",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-04",
+      "name": "Failure zero commit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-05",
+      "name": "Object identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-06",
+      "name": "Root fixture preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-07",
+      "name": "Alias edge multiplicity fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-08",
+      "name": "Reachability fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-09",
+      "name": "Accounting",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-10",
+      "name": "Explicit collection before rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-11",
+      "name": "Pressure rejection fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-12",
+      "name": "Nested runtime failure regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-13",
+      "name": "Interrupted return regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-14",
+      "name": "Cleanup failure regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-15",
+      "name": "Mutation rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-16",
+      "name": "Portable units",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-17",
+      "name": "Formal preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-18",
+      "name": "Formal zero commit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-19",
+      "name": "Finite history",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-20",
+      "name": "Strict audit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-21",
+      "name": "Full regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "AFR-22",
+      "name": "Universal production refinement",
+      "status": "OPEN"
+    },
+    {
+      "id": "AFR-23",
+      "name": "Cross ABI correspondence",
+      "status": "OPEN"
+    },
+    {
+      "id": "AFR-24",
+      "name": "Universal resource failure completeness",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.74"
+}

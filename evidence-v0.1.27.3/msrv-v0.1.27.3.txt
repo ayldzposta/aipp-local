@@ -1,0 +1,467 @@
+   Compiling aiplus v0.1.27-hotfix.3 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.27.3)
+    Finished test [unoptimized + debuginfo] target(s) in 13.74s
+     Running unittests src/lib.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/aiplus-101fa3607e6fd75e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/aiplus-078d6f3ebc23eee3)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/aggregates.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/aggregates-649efef63fb818e8)
+
+running 9 tests
+test enum_mismatch ... ok
+test enum_missing_context ... ok
+test mismatch ... ok
+test contextual_record ... ok
+test concrete_layouts ... ok
+test inferred_record ... ok
+test enum_context ... ok
+test repeated_parameter ... ok
+test nested_generic_function ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/completion.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/completion-d8fa3e053fa6a59f)
+
+running 5 tests
+test no_context ... ok
+test some ... ok
+test wrong_error_type ... ok
+test result_ok ... ok
+test result_err_cleanup ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/core_closure.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/core_closure-a2ab64a8cab54152)
+
+running 8 tests
+test missing_rewrite ... ok
+test duplicate_signature ... ok
+test layout_closure ... ok
+test symbolic_body ... ok
+test recursive_layout ... ok
+test wrong_argument ... ok
+test wrong_return ... ok
+test nested_concrete ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/debt27.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/debt27-15af31af96ea6694)
+
+running 3 tests
+test close_alias_twice ... ok
+test repeated_quota_release ... ok
+test suspended_roots ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/decimal.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/decimal-a851f6e836851bc8)
+
+running 14 tests
+test boundary_carry ... ok
+test exponent_bounds ... ok
+test negative_subnormal_tie ... ok
+test exponent_literal ... ok
+test exact_add ... ok
+test division ... ok
+test ties_even ... ok
+test multiply ... ok
+test subnormal ... ok
+test wide_intermediate ... ok
+test nonterminating_rounded ... ok
+test zero_rejected ... ok
+test wide_alignment ... ok
+test reference_corpus ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/gc_runtime.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/gc_runtime-a3b0023c3e002498)
+
+running 7 tests
+test alias_survives ... ok
+test call_temporary ... ok
+test defer_root ... ok
+test nested_list ... ok
+test allocation_pressure ... ok
+test return_survives_defer_collection ... ok
+test argument_survives_collection ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/generic.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/generic-4af71ab986364e93)
+
+running 4 tests
+test unsupported_operation ... ok
+test mismatch ... ok
+test list ... ok
+test identity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hardening.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/hardening-f7e09bab896e1793)
+
+running 11 tests
+test invalid_quota ... ok
+test quota ... ok
+test missing_instance ... ok
+test invalid_string_op ... ok
+test pinned_root ... ok
+test linked_generic ... ok
+test nested ... ok
+test strings ... ok
+test recursive ... ok
+test result_cleanup ... ok
+test successful_read ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/heap.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/heap-daac0b9383cf9f1b)
+
+running 5 tests
+test foreign_handle ... ok
+test limit ... ok
+test rooted_cycle ... ok
+test stale_root ... ok
+test reuse_capacity ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ir.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/ir-3812c10ea3036ccc)
+
+running 1 test
+test concrete_body ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lexer.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/lexer-75213583aa289e41)
+
+running 15 tests
+test bad_escape ... ok
+test bad_string ... ok
+test block ... ok
+test comments ... ok
+test continuation ... ok
+test crlf ... ok
+test empty ... ok
+test explicit ... ok
+test invalid_utf8 ... ok
+test grouping ... ok
+test numeric_kinds ... ok
+test unicode ... ok
+test keywords ... ok
+test unicode_id ... ok
+test longest ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lifecycle26.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/lifecycle26-09273b851e7eb0f1)
+
+running 6 tests
+test alias_drop ... ok
+test orphan_cleanup_end ... ok
+test unbalanced_cleanup ... ok
+test cleanup_order ... ok
+test quota_reuse ... ok
+test loop_join ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/memory_budget.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/memory_budget-e6eb1da528481ee2)
+
+running 6 tests
+test live_edges ... ok
+test overflow ... ok
+test oversized ... ok
+test reclaim ... ok
+test edge_update_atomic ... ok
+test pressure ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/mir-a513ed6575c29b19)
+
+running 18 tests
+test bad_type ... ok
+test bad_target ... ok
+test invalid_call_target ... ok
+test invalid_return_type ... ok
+test missing_terminator ... ok
+test explicit_unit ... ok
+test recursive_depth_limit ... ok
+test factorial ... ok
+test scalar_generic ... ok
+test overflow ... ok
+test source_span ... ok
+test uninitialized_join ... ok
+test short_circuit ... ok
+test scalar_calls ... ok
+test unsupported ... ok
+test mutual_recursion ... ok
+test verifier_limit ... ok
+test equivalence ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_cleanup.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/mir_cleanup-aa859fad1dd0c289)
+
+running 10 tests
+test invalid_field_layout ... ok
+test invalid_enum_layout ... ok
+test defer_capture ... ok
+test defer_lifo ... ok
+test defer_loop ... ok
+test defer_scope ... ok
+test defer_return ... ok
+test invalid_record_layout ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/mir_managed.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/mir_managed-3c3a922a88aa90ef)
+
+running 8 tests
+test invalid_list ... ok
+test invalid_wrap ... ok
+test bounds ... ok
+test list ... ok
+test nested ... ok
+test generic_list ... ok
+test result_construction ... ok
+test optional ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_nominal.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/mir_nominal-494e432afbe2e409)
+
+running 5 tests
+test generic_enum ... ok
+test record_field ... ok
+test result_try_err ... ok
+test generic_record ... ok
+test result_try_ok ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_resources.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/mir_resources-5f60b12a95311542)
+
+running 9 tests
+test invalid_file_close ... ok
+test text_utf8 ... ok
+test file_missing ... ok
+test file_alias ... ok
+test file_closed_read ... ok
+test linked_mir ... ok
+test file_defer ... ok
+test file_panic ... ok
+test file_gc ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/mir_unwind.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/mir_unwind-d2b5fe063640015f)
+
+running 7 tests
+test cleanup_underflow_rejected ... ok
+test assert_cleanup ... ok
+test panic_defer ... ok
+test panic_normal_defer ... ok
+test panic_frames ... ok
+test panic_double ... ok
+test panic_gc_roots ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/modules.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/modules-d7f285558a800141)
+
+running 11 tests
+test cycle ... ok
+test entry_type_not_visible ... ok
+test escape ... ok
+test entry_enum_not_visible ... ok
+test graph ... ok
+test missing_export ... ok
+test exported_factory_type ... ok
+test unknown_qualified_type ... ok
+test linked_execution ... ok
+test qualified_enum ... ok
+test qualified_generic_record ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/numeric.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/numeric-37bf0b9ee740140a)
+
+running 5 tests
+test byte_overflow ... ok
+test byte ... ok
+test float32 ... ok
+test ieee_zero ... ok
+test float64 ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/opt273.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/opt273-e27b41a29205f925)
+
+running 2 tests
+test scalar_no_gc ... ok
+test modes_agree ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/parser.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/parser-4e114a5736b8c84b)
+
+running 6 tests
+test precedence ... ok
+test right_assoc ... ok
+test syntax_not_types ... ok
+test invalid ... ok
+test valid ... ok
+test nesting_limit ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/precise_gc.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/precise_gc-e6d5e20757a075c1)
+
+running 5 tests
+test branch_live ... ok
+test overwrite_live ... ok
+test cleanup_live ... ok
+test loop_live ... ok
+test call_live ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running tests/r1.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/r1-f5fd63439bb77502)
+
+running 5 tests
+test missing_field ... ok
+test optional_none ... ok
+test record ... ok
+test enum_values ... ok
+test record_parameter ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/resource-8ed51e3992a3a66f)
+
+running 1 test
+test alias_close ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource_language.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/resource_language-eae13552d7d7f225)
+
+running 8 tests
+test wrong_handle ... ok
+test missing_file ... ok
+test closed_error ... ok
+test defer_alias ... ok
+test panic_cleanup ... ok
+test read_and_alias ... ok
+test result_cleanup ... ok
+test gc_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/resource_security.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/resource_security-22bb4b5f3fde9217)
+
+running 8 tests
+test absolute ... ok
+test default_deny ... ok
+test directory ... ok
+test grant_restored ... ok
+test traversal ... ok
+test symlink ... ok
+test both_default_deny ... ok
+test quota_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/runtime.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/runtime-6274fe67abfaaf4b)
+
+running 12 tests
+test arithmetic ... ok
+test float32_supported ... ok
+test bounds ... ok
+test cleanup ... ok
+test hello ... ok
+test double_panic_stops_outer_cleanup ... ok
+test function ... ok
+test list ... ok
+test panic_cleanup ... ok
+test short_circuit ... ok
+test loops ... ok
+test limits ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/runtime_safety.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/runtime_safety-edcc09ab91e0a096)
+
+running 15 tests
+test bad_builtin ... ok
+test hard_link_denied ... ok
+test convert_int ... ok
+test convert_bool ... ok
+test convert_text ... ok
+test list_len ... ok
+test list_length ... ok
+test math_max ... ok
+test math_abs ... ok
+test math_min ... ok
+test list_nested ... ok
+test replace_empty ... ok
+test list_push ... ok
+test list_pop ... ok
+test replace_unicode ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/semantic.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/semantic-e480e640e3cc7a95)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/specialize.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/specialize-2f0906a124aac7de)
+
+running 3 tests
+test dedup ... ok
+test nested ... ok
+test growth ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stdlib.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/stdlib-a67312022158346e)
+
+running 7 tests
+test assertion ... ok
+test panic ... ok
+test math ... ok
+test bad_types ... ok
+test lists ... ok
+test strings ... ok
+test example ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/wp01.rs (/tmp/tmp.7fFGhmDEDO/debug/deps/wp01-125f77e10fe18db0)
+
+running 2 tests
+test panic_cleanup ... ok
+test cleanup_profile ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests aiplus
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

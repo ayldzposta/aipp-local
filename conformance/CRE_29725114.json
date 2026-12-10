@@ -1,0 +1,176 @@
+{
+  "stage": "CRE",
+  "version": "0.1.29-rc.7.2.5.114",
+  "requirements": [
+    {
+      "id": "CRE-01",
+      "target": "decomposition",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-02",
+      "target": "decimalAppend",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-03",
+      "target": "positiveAppend",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-04",
+      "target": "quotientSmaller",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-05",
+      "target": "spellingRepresentationExists",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-06",
+      "target": "spellingExistsUnique",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-07",
+      "target": "decimalExists",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-08",
+      "target": "nonemptyExists",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-09",
+      "target": "zeroExists",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-10",
+      "target": "positiveExists",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-11",
+      "target": "successorExists",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-12",
+      "target": "parserWitness",
+      "source": "formal/cre/CRE.lean",
+      "evidence": "public axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-13",
+      "target": "digitNext",
+      "source": "formal/cre_private_audit.py",
+      "evidence": "private axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-14",
+      "target": "carryTen",
+      "source": "formal/cre_private_audit.py",
+      "evidence": "private axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-15",
+      "target": "boundedInduction",
+      "source": "formal/cre_private_audit.py",
+      "evidence": "private axiom audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-16",
+      "target": "historical baseline",
+      "source": "formal/cre_audit.py",
+      "evidence": "254 manifest hashes",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-17",
+      "target": "source binding",
+      "source": "formal/cre_private_audit.py",
+      "evidence": "8 source hashes",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-18",
+      "target": "bounded replay",
+      "source": "formal/cre_audit.py",
+      "evidence": "4101 cases",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-19",
+      "target": "strict audit",
+      "source": "formal/cre_audit.py",
+      "evidence": "88 exact records",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-20",
+      "target": "negative audit",
+      "source": "formal/cre_private_audit_test.py",
+      "evidence": "mutation rejection",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-21",
+      "target": "MSRV regression",
+      "source": "verify-local29725114.sh",
+      "evidence": "five configurations",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-22",
+      "target": "freeze isolation",
+      "source": "conformance/stb_check.py",
+      "evidence": "freeze PASS",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-23",
+      "target": "source inventory",
+      "source": "conformance/source_inventory.py",
+      "evidence": "fresh report",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRE-24",
+      "target": "blocked production",
+      "source": "conformance/atomic_gate.py",
+      "evidence": "exit 2",
+      "status": "PHASE_B_PENDING"
+    }
+  ],
+  "production_approval": "BLOCKED",
+  "normative_promotion": 0
+}

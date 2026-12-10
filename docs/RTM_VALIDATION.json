@@ -1,0 +1,12 @@
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}

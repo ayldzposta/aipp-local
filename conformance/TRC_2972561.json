@@ -1,0 +1,17 @@
+{
+  "version": "0.1.29-rc.7.2.5.61",
+  "scope": "bounded exact transfer fixtures plus existing TAC replay",
+  "rust_execution": "PENDING",
+  "new_tests": 10,
+  "formal_theorems_retained": 54,
+  "gap_status": {
+    "GAP-01": "PARTIAL",
+    "GAP-02": "PARTIAL",
+    "GAP-03": "PARTIAL",
+    "GAP-09": "PARTIAL",
+    "GAP-10": "PARTIAL"
+  },
+  "production_correspondence": "OPEN",
+  "ecf_complete": false,
+  "normative_promotion": false
+}

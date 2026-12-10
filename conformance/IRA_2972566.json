@@ -1,0 +1,110 @@
+{
+  "version": "0.1.29-rc.7.2.5.66",
+  "requirements": [
+    {
+      "id": "IRA-01",
+      "name": "CTR Fix1 acceptance",
+      "status": "IMPLEMENTED_SCOPED"
+    },
+    {
+      "id": "IRA-02",
+      "name": "Independent root oracle",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-03",
+      "name": "Concrete root schema",
+      "status": "PARTIAL_LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-04",
+      "name": "Stack root authentication",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-05",
+      "name": "Frame root authentication",
+      "status": "PARTIAL_LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-06",
+      "name": "Pending return roots",
+      "status": "PARTIAL_LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-07",
+      "name": "Exceptional roots",
+      "status": "PARTIAL_LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-08",
+      "name": "Cleanup roots",
+      "status": "PARTIAL_LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-09",
+      "name": "Transitive reachability",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-10",
+      "name": "Independent mode",
+      "status": "PARTIAL_LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-11",
+      "name": "File fallback",
+      "status": "PARTIAL_LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-12",
+      "name": "Missing root mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-13",
+      "name": "Spurious root mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-14",
+      "name": "Stale handle mutation",
+      "status": "PARTIAL_LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-15",
+      "name": "Coordinated mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-16",
+      "name": "Formal completeness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-17",
+      "name": "Formal reach preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-18",
+      "name": "Non-vacuity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-19",
+      "name": "Full Quality Gate",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "IRA-20",
+      "name": "Residual assessment",
+      "status": "OPEN"
+    }
+  ],
+  "production_correspondence": "OPEN",
+  "production_approval": "BLOCKED",
+  "gaps_closed": 0,
+  "normative_promotion": 0,
+  "formal_baseline": 67
+}

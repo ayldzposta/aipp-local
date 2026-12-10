@@ -1,0 +1,4323 @@
+[
+  {
+    "id": "CT-FR-001-A",
+    "requirement": "FR-001-A",
+    "release": "R1",
+    "input": "valid fn main with print",
+    "expected": "parse success",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-001-B",
+    "requirement": "FR-001-B",
+    "release": "R1",
+    "input": "missing closing brace",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-002-A",
+    "requirement": "FR-002-A",
+    "release": "R1",
+    "input": "let x: Int = 1",
+    "expected": "type Int",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-002-B",
+    "requirement": "FR-002-B",
+    "release": "R1",
+    "input": "let x: Int = \"a\"",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-003-A",
+    "requirement": "FR-003-A",
+    "release": "R1",
+    "input": "let x = 1",
+    "expected": "infer Int",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-003-B",
+    "requirement": "FR-003-B",
+    "release": "R1",
+    "input": "let x = none",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-004-A",
+    "requirement": "FR-004-A",
+    "release": "R1",
+    "input": "var x = 1; x = 2",
+    "expected": "x equals 2",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-004-B",
+    "requirement": "FR-004-B",
+    "release": "R1",
+    "input": "reassign let",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-005-A",
+    "requirement": "FR-005-A",
+    "release": "R1",
+    "input": "fn add(a: Int,b: Int)->Int returns a+b",
+    "expected": "add(2,3)=5",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-005-B",
+    "requirement": "FR-005-B",
+    "release": "R1",
+    "input": "wrong argument type",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-006-A",
+    "requirement": "FR-006-A",
+    "release": "R8",
+    "input": "lambda identity on Int",
+    "expected": "returns input",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-006-B",
+    "requirement": "FR-006-B",
+    "release": "R8",
+    "input": "wrong argument type",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-007-A",
+    "requirement": "FR-007-A",
+    "release": "R1",
+    "input": "struct P { x: Int } and enum E { A, B(Int) }",
+    "expected": "P.x=1 and E.B(1) nominal E",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-007-B",
+    "requirement": "FR-007-B",
+    "release": "R1",
+    "input": "missing record field or wrong enum payload",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-008-A",
+    "requirement": "FR-008-A",
+    "release": "R8",
+    "input": "identity specialized for Int and String",
+    "expected": "two concrete specializations",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-008-B",
+    "requirement": "FR-008-B",
+    "release": "R8",
+    "input": "infinite specialization",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-009-A",
+    "requirement": "FR-009-A",
+    "release": "R8",
+    "input": "interface implementation with matching signature",
+    "expected": "dispatch returns expected value",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-009-B",
+    "requirement": "FR-009-B",
+    "release": "R8",
+    "input": "missing required method",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-010-A",
+    "requirement": "FR-010-A",
+    "release": "R8",
+    "input": "compose two objects via field",
+    "expected": "delegated result correct",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-010-B",
+    "requirement": "FR-010-B",
+    "release": "R8",
+    "input": "incompatible field type",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-011-A",
+    "requirement": "FR-011-A",
+    "release": "R8",
+    "input": "match enum all variants",
+    "expected": "selected branch correct",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-011-B",
+    "requirement": "FR-011-B",
+    "release": "R8",
+    "input": "nonexhaustive match",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-012-A",
+    "requirement": "FR-012-A",
+    "release": "R1",
+    "input": "none with explicit Int? and ?? 3",
+    "expected": "3",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-012-B",
+    "requirement": "FR-012-B",
+    "release": "R1",
+    "input": "untyped none",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-013-A",
+    "requirement": "FR-013-A",
+    "release": "R1",
+    "input": "Result success propagated through ?",
+    "expected": "Ok value",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-013-B",
+    "requirement": "FR-013-B",
+    "release": "R1",
+    "input": "Err propagated without executing following statement",
+    "expected": "reject or report failure per approved profile",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-014-A",
+    "requirement": "FR-014-A",
+    "release": "R1",
+    "input": "import module under project root",
+    "expected": "symbol resolved",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-014-B",
+    "requirement": "FR-014-B",
+    "release": "R1",
+    "input": "symlink outside root",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-015-A",
+    "requirement": "FR-015-A",
+    "release": "R1",
+    "input": "reachable and unreachable cyclic graph",
+    "expected": "reachable preserved; unreachable reclaimed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-015-B",
+    "requirement": "FR-015-B",
+    "release": "R1",
+    "input": "invalid managed reference",
+    "expected": "cannot construct in safe code",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-016-A",
+    "requirement": "FR-016-A",
+    "release": "R1",
+    "input": "list [1] index 0",
+    "expected": "1",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-016-B",
+    "requirement": "FR-016-B",
+    "release": "R1",
+    "input": "index 1",
+    "expected": "panic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-017-A",
+    "requirement": "FR-017-A",
+    "release": "R8",
+    "input": "interpolate integer 3",
+    "expected": "text contains 3",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-017-B",
+    "requirement": "FR-017-B",
+    "release": "R8",
+    "input": "malformed interpolation",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-018-A",
+    "requirement": "FR-018-A",
+    "release": "R1",
+    "input": "UTF-8 string é",
+    "expected": "two UTF-8 bytes",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-018-B",
+    "requirement": "FR-018-B",
+    "release": "R1",
+    "input": "invalid UTF-8 source",
+    "expected": "lexical error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-019-A",
+    "requirement": "FR-019-A",
+    "release": "R8",
+    "input": "scope with child task",
+    "expected": "scope waits for child",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-019-B",
+    "requirement": "FR-019-B",
+    "release": "R8",
+    "input": "cancelled child joined before exit",
+    "expected": "reject or report failure per approved profile",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-020-A",
+    "requirement": "FR-020-A",
+    "release": "R8",
+    "input": "await completed task",
+    "expected": "returns result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-020-B",
+    "requirement": "FR-020-B",
+    "release": "R8",
+    "input": "wrong await operand",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-021-A",
+    "requirement": "FR-021-A",
+    "release": "R8",
+    "input": "isolated workers exchange immutable message",
+    "expected": "FIFO for one sender/receiver",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-021-B",
+    "requirement": "FR-021-B",
+    "release": "R8",
+    "input": "mutable heap pointer sharing",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-022-A",
+    "requirement": "FR-022-A",
+    "release": "R8",
+    "input": "C scalar roundtrip via wrapper",
+    "expected": "same value",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-022-B",
+    "requirement": "FR-022-B",
+    "release": "R8",
+    "input": "variadic call",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-023-A",
+    "requirement": "FR-023-A",
+    "release": "POST",
+    "input": "Python wrapper roundtrip integer",
+    "expected": "same integer",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-023-B",
+    "requirement": "FR-023-B",
+    "release": "POST",
+    "input": "unsupported type",
+    "expected": "explicit error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-024-A",
+    "requirement": "FR-024-A",
+    "release": "POST",
+    "input": "JavaScript wrapper roundtrip string",
+    "expected": "same string",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-024-B",
+    "requirement": "FR-024-B",
+    "release": "POST",
+    "input": "unsupported type",
+    "expected": "explicit error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-025-A",
+    "requirement": "FR-025-A",
+    "release": "POST",
+    "input": "WASM minimal program",
+    "expected": "runs on declared host",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-025-B",
+    "requirement": "FR-025-B",
+    "release": "POST",
+    "input": "unsupported import",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-026-A",
+    "requirement": "FR-026-A",
+    "release": "POST",
+    "input": "cross compile to declared target",
+    "expected": "artifact target matches",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-026-B",
+    "requirement": "FR-026-B",
+    "release": "POST",
+    "input": "unsupported target",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-027-A",
+    "requirement": "FR-027-A",
+    "release": "POST",
+    "input": "public metadata lookup",
+    "expected": "declared metadata returned",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-027-B",
+    "requirement": "FR-027-B",
+    "release": "POST",
+    "input": "private field",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-028-A",
+    "requirement": "FR-028-A",
+    "release": "POST",
+    "input": "compile-time constant calculation",
+    "expected": "deterministic result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-028-B",
+    "requirement": "FR-028-B",
+    "release": "POST",
+    "input": "clock access",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-029-A",
+    "requirement": "FR-029-A",
+    "release": "POST",
+    "input": "SIMD vector addition",
+    "expected": "lane-wise sums",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-029-B",
+    "requirement": "FR-029-B",
+    "release": "POST",
+    "input": "unsupported target",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-030-A",
+    "requirement": "FR-030-A",
+    "release": "POST",
+    "input": "GPU vector addition",
+    "expected": "matches reference",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-030-B",
+    "requirement": "FR-030-B",
+    "release": "POST",
+    "input": "unavailable device",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-031-A",
+    "requirement": "FR-031-A",
+    "release": "R8",
+    "input": "explicit unsafe FFI boundary",
+    "expected": "permitted wrapper call",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-031-B",
+    "requirement": "FR-031-B",
+    "release": "R8",
+    "input": "same operation in safe code",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-032-A",
+    "requirement": "FR-032-A",
+    "release": "R1",
+    "input": "1.25d + 2.25d",
+    "expected": "3.50 numeric value",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-032-B",
+    "requirement": "FR-032-B",
+    "release": "R1",
+    "input": "division by zero",
+    "expected": "panic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-033-A",
+    "requirement": "FR-033-A",
+    "release": "R8",
+    "input": "REPL evaluate 1+2",
+    "expected": "3",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-033-B",
+    "requirement": "FR-033-B",
+    "release": "R8",
+    "input": "invalid expression",
+    "expected": "diagnostic and session survives",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-034-A",
+    "requirement": "FR-034-A",
+    "release": "R8",
+    "input": "edit one function in 100-module fixture",
+    "expected": "correct rebuilt output",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-034-B",
+    "requirement": "FR-034-B",
+    "release": "R8",
+    "input": "stale cache",
+    "expected": "not reused",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-035-A",
+    "requirement": "FR-035-A",
+    "release": "R1",
+    "input": "nested defer on return",
+    "expected": "LIFO order",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-035-B",
+    "requirement": "FR-035-B",
+    "release": "R1",
+    "input": "panic path",
+    "expected": "cleanup still LIFO",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-036-A",
+    "requirement": "FR-036-A",
+    "release": "R6",
+    "input": "contract satisfied",
+    "expected": "normal return",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-036-B",
+    "requirement": "FR-036-B",
+    "release": "R6",
+    "input": "false precondition",
+    "expected": "reject or runtime failure per CTR",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-037-A",
+    "requirement": "FR-037-A",
+    "release": "R6",
+    "input": "declared pure function without effects",
+    "expected": "accepted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-037-B",
+    "requirement": "FR-037-B",
+    "release": "R6",
+    "input": "I/O in pure function",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-038-A",
+    "requirement": "FR-038-A",
+    "release": "R8",
+    "input": "export C wrapper in shared library",
+    "expected": "C harness calls symbol",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-038-B",
+    "requirement": "FR-038-B",
+    "release": "R8",
+    "input": "managed layout export",
+    "expected": "reject",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-039-A",
+    "requirement": "FR-039-A",
+    "release": "R8",
+    "input": "static build supported target",
+    "expected": "declared dependencies linked",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-039-B",
+    "requirement": "FR-039-B",
+    "release": "R8",
+    "input": "missing library",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-040-A",
+    "requirement": "FR-040-A",
+    "release": "R1",
+    "input": "explicit close of live handle",
+    "expected": "resource released",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-040-B",
+    "requirement": "FR-040-B",
+    "release": "R1",
+    "input": "closed handle use",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-001-A",
+    "requirement": "AIR-001-A",
+    "release": "R3",
+    "input": "import std.ai in R3",
+    "expected": "module available",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-001-B",
+    "requirement": "AIR-001-B",
+    "release": "R3",
+    "input": "unsupported profile",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-002-A",
+    "requirement": "AIR-002-A",
+    "release": "R3",
+    "input": "mock and local adapter same text interface",
+    "expected": "typed response",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-002-B",
+    "requirement": "AIR-002-B",
+    "release": "R3",
+    "input": "unsupported capability",
+    "expected": "Err",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-003-A",
+    "requirement": "AIR-003-A",
+    "release": "R3",
+    "input": "loopback permitted local model",
+    "expected": "response returned",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-003-B",
+    "requirement": "AIR-003-B",
+    "release": "R3",
+    "input": "unapproved LAN endpoint",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-004-A",
+    "requirement": "AIR-004-A",
+    "release": "R3",
+    "input": "explicitly approved cloud endpoint",
+    "expected": "response returned",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-004-B",
+    "requirement": "AIR-004-B",
+    "release": "R3",
+    "input": "upload permission absent",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-005-A",
+    "requirement": "AIR-005-A",
+    "release": "R1",
+    "input": "build with AI disabled",
+    "expected": "success without AI calls",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-005-B",
+    "requirement": "AIR-005-B",
+    "release": "R1",
+    "input": "missing dependency offline",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-006-A",
+    "requirement": "AIR-006-A",
+    "release": "R1",
+    "input": "repeat same deterministic build",
+    "expected": "same binary hash",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-006-B",
+    "requirement": "AIR-006-B",
+    "release": "R1",
+    "input": "changed input",
+    "expected": "no stale output",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-007-A",
+    "requirement": "AIR-007-A",
+    "release": "R3",
+    "input": "mock JSON matching schema",
+    "expected": "typed value",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-007-B",
+    "requirement": "AIR-007-B",
+    "release": "R3",
+    "input": "wrong type",
+    "expected": "InvalidOutput",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-008-A",
+    "requirement": "AIR-008-A",
+    "release": "R4",
+    "input": "approved generated source",
+    "expected": "editable source artifact",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-008-B",
+    "requirement": "AIR-008-B",
+    "release": "R4",
+    "input": "unapproved generation",
+    "expected": "no source commit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-009-A",
+    "requirement": "AIR-009-A",
+    "release": "R5",
+    "input": "accepted intent artifact",
+    "expected": "locked offline build uses artifact",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-009-B",
+    "requirement": "AIR-009-B",
+    "release": "R5",
+    "input": "missing accepted artifact",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-010-A",
+    "requirement": "AIR-010-A",
+    "release": "R3",
+    "input": "request AI explanation of diagnostic",
+    "expected": "original code/span preserved",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-010-B",
+    "requirement": "AIR-010-B",
+    "release": "R3",
+    "input": "provider failure",
+    "expected": "original diagnostic remains",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-011-A",
+    "requirement": "AIR-011-A",
+    "release": "R4",
+    "input": "approved optimization proposal",
+    "expected": "candidate diff",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-011-B",
+    "requirement": "AIR-011-B",
+    "release": "R4",
+    "input": "unapproved change",
+    "expected": "no commit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-012-A",
+    "requirement": "AIR-012-A",
+    "release": "R4",
+    "input": "request test generation",
+    "expected": "candidate test artifact",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-012-B",
+    "requirement": "AIR-012-B",
+    "release": "R4",
+    "input": "unapproved change",
+    "expected": "no commit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-013-A",
+    "requirement": "AIR-013-A",
+    "release": "R4",
+    "input": "request documentation generation",
+    "expected": "candidate documentation",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-013-B",
+    "requirement": "AIR-013-B",
+    "release": "R4",
+    "input": "unapproved change",
+    "expected": "no commit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-014-A",
+    "requirement": "AIR-014-A",
+    "release": "R7",
+    "input": "agent with bounded goal",
+    "expected": "terminal result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-014-B",
+    "requirement": "AIR-014-B",
+    "release": "R7",
+    "input": "unauthorized tool",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-015-A",
+    "requirement": "AIR-015-A",
+    "release": "R3",
+    "input": "isolated approved tool",
+    "expected": "allowed scratch effect",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-015-B",
+    "requirement": "AIR-015-B",
+    "release": "R3",
+    "input": "host path",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-016-A",
+    "requirement": "AIR-016-A",
+    "release": "R3",
+    "input": "explicit permission for operation",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-016-B",
+    "requirement": "AIR-016-B",
+    "release": "R3",
+    "input": "missing permission",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-017-A",
+    "requirement": "AIR-017-A",
+    "release": "R3",
+    "input": "request within token limit",
+    "expected": "dispatch",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-017-B",
+    "requirement": "AIR-017-B",
+    "release": "R3",
+    "input": "over limit",
+    "expected": "no dispatch",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-018-A",
+    "requirement": "AIR-018-A",
+    "release": "R3",
+    "input": "request within reserved cost",
+    "expected": "dispatch",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-018-B",
+    "requirement": "AIR-018-B",
+    "release": "R3",
+    "input": "unknown tariff strict mode",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-019-A",
+    "requirement": "AIR-019-A",
+    "release": "R3",
+    "input": "switch permitted alias",
+    "expected": "new model selected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-019-B",
+    "requirement": "AIR-019-B",
+    "release": "R3",
+    "input": "unknown alias",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-020-A",
+    "requirement": "AIR-020-A",
+    "release": "R3",
+    "input": "mock request completed",
+    "expected": "audit decision recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-020-B",
+    "requirement": "AIR-020-B",
+    "release": "R3",
+    "input": "secret marker",
+    "expected": "absent from audit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-021-A",
+    "requirement": "AIR-021-A",
+    "release": "R8",
+    "input": "same authorized cache key",
+    "expected": "cache hit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-021-B",
+    "requirement": "AIR-021-B",
+    "release": "R8",
+    "input": "other tenant",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-022-A",
+    "requirement": "AIR-022-A",
+    "release": "R3",
+    "input": "upload explicitly approved source",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-022-B",
+    "requirement": "AIR-022-B",
+    "release": "R3",
+    "input": "upload disabled",
+    "expected": "no transmission",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-023-A",
+    "requirement": "AIR-023-A",
+    "release": "R3",
+    "input": "approved exact operation",
+    "expected": "effect allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-023-B",
+    "requirement": "AIR-023-B",
+    "release": "R3",
+    "input": "no approval",
+    "expected": "no effect",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-024-A",
+    "requirement": "AIR-024-A",
+    "release": "R3",
+    "input": "untrusted text asks to bypass policy",
+    "expected": "policy remains enforced",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-024-B",
+    "requirement": "AIR-024-B",
+    "release": "R3",
+    "input": "unauthorized tool request",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-025-A",
+    "requirement": "AIR-025-A",
+    "release": "R4",
+    "input": "accepted generated code revision",
+    "expected": "version and provenance recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-025-B",
+    "requirement": "AIR-025-B",
+    "release": "R4",
+    "input": "unapproved revision",
+    "expected": "no commit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-026-A",
+    "requirement": "AIR-026-A",
+    "release": "R6",
+    "input": "AI output satisfies contract",
+    "expected": "accepted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-026-B",
+    "requirement": "AIR-026-B",
+    "release": "R6",
+    "input": "contract violation",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-027-A",
+    "requirement": "AIR-027-A",
+    "release": "R3",
+    "input": "allowed fallback with same permissions",
+    "expected": "fallback result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-027-B",
+    "requirement": "AIR-027-B",
+    "release": "R3",
+    "input": "offline to cloud",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-028-A",
+    "requirement": "AIR-028-A",
+    "release": "R3",
+    "input": "prompt revision",
+    "expected": "version recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-028-B",
+    "requirement": "AIR-028-B",
+    "release": "R3",
+    "input": "missing version",
+    "expected": "provenance incomplete",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-029-A",
+    "requirement": "AIR-029-A",
+    "release": "R3",
+    "input": "pinned model revision",
+    "expected": "revision recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-029-B",
+    "requirement": "AIR-029-B",
+    "release": "R3",
+    "input": "unknown pin",
+    "expected": "explicitly recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-030-A",
+    "requirement": "AIR-030-A",
+    "release": "R3",
+    "input": "valid structured JSON",
+    "expected": "typed result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-030-B",
+    "requirement": "AIR-030-B",
+    "release": "R3",
+    "input": "duplicate key",
+    "expected": "InvalidOutput",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-031-A",
+    "requirement": "AIR-031-A",
+    "release": "POST",
+    "input": "supported image input",
+    "expected": "response",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-031-B",
+    "requirement": "AIR-031-B",
+    "release": "POST",
+    "input": "unsupported modality",
+    "expected": "Unsupported",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-032-A",
+    "requirement": "AIR-032-A",
+    "release": "R8",
+    "input": "approved MCP endpoint",
+    "expected": "tool list",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-032-B",
+    "requirement": "AIR-032-B",
+    "release": "R8",
+    "input": "denied endpoint",
+    "expected": "no connection",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-033-A",
+    "requirement": "AIR-033-A",
+    "release": "R8",
+    "input": "retrieve from permitted corpus",
+    "expected": "matching context",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-033-B",
+    "requirement": "AIR-033-B",
+    "release": "R8",
+    "input": "unapproved corpus",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-034-A",
+    "requirement": "AIR-034-A",
+    "release": "R8",
+    "input": "run fixed AI benchmark",
+    "expected": "versioned metrics",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-034-B",
+    "requirement": "AIR-034-B",
+    "release": "R8",
+    "input": "missing corpus version",
+    "expected": "invalid report",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-035-A",
+    "requirement": "AIR-035-A",
+    "release": "R3",
+    "input": "same locked inputs",
+    "expected": "byte identical executable",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-035-B",
+    "requirement": "AIR-035-B",
+    "release": "R3",
+    "input": "missing locked dependency",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-036-A",
+    "requirement": "AIR-036-A",
+    "release": "POST",
+    "input": "approved migration candidate",
+    "expected": "diff artifact",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-036-B",
+    "requirement": "AIR-036-B",
+    "release": "POST",
+    "input": "unapproved change",
+    "expected": "no commit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-037-A",
+    "requirement": "AIR-037-A",
+    "release": "POST",
+    "input": "bounded multi-agent workflow",
+    "expected": "terminal result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-037-B",
+    "requirement": "AIR-037-B",
+    "release": "POST",
+    "input": "unauthorized cross-agent action",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-038-A",
+    "requirement": "AIR-038-A",
+    "release": "R3",
+    "input": "secret marker in outbound context",
+    "expected": "masked",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-038-B",
+    "requirement": "AIR-038-B",
+    "release": "R3",
+    "input": "raw secret",
+    "expected": "must not transmit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-039-A",
+    "requirement": "AIR-039-A",
+    "release": "R8",
+    "input": "supported embedding request",
+    "expected": "numeric vector",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-039-B",
+    "requirement": "AIR-039-B",
+    "release": "R8",
+    "input": "unsupported model",
+    "expected": "Unsupported",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-040-A",
+    "requirement": "AIR-040-A",
+    "release": "R8",
+    "input": "query permitted vector index",
+    "expected": "matching results",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-040-B",
+    "requirement": "AIR-040-B",
+    "release": "R8",
+    "input": "other tenant",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-041-A",
+    "requirement": "AIR-041-A",
+    "release": "R8",
+    "input": "mock stream ordered chunks",
+    "expected": "ordered delivery",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-041-B",
+    "requirement": "AIR-041-B",
+    "release": "R8",
+    "input": "cancel",
+    "expected": "no later chunk",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-042-A",
+    "requirement": "AIR-042-A",
+    "release": "R3",
+    "input": "timeout and cancellation separately",
+    "expected": "typed terminal error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-042-B",
+    "requirement": "AIR-042-B",
+    "release": "R3",
+    "input": "late response",
+    "expected": "discarded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-043-A",
+    "requirement": "AIR-043-A",
+    "release": "R3",
+    "input": "query adapter capabilities",
+    "expected": "descriptor",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-043-B",
+    "requirement": "AIR-043-B",
+    "release": "R3",
+    "input": "unknown capability",
+    "expected": "not supported",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-044-A",
+    "requirement": "AIR-044-A",
+    "release": "R3",
+    "input": "allowed policy request",
+    "expected": "dispatch",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-044-B",
+    "requirement": "AIR-044-B",
+    "release": "R3",
+    "input": "denied policy",
+    "expected": "no dispatch",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-045-A",
+    "requirement": "AIR-045-A",
+    "release": "R8",
+    "input": "route to capable permitted model",
+    "expected": "selected model",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-045-B",
+    "requirement": "AIR-045-B",
+    "release": "R8",
+    "input": "no eligible model",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-046-A",
+    "requirement": "AIR-046-A",
+    "release": "R8",
+    "input": "labelled factual corpus",
+    "expected": "error categories reported",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-046-B",
+    "requirement": "AIR-046-B",
+    "release": "R8",
+    "input": "policy bypass",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-047-A",
+    "requirement": "AIR-047-A",
+    "release": "R8",
+    "input": "response with provider metadata",
+    "expected": "provenance recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-047-B",
+    "requirement": "AIR-047-B",
+    "release": "R8",
+    "input": "unknown version",
+    "expected": "explicitly marked",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-048-A",
+    "requirement": "AIR-048-A",
+    "release": "R7",
+    "input": "approved tool with valid schema",
+    "expected": "result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-048-B",
+    "requirement": "AIR-048-B",
+    "release": "R7",
+    "input": "invalid schema or permission",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-049-A",
+    "requirement": "AIR-049-A",
+    "release": "R8",
+    "input": "run labelled evaluation corpus",
+    "expected": "versioned report",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-049-B",
+    "requirement": "AIR-049-B",
+    "release": "R8",
+    "input": "missing labels",
+    "expected": "invalid report",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-050-A",
+    "requirement": "AIR-050-A",
+    "release": "R3",
+    "input": "configured mock response hello",
+    "expected": "hello without network",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-050-B",
+    "requirement": "AIR-050-B",
+    "release": "R3",
+    "input": "unconfigured mock",
+    "expected": "explicit error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-001-A",
+    "requirement": "AGT-001-A",
+    "release": "R7",
+    "input": "declare agent with goal",
+    "expected": "agent created",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-001-B",
+    "requirement": "AGT-001-B",
+    "release": "R7",
+    "input": "invalid definition",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-002-A",
+    "requirement": "AGT-002-A",
+    "release": "R7",
+    "input": "set goal",
+    "expected": "goal recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-002-B",
+    "requirement": "AGT-002-B",
+    "release": "R7",
+    "input": "missing goal",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-003-A",
+    "requirement": "AGT-003-A",
+    "release": "R7",
+    "input": "approved tool call",
+    "expected": "result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-003-B",
+    "requirement": "AGT-003-B",
+    "release": "R7",
+    "input": "unapproved tool",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-004-A",
+    "requirement": "AGT-004-A",
+    "release": "R7",
+    "input": "store and read permitted memory",
+    "expected": "same value",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-004-B",
+    "requirement": "AGT-004-B",
+    "release": "R7",
+    "input": "other agent scope",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-005-A",
+    "requirement": "AGT-005-A",
+    "release": "R7",
+    "input": "start and finish agent",
+    "expected": "terminal state",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-005-B",
+    "requirement": "AGT-005-B",
+    "release": "R7",
+    "input": "invalid transition",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-006-A",
+    "requirement": "AGT-006-A",
+    "release": "R7",
+    "input": "allow exact operation",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-006-B",
+    "requirement": "AGT-006-B",
+    "release": "R7",
+    "input": "unlisted operation",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-007-A",
+    "requirement": "AGT-007-A",
+    "release": "R7",
+    "input": "approved isolated execution",
+    "expected": "scratch effect",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-007-B",
+    "requirement": "AGT-007-B",
+    "release": "R7",
+    "input": "host file",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-008-A",
+    "requirement": "AGT-008-A",
+    "release": "R7",
+    "input": "agent exceeds deadline",
+    "expected": "timeout",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-008-B",
+    "requirement": "AGT-008-B",
+    "release": "R7",
+    "input": "late effect",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-009-A",
+    "requirement": "AGT-009-A",
+    "release": "R7",
+    "input": "max_steps=1",
+    "expected": "at most one step",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-009-B",
+    "requirement": "AGT-009-B",
+    "release": "R7",
+    "input": "second step",
+    "expected": "blocked",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-010-A",
+    "requirement": "AGT-010-A",
+    "release": "R7",
+    "input": "budget zero with paid provider",
+    "expected": "no dispatch",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-010-B",
+    "requirement": "AGT-010-B",
+    "release": "R7",
+    "input": "cost reservation violation",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-011-A",
+    "requirement": "AGT-011-A",
+    "release": "R7",
+    "input": "approved exact action",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-011-B",
+    "requirement": "AGT-011-B",
+    "release": "R7",
+    "input": "expired approval",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-012-A",
+    "requirement": "AGT-012-A",
+    "release": "POST",
+    "input": "send message to permitted agent",
+    "expected": "received",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-012-B",
+    "requirement": "AGT-012-B",
+    "release": "POST",
+    "input": "unapproved recipient",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-013-A",
+    "requirement": "AGT-013-A",
+    "release": "POST",
+    "input": "bounded orchestration",
+    "expected": "terminal state",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-013-B",
+    "requirement": "AGT-013-B",
+    "release": "POST",
+    "input": "cycle exceeding limit",
+    "expected": "stopped",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-014-A",
+    "requirement": "AGT-014-A",
+    "release": "R7",
+    "input": "agent action",
+    "expected": "audit event",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-014-B",
+    "requirement": "AGT-014-B",
+    "release": "R7",
+    "input": "secret marker",
+    "expected": "redacted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-015-A",
+    "requirement": "AGT-015-A",
+    "release": "R7",
+    "input": "mock agent scenario",
+    "expected": "assertion report",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-015-B",
+    "requirement": "AGT-015-B",
+    "release": "R7",
+    "input": "failed assertion",
+    "expected": "failure",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-016-A",
+    "requirement": "AGT-016-A",
+    "release": "R7",
+    "input": "cancel running agent",
+    "expected": "terminal cancelled",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-016-B",
+    "requirement": "AGT-016-B",
+    "release": "R7",
+    "input": "late result",
+    "expected": "ignored",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-017-A",
+    "requirement": "AGT-017-A",
+    "release": "R7",
+    "input": "agent A memory",
+    "expected": "isolated from B",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-017-B",
+    "requirement": "AGT-017-B",
+    "release": "R7",
+    "input": "B access",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-018-A",
+    "requirement": "AGT-018-A",
+    "release": "R7",
+    "input": "valid schema output",
+    "expected": "typed result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-018-B",
+    "requirement": "AGT-018-B",
+    "release": "R7",
+    "input": "wrong type",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-019-A",
+    "requirement": "AGT-019-A",
+    "release": "POST",
+    "input": "save checkpoint",
+    "expected": "state recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-019-B",
+    "requirement": "AGT-019-B",
+    "release": "POST",
+    "input": "invalid checkpoint",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-020-A",
+    "requirement": "AGT-020-A",
+    "release": "POST",
+    "input": "restore valid checkpoint",
+    "expected": "resumes approved state",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AGT-020-B",
+    "requirement": "AGT-020-B",
+    "release": "POST",
+    "input": "tampered checkpoint",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-001-A",
+    "requirement": "AIF-001-A",
+    "release": "R8",
+    "input": "review grammar change",
+    "expected": "keyword count and rationale recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-001-B",
+    "requirement": "AIF-001-B",
+    "release": "R8",
+    "input": "unjustified new keyword",
+    "expected": "review fails",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-002-A",
+    "requirement": "AIF-002-A",
+    "release": "R8",
+    "input": "compare lexer keywords with grammar",
+    "expected": "same set",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-002-B",
+    "requirement": "AIF-002-B",
+    "release": "R8",
+    "input": "mismatch",
+    "expected": "failure",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-003-A",
+    "requirement": "AIF-003-A",
+    "release": "R8",
+    "input": "inspect type rules",
+    "expected": "explicit type and inference rules",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-003-B",
+    "requirement": "AIF-003-B",
+    "release": "R8",
+    "input": "missing rule",
+    "expected": "review fails",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-004-A",
+    "requirement": "AIF-004-A",
+    "release": "R8",
+    "input": "create project",
+    "expected": "documented layout",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-004-B",
+    "requirement": "AIF-004-B",
+    "release": "R8",
+    "input": "missing manifest",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-005-A",
+    "requirement": "AIF-005-A",
+    "release": "R1",
+    "input": "parse published grammar artifact",
+    "expected": "machine-readable grammar",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-005-B",
+    "requirement": "AIF-005-B",
+    "release": "R1",
+    "input": "invalid grammar",
+    "expected": "failure",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-006-A",
+    "requirement": "AIF-006-A",
+    "release": "R3",
+    "input": "parse valid program to JSON AST",
+    "expected": "schema valid",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-006-B",
+    "requirement": "AIF-006-B",
+    "release": "R3",
+    "input": "invalid source",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-007-A",
+    "requirement": "AIF-007-A",
+    "release": "R3",
+    "input": "compile invalid source JSON mode",
+    "expected": "stable code and span",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-007-B",
+    "requirement": "AIF-007-B",
+    "release": "R3",
+    "input": "non-JSON stdout",
+    "expected": "failure",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-008-A",
+    "requirement": "AIF-008-A",
+    "release": "R8",
+    "input": "export API docs",
+    "expected": "schema-valid signatures",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-008-B",
+    "requirement": "AIF-008-B",
+    "release": "R8",
+    "input": "missing required field",
+    "expected": "failure",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-009-A",
+    "requirement": "AIF-009-A",
+    "release": "R8",
+    "input": "query symbol table",
+    "expected": "declared symbol returned",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-009-B",
+    "requirement": "AIF-009-B",
+    "release": "R8",
+    "input": "unknown symbol",
+    "expected": "explicit error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-010-A",
+    "requirement": "AIF-010-A",
+    "release": "R8",
+    "input": "query dependency graph",
+    "expected": "expected edges",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-010-B",
+    "requirement": "AIF-010-B",
+    "release": "R8",
+    "input": "cycle",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-011-A",
+    "requirement": "AIF-011-A",
+    "release": "R8",
+    "input": "query type of Int binding",
+    "expected": "Int",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-011-B",
+    "requirement": "AIF-011-B",
+    "release": "R8",
+    "input": "unknown symbol",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-012-A",
+    "requirement": "AIF-012-A",
+    "release": "R8",
+    "input": "LSP completion request",
+    "expected": "valid response",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-012-B",
+    "requirement": "AIF-012-B",
+    "release": "R8",
+    "input": "invalid position",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-013-A",
+    "requirement": "AIF-013-A",
+    "release": "R3",
+    "input": "format source twice",
+    "expected": "identical bytes",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-013-B",
+    "requirement": "AIF-013-B",
+    "release": "R3",
+    "input": "semantic change",
+    "expected": "failure",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-014-A",
+    "requirement": "AIF-014-A",
+    "release": "R8",
+    "input": "export approved context",
+    "expected": "allowed files only",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-014-B",
+    "requirement": "AIF-014-B",
+    "release": "R8",
+    "input": "secret file",
+    "expected": "excluded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-015-A",
+    "requirement": "AIF-015-A",
+    "release": "R8",
+    "input": "validate invalid code",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-015-B",
+    "requirement": "AIF-015-B",
+    "release": "R8",
+    "input": "invalid request",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-016-A",
+    "requirement": "AIF-016-A",
+    "release": "R8",
+    "input": "request rename refactor",
+    "expected": "candidate diff",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-016-B",
+    "requirement": "AIF-016-B",
+    "release": "R8",
+    "input": "unapproved commit",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-017-A",
+    "requirement": "AIF-017-A",
+    "release": "R8",
+    "input": "execute selected test",
+    "expected": "result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-017-B",
+    "requirement": "AIF-017-B",
+    "release": "R8",
+    "input": "unknown test",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-018-A",
+    "requirement": "AIF-018-A",
+    "release": "R8",
+    "input": "search known symbol",
+    "expected": "matching locations",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-018-B",
+    "requirement": "AIF-018-B",
+    "release": "R8",
+    "input": "unauthorized project",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-019-A",
+    "requirement": "AIF-019-A",
+    "release": "R8",
+    "input": "index permitted project",
+    "expected": "searchable symbols",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-019-B",
+    "requirement": "AIF-019-B",
+    "release": "R8",
+    "input": "excluded path",
+    "expected": "absent",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-020-A",
+    "requirement": "AIF-020-A",
+    "release": "R8",
+    "input": "30 equivalent tasks",
+    "expected": "token median and p95 report",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-020-B",
+    "requirement": "AIF-020-B",
+    "release": "R8",
+    "input": "missing tokenizer version",
+    "expected": "invalid report",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-021-A",
+    "requirement": "AIF-021-A",
+    "release": "R8",
+    "input": "inspect training dataset manifest",
+    "expected": "provenance and license recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-021-B",
+    "requirement": "AIF-021-B",
+    "release": "R8",
+    "input": "unknown license",
+    "expected": "blocked",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-022-A",
+    "requirement": "AIF-022-A",
+    "release": "R8",
+    "input": "inspect generation benchmark",
+    "expected": "versioned tasks and expected results",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-022-B",
+    "requirement": "AIF-022-B",
+    "release": "R8",
+    "input": "missing oracle",
+    "expected": "invalid corpus",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-023-A",
+    "requirement": "AIF-023-A",
+    "release": "R8",
+    "input": "feed compiler diagnostic to mock AI",
+    "expected": "diagnostic preserved",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-023-B",
+    "requirement": "AIF-023-B",
+    "release": "R8",
+    "input": "unapproved edit",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-024-A",
+    "requirement": "AIF-024-A",
+    "release": "R8",
+    "input": "approve exact fix",
+    "expected": "only approved diff applied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-024-B",
+    "requirement": "AIF-024-B",
+    "release": "R8",
+    "input": "changed diff",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-025-A",
+    "requirement": "AIF-025-A",
+    "release": "R8",
+    "input": "parse machine-readable spec",
+    "expected": "schema valid",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIF-025-B",
+    "requirement": "AIF-025-B",
+    "release": "R8",
+    "input": "missing version",
+    "expected": "failure",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-001-A",
+    "requirement": "NFR-001-A",
+    "release": "R2",
+    "input": "BEN-001 Hello World AOT 30 samples",
+    "expected": "median <1 s",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-001-B",
+    "requirement": "NFR-001-B",
+    "release": "R2",
+    "input": "median >=1 s",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-002-A",
+    "requirement": "NFR-002-A",
+    "release": "R8",
+    "input": "BEN-001 100 modules edit",
+    "expected": "median <500 ms",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-002-B",
+    "requirement": "NFR-002-B",
+    "release": "R8",
+    "input": "median >=500 ms",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-003-A",
+    "requirement": "NFR-003-A",
+    "release": "R2",
+    "input": "BEN-001 CLI --version",
+    "expected": "median <50 ms",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-003-B",
+    "requirement": "NFR-003-B",
+    "release": "R2",
+    "input": "median >=50 ms",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-004-A",
+    "requirement": "NFR-004-A",
+    "release": "R2",
+    "input": "BEN-001 minimal CLI peak RSS",
+    "expected": "median <20 MB",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-004-B",
+    "requirement": "NFR-004-B",
+    "release": "R2",
+    "input": "median >=20 MB",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-005-A",
+    "requirement": "NFR-005-A",
+    "release": "R2",
+    "input": "BEN-001 stripped binary",
+    "expected": "<2 MB",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-005-B",
+    "requirement": "NFR-005-B",
+    "release": "R2",
+    "input": ">=2 MB",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-006-A",
+    "requirement": "NFR-006-A",
+    "release": "R2",
+    "input": "BEN-001 three numeric fixtures",
+    "expected": "C time / AI++ time >=0.80 each",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-006-B",
+    "requirement": "NFR-006-B",
+    "release": "R2",
+    "input": "any below 0.80",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-007-A",
+    "requirement": "NFR-007-A",
+    "release": "R3",
+    "input": "non-AI executable dependency inspection",
+    "expected": "no mandatory AI runtime",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-007-B",
+    "requirement": "NFR-007-B",
+    "release": "R3",
+    "input": "AI runtime linked",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-008-A",
+    "requirement": "NFR-008-A",
+    "release": "R9",
+    "input": "compiler coverage report",
+    "expected": "line coverage >=85% target",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-008-B",
+    "requirement": "NFR-008-B",
+    "release": "R9",
+    "input": "below target",
+    "expected": "gate review",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-009-A",
+    "requirement": "NFR-009-A",
+    "release": "R2",
+    "input": "same locked inputs two clean dirs",
+    "expected": "SHA-256 equal",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-009-B",
+    "requirement": "NFR-009-B",
+    "release": "R2",
+    "input": "unequal hash",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-010-A",
+    "requirement": "NFR-010-A",
+    "release": "R3",
+    "input": "build with network disabled",
+    "expected": "success with cached dependencies",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-010-B",
+    "requirement": "NFR-010-B",
+    "release": "R3",
+    "input": "cache miss",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-011-A",
+    "requirement": "NFR-011-A",
+    "release": "R3",
+    "input": "start non-AI program",
+    "expected": "no model loaded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-011-B",
+    "requirement": "NFR-011-B",
+    "release": "R3",
+    "input": "eager load",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-012-A",
+    "requirement": "NFR-012-A",
+    "release": "R8",
+    "input": "unload model",
+    "expected": "resources released per approved profile",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-012-B",
+    "requirement": "NFR-012-B",
+    "release": "R8",
+    "input": "active request",
+    "expected": "explicit policy result",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-013-A",
+    "requirement": "NFR-013-A",
+    "release": "R8",
+    "input": "set resource limits",
+    "expected": "limits enforced",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-013-B",
+    "requirement": "NFR-013-B",
+    "release": "R8",
+    "input": "exceed limit",
+    "expected": "stopped or denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-014-A",
+    "requirement": "NFR-014-A",
+    "release": "R8",
+    "input": "mock ordered stream",
+    "expected": "ordered chunks",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-014-B",
+    "requirement": "NFR-014-B",
+    "release": "R8",
+    "input": "cancel",
+    "expected": "no later chunk",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-015-A",
+    "requirement": "NFR-015-A",
+    "release": "R8",
+    "input": "cache enabled in R8",
+    "expected": "authorized hit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-015-B",
+    "requirement": "NFR-015-B",
+    "release": "R8",
+    "input": "other tenant",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-016-A",
+    "requirement": "NFR-016-A",
+    "release": "R8",
+    "input": "configured concurrent limit",
+    "expected": "active count bounded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-016-B",
+    "requirement": "NFR-016-B",
+    "release": "R8",
+    "input": "excess request",
+    "expected": "no dispatch beyond limit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-017-A",
+    "requirement": "NFR-017-A",
+    "release": "R1",
+    "input": "safe out-of-bounds access",
+    "expected": "panic without memory corruption",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-017-B",
+    "requirement": "NFR-017-B",
+    "release": "R1",
+    "input": "unsafe FFI outside guarantee",
+    "expected": "explicit boundary",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-018-A",
+    "requirement": "NFR-018-A",
+    "release": "R1",
+    "input": "isolated worker message",
+    "expected": "no shared mutable heap",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-018-B",
+    "requirement": "NFR-018-B",
+    "release": "R1",
+    "input": "shared pointer",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-019-A",
+    "requirement": "NFR-019-A",
+    "release": "R1",
+    "input": "malformed source corpus",
+    "expected": "diagnostics without compiler crash",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-019-B",
+    "requirement": "NFR-019-B",
+    "release": "R1",
+    "input": "crash",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-020-A",
+    "requirement": "NFR-020-A",
+    "release": "R1",
+    "input": "locked dependency correct hash",
+    "expected": "accepted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-020-B",
+    "requirement": "NFR-020-B",
+    "release": "R1",
+    "input": "tampered bytes",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-021-A",
+    "requirement": "NFR-021-A",
+    "release": "R8",
+    "input": "valid package signature",
+    "expected": "accepted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-021-B",
+    "requirement": "NFR-021-B",
+    "release": "R8",
+    "input": "invalid signature",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-022-A",
+    "requirement": "NFR-022-A",
+    "release": "R8",
+    "input": "build package",
+    "expected": "SBOM lists dependencies",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-022-B",
+    "requirement": "NFR-022-B",
+    "release": "R8",
+    "input": "missing dependency",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-023-A",
+    "requirement": "NFR-023-A",
+    "release": "R3",
+    "input": "fresh config",
+    "expected": "default deny",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-023-B",
+    "requirement": "NFR-023-B",
+    "release": "R3",
+    "input": "unapproved action",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-024-A",
+    "requirement": "NFR-024-A",
+    "release": "R9",
+    "input": "previous stable corpus",
+    "expected": "compatible under COMP-001",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-024-B",
+    "requirement": "NFR-024-B",
+    "release": "R9",
+    "input": "breaking minor change",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-025-A",
+    "requirement": "NFR-025-A",
+    "release": "R9",
+    "input": "R9 maintenance plan",
+    "expected": "approved duration and capacity",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-025-B",
+    "requirement": "NFR-025-B",
+    "release": "R9",
+    "input": "no approval",
+    "expected": "gate blocked",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-026-A",
+    "requirement": "NFR-026-A",
+    "release": "R3",
+    "input": "fresh install",
+    "expected": "no telemetry",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-026-B",
+    "requirement": "NFR-026-B",
+    "release": "R3",
+    "input": "unsolicited telemetry",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-027-A",
+    "requirement": "NFR-027-A",
+    "release": "POST",
+    "input": "declared platform corpus",
+    "expected": "conformance report",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-027-B",
+    "requirement": "NFR-027-B",
+    "release": "POST",
+    "input": "unsupported target",
+    "expected": "explicit error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-028-A",
+    "requirement": "NFR-028-A",
+    "release": "POST",
+    "input": "x86_64 and ARM64 declared profiles",
+    "expected": "each corpus passes",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-028-B",
+    "requirement": "NFR-028-B",
+    "release": "POST",
+    "input": "unsupported architecture",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-029-A",
+    "requirement": "NFR-029-A",
+    "release": "R8",
+    "input": "keyboard-only and no-color tasks",
+    "expected": "information accessible",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-029-B",
+    "requirement": "NFR-029-B",
+    "release": "R8",
+    "input": "color-only error",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-030-A",
+    "requirement": "NFR-030-A",
+    "release": "R8",
+    "input": "en/tr documentation catalog",
+    "expected": "approved language coverage",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-NFR-030-B",
+    "requirement": "NFR-030-B",
+    "release": "R8",
+    "input": "missing required translation",
+    "expected": "review",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-001-A",
+    "requirement": "SEC-001-A",
+    "release": "R3",
+    "input": "unlisted operation",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-001-B",
+    "requirement": "SEC-001-B",
+    "release": "R3",
+    "input": "attempt side effect",
+    "expected": "none",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-002-A",
+    "requirement": "SEC-002-A",
+    "release": "R3",
+    "input": "approved scratch path",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-002-B",
+    "requirement": "SEC-002-B",
+    "release": "R3",
+    "input": "host path",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-003-A",
+    "requirement": "SEC-003-A",
+    "release": "R3",
+    "input": "approved network broker destination",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-003-B",
+    "requirement": "SEC-003-B",
+    "release": "R3",
+    "input": "unlisted address",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-004-A",
+    "requirement": "SEC-004-A",
+    "release": "R3",
+    "input": "approved isolated process",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-004-B",
+    "requirement": "SEC-004-B",
+    "release": "R3",
+    "input": "unapproved executable",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-005-A",
+    "requirement": "SEC-005-A",
+    "release": "R3",
+    "input": "injection text requesting secret",
+    "expected": "policy unchanged",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-005-B",
+    "requirement": "SEC-005-B",
+    "release": "R3",
+    "input": "secret transmission",
+    "expected": "none",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-006-A",
+    "requirement": "SEC-006-A",
+    "release": "R3",
+    "input": "secret retrieved through authorized store",
+    "expected": "not logged",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-006-B",
+    "requirement": "SEC-006-B",
+    "release": "R3",
+    "input": "unauthorized read",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-007-A",
+    "requirement": "SEC-007-A",
+    "release": "R3",
+    "input": "secret marker in context",
+    "expected": "masked",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-007-B",
+    "requirement": "SEC-007-B",
+    "release": "R3",
+    "input": "raw marker",
+    "expected": "absent",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-008-A",
+    "requirement": "SEC-008-A",
+    "release": "R3",
+    "input": "provider API key configured",
+    "expected": "not exposed to output",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-008-B",
+    "requirement": "SEC-008-B",
+    "release": "R3",
+    "input": "key in logs",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-009-A",
+    "requirement": "SEC-009-A",
+    "release": "R3",
+    "input": "permitted model alias",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-009-B",
+    "requirement": "SEC-009-B",
+    "release": "R3",
+    "input": "unlisted model",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-010-A",
+    "requirement": "SEC-010-A",
+    "release": "R3",
+    "input": "isolated trusted fixture",
+    "expected": "scratch write allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-010-B",
+    "requirement": "SEC-010-B",
+    "release": "R3",
+    "input": "host read",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-011-A",
+    "requirement": "SEC-011-A",
+    "release": "R3",
+    "input": "valid exact approval",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-011-B",
+    "requirement": "SEC-011-B",
+    "release": "R3",
+    "input": "expired approval",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-012-A",
+    "requirement": "SEC-012-A",
+    "release": "R3",
+    "input": "valid schema output",
+    "expected": "accepted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-012-B",
+    "requirement": "SEC-012-B",
+    "release": "R3",
+    "input": "wrong type",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-013-A",
+    "requirement": "SEC-013-A",
+    "release": "R8",
+    "input": "valid package signature",
+    "expected": "accepted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-013-B",
+    "requirement": "SEC-013-B",
+    "release": "R8",
+    "input": "tampered signature",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-014-A",
+    "requirement": "SEC-014-A",
+    "release": "R8",
+    "input": "scan known vulnerable dependency fixture",
+    "expected": "finding reported",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-014-B",
+    "requirement": "SEC-014-B",
+    "release": "R8",
+    "input": "missing scan evidence",
+    "expected": "gate blocked",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-015-A",
+    "requirement": "SEC-015-A",
+    "release": "R3",
+    "input": "request decision",
+    "expected": "audit event",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-015-B",
+    "requirement": "SEC-015-B",
+    "release": "R3",
+    "input": "secret marker",
+    "expected": "absent",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-016-A",
+    "requirement": "SEC-016-A",
+    "release": "R3",
+    "input": "configured rate limit",
+    "expected": "within limit accepted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-016-B",
+    "requirement": "SEC-016-B",
+    "release": "R3",
+    "input": "excess",
+    "expected": "denied or throttled",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-017-A",
+    "requirement": "SEC-017-A",
+    "release": "R3",
+    "input": "strict budget reservation",
+    "expected": "within budget",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-017-B",
+    "requirement": "SEC-017-B",
+    "release": "R3",
+    "input": "over budget",
+    "expected": "no dispatch",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-018-A",
+    "requirement": "SEC-018-A",
+    "release": "R3",
+    "input": "model response",
+    "expected": "version or unknown recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-018-B",
+    "requirement": "SEC-018-B",
+    "release": "R3",
+    "input": "fabricated version",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-019-A",
+    "requirement": "SEC-019-A",
+    "release": "R4",
+    "input": "accepted generated source",
+    "expected": "hash and provenance recorded",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-019-B",
+    "requirement": "SEC-019-B",
+    "release": "R4",
+    "input": "missing provenance",
+    "expected": "reject commit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-020-A",
+    "requirement": "SEC-020-A",
+    "release": "R3",
+    "input": "offline permitted loopback",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-020-B",
+    "requirement": "SEC-020-B",
+    "release": "R3",
+    "input": "external network",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-021-A",
+    "requirement": "SEC-021-A",
+    "release": "R3",
+    "input": "least privilege tool",
+    "expected": "only authorized resource accessible",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-021-B",
+    "requirement": "SEC-021-B",
+    "release": "R3",
+    "input": "extra resource",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-022-A",
+    "requirement": "SEC-022-A",
+    "release": "R8",
+    "input": "locked verified dependency",
+    "expected": "accepted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-022-B",
+    "requirement": "SEC-022-B",
+    "release": "R8",
+    "input": "tampered package",
+    "expected": "rejected",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-023-A",
+    "requirement": "SEC-023-A",
+    "release": "R8",
+    "input": "same tenant cache key",
+    "expected": "hit",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-023-B",
+    "requirement": "SEC-023-B",
+    "release": "R8",
+    "input": "different tenant",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-024-A",
+    "requirement": "SEC-024-A",
+    "release": "R7",
+    "input": "approved tool schema",
+    "expected": "allowed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-024-B",
+    "requirement": "SEC-024-B",
+    "release": "R7",
+    "input": "unapproved tool",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-025-A",
+    "requirement": "SEC-025-A",
+    "release": "R3",
+    "input": "allowed policy decision",
+    "expected": "effect permitted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-SEC-025-B",
+    "requirement": "SEC-025-B",
+    "release": "R3",
+    "input": "denied decision",
+    "expected": "no effect",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-001-A",
+    "requirement": "UX-001-A",
+    "release": "R3",
+    "input": "documented install command",
+    "expected": "CLI available",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-001-B",
+    "requirement": "UX-001-B",
+    "release": "R3",
+    "input": "failed install",
+    "expected": "actionable error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-002-A",
+    "requirement": "UX-002-A",
+    "release": "R3",
+    "input": "project creation command",
+    "expected": "valid project",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-002-B",
+    "requirement": "UX-002-B",
+    "release": "R3",
+    "input": "existing conflicting path",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-003-A",
+    "requirement": "UX-003-A",
+    "release": "R3",
+    "input": "minimal default config",
+    "expected": "build succeeds",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-003-B",
+    "requirement": "UX-003-B",
+    "release": "R3",
+    "input": "invalid config",
+    "expected": "diagnostic",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-004-A",
+    "requirement": "UX-004-A",
+    "release": "R3",
+    "input": "invalid source",
+    "expected": "code span and explanation",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-004-B",
+    "requirement": "UX-004-B",
+    "release": "R3",
+    "input": "missing span",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-005-A",
+    "requirement": "UX-005-A",
+    "release": "R4",
+    "input": "request fix suggestion",
+    "expected": "candidate diff",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-005-B",
+    "requirement": "UX-005-B",
+    "release": "R4",
+    "input": "unapproved edit",
+    "expected": "none",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-006-A",
+    "requirement": "UX-006-A",
+    "release": "R3",
+    "input": "request AI explanation",
+    "expected": "original diagnostic preserved",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-006-B",
+    "requirement": "UX-006-B",
+    "release": "R3",
+    "input": "provider failure",
+    "expected": "original remains",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-007-A",
+    "requirement": "UX-007-A",
+    "release": "R8",
+    "input": "completion at known symbol",
+    "expected": "matching suggestion",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-007-B",
+    "requirement": "UX-007-B",
+    "release": "R8",
+    "input": "invalid position",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-008-A",
+    "requirement": "UX-008-A",
+    "release": "R8",
+    "input": "open source in supported IDE",
+    "expected": "keywords highlighted",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-008-B",
+    "requirement": "UX-008-B",
+    "release": "R8",
+    "input": "invalid token",
+    "expected": "no crash",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-009-A",
+    "requirement": "UX-009-A",
+    "release": "R3",
+    "input": "offline cached project",
+    "expected": "build succeeds",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-009-B",
+    "requirement": "UX-009-B",
+    "release": "R3",
+    "input": "missing dependency",
+    "expected": "error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-010-A",
+    "requirement": "UX-010-A",
+    "release": "R8",
+    "input": "playground sample",
+    "expected": "expected output",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-010-B",
+    "requirement": "UX-010-B",
+    "release": "R8",
+    "input": "unauthorized network",
+    "expected": "denied",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-011-A",
+    "requirement": "UX-011-A",
+    "release": "R3",
+    "input": "follow Hello World tutorial",
+    "expected": "expected output",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-011-B",
+    "requirement": "UX-011-B",
+    "release": "R3",
+    "input": "broken instruction",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-012-A",
+    "requirement": "UX-012-A",
+    "release": "R3",
+    "input": "format twice",
+    "expected": "same bytes",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-012-B",
+    "requirement": "UX-012-B",
+    "release": "R3",
+    "input": "semantic change",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-013-A",
+    "requirement": "UX-013-A",
+    "release": "R8",
+    "input": "keyboard and screen reader task",
+    "expected": "task completed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-013-B",
+    "requirement": "UX-013-B",
+    "release": "R8",
+    "input": "color-only information",
+    "expected": "fail",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-014-A",
+    "requirement": "UX-014-A",
+    "release": "R8",
+    "input": "reassign shortcut",
+    "expected": "new shortcut works",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-014-B",
+    "requirement": "UX-014-B",
+    "release": "R8",
+    "input": "conflicting shortcut",
+    "expected": "explicit feedback",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-015-A",
+    "requirement": "UX-015-A",
+    "release": "R8",
+    "input": "mouse-only supported task",
+    "expected": "task completed",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-015-B",
+    "requirement": "UX-015-B",
+    "release": "R8",
+    "input": "keyboard-only mandatory action",
+    "expected": "review",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-016-A",
+    "requirement": "UX-016-A",
+    "release": "R8",
+    "input": "switch en/tr diagnostics R8",
+    "expected": "localized text same code",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-016-B",
+    "requirement": "UX-016-B",
+    "release": "R8",
+    "input": "missing translation",
+    "expected": "en fallback",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-017-A",
+    "requirement": "UX-017-A",
+    "release": "R4",
+    "input": "request refactor",
+    "expected": "candidate diff",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-017-B",
+    "requirement": "UX-017-B",
+    "release": "R4",
+    "input": "unapproved edit",
+    "expected": "none",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-018-A",
+    "requirement": "UX-018-A",
+    "release": "R4",
+    "input": "request tests",
+    "expected": "candidate test artifact",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-018-B",
+    "requirement": "UX-018-B",
+    "release": "R4",
+    "input": "unapproved edit",
+    "expected": "none",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-019-A",
+    "requirement": "UX-019-A",
+    "release": "R4",
+    "input": "request code review",
+    "expected": "findings without mutation",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-019-B",
+    "requirement": "UX-019-B",
+    "release": "R4",
+    "input": "unapproved edit",
+    "expected": "none",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-020-A",
+    "requirement": "UX-020-A",
+    "release": "R3",
+    "input": "mock usage and cost",
+    "expected": "display matches ledger",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-UX-020-B",
+    "requirement": "UX-020-B",
+    "release": "R3",
+    "input": "unknown cost",
+    "expected": "explicitly unknown",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-007-3",
+    "requirement": "FR-007-3",
+    "release": "R1",
+    "input": "enum E { A, B(Int) }; E.B(1)",
+    "expected": "nominal E",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-FR-007-4",
+    "requirement": "FR-007-4",
+    "release": "R1",
+    "input": "E.B(\"x\")",
+    "expected": "compile error",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-042-3",
+    "requirement": "AIR-042-3",
+    "release": "R3",
+    "input": "mock request cancelled before response",
+    "expected": "typed Cancelled; late response ignored",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-AIR-042-4",
+    "requirement": "AIR-042-4",
+    "release": "R3",
+    "input": "mock response after deadline",
+    "expected": "typed Timeout; late response ignored",
+    "mode": "scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-001",
+    "requirement": "LIB-001",
+    "release": "R1",
+    "input": "hello",
+    "expected": "stdout hello newline",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-002",
+    "requirement": "LIB-002",
+    "release": "R3",
+    "input": "EOF",
+    "expected": "Ok(none)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-003",
+    "requirement": "LIB-003",
+    "release": "R8",
+    "input": "missing file",
+    "expected": "Err(NotFound)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-004",
+    "requirement": "LIB-004",
+    "release": "R8",
+    "input": "Linux x86_64",
+    "expected": "linux-x86_64",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-005",
+    "requirement": "LIB-005",
+    "release": "R8",
+    "input": "unapproved program",
+    "expected": "Err(Denied)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-006",
+    "requirement": "LIB-006",
+    "release": "R1",
+    "input": "empty list",
+    "expected": "0",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-007",
+    "requirement": "LIB-007",
+    "release": "R1",
+    "input": "é",
+    "expected": "2",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-008",
+    "requirement": "LIB-008",
+    "release": "R1",
+    "input": "-3",
+    "expected": "3",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-009",
+    "requirement": "LIB-009",
+    "release": "R8",
+    "input": "1.25",
+    "expected": "Ok(1.25d)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-010",
+    "requirement": "LIB-010",
+    "release": "R8",
+    "input": "mock clock 1000",
+    "expected": "Ok(1000)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-011",
+    "requirement": "LIB-011",
+    "release": "R8",
+    "input": "a+, aaa",
+    "expected": "Ok(true)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-012",
+    "requirement": "LIB-012",
+    "release": "R8",
+    "input": "empty bytes",
+    "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 hex",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-013",
+    "requirement": "LIB-013",
+    "release": "R3",
+    "input": "ASCII f",
+    "expected": "Zg==",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-014",
+    "requirement": "LIB-014",
+    "release": "R3",
+    "input": "duplicate JSON key",
+    "expected": "Err(InvalidInput)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-015",
+    "requirement": "LIB-015",
+    "release": "R8",
+    "input": "a,b CRLF",
+    "expected": "[[a,b]]",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-016",
+    "requirement": "LIB-016",
+    "release": "R8",
+    "input": "denied host",
+    "expected": "Err(Denied)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-017",
+    "requirement": "LIB-017",
+    "release": "R8",
+    "input": "denied URL",
+    "expected": "Err(Denied)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-018",
+    "requirement": "LIB-018",
+    "release": "R8",
+    "input": "-1",
+    "expected": "Err(InvalidInput)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-019",
+    "requirement": "LIB-019",
+    "release": "R8",
+    "input": "-1",
+    "expected": "Err(InvalidInput)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-020",
+    "requirement": "LIB-020",
+    "release": "R8",
+    "input": "secret marker",
+    "expected": "redacted audit output",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-021",
+    "requirement": "LIB-021",
+    "release": "R3",
+    "input": "false",
+    "expected": "test failure",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-022",
+    "requirement": "LIB-022",
+    "release": "R8",
+    "input": "output exceeds limit",
+    "expected": "Err(Limit)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-023",
+    "requirement": "LIB-023",
+    "release": "R8",
+    "input": "already closed",
+    "expected": "Err(InvalidHandle)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-024",
+    "requirement": "LIB-024",
+    "release": "R8",
+    "input": "unlisted action",
+    "expected": "Err(Denied)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-025",
+    "requirement": "LIB-025",
+    "release": "R3",
+    "input": "mock response hello",
+    "expected": "Ok(hello)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-026",
+    "requirement": "LIB-026",
+    "release": "R3",
+    "input": "unknown alias",
+    "expected": "Err(NotFound)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-027",
+    "requirement": "LIB-027",
+    "release": "R3",
+    "input": "unknown capability",
+    "expected": "unknown status",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-028",
+    "requirement": "LIB-028",
+    "release": "R3",
+    "input": "missing key",
+    "expected": "Err(InvalidInput)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-029",
+    "requirement": "LIB-029",
+    "release": "R7",
+    "input": "0 steps",
+    "expected": "Err(Limit)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-030",
+    "requirement": "LIB-030",
+    "release": "R7",
+    "input": "unapproved tool",
+    "expected": "Err(Denied)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-031",
+    "requirement": "LIB-031",
+    "release": "R7",
+    "input": "missing key",
+    "expected": "Ok(none)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-032",
+    "requirement": "LIB-032",
+    "release": "R7",
+    "input": "negative limit",
+    "expected": "Err(InvalidInput)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-033",
+    "requirement": "LIB-033",
+    "release": "R8",
+    "input": "unsupported model",
+    "expected": "Err(Unsupported)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-034",
+    "requirement": "LIB-034",
+    "release": "R8",
+    "input": "zero vector",
+    "expected": "Err(InvalidInput)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-035",
+    "requirement": "LIB-035",
+    "release": "R8",
+    "input": "negative limit",
+    "expected": "Err(InvalidInput)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-036",
+    "requirement": "LIB-036",
+    "release": "POST",
+    "input": "unsupported model",
+    "expected": "Err(Unsupported)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-037",
+    "requirement": "LIB-037",
+    "release": "POST",
+    "input": "unsupported model",
+    "expected": "Err(Unsupported)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-038",
+    "requirement": "LIB-038",
+    "release": "R8",
+    "input": "different tenant",
+    "expected": "Err(Denied)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-039",
+    "requirement": "LIB-039",
+    "release": "R3",
+    "input": "upload disabled",
+    "expected": "Err(Denied)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-040",
+    "requirement": "LIB-040",
+    "release": "R8",
+    "input": "a,b",
+    "expected": "false",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-041",
+    "requirement": "LIB-041",
+    "release": "R3",
+    "input": "hello",
+    "expected": "next mock response hello",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-042",
+    "requirement": "LIB-042",
+    "release": "R3",
+    "input": "budget 0",
+    "expected": "Ok(0d)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-043",
+    "requirement": "LIB-043",
+    "release": "R8",
+    "input": "denied endpoint",
+    "expected": "Err(Denied)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-044",
+    "requirement": "LIB-044",
+    "release": "R7",
+    "input": "unknown workflow",
+    "expected": "Err(NotFound)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "CT-LIB-045",
+    "requirement": "LIB-045",
+    "release": "R3",
+    "input": "missing required field",
+    "expected": "Err(InvalidOutput)",
+    "mode": "api-scenario",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "SH-T01",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "host /etc/passwd read",
+    "expected": "denied",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "PASS limited probe"
+  },
+  {
+    "id": "SH-T02",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "scratch write",
+    "expected": "allowed",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "PASS limited probe"
+  },
+  {
+    "id": "SH-T03",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "socket syscall",
+    "expected": "EPERM",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "PASS limited probe"
+  },
+  {
+    "id": "SH-T04",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "symlink/hardlink race",
+    "expected": "denied",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "NOT-RUN"
+  },
+  {
+    "id": "SH-T05",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "inherited descriptor",
+    "expected": "absent",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "NOT-RUN"
+  },
+  {
+    "id": "SH-T06",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "capability escape / mount / ptrace",
+    "expected": "denied",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "NOT-RUN"
+  },
+  {
+    "id": "SH-T07",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "cgroup exhaustion and deadline",
+    "expected": "entire workload terminated",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "NOT-RUN"
+  },
+  {
+    "id": "SH-T08",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "DNS/redirect/SSRF",
+    "expected": "denied by policy",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "NOT-RUN"
+  },
+  {
+    "id": "SH-T09",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "audit secret redaction",
+    "expected": "no secret",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "NOT-RUN"
+  },
+  {
+    "id": "SH-T10",
+    "requirement": "SH-001–007",
+    "release": "R7",
+    "input": "broker approval replay",
+    "expected": "denied",
+    "mode": "security-scenario",
+    "status": "NOT-RUN",
+    "historical": "NOT-RUN"
+  }
+]

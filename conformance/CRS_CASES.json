@@ -1,0 +1,27 @@
+[
+  {
+    "id": "grammar_valid",
+    "criterion": "AIF-005-A",
+    "polarity": "positive"
+  },
+  {
+    "id": "grammar_invalid",
+    "criterion": "AIF-005-B",
+    "polarity": "negative"
+  },
+  {
+    "id": "missing",
+    "criterion": "AIR-005-B",
+    "polarity": "negative"
+  },
+  {
+    "id": "correct",
+    "criterion": "NFR-020-A",
+    "polarity": "positive"
+  },
+  {
+    "id": "tamper",
+    "criterion": "NFR-020-B",
+    "polarity": "negative"
+  }
+]

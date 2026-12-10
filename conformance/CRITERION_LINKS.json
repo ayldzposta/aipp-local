@@ -1,0 +1,434 @@
+[
+  {
+    "id": "FR-001-A",
+    "cases": [
+      "source:syntax_lf",
+      "source:syntax_crlf",
+      "source:if_block"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-001-B",
+    "cases": [
+      "source:missing_brace",
+      "source:field_separator"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-002-A",
+    "cases": [
+      "source:type_ok"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-002-B",
+    "cases": [
+      "source:type_bad"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-003-A",
+    "cases": [
+      "differential:frc_infer:run",
+      "differential:frc_infer:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-003-B",
+    "cases": [
+      "source:infer_none"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-004-A",
+    "cases": [
+      "differential:frc_mutable:run",
+      "differential:frc_mutable:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-004-B",
+    "cases": [
+      "source:let_reassign"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-005-A",
+    "cases": [
+      "differential:scalar_call:run",
+      "differential:scalar_call:run-mir",
+      "differential:frc_add:run",
+      "differential:frc_add:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-005-B",
+    "cases": [
+      "differential:frc_wrong_arg:run",
+      "differential:frc_wrong_arg:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-007-A",
+    "cases": [
+      "source:record_ok"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-007-B",
+    "cases": [
+      "source:record_missing",
+      "source:record_duplicate"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-012-A",
+    "cases": [
+      "differential:optional_lazy:run",
+      "differential:optional_lazy:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-012-B",
+    "cases": [
+      "source:infer_none"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-013-A",
+    "cases": [
+      "differential:result_try_ok:run",
+      "differential:result_try_ok:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-013-B",
+    "cases": [
+      "differential:result_try_err:run",
+      "differential:result_try_err:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-014-A",
+    "cases": [
+      "runtime:fac_modules_linked_execution"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-014-B",
+    "cases": [
+      "runtime:fac_modules_escape"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-015-A",
+    "cases": [
+      "runtime:heap_cycle_roots",
+      "runtime:fac_precise_gc_call_live",
+      "runtime:fac_precise_gc_cleanup_live",
+      "runtime:fac_mir_cleanup_mir_gc_pressure"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-015-B",
+    "cases": [
+      "runtime:rcs_stale_and_foreign_handles",
+      "runtime:rcs_forged_mir_handle"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-016-A",
+    "cases": [
+      "differential:list_index:run",
+      "differential:list_index:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-016-B",
+    "cases": [
+      "differential:list_bounds:run",
+      "differential:list_bounds:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-018-A",
+    "cases": [
+      "differential:frc_utf8:run",
+      "differential:frc_utf8:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-018-B",
+    "cases": [
+      "source:frc_invalid_utf8"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-032-A",
+    "cases": [
+      "differential:decimal_round:run",
+      "differential:decimal_round:run-mir",
+      "differential:frc_decimal_add:run",
+      "differential:frc_decimal_add:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-032-B",
+    "cases": [
+      "differential:decimal_zero:run",
+      "differential:decimal_zero:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-035-A",
+    "cases": [
+      "differential:defer_lifo:run",
+      "differential:defer_lifo:run-mir",
+      "differential:defer_return:run",
+      "differential:defer_return:run-mir",
+      "runtime:fac_mir_cleanup_defer_return"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-035-B",
+    "cases": [
+      "differential:panic_defer:run",
+      "differential:panic_defer:run-mir",
+      "differential:panic_frames:run",
+      "differential:panic_frames:run-mir",
+      "runtime:fac_ecf284_recursive_unwind",
+      "runtime:fac_ecf284_nested_cleanup"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-040-A",
+    "cases": [
+      "differential:file_alias:run",
+      "differential:file_alias:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-040-B",
+    "cases": [
+      "differential:file_closed_read:run",
+      "differential:file_closed_read:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AIR-005-A",
+    "cases": [],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AIR-005-B",
+    "cases": [
+      "crs:missing"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AIR-006-A",
+    "cases": [],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AIR-006-B",
+    "cases": [],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AIF-005-A",
+    "cases": [
+      "crs:grammar_valid"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "AIF-005-B",
+    "cases": [
+      "crs:grammar_invalid"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NFR-017-A",
+    "cases": [
+      "differential:list_bounds:run",
+      "differential:list_bounds:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NFR-017-B",
+    "cases": [],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NFR-019-A",
+    "cases": [
+      "runtime:fac_parser_invalid",
+      "runtime:fac_parser_nesting_limit"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NFR-019-B",
+    "cases": [],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NFR-020-A",
+    "cases": [
+      "crs:correct"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NFR-020-B",
+    "cases": [
+      "crs:tamper"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-007-3",
+    "cases": [
+      "source:enum_ok"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "FR-007-4",
+    "cases": [
+      "source:enum_bad"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "LIB-001",
+    "cases": [
+      "differential:frc_hello:run",
+      "differential:frc_hello:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "LIB-006",
+    "cases": [
+      "differential:frc_empty:run",
+      "differential:frc_empty:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "LIB-007",
+    "cases": [
+      "differential:frc_utf8:run",
+      "differential:frc_utf8:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "LIB-008",
+    "cases": [
+      "differential:v22_math_abs:run",
+      "differential:v22_math_abs:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NFR-018-R1-A",
+    "cases": [
+      "differential:frc_worker:run",
+      "differential:frc_worker:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NFR-018-R1-B",
+    "cases": [
+      "differential:frc_message:run",
+      "differential:frc_message:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NUM-001-01",
+    "cases": [
+      "differential:frc_decimal_sub:run",
+      "differential:frc_decimal_sub:run-mir",
+      "runtime:fac_decimal_ties_even"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NUM-001-02",
+    "cases": [
+      "runtime:fac_decimal_exponent_bounds",
+      "runtime:fac_decimal_subnormal"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NUM-001-03",
+    "cases": [
+      "differential:frc_decimal_overflow:run",
+      "differential:frc_decimal_overflow:run-mir",
+      "runtime:fac_decimal_zero_rejected"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "NUM-001-04",
+    "cases": [
+      "differential:frc_decimal_float:run",
+      "differential:frc_decimal_float:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "CON-001-01",
+    "cases": [
+      "differential:frc_worker:run",
+      "differential:frc_worker:run-mir",
+      "differential:frc_message:run",
+      "differential:frc_message:run-mir"
+    ],
+    "status": "CANDIDATE"
+  },
+  {
+    "id": "CON-001-02",
+    "cases": [],
+    "status": "CANDIDATE"
+  }
+]

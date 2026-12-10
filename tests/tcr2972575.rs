@@ -1,0 +1,28 @@
+//! Independent straight-line scalar MIR oracle and bounded managed fixtures.
+use aiplus::{mir::{self,Mir,Block,Inst,Term,Value},semantic::Type,exceptional_machine::{TraceStep,PanicState},semantic_correspondence::tac_check};
+type Transfer=(usize,usize,usize,Option<Value>,Value);
+fn observed(t:&[TraceStep])->Vec<Transfer>{t.iter().filter_map(|s|s.return_transfer).collect()}
+fn execute(m:&Mir)->(Vec<TraceStep>,Vec<u8>,Option<&'static str>){let mut t=vec![];let mut o=vec![];let e=mir::run_exceptional_trace(m,&mut o,&mut t).err().map(|e|e.code);(t,o,e)}
+fn scalar(v:i64)->Mir{Mir{slots:vec![Type::Int,Type::Int],blocks:vec![Block{instructions:vec![Inst::Const(0,Value::Int(7)),Inst::Invoke(Some(0),1,vec![],(0,0)),Inst::Print(0)],term:Some(Term::Return)},Block{instructions:vec![Inst::Const(1,Value::Int(v))],term:Some(Term::ReturnValue(1))}]}}
+// Derive independently from MIR, not trace. Reject unsupported instructions.
+fn oracle(m:&Mir)->Option<Vec<Transfer>>{
+ fn frame(m:&Mir,b:usize,id:usize,next:&mut usize,depth:usize,events:&mut Vec<Transfer>)->Option<Option<Value>>{
+  if depth>16{return None} let block=m.blocks.get(b)?;let mut slots=vec![None;m.slots.len()];
+  for i in &block.instructions{match i{Inst::Const(d,v @ (Value::Int(_)|Value::Bool(_)))=>*slots.get_mut(*d)?=Some(*v),Inst::Copy(d,a)=>{let v=(*slots.get(*a)?)?;*slots.get_mut(*d)?=Some(v)},Inst::Print(a)=>{(*slots.get(*a)?)?;},Inst::Invoke(Some(d),target,args,_) if args.is_empty()=>{let child=*next;*next+=1;let v=frame(m,*target,child,next,depth+1,events)??;let prior=slots.get_mut(*d)?;events.push((child,id,*d,*prior,v));*prior=Some(v)},_=>return None}}
+  match block.term.as_ref()?{Term::Return=>Some(None),Term::ReturnValue(a)=>Some(Some((*slots.get(*a)?)?)),_=>None}
+ }
+ let mut events=vec![];frame(m,0,0,&mut 1,0,&mut events)?;Some(events)
+}
+fn authenticate(m:&Mir,expected:&[Transfer],t:&[TraceStep])->bool{oracle(m).map_or(false,|truth|truth==expected&&truth==observed(t))}
+fn scalar_fixture()->(Mir,Vec<TraceStep>,Vec<Transfer>){let m=scalar(42);let(t,o,e)=execute(&m);assert_eq!(e,None);assert_eq!(o,b"42\n");let x=oracle(&m).unwrap();assert_eq!(x,vec![(1,0,0,Some(Value::Int(7)),Value::Int(42))]);assert!(authenticate(&m,&x,&t));tac_check(&m,&t,&o,20_000_000).unwrap();(m,t,x)}
+#[test]fn exact_scalar_transfer(){for v in [-42,0,42,43,i64::MAX]{let m=scalar(v);let(t,_,e)=execute(&m);assert_eq!(e,None);assert_eq!(oracle(&m).unwrap(),observed(&t));}}
+#[test]fn source_frame_mutation(){let(m,mut t,x)=scalar_fixture();t.iter_mut().find_map(|s|s.return_transfer.as_mut()).unwrap().0+=1;assert!(!authenticate(&m,&x,&t));}
+#[test]fn destination_slot_mutation(){let(m,mut t,x)=scalar_fixture();t.iter_mut().find_map(|s|s.return_transfer.as_mut()).unwrap().2+=1;assert!(!authenticate(&m,&x,&t));}
+#[test]fn coordinated_transfer_mutation(){let(m,t,x)=scalar_fixture();for field in 0..5{let mut bad=t.clone();let mut y=x.clone();let a=&mut y[0];match field{0=>a.0+=1,1=>a.1+=1,2=>a.2+=1,3=>a.3=Some(Value::Int(8)),_=>a.4=Value::Int(43)}*bad.iter_mut().find_map(|s|s.return_transfer.as_mut()).unwrap()=*a;assert!(!authenticate(&m,&y,&bad));}let mut bad=t.clone();bad.iter_mut().find(|s|s.return_transfer.is_some()).unwrap().return_transfer=None;assert!(!authenticate(&m,&[],&bad));}
+fn source(s:&str)->(Mir,Vec<TraceStep>,Vec<u8>,Option<&'static str>){let m=mir::lower(s.as_bytes()).unwrap();let(t,o,e)=execute(&m);tac_check(&m,&t,&o,20_000_000).unwrap();(m,t,o,e)}
+#[test]fn exact_managed_transfer(){let(m,mut t,o,e)=source("fn f(a:List[Int])->List[Int]{return a}\nfn main(){let a=[42];let b=[42];let c=f(a);print(c[0]);print(b[0])}");assert_eq!(e,None);assert_eq!(o,b"42\n42\n");let h:Vec<_>=t.iter().flat_map(|s|&s.allocations).map(|a|a.handle).collect();assert_eq!(h.len(),2);assert_ne!(h[0],h[1]);assert_eq!(observed(&t)[0].4,Value::Managed(h[0]));t.iter_mut().find_map(|s|s.return_transfer.as_mut()).unwrap().4=Value::Managed(h[1]);assert!(tac_check(&m,&t,&o,20_000_000).is_err());}
+#[test]fn recursive_alias_transfer(){let(_,t,o,e)=source("fn f(n:Int,a:List[Int])->List[Int]{defer{print(n)};if n>0{return f(n-1,a)};return a}\nfn main(){let a=[42];let b=f(2,a);print(b[0])}");assert_eq!(e,None);assert_eq!(o,b"0\n1\n2\n42\n");let h=t.iter().flat_map(|s|&s.allocations).next().unwrap().handle;let x=observed(&t);assert_eq!(x.len(),3);assert!(x.iter().all(|a|a.4==Value::Managed(h)));}
+#[test]fn nested_return_transfer(){let mut m=scalar(42);m.blocks[1]=Block{instructions:vec![Inst::Invoke(Some(1),2,vec![],(0,0))],term:Some(Term::ReturnValue(1))};m.blocks.push(Block{instructions:vec![Inst::Const(1,Value::Int(42))],term:Some(Term::ReturnValue(1))});let(t,o,e)=execute(&m);assert_eq!(e,None);assert_eq!(o,b"42\n");assert_eq!(oracle(&m).unwrap(),observed(&t));assert_eq!(observed(&t).len(),2);}
+#[test]fn interrupted_return_transfer(){let(m,mut t,o,e)=source("fn f()->String{defer{panic(\"x\")};return \"value\"}\nfn main(){print(f())}");assert_eq!(e,Some("RUN006"));assert!(observed(&t).is_empty());let p=t.iter().find_map(|s|s.payload_values.first()).copied().unwrap();t.iter_mut().find(|s|!s.payload_values.is_empty()).unwrap().return_transfer=Some((p.0,0,0,None,p.3));assert!(tac_check(&m,&t,&o,20_000_000).is_err());}
+#[test]fn panic_payload_transfer(){let(_,t,o,e)=source("fn f()->Int{panic(\"x\");return 42}\nfn main(){print(f())}");assert_eq!(e,Some("RUN006"));assert!(o.is_empty());assert!(observed(&t).is_empty());assert_eq!(t.last().unwrap().terminal,Some(PanicState::Unhandled));}
+#[test]fn cleanup_transfer_isolation(){let(_,t,o,e)=source("fn f()->Int{defer{print(1)};defer{panic(\"x\")};return 42}\nfn main(){defer{print(9)};print(f())}");assert_eq!(e,Some("RUN006"));assert_eq!(o,b"1\n9\n");assert!(observed(&t).is_empty());}

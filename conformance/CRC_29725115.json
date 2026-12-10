@@ -1,0 +1,128 @@
+{
+  "stage": "CRC",
+  "version": "0.1.29-rc.7.2.5.115",
+  "requirements": [
+    {
+      "id": "CRC-R01",
+      "target": "CanonicalInput",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R02",
+      "target": "parserSoundOnCanonical",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R03",
+      "target": "parserComplete",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R04",
+      "target": "parserEquivalence",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R05",
+      "target": "parserDefined",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R06",
+      "target": "parserSurjective",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R07",
+      "target": "parserInjective",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R08",
+      "target": "parserUniquePreimage",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R09",
+      "target": "canonicalNonempty",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R10",
+      "target": "canonicalRejectLeadingZero",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R11",
+      "target": "stringParserComplete",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R12",
+      "target": "stringParserSound",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R13",
+      "target": "rendererConditional",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R14",
+      "target": "universal natural number scope",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R15",
+      "target": "CRU preservation",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R16",
+      "target": "CRE preservation",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R17",
+      "target": "historical evidence pinning",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R18",
+      "target": "historical source integrity",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R19",
+      "target": "exact theorem audit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R20",
+      "target": "zero sorryAx",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R21",
+      "target": "zero propext",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R22",
+      "target": "zero other axioms",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R23",
+      "target": "historical replay",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "CRC-R24",
+      "target": "freeze and production gate",
+      "status": "PHASE_B_PENDING"
+    }
+  ],
+  "production_approval": "BLOCKED",
+  "normative_promotion": 0
+}

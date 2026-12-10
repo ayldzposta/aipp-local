@@ -1,0 +1,1 @@
+fn main(){let path=std::env::args_os().nth(1).expect("source path");let source=std::fs::read(path).expect("read source");let m=aiplus::mir::lower(&source).expect("lower MIR");let report=aiplus::resource_analysis::analyze(&m).expect("analyze MIR");println!("{:#?}",report);}

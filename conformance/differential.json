@@ -1,0 +1,632 @@
+[
+  {
+    "id": "arithmetic",
+    "source": "fn main(){print(2+3*4)}",
+    "exit": 0,
+    "stdout": "14\n",
+    "diagnostic": null
+  },
+  {
+    "id": "loop",
+    "source": "fn main(){var x=0;while x<5{x+=1};print(x)}",
+    "exit": 0,
+    "stdout": "5\n",
+    "diagnostic": null
+  },
+  {
+    "id": "branch",
+    "source": "fn main(){if false{print(1)}else{print(2)}}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "shadow",
+    "source": "fn main(){let x=1;if true{let x=2;print(x)};print(x)}",
+    "exit": 0,
+    "stdout": "2\n1\n",
+    "diagnostic": null
+  },
+  {
+    "id": "explicit_unit",
+    "source": "fn main()->Unit{print(42)}",
+    "exit": 0,
+    "stdout": "42\n",
+    "diagnostic": null
+  },
+  {
+    "id": "overflow",
+    "source": "fn main(){print(9223372036854775807+1)}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "divide_zero",
+    "source": "fn main(){print(1/0)}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "partial_output",
+    "source": "fn main(){print(7);print(1/0)}",
+    "exit": 1,
+    "stdout": "7\n",
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "short_and",
+    "source": "fn main(){print(false && (1/0==0))}",
+    "exit": 0,
+    "stdout": "false\n",
+    "diagnostic": null
+  },
+  {
+    "id": "short_or",
+    "source": "fn main(){print(true || (1/0==0))}",
+    "exit": 0,
+    "stdout": "true\n",
+    "diagnostic": null
+  },
+  {
+    "id": "required_rhs",
+    "source": "fn main(){print(true && (1/0==0))}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "scalar_call",
+    "source": "fn twice(x:Int)->Int{return x*2}\nfn main(){print(twice(3))}",
+    "exit": 0,
+    "stdout": "6\n",
+    "diagnostic": null
+  },
+  {
+    "id": "unit_call",
+    "source": "fn show(x:Int){print(x)}\nfn main(){show(7)}",
+    "exit": 0,
+    "stdout": "7\n",
+    "diagnostic": null
+  },
+  {
+    "id": "call_error",
+    "source": "fn f(x:Int)->Int{return x/0}\nfn main(){print(f(1))}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "generic_scalar",
+    "source": "fn id[T](x:T)->T{return x}\nfn main(){print(id(3));print(id(true))}",
+    "exit": 0,
+    "stdout": "3\ntrue\n",
+    "diagnostic": null
+  },
+  {
+    "id": "factorial",
+    "source": "fn f(x:Int)->Int{if x==0{return 1}else{return x*f(x-1)}}\nfn main(){print(f(5))}",
+    "exit": 0,
+    "stdout": "120\n",
+    "diagnostic": null
+  },
+  {
+    "id": "mutual_recursion",
+    "source": "fn even(x:Int)->Bool{if x==0{return true}else{return odd(x-1)}}\nfn odd(x:Int)->Bool{if x==0{return false}else{return even(x-1)}}\nfn main(){print(even(8));print(odd(8))}",
+    "exit": 0,
+    "stdout": "true\nfalse\n",
+    "diagnostic": null
+  },
+  {
+    "id": "decimal_round",
+    "source": "fn main(){print(1d/3d);print(2d/3d)}",
+    "exit": 0,
+    "stdout": "0.3333333333333333333333333333333333\n0.6666666666666666666666666666666667\n",
+    "diagnostic": null
+  },
+  {
+    "id": "decimal_mixed",
+    "source": "fn main(){print(2.5d*3);print(1.20d==1.2d)}",
+    "exit": 0,
+    "stdout": "7.5\ntrue\n",
+    "diagnostic": null
+  },
+  {
+    "id": "decimal_zero",
+    "source": "fn main(){print(1d/0d)}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "decimal_subnormal",
+    "source": "fn main(){print(1e-6176d/2d);print(15e-6177d)}",
+    "exit": 0,
+    "stdout": "0\n2e-6176\n",
+    "diagnostic": null
+  },
+  {
+    "id": "list_index",
+    "source": "fn main(){let xs=[1,2,3];print(xs[1])}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "nested_list",
+    "source": "fn main(){let xs=[[1],[2]];print(xs[1][0])}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "generic_list",
+    "source": "fn first[T](xs:List[T])->T{return xs[0]}\nfn main(){print(first([7]));print(first([true]))}",
+    "exit": 0,
+    "stdout": "7\ntrue\n",
+    "diagnostic": null
+  },
+  {
+    "id": "optional_lazy",
+    "source": "fn main(){let x:Int?=Some(7);let y:Int?=none;print(x??(1/0));print(y??9)}",
+    "exit": 0,
+    "stdout": "7\n9\n",
+    "diagnostic": null
+  },
+  {
+    "id": "list_bounds",
+    "source": "fn main(){let x=[1];print(x[2])}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "result_construct",
+    "source": "fn f()->Result[Int,Bool]{return Ok(7)}\nfn g()->Result[Int,Bool]{return Err(false)}\nfn main(){f();g();print(1)}",
+    "exit": 0,
+    "stdout": "1\n",
+    "diagnostic": null
+  },
+  {
+    "id": "record_field",
+    "source": "struct Pair{a:Int,b:Bool}\nfn main(){let x=Pair{a:42,b:true};print(x.a);print(x.b)}",
+    "stdout": "42\ntrue\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "generic_record",
+    "source": "struct Box[T]{value:T}\nfn get[T](x:Box[T])->T{return x.value}\nfn main(){print(get(Box{value:42}));print(get(Box{value:true}))}",
+    "stdout": "42\ntrue\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "generic_enum",
+    "source": "enum Choice[T]{Yes(T),No}\nfn main(){let a:Choice[Int]=Choice.No;let b=Choice.Yes(1);print(1)}",
+    "stdout": "1\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "result_try_ok",
+    "source": "fn f()->Result[Int,Bool]{return Ok(7)}\nfn g()->Result[Int,Bool]{let x=f()?;print(x);return Ok(x)}\nfn main(){g()}",
+    "stdout": "7\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "result_try_err",
+    "source": "fn f()->Result[Int,Bool]{return Err(false)}\nfn g()->Result[Bool,Bool]{let x=f()?;print(x);return Ok(true)}\nfn main(){g();print(3)}",
+    "stdout": "3\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "defer_lifo",
+    "source": "fn main(){defer{print(1)};defer{print(2)};print(3)}",
+    "stdout": "3\n2\n1\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "defer_scope",
+    "source": "fn main(){if true{defer{print(2)};print(1)};print(3)}",
+    "stdout": "1\n2\n3\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "defer_return",
+    "source": "fn f()->Int{var x=7;defer{x=9;print(x)};return x}\nfn main(){print(f())}",
+    "stdout": "9\n7\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "defer_result",
+    "source": "fn f()->Result[Int,Bool]{return Err(false)}\nfn g()->Result[Int,Bool]{defer{print(2)};let x=f()?;print(x);return Ok(x)}\nfn main(){g();print(3)}",
+    "stdout": "2\n3\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "defer_loop",
+    "source": "fn main(){var i=0;while i<3{defer{print(i)};i+=1}}",
+    "stdout": "1\n2\n3\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "defer_capture",
+    "source": "fn main(){var x=1;defer{print(x)};x=8}",
+    "stdout": "8\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "mir_gc_pressure",
+    "source": "fn main(){let keep=[[42]];var i=0;while i<5500{let x=[[i]];i+=1};print(keep[0][0])}",
+    "stdout": "42\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "panic_defer",
+    "source": "fn main(){defer{print(1)};print(1/0)}",
+    "stdout": "1\n",
+    "exit": 1,
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "panic_frames",
+    "source": "fn f(){defer{print(2)};panic(\"first\")}\nfn main(){defer{print(1)};f()}",
+    "stdout": "2\n1\n",
+    "exit": 1,
+    "diagnostic": "RUN006"
+  },
+  {
+    "id": "panic_double",
+    "source": "fn f(){defer{print(2)};defer{panic(\"second\")};panic(\"first\")}\nfn main(){defer{print(1)};f()}",
+    "stdout": "",
+    "exit": 1,
+    "diagnostic": "RUN006"
+  },
+  {
+    "id": "assert_cleanup",
+    "source": "fn main(){defer{print(1)};assert(false)}",
+    "stdout": "1\n",
+    "exit": 1,
+    "diagnostic": "RUN006"
+  },
+  {
+    "id": "panic_normal_defer",
+    "source": "fn main(){defer{print(1)};defer{panic(\"first\")}}",
+    "stdout": "1\n",
+    "exit": 1,
+    "diagnostic": "RUN006"
+  },
+  {
+    "id": "panic_gc_roots",
+    "source": "fn main(){let keep=[[42]];defer{print(keep[0][0])};defer{var i=0;while i<5500{let x=[[i]];i+=1}};print(1/0)}",
+    "stdout": "42\n",
+    "exit": 1,
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "file_wrong_type",
+    "source": "fn main(){file_close(1)}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "SEM003"
+  },
+  {
+    "id": "qualified_unknown",
+    "source": "fn main(){let x:util.Missing=1}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "SEM008"
+  },
+  {
+    "id": "text_utf8",
+    "source": "fn main(){print(\"merhaba dünya\\nAI++\")}",
+    "stdout": "merhaba dünya\nAI++\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "file_alias",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;let a=h;file_close(a);file_close(h);print(file_closed(h));return Ok(true)}\nfn main(){f()}",
+    "stdout": "true\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "file_closed_read",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;file_close(h);let s=file_read(h)?;print(s);return Ok(true)}\nfn main(){f();print(42)}",
+    "stdout": "42\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "file_defer",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;defer{print(file_closed(h))};defer{file_close(h)};return Ok(true)}\nfn main(){f()}",
+    "stdout": "true\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "file_panic",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;defer{print(file_closed(h))};defer{file_close(h)};panic(\"x\");return Ok(true)}\nfn main(){f()}",
+    "stdout": "true\n",
+    "exit": 1,
+    "diagnostic": "RUN006"
+  },
+  {
+    "id": "file_missing",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"/nonexistent/aiplus-test-file\")?;print(false);return Ok(true)}\nfn main(){f();print(true)}",
+    "stdout": "true\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "file_gc",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;let xs=[h];var i=0;while i<5500{let x=[[i]];i+=1};file_close(xs[0]);print(file_closed(h));return Ok(true)}\nfn main(){f()}",
+    "stdout": "true\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "default_deny_resource",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;print(false);return Ok(true)}\nfn main(){f();print(true)}",
+    "stdout": "true\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "nested_generic",
+    "source": "fn id[T](x:T)->T{return x}\nfn wrap[T](x:T)->T{return id(x)}\nfn main(){print(wrap(42));print(wrap(true))}",
+    "stdout": "42\ntrue\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "recursive_generic",
+    "source": "fn f[T](x:T,n:Int)->T{if n==0{return x};return f(x,n-1)}\nfn main(){print(f(42,3));print(f(true,2))}",
+    "stdout": "42\ntrue\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "string_ops",
+    "source": "fn main(){print(byte_length(\"é\"));print(len(\"é\"));print(trim(\" x \"));print(contains(\"abc\",\"b\"))}",
+    "stdout": "2\n1\nx\ntrue\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "file_success_read",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;defer{file_close(h)};let x=file_read(h)?;print(contains(x,\"aiplus\"));return Ok(true)}\nfn main(){f()}",
+    "stdout": "true\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "file_result_cleanup",
+    "source": "fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;defer{print(file_closed(h))};defer{file_close(h)};let x=file_open(\"missing-aipp-file\")?;return Ok(true)}\nfn main(){f()}",
+    "stdout": "true\n",
+    "exit": 0,
+    "diagnostic": null
+  },
+  {
+    "id": "v22_replace_unicode",
+    "source": "fn main(){print(replace(\"éaé\",\"é\",\"x\"))}",
+    "exit": 0,
+    "stdout": "xax\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_replace_empty",
+    "source": "fn main(){print(replace(\"ab\",\"\",\"-\"))}",
+    "exit": 0,
+    "stdout": "-a-b-\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_convert_int",
+    "source": "fn main(){print(to_string(42))}",
+    "exit": 0,
+    "stdout": "42\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_convert_bool",
+    "source": "fn main(){print(to_string(true))}",
+    "exit": 0,
+    "stdout": "true\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_convert_text",
+    "source": "fn main(){print(to_string(\"abc\"))}",
+    "exit": 0,
+    "stdout": "abc\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_math_abs",
+    "source": "fn main(){print(abs(0-42))}",
+    "exit": 0,
+    "stdout": "42\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_math_min",
+    "source": "fn main(){print(min(3,2))}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_math_max",
+    "source": "fn main(){print(max(3,2))}",
+    "exit": 0,
+    "stdout": "3\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_list_length",
+    "source": "fn main(){print(length([1,2]))}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_list_len",
+    "source": "fn main(){print(len([1,2]))}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_list_push",
+    "source": "fn main(){let xs=[1];print(length(push(xs,2)));print(length(xs))}",
+    "exit": 0,
+    "stdout": "2\n1\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_list_pop",
+    "source": "fn main(){let xs=[1,2];print(length(pop(xs)));print(length(xs))}",
+    "exit": 0,
+    "stdout": "1\n2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v22_list_nested",
+    "source": "fn main(){let xs=[[1]];let ys=push(xs,[2]);print(ys[1][0])}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v23_nested_concrete",
+    "source": "fn id[T](x:T)->T{return x}\nfn wrap[T](x:T)->List[T]{return [id(x)]}\nfn main(){print(wrap(42)[0]);print(wrap(true)[0])}",
+    "exit": 0,
+    "stdout": "42\ntrue\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v24_nested_alias",
+    "source": "fn main(){let a=[[42]];let b=push(a,[7]);print(a[0][0]);print(b[1][0])}",
+    "exit": 0,
+    "stdout": "42\n7\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v25_branch_live",
+    "source": "fn main(){let a=[42];let b=[7];if true{print(a[0])}else{print(b[0])}}",
+    "exit": 0,
+    "stdout": "42\n",
+    "diagnostic": null
+  },
+  {
+    "id": "v26_cleanup_order",
+    "source": "fn main(){let a=[42];defer{print(a[0])};defer{print(7)}}",
+    "exit": 0,
+    "stdout": "7\n42\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_infer",
+    "source": "fn main(){let x=1;let y:Int=x;print(y)}",
+    "exit": 0,
+    "stdout": "1\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_mutable",
+    "source": "fn main(){var x=1;x=2;print(x)}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_add",
+    "source": "fn add(a:Int,b:Int)->Int{return a+b}\nfn main(){print(add(2,3))}",
+    "exit": 0,
+    "stdout": "5\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_wrong_arg",
+    "source": "fn f(x:Int){}\nfn main(){f(\"x\")}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "SEM003"
+  },
+  {
+    "id": "frc_worker",
+    "source": "fn main(){worker()}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "SEM001"
+  },
+  {
+    "id": "frc_message",
+    "source": "fn main(){send(1)}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "SEM001"
+  },
+  {
+    "id": "frc_hello",
+    "source": "fn main(){print(\"hello\")}",
+    "exit": 0,
+    "stdout": "hello\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_empty",
+    "source": "fn main(){let x:List[Int]=[];print(length(x))}",
+    "exit": 0,
+    "stdout": "0\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_utf8",
+    "source": "fn main(){print(byte_length(\"é\"))}",
+    "exit": 0,
+    "stdout": "2\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_decimal_add",
+    "source": "fn main(){print(1.25d+2.25d)}",
+    "exit": 0,
+    "stdout": "3.5\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_decimal_sub",
+    "source": "fn main(){print(3.5d-1.25d)}",
+    "exit": 0,
+    "stdout": "2.25\n",
+    "diagnostic": null
+  },
+  {
+    "id": "frc_decimal_overflow",
+    "source": "fn main(){print(1e6144d*10d)}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "RUN002"
+  },
+  {
+    "id": "frc_decimal_float",
+    "source": "fn main(){let x:Decimal=1.5}",
+    "exit": 1,
+    "stdout": "",
+    "diagnostic": "SEM003"
+  }
+]

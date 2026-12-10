@@ -1,0 +1,7 @@
+struct Person { age: Int }
+fn main() {
+ let p = Person { age: 42 }
+ print(p.age)
+ let name: String? = none
+ print(name ?? "AI++")
+}

@@ -1,0 +1,1 @@
+fn main(){let a:Vec<_>=std::env::args().collect();let m=aiplus::mir::lower(&std::fs::read(&a[1]).unwrap()).unwrap();let expected=std::fs::read(&a[2]).unwrap();for _ in 0..110{let mut out=Vec::new();let t=std::time::Instant::now();aiplus::mir::run(&m,&mut out).unwrap();let ns=t.elapsed().as_nanos();assert_eq!(out,expected);println!("{}",ns);}}

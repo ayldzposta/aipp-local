@@ -1,0 +1,160 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "MIO-01",
+      "name": "PRB binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "MIO-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "MIO-03",
+      "name": "Symbolic identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-04",
+      "name": "Concrete handle",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-05",
+      "name": "Allocation oracle",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-06",
+      "name": "Freshness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-07",
+      "name": "Injectivity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-08",
+      "name": "Alias preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-09",
+      "name": "Multiplicity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-10",
+      "name": "Slot correspondence",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-11",
+      "name": "Copy",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-12",
+      "name": "Overwrite",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-13",
+      "name": "Argument transfer",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-14",
+      "name": "Return transfer",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-15",
+      "name": "Root slots",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-16",
+      "name": "Lifetime",
+      "status": "OPEN"
+    },
+    {
+      "id": "MIO-17",
+      "name": "Handle reuse",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-18",
+      "name": "Stale identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-19",
+      "name": "Collision mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-20",
+      "name": "Alias mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-21",
+      "name": "Coordinated mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-22",
+      "name": "Fail closed",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-23",
+      "name": "Formal freshness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-24",
+      "name": "Formal injectivity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-25",
+      "name": "Formal alias",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-26",
+      "name": "Formal history",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-27",
+      "name": "Strict audit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-28",
+      "name": "Regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "MIO-29",
+      "name": "Universal identity",
+      "status": "OPEN"
+    },
+    {
+      "id": "MIO-30",
+      "name": "Universal GC identity",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.79"
+}

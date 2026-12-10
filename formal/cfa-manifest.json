@@ -1,0 +1,46 @@
+{
+  "sha256": "a2fbc8df3402d86bcc6090257ae0e1db1080688c04a5d508d0c39f2c6d180b81",
+  "theorems": [
+    "AIpp.CFA.transferSafe",
+    "AIpp.CFA.transferBridge",
+    "AIpp.CFA.rootBridge",
+    "AIpp.CFA.preserve",
+    "AIpp.CFA.runPreserve",
+    "AIpp.CFA.pressureRejectBridge",
+    "AIpp.CFA.initialInvariant",
+    "AIpp.CFA.nonemptyRun"
+  ],
+  "exact_axioms": {
+    "AIpp.CFA.transferSafe": [
+      "propext"
+    ],
+    "AIpp.CFA.transferBridge": [
+      "propext"
+    ],
+    "AIpp.CFA.rootBridge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.CFA.preserve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.CFA.runPreserve": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.CFA.pressureRejectBridge": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.CFA.initialInvariant": [],
+    "AIpp.CFA.nonemptyRun": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

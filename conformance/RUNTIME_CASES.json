@@ -1,0 +1,170 @@
+[
+  {
+    "id": "heap_cycle_roots",
+    "test": "heap_cycle_roots",
+    "criterion": "FR-015-A",
+    "polarity": "positive",
+    "boundary": "empty root set and cyclic graph",
+    "oracle": "exact named Rust test succeeds"
+  },
+  {
+    "id": "byte_budget",
+    "test": "byte_budget",
+    "criterion": "FR-015-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "supplementary": true
+  },
+  {
+    "id": "invalid_root_atomic",
+    "test": "invalid_root_atomic",
+    "criterion": "FR-015-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "supplementary": true
+  },
+  {
+    "id": "fac_modules_linked_execution",
+    "test": "linked_execution",
+    "suite": "modules",
+    "criterion": "FR-014-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_modules_escape",
+    "test": "escape",
+    "suite": "modules",
+    "criterion": "FR-014-B",
+    "polarity": "negative",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_precise_gc_call_live",
+    "test": "call_live",
+    "suite": "precise_gc",
+    "criterion": "FR-015-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_precise_gc_cleanup_live",
+    "test": "cleanup_live",
+    "suite": "precise_gc",
+    "criterion": "FR-015-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_mir_cleanup_mir_gc_pressure",
+    "test": "mir_gc_pressure",
+    "suite": "mir_cleanup",
+    "criterion": "FR-015-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_ecf284_recursive_unwind",
+    "test": "recursive_unwind",
+    "suite": "ecf284",
+    "criterion": "FR-035-B",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_ecf284_nested_cleanup",
+    "test": "nested_cleanup",
+    "suite": "ecf284",
+    "criterion": "FR-035-B",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_mir_cleanup_defer_return",
+    "test": "defer_return",
+    "suite": "mir_cleanup",
+    "criterion": "FR-035-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_decimal_exponent_bounds",
+    "test": "exponent_bounds",
+    "suite": "decimal",
+    "criterion": "NUM-001-02",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_decimal_subnormal",
+    "test": "subnormal",
+    "suite": "decimal",
+    "criterion": "NUM-001-02",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_decimal_ties_even",
+    "test": "ties_even",
+    "suite": "decimal",
+    "criterion": "NUM-001-01",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_decimal_zero_rejected",
+    "test": "zero_rejected",
+    "suite": "decimal",
+    "criterion": "NUM-001-03",
+    "polarity": "negative",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_parser_invalid",
+    "test": "invalid",
+    "suite": "parser",
+    "criterion": "NFR-019-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "fac_parser_nesting_limit",
+    "test": "nesting_limit",
+    "suite": "parser",
+    "criterion": "NFR-019-A",
+    "polarity": "positive",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Finite regression evidence; not a universal proof"
+  },
+  {
+    "id": "rcs_stale_and_foreign_handles",
+    "test": "stale_and_foreign_handles",
+    "suite": "rcs29722",
+    "criterion": "FR-015-B",
+    "polarity": "negative",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Host heap and malformed MIR rejection; not universal safe-source proof"
+  },
+  {
+    "id": "rcs_forged_mir_handle",
+    "test": "forged_mir_handle",
+    "suite": "rcs29722",
+    "criterion": "FR-015-B",
+    "polarity": "negative",
+    "oracle": "exact named Rust test succeeds",
+    "limitation": "Host heap and malformed MIR rejection; not universal safe-source proof"
+  }
+]

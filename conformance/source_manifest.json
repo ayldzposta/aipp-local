@@ -1,0 +1,116 @@
+[
+  {
+    "id": "syntax_lf",
+    "requirement": "FR-001-A",
+    "path": "source/syntax_lf.aipp",
+    "expected": "accept",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "syntax_crlf",
+    "requirement": "FR-001-A",
+    "path": "source/syntax_crlf.aipp",
+    "expected": "accept",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "missing_brace",
+    "requirement": "FR-001-B",
+    "path": "source/missing_brace.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "PAR001"
+  },
+  {
+    "id": "type_ok",
+    "requirement": "FR-002-A",
+    "path": "source/type_ok.aipp",
+    "expected": "accept",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "type_bad",
+    "requirement": "FR-002-B",
+    "path": "source/type_bad.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "SEM003"
+  },
+  {
+    "id": "infer_none",
+    "requirement": "FR-003-B",
+    "path": "source/infer_none.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "SEM005"
+  },
+  {
+    "id": "let_reassign",
+    "requirement": "FR-004-B",
+    "path": "source/let_reassign.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "SEM004"
+  },
+  {
+    "id": "record_ok",
+    "requirement": "FR-007-A",
+    "path": "source/record_ok.aipp",
+    "expected": "accept",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "record_missing",
+    "requirement": "FR-007-B",
+    "path": "source/record_missing.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "SEM007"
+  },
+  {
+    "id": "record_duplicate",
+    "requirement": "FR-007-B",
+    "path": "source/record_duplicate.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "SEM002"
+  },
+  {
+    "id": "enum_ok",
+    "requirement": "FR-007-3",
+    "path": "source/enum_ok.aipp",
+    "expected": "accept",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "enum_bad",
+    "requirement": "FR-007-4",
+    "path": "source/enum_bad.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "SEM003"
+  },
+  {
+    "id": "if_block",
+    "requirement": "FR-001-A",
+    "path": "source/if_block.aipp",
+    "expected": "accept",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "field_separator",
+    "requirement": "FR-001-B",
+    "path": "source/field_separator.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "PAR001"
+  },
+  {
+    "id": "frc_invalid_utf8",
+    "requirement": "FR-018-B",
+    "path": "source/frc_invalid_utf8.aipp",
+    "expected": "reject",
+    "status": "NOT-RUN",
+    "diagnostic": "LEX001"
+  }
+]

@@ -1,0 +1,3 @@
+use aiplus::{mir,resource_accounting as ra};
+#[test]fn forged_failure(){let m=mir::lower(b"fn main(){let a=[42];print(a[0])}").unwrap();let mut t=vec![];mir::run_exceptional_trace(&m,&mut vec![],&mut t).unwrap();t.pop();t.last_mut().unwrap().resource_failure=Some("RUN004");assert!(ra::audit_runtime_attempts(&t,2_000_000).is_err());assert!(ra::audit_failure(&m,&t,2_000_000).is_err());}
+#[test]fn success_not_failure(){let m=mir::lower(b"fn main(){print(1)}").unwrap();let mut t=vec![];mir::run_exceptional_trace(&m,&mut vec![],&mut t).unwrap();assert!(ra::audit_failure(&m,&t,2_000_000).is_err());}

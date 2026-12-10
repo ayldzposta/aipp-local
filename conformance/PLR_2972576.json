@@ -1,0 +1,133 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "open_targets": [
+    "PO-12"
+  ],
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "PLR-01",
+      "name": "TCR acceptance binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "PLR-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "PLR-03",
+      "name": "Independent bounded scalar execution",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-04",
+      "name": "Exact step count",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-05",
+      "name": "Countdown loop progress",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-06",
+      "name": "Bounded recursive progress",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-07",
+      "name": "Budget rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-08",
+      "name": "Unsupported instruction rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-09",
+      "name": "Normal cleanup drain",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-10",
+      "name": "Exceptional cleanup drain",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-11",
+      "name": "Double panic terminal",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-12",
+      "name": "Interrupted return terminal",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-13",
+      "name": "Runtime fuel exhaustion fixture (allocation failure historical replay)",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-14",
+      "name": "Stutter rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-15",
+      "name": "Premature termination rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-16",
+      "name": "Formal progress",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-17",
+      "name": "Formal rank decrease",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-18",
+      "name": "Formal exact drain",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-19",
+      "name": "Formal terminal exclusion",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-20",
+      "name": "Formal finite run accounting",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-21",
+      "name": "Strict audit and full regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PLR-22",
+      "name": "Universal production liveness",
+      "status": "OPEN"
+    },
+    {
+      "id": "PLR-23",
+      "name": "Unbounded recursion and external I/O liveness",
+      "status": "OPEN"
+    },
+    {
+      "id": "PLR-24",
+      "name": "Cross-backend liveness refinement",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.76"
+}

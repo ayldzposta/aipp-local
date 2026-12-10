@@ -1,0 +1,11 @@
+{
+  "stage": "MCB-MIO",
+  "requirements": 21,
+  "production_approval": "BLOCKED",
+  "universal_correspondence": "OPEN",
+  "independent_approval": false,
+  "gaps_closed": 0,
+  "production_po_closed": 0,
+  "normative_promotion": 0,
+  "scope": "three fixed fixtures; normalized ordinal rows; no universal semantic proof"
+}

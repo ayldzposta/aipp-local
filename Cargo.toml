@@ -1,0 +1,12 @@
+[package]
+name = "aiplus"
+version = "0.1.29-rc.7.2.5.119"
+edition = "2021"
+rust-version = "1.75"
+[dependencies]
+
+[features]
+control = []
+arena-backend = []
+experimental-reserve = ["arena-backend"]
+experimental-all-dead = ["arena-backend"]

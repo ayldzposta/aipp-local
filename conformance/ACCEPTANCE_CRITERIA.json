@@ -1,0 +1,506 @@
+[
+  {
+    "id": "FR-001-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Minimal ve tutarlı syntax: ilgili profil, valid fn main with print koşulunda parse success sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-001-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Minimal ve tutarlı syntax: ilgili profil, missing closing brace koşulunda diagnostic sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-002-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Statik tip kontrolü: ilgili profil, let x: Int = 1 koşulunda type Int sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-002-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Statik tip kontrolü: ilgili profil, let x: Int = \"a\" koşulunda reject sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-003-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Type inference: ilgili profil, let x = 1 koşulunda infer Int sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-003-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Type inference: ilgili profil, let x = none koşulunda reject sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-004-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Değişken ve sabit tanımlama: ilgili profil, var x = 1; x = 2 koşulunda x equals 2 sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-004-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Değişken ve sabit tanımlama: ilgili profil, reassign let koşulunda reject sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-005-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Fonksiyonlar: ilgili profil, fn add(a: Int,b: Int)->Int returns a+b koşulunda add(2,3)=5 sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-005-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Fonksiyonlar: ilgili profil, wrong argument type koşulunda reject sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-007-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Struct ve enum: ilgili profil, struct P { x: Int } and enum E { A, B(Int) } koşulunda P.x=1 and E.B(1) nominal E sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-007-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Struct ve enum: ilgili profil, missing record field or wrong enum payload koşulunda reject sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-012-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Null safety: ilgili profil, none with explicit Int? and ?? 3 koşulunda 3 sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-012-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Null safety: ilgili profil, untyped none koşulunda reject sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-013-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Result tabanlı hata yönetimi: ilgili profil, Result success propagated through ? koşulunda Ok value sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-013-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Result tabanlı hata yönetimi: ilgili profil, Err propagated without executing following statement koşulunda reject or report failure per approved profile sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-014-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Modüler programlama: ilgili profil, import module under project root koşulunda symbol resolved sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-014-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Modüler programlama: ilgili profil, symlink outside root koşulunda reject sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-015-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Otomatik bellek yönetimi: ilgili profil, reachable and unreachable cyclic graph koşulunda reachable preserved; unreachable reclaimed sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-015-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Otomatik bellek yönetimi: ilgili profil, invalid managed reference koşulunda cannot construct in safe code sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-016-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Bounds checking: ilgili profil, list [1] index 0 koşulunda 1 sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-016-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Bounds checking: ilgili profil, index 1 koşulunda panic sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-018-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Unicode desteği: ilgili profil, UTF-8 string é koşulunda two UTF-8 bytes sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-018-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Unicode desteği: ilgili profil, invalid UTF-8 source koşulunda lexical error sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-032-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Decimal veri tipi: ilgili profil, 1.25d + 2.25d koşulunda 3.50 numeric value sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-032-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Decimal veri tipi: ilgili profil, division by zero koşulunda panic sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-035-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Deterministik kaynak temizleme: ilgili profil, nested defer on return koşulunda LIFO order sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-035-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Deterministik kaynak temizleme: ilgili profil, panic path koşulunda cleanup still LIFO sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-040-A",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Explicit resource management: ilgili profil, explicit close of live handle koşulunda resource released sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-040-B",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "Explicit resource management: ilgili profil, closed handle use koşulunda error sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "AIR-005-A",
+    "source": "§10–15, §36, §41",
+    "criterion": "AI olmadan derleme: ilgili profil, build with AI disabled koşulunda success without AI calls sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "AIR-005-B",
+    "source": "§10–15, §36, §41",
+    "criterion": "AI olmadan derleme: ilgili profil, missing dependency offline koşulunda error sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "AIR-006-A",
+    "source": "§10–15, §36, §41",
+    "criterion": "Deterministik compiler: ilgili profil, repeat same deterministic build koşulunda same binary hash sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "AIR-006-B",
+    "source": "§10–15, §36, §41",
+    "criterion": "Deterministik compiler: ilgili profil, changed input koşulunda no stale output sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "AIF-005-A",
+    "source": "§13, §41–42",
+    "criterion": "Makine tarafından okunabilir gramer: ilgili profil, parse published grammar artifact koşulunda machine-readable grammar sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "AIF-005-B",
+    "source": "§13, §41–42",
+    "criterion": "Makine tarafından okunabilir gramer: ilgili profil, invalid grammar koşulunda failure sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NFR-017-A",
+    "source": "§17–18, §38, §41",
+    "criterion": "Safe subset memory safety (§17.2 SAFE-001): ilgili profil, safe out-of-bounds access koşulunda panic without memory corruption sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NFR-017-B",
+    "source": "§17–18, §38, §41",
+    "criterion": "Safe subset memory safety (§17.2 SAFE-001): ilgili profil, unsafe FFI outside guarantee koşulunda explicit boundary sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NFR-019-A",
+    "source": "§17–18, §38, §41",
+    "criterion": "Compiler crash resistance: ilgili profil, malformed source corpus koşulunda diagnostics without compiler crash sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NFR-019-B",
+    "source": "§17–18, §38, §41",
+    "criterion": "Compiler crash resistance: ilgili profil, crash koşulunda fail sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NFR-020-A",
+    "source": "§17–18, §38, §41",
+    "criterion": "Dependency integrity: ilgili profil, locked dependency correct hash koşulunda accepted sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NFR-020-B",
+    "source": "§17–18, §38, §41",
+    "criterion": "Dependency integrity: ilgili profil, tampered bytes koşulunda rejected sonucunu sağlamalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-007-3",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "enum E { A, B(Int) }; E.B(1) koşulunda nominal E sağlanmalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "FR-007-4",
+    "source": "§9.9–9.12, §17, §35, §41",
+    "criterion": "E.B(\"x\") koşulunda compile error sağlanmalıdır.",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "LIB-001",
+    "source": "§42",
+    "criterion": "stdout hello newline",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "LIB-006",
+    "source": "§42",
+    "criterion": "0",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "LIB-007",
+    "source": "§42",
+    "criterion": "2",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "LIB-008",
+    "source": "§42",
+    "criterion": "3",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NFR-018-R1-A",
+    "source": "§17.3",
+    "criterion": "R1 user thread/worker API is rejected before execution",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NFR-018-R1-B",
+    "source": "§17.3",
+    "criterion": "R1 user message-passing API is rejected before execution",
+    "oracle": "Exact expected outcome in approved fixture; unexpected diagnostic, output or exit is failure",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NUM-001-01",
+    "source": "§35.2 NUM-001",
+    "criterion": "34 significant digits; exact intermediate rounded once ties-even for +,-,*,/",
+    "oracle": "Approved boundary and negative fixtures required",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NUM-001-02",
+    "source": "§35.2 NUM-001",
+    "criterion": "Normal adjusted exponent -6143..6144; smallest positive subnormal 1e-6176",
+    "oracle": "Approved boundary and negative fixtures required",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NUM-001-03",
+    "source": "§35.2 NUM-001",
+    "criterion": "Underflow rounds to zero or subnormal ties-even; overflow and division by zero panic",
+    "oracle": "Approved boundary and negative fixtures required",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "NUM-001-04",
+    "source": "§35.2 NUM-001",
+    "criterion": "NaN and Infinity excluded; no implicit Decimal/Float conversion; Decimal × Int exact conversion",
+    "oracle": "Approved boundary and negative fixtures required",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "CON-001-01",
+    "source": "§17.3 CON-001",
+    "criterion": "User code executes on one thread; unsupported worker/message APIs rejected",
+    "oracle": "Approved boundary and negative fixtures required",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  },
+  {
+    "id": "CON-001-02",
+    "source": "§17.3 CON-001",
+    "criterion": "Provider worker isolation remains a conditional obligation if provider workers exist; no direct managed heap access",
+    "oracle": "Approved boundary and negative fixtures required",
+    "fixture_status": "PENDING",
+    "technical_review": "PENDING",
+    "status": "DRAFT"
+  }
+]

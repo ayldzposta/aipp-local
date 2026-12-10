@@ -1,0 +1,122 @@
+[
+  {
+    "id": "PRP-R01",
+    "target": "interpreterModel",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R02",
+    "target": "mirModel",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R03",
+    "target": "pathsEqual",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R04",
+    "target": "interpreterParse",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R05",
+    "target": "mirParse",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R06",
+    "target": "modelWitness",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R07",
+    "target": "swapPaths",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R08",
+    "target": "interpreterCanonical",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R09",
+    "target": "mirCanonical",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R10",
+    "target": "interpreterZero",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R11",
+    "target": "mirZero",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R12",
+    "target": "pathValueUnique",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R13",
+    "target": "historical manifest",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R14",
+    "target": "historical source binding",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R15",
+    "target": "historical replay 4458",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R16",
+    "target": "interpreter execution",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R17",
+    "target": "MIR lowering",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R18",
+    "target": "MIR builtin presence",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R19",
+    "target": "MIR general execution",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R20",
+    "target": "4202 exact rows",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R21",
+    "target": "Lean independent oracle",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R22",
+    "target": "offline MSRV",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R23",
+    "target": "freeze preservation",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRP-R24",
+    "target": "production approval blocked",
+    "status": "PHASE_A_PENDING"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "FR-014-A",
+    "prior": "NOT RUN",
+    "action": "Existing linked execution test mapped",
+    "closure": "PENDING"
+  },
+  {
+    "id": "FR-014-B",
+    "prior": "NOT RUN",
+    "action": "Existing symlink escape test mapped",
+    "closure": "PENDING"
+  },
+  {
+    "id": "FR-015-B",
+    "prior": "NOT RUN",
+    "action": "Host invalid handle rejection does not prove safe language unconstructibility",
+    "closure": "PENDING"
+  },
+  {
+    "id": "AIR-005-A",
+    "prior": "NOT RUN",
+    "action": "Network/provider isolation not independently verified",
+    "closure": "PENDING"
+  },
+  {
+    "id": "AIR-005-B",
+    "prior": "NOT RUN",
+    "action": "Offline missing dependency contract not implemented in full",
+    "closure": "PENDING"
+  },
+  {
+    "id": "AIR-006-A",
+    "prior": "NOT RUN",
+    "action": "R1 AST/diagnostic determinism differs from binary hash criterion; scope review",
+    "closure": "PENDING"
+  },
+  {
+    "id": "AIR-006-B",
+    "prior": "NOT RUN",
+    "action": "Changed input/no stale output needs explicit oracle",
+    "closure": "PENDING"
+  },
+  {
+    "id": "AIF-005-A",
+    "prior": "NOT RUN",
+    "action": "Published machine-readable grammar artifact absent",
+    "closure": "PENDING"
+  },
+  {
+    "id": "AIF-005-B",
+    "prior": "NOT RUN",
+    "action": "Grammar artifact validator absent",
+    "closure": "PENDING"
+  },
+  {
+    "id": "NFR-017-B",
+    "prior": "NOT RUN",
+    "action": "FFI boundary needs scope review; no FFI feature added",
+    "closure": "PENDING"
+  },
+  {
+    "id": "NFR-019-A",
+    "prior": "NOT RUN",
+    "action": "Existing parser malformed and nesting cases mapped; fuzz corpus incomplete",
+    "closure": "PENDING"
+  },
+  {
+    "id": "NFR-019-B",
+    "prior": "NOT RUN",
+    "action": "Crash classification oracle needs independent validation",
+    "closure": "PENDING"
+  },
+  {
+    "id": "NFR-020-A",
+    "prior": "NOT RUN",
+    "action": "AI++ local dependency lock/hash contract absent",
+    "closure": "PENDING"
+  },
+  {
+    "id": "NFR-020-B",
+    "prior": "NOT RUN",
+    "action": "Tampered AI++ dependency rejection absent",
+    "closure": "PENDING"
+  }
+]

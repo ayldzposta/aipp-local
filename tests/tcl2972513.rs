@@ -1,0 +1,8 @@
+use aiplus::{mir,esl,cleanup_audit,semantic_correspondence as usc};
+const LIMIT:usize=10_000_000;
+fn trace(src:&str)->(mir::Mir,Vec<aiplus::exceptional_machine::TraceStep>,Vec<u8>){let m=mir::lower(src.as_bytes()).unwrap();let mut t=vec![];let mut out=vec![];let _=mir::run_exceptional_trace(&m,&mut out,&mut t);(m,t,out)}
+#[test]fn transition_chain(){let(m,t,out)=trace("fn f(n:Int)->Int{defer{print(n)};return n}\nfn main(){print(f(3))}");usc::audit_typed(&m,&t,&out,LIMIT).unwrap();let r=esl::saturate(&m,LIMIT).unwrap();assert!(r.transition_count>0);}
+#[test]fn skipped_transition(){let(m,mut t,_)=trace("fn main(){print(1);print(2);print(3)}");let r=esl::saturate(&m,LIMIT).unwrap();esl::check_transitions(&r,&t,&mut {LIMIT}).unwrap();t.remove(1);assert!(esl::check_transitions(&r,&t,&mut {LIMIT}).is_err());}
+#[test]fn reference_schedule(){let(m,_,_)=trace("fn f(n:Int)->Int{if n>0{return f(n-1)};return n}\nfn main(){print(f(3))}");let a=esl::saturate(&m,LIMIT).unwrap();let b=esl::saturate_reference(&m,LIMIT).unwrap();assert!(esl::same_summaries(&a,&b));}
+#[test]fn lifecycle_history(){let(m,t,_)=trace("fn f(n:Int){defer{print(n)};if n>0{f(n-1)}}\nfn main(){f(3)}");let mut l=cleanup_audit::audit(&m,&t,LIMIT).unwrap();assert_eq!(l.instances.len(),4);cleanup_audit::validate_terminal(&l,&mut {LIMIT}).unwrap();l.instances[0].history.push(cleanup_audit::Lifecycle::Completed);assert!(cleanup_audit::validate_terminal(&l,&mut {LIMIT}).is_err());}
+#[test]fn lifecycle_abort(){let(m,t,_)=trace("fn main(){defer{print(1)};defer{panic(\"y\")};panic(\"x\")}");let l=cleanup_audit::audit(&m,&t,LIMIT).unwrap();assert_eq!(l.instances.len(),2);assert!(l.instances.iter().all(|x|x.state==cleanup_audit::Lifecycle::Aborted));}

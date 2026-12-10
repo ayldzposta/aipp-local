@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+lean --version
+log=$(mktemp); trap 'rm -f "$log"' EXIT
+{ cat FSS.lean CRP.lean LCP.lean
+  for t in fallbackIncludes noRedispatch; do printf '\n#print axioms AIpp.FSS.%s\n' "$t"; done
+  for t in initial writeRefines nonempty forward simulation observation; do printf '\n#print axioms AIpp.CRP.%s\n' "$t"; done
+  for t in rankIncreases terminalNoStep historyBound registrationBound noReturnToRegistered terminalHistory fresh registerCount updateCount conservation dispatchTop; do printf '\n#print axioms AIpp.LCP.%s\n' "$t"; done
+} | lean --stdin | tee "$log"
+python3 - "$log" <<'PY'
+import re,sys
+s=open(sys.argv[1]).read()
+rows=re.findall(r"'AIpp\.[^']+' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])",s)
+if len(rows)!=19 or any(set(x.strip() for x in r.split(',') if x.strip())-{'propext','Quot.sound','Classical.choice'} for r in rows):
+    raise SystemExit('axiom audit failed')
+print('LCP axiom audit: 19 theorem reports, standard axioms only')
+PY

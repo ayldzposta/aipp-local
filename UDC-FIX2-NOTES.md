@@ -1,0 +1,1 @@
+Fix2 candidate: joint strong induction using native recursion equations. No direct use of Nat.mod_lt or Nat.div_add_mod. Native equation lemmas and simp dependencies remain unverified; strict audit unchanged. Lean execution required.

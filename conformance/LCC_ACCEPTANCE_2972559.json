@@ -1,0 +1,43 @@
+{
+  "version": "0.1.29-rc.7.2.5.59",
+  "finding": "LCC-AUDIT-001",
+  "resolution": "Separate acceptance record; historical PENDING metadata retained",
+  "baseline": "ACCEPTED_SCOPED",
+  "rust_execution": "PASS_LOCAL_EVIDENCE",
+  "source_archive_sha256": "16d8284eff1faa17e0d809a32e0e409023b0f50cf7bb0ddf2d31c56916887abf",
+  "evidence_archive_sha256": "7aa49c0554ddcfc8ec91358b588816d256adc7372d7785967eab706b5c89e74b",
+  "source_inventory_count": 348,
+  "rust_counts": {
+    "default": 594,
+    "arena": 594,
+    "reserve": 594,
+    "all_dead": 594,
+    "combined": 594
+  },
+  "lcc_tests": 12,
+  "functional_pass": 298,
+  "lean_exit_code": 0,
+  "evidence_files_sha256": {
+    "ecr4-assessment.log": "e6f9c032964f28828e6a060614975315fbd2f7129aec0cfa666453a090d856a7",
+    "ecr4-tests.log": "4551cced6813e74240f49058bd13cfec937765bc9cae30b1f92ac37e8efa69fb",
+    "LCC_2972559.json": "01bfc6557b3982d5aa82065a686db7a44efb090083feb1b50e959552b42ffb83",
+    "ECR4_2972557.json": "d3db2be673614970d7e1e65b25b172d438f50fb11f10f49a04112267d84761b8",
+    "ifa-manifest.json": "b1b10c39b0a817d50ae7d2500bf3676dce8e815d67fa0393c5b102315efc9031",
+    "ifa-lean.log": "b81654862af4044613cbcdda055936a6b6dc48e4cc80e8280ee68e17189c9c4f",
+    "ifa-tests.log": "55df81c03b1fc09a739803668e8b10b1a1cd87ac7e716666dddb1c968f87bb76",
+    "freeze.txt": "f27378232113beeeddbf7c0a8ac66c139f61fb795c2adf113d4a5aebec1432e4",
+    "msrv-default.txt": "00a88dd689f6f8ce2d453e53034828d8796fca929fbd16367c62eb614ac67219",
+    "msrv-arena.txt": "63959120cbe2ad05801e456f561952f18976a6ac3811d9c379955df17f706159",
+    "msrv-reserve.txt": "30f92c899648e9aa55184af4a74d7bb3dcaf553bb9fb85ea9e6ce875c3aa2a9e",
+    "msrv-all_dead.txt": "d84556a0d75ae49b46de517abbe6e9b49456ebed4ed574a8f09c1b89fde87282",
+    "msrv-combined.txt": "b34a2a96ce3d0e50372be1fa72c5c8963e1dd10e3b1cce5713d71b496f8a37b3",
+    "lcc-tests.log": "e22811b20a99838b3cc717d30416cefe161a90e669564e61709077da19077333",
+    "verification.log": "a4abaebf7ab54dcd0ff3299bb0fdf5ba0a3e4e9955d36ae476c72da5fab3c165",
+    "gate/source-results.json": "63b711b4cfbb432413c2b9978ef440ef0404fd446476ddfa0c20592bb4e36a30",
+    "gate/report.json": "3a67366cd5043231f9f644461395e279786edb3695288e6f35ad2c0385a2c319",
+    "REQUIREMENT_STATUS.json": "98dc4c46e8e899ac791a4e2d971509e3b827acca52dd3ce930d6feecf2d31520",
+    "lcc-lean-verification.log": "5eecf600b10baed7191efb05ffec9b92ec427cd701116daa19f6f2b6bda7ae53"
+  },
+  "trust": "Unsigned local logs; no independent Rust or Lean execution claimed",
+  "production_approval": "BLOCKED"
+}

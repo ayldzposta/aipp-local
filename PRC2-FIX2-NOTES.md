@@ -1,0 +1,1 @@
+Fix2: extend contiguous i64 sample through 4197 inclusive, preserving all original cases. 4202 i64 + 256 u8 = 4458. Strict ordered independent decimal oracle and per-engine diagnostics. No theorem or production source changes. Local Lean/Rust verification pending.

@@ -1,0 +1,2276 @@
+{
+  "version": "0.1.29-rc.7.2.5",
+  "source_sha256": {
+    "Cargo.lock": "a3d8e4b3ec34eae85b781bfea83aa82d51dd3bcec6a1bf01cc71f8c181bd1118",
+    "Cargo.toml": "161b635dafaf8a5491bc288a475918e9169ead933823b17dfebb3a52bc72b87e",
+    "conformance/ACCEPTANCE_CRITERIA.json": "b3513b5671e2a06c59ddf56d44145830bd58421546cbe5a7f5d12e7ff1cd2e46",
+    "conformance/ATOMIC_RTM.csv": "aff2d4328fa7630d09998cb66f18195030c105dfb8dc07504bee8432d7c22856",
+    "conformance/BLOCKER_EVIDENCE.json": "0e503ca32b4198011673e86b841dbe0a12719684324a296da6938574550185e3",
+    "conformance/COVERAGE_POLICY.json": "d5086ff52d2c3df1471e2fabbf38b1790dde8127552cce6e9154f250cfcb8613",
+    "conformance/CRITERION_LINKS.json": "10217430f5ec1db196be2f8ee61d57af5e5a504d63e0742456de4ed9dcf6fead",
+    "conformance/CRS_CASES.json": "fa03bb907c7f4eb7558eae5108e5659f556e86a287c61a4f7e6e52cad5374f1b",
+    "conformance/EVIDENCE_INDEX.json": "30762bb6b95eb519646d4bfefe4aa6a399b565f6a062721217b2f2fb02969674",
+    "conformance/FAC_GAPS.json": "42cb02efb41c132d1a41aceefc98c6c8e39ae95a3b8b72360d3c6258d9fbe3af",
+    "conformance/FAC_HISTORY.json": "f7534488a1bd5446073e120417e7c9ce12b57d45893fb4a106ce6e4272cec76b",
+    "conformance/MIC_BASELINE.json": "4b3d3285df431950bbe3ea6ff57d214df5a8662350436862a49aff21cbdb69bf",
+    "conformance/PARENT_RTM.csv": "11c8029beab2de699db4ecafd746b9f94d56c85757c47e7501cc76fbe8a25c5a",
+    "conformance/R1_ATOMIC_RTM.csv": "35fcd9aa45e02ae433065730b8e76a027f7a45ba0240080e175ad9a540d8023b",
+    "conformance/R1_BLOCKERS.json": "a80f9783628c47da0551070a474d377a3d593f3c41c63d1a2dbb3a64f2ed6864",
+    "conformance/R1_GRAMMAR.json": "cbeae283c32beea59eba1958762874efbd8a9734f3bf848382a9b6ccd1312c11",
+    "conformance/RUNTIME_CASES.json": "273de3bc7eb27c40f3e06fe0bfb4657b5657eb01b3263b460a366ad433f84e35",
+    "conformance/SCOPE_DECISIONS.json": "2fb15b0a342cc943a76f9a6dcebffd496e19210607394bb9e41fbd439120a8af",
+    "conformance/ablation_report.py": "5f32312d3d84a9a3b33a31ea285ecae6dd52d1473d804e95e4dee9d830dae3c5",
+    "conformance/approval.py": "47a8601548803b322c9dff07fddf4f50ae422773327eb67af4da20712d6bd1af",
+    "conformance/approval_test.py": "f68336b24d08d65f85cd34e443079216e7343cd892226be0ef9332df7b3b5aaf",
+    "conformance/atomic_gate.py": "5d71448e5482cfb95a47ff4b65bfbc0f6d605b5d765f9409081a6869c8a873f6",
+    "conformance/atomic_gate_test.py": "1becd54ae57d77516dc8e5153f8d43e0cfa7c82c6ab9b30fd1b6d2faf1b82b70",
+    "conformance/baseline/ATOMIC_RTM.csv": "aff2d4328fa7630d09998cb66f18195030c105dfb8dc07504bee8432d7c22856",
+    "conformance/baseline/PARENT_RTM.csv": "11c8029beab2de699db4ecafd746b9f94d56c85757c47e7501cc76fbe8a25c5a",
+    "conformance/baseline/REQ_v1.0.0-rc.1.md": "e4c5216a154798d8f00a2711393092f5f41b8e2ac5d69169b5ccbcc5851d7e1e",
+    "conformance/baseline/fixtures.json": "3b26f873c4a90b3c222d03f76afd4c981a5a58104d356c585926338fdce3fb92",
+    "conformance/baseline/source_manifest.json": "59f1eb8f72a7b3308b1247f27b267ecfb2b4f79a66d6ab77151342a448d3753d",
+    "conformance/cpu_profile.py": "b6a4bf1f9bcd21f8c44c967c897d28b7df02b2706d7d3858e982ad5ef43bd015",
+    "conformance/crs_cli.py": "a164fe5b86c3c7fd314fae9cccfa596c3efa257572087754fdf673f522e9f6fd",
+    "conformance/differential.json": "3311b2bc90052ae74f336ab6492ef14a9fc32f1ba398161a52d78b6b1d806afe",
+    "conformance/fac296.py": "9321bab4d36b9497f8de852f4b448e1d97e41a4717d7e3e0ac11261594f314a4",
+    "conformance/fac296_test.py": "ced25be77615acfec1977fbf7f1b89428f9db333aeb388dfebe2d83324b302c9",
+    "conformance/fac_cli.py": "d112f559b447fc81dca4bb6f8151cb0e4eb9922074b275ee848f2e49eedf41ab",
+    "conformance/fixtures.json": "3b26f873c4a90b3c222d03f76afd4c981a5a58104d356c585926338fdce3fb92",
+    "conformance/gc_benchmark.py": "6abc30989c90834cfb098028aa18764672929a372a98425b06d8e865a0c96e40",
+    "conformance/generate_frc_decimal.py": "4ca73eafdaaf3a36b1e89148979049bafd8ea9cc8024f5ada741fb6afd3b60d6",
+    "conformance/host_preflight.py": "693267937ecb7ee11754c1ac90be15cef102c3e94280937eb902caa24650e3ea",
+    "conformance/latency_gate.py": "8a6aef8bac41e2d4358e67d41709a0861245f3574a0bcfab49eb4511a2f86d4e",
+    "conformance/managed_atomic.json": "d2daef5ac1eac4446bdde426349eeb5c78eb06729416bb987d62b936fbd92dd7",
+    "conformance/mic2951.py": "012327ba7ee1f5a21cdde5c526f2c26a21f40ef0f1a83e0dd04bb93e91696a30",
+    "conformance/mic2951_test.py": "f915756a9fc9d92254e9e973d4383d3693fd82441522c164c52c1192e9ae6a03",
+    "conformance/mic_launcher.c": "6f6428cd6db6b6d1fb62bc0fd45f70d21ecb6b120b26fac4ce0783fe32401955",
+    "conformance/npc295.py": "4edd9f89d1cadacc0bf683909093ed2b3ee4da7cdd9f10d6cf1ce406f43e4ab0",
+    "conformance/npc295_test.py": "ee13b251afe3f7fe39cbe8df2d2fe4be5f38a031734cf47d5d5db17b311b772b",
+    "conformance/paired_gate.py": "c2a42e0e01252e6a2c13c9ff38ef6b34801ef6a8771d77380cdf487081d72f26",
+    "conformance/perf_gate.py": "954b85444923de9846a6febb715c554f8a4b5307c60524dc1bc94a94043f90ae",
+    "conformance/probe.c": "58743d78dbff64c17fa4c42f510dfc17882c9d7f9227389ef5a1276e00714e24",
+    "conformance/reclaim_report.py": "9347dbc00a1bc0e999ef5e934d3fa42d49a5e335361888af9a94b4955c1c12b4",
+    "conformance/release_gate.py": "fc7a839dc2cc4cf993eed431d6d3f65339bcfa2726fa55f7da16e5dab83fc141",
+    "conformance/rsh2972_test.py": "4de781bc8f7337897928d68155bb3421c999f18c066cb118e658c8ee4232ddf3",
+    "conformance/run_r1.py": "c51f66f086926d692c0915307bbc3a36b6753c000298032e3b39a56c746f4209",
+    "conformance/run_source.py": "0dae7ed43f9fe2e2c8ce349e622eb3fd8df79e0ebd17783ab0dbb271d4e39b12",
+    "conformance/sec2952.py": "253e714a8109ab1adcf2a5ddfbea7b4c91d602ce7e4620b626dff119fb4ab017",
+    "conformance/sec2952_test.py": "5d11b804c8d3011613635e7bc4dc94126cc4b0d288d19022a99a2e09116d5896",
+    "conformance/source/enum_bad.aipp": "7ed98b2b98bc1498c85e1eb943564b8e91b3b8ae3e9e6fdc67741c1ff8bc55cf",
+    "conformance/source/enum_ok.aipp": "5150da669c255294254b88852a5020fccd0c39e786021fe15c99b76ff2667c3c",
+    "conformance/source/field_separator.aipp": "e39b6ff8d0fb5299d2f4f4c5b3dbfd9e644615af0ab83d0c122cd9b40e1d605f",
+    "conformance/source/frc_invalid_utf8.aipp": "793df5e757ac096d4d6806af7ad42c8fbe048a9693fa0792746c6ff8150a84c6",
+    "conformance/source/if_block.aipp": "a7ee8506ca73b1c4ff6b135f13971c6db11548c81fd27a4422900425761e15df",
+    "conformance/source/infer_none.aipp": "41eb4582aaf9b01c44bd75c8a6b65b44175323c022db5d2e972ccece8d9ff6b3",
+    "conformance/source/let_reassign.aipp": "7009991478b1ff7c3f39840d6360a8dda9ac987b2081752e2777c9f4bfb899e0",
+    "conformance/source/missing_brace.aipp": "c598fac269cc6e17eda47fa099e4b89ffc6ff28842fc37e618b92ea4b9c831c3",
+    "conformance/source/record_duplicate.aipp": "79b34c765be91b5660507a7d149d4ddd4c869e656e80891dd4b367029a79b5ca",
+    "conformance/source/record_missing.aipp": "525a146d9ee1230056d6911078edf9e8240bb7400b34aa1942ec5b615f63a0ec",
+    "conformance/source/record_ok.aipp": "e31c2d14edc5ab52fa44c2d3618aa91e237f05648035e09d9df0aa47c823232d",
+    "conformance/source/syntax_crlf.aipp": "f80d11727b7240435ba425314902633ff4ced9b95c124d92c0774feec0d2102f",
+    "conformance/source/syntax_lf.aipp": "4d3a9732d51de75eb67fac199f2984c4c0b849a7793dc02e4b2f95959b636ef3",
+    "conformance/source/type_bad.aipp": "aafd4bc0d4cc780f9de2ff6bdc876438d35f68fc4470b280185747631e8600fc",
+    "conformance/source/type_ok.aipp": "1e9b72998a725fbfa49092aa230709680831b5e75406e3bbc88d634d41cb2c0b",
+    "conformance/source_manifest.json": "9b1e067cbf3b2da6d566ef794ccc4b987ca5b7ead9b312934b775193c12c1287",
+    "conformance/stat_checks.py": "77e6515f6209c9ae953a9a602cd87e70fb0bcb985f8c1eabb942060948bd4c2e",
+    "conformance/stb_check.py": "6ca45fbfb4a76e2fb34425d80f78886b56f70a262747aeb2e4cbea607a39a9cc",
+    "conformance/stb_freeze.json": "40f8dce9fc489f1a461f162b4c98b80126ce5b417dfbd3654efab4e6c8edfbd7",
+    "conformance/suite_validation.json": "21b84eeedb6f62e9c32a5cf2888dd7e1ae5d8b6daf396db5efc1f4299d2055ed",
+    "conformance/sweep_detail_report.py": "8af87043fe107ff463fee7b59387b6b28d3001bd166995135581802e1f4c201c",
+    "conformance/sweep_report.py": "66f6be70cdaee50f6eea984bc5d7df3c03a719ed26e37e907e676bcdcbccab91",
+    "conformance/tbc2971.py": "201fe55a3ded8858967b160d839ffb36ae2f9a60f8960d7b8113d0b1433a9d38",
+    "conformance/tbc2971_test.py": "eebd64ec414b5175d6fc117b3150cd36287f5b604388c81d754053eaf18cc454",
+    "conformance/tbc_cli.py": "5366424593dc696e6207e6de6aaec77d81e34a0f17015b746acd6eb59c1b7a78",
+    "conformance/validate_suite.py": "8c5f48e13347b15ee7b27adaad70733c4267b5316b7bca0a49d7f5cd80db203d",
+    "conformance/warm_report.py": "4c5711bbd0308405d111fcabf6e33b76168042972b0cb7dd250a97883bb8a7f7",
+    "examples/ablation.rs": "00022c1fde3cdd8bd56ac3ee0214776e75f9373f96a7f45e5a089e8a5a27e754",
+    "examples/arena_ab.rs": "d5fc782ef66e72ac819146bfe5a248b9698e2f9338254621ddda8378a2241078",
+    "examples/dispatch_ab.rs": "310e56692d6d4384ee57110237272c996ffcb3a33c94d2a017a2d1dfbaaa7b6b",
+    "examples/gc_phases.rs": "5b7433f853ffa90ef006088679cb04dadc13119909cdb691aeec0f382505a65c",
+    "examples/graph_ab.rs": "1c42abfd3579f7d9a725a140ace102b473aa52fd99221755d0843b7a9b09eb5d",
+    "examples/latency.rs": "3489925ff93d4c57b85d89801cb03e3c761f65959f2b0041f47581301ae9bdb7",
+    "examples/latency_profile.rs": "0af6c3372c0a3f2b777d356bb8b7e9ddd273c99a5801b9225b11454a34031825",
+    "examples/latency_v26.rs": "26ea2377b898c12196e0767b0d5e569291cfe57ce517c4ea8c9991d5cf0a433f",
+    "examples/managed_ab.rs": "16d8188550c4037f9a1de4befc24ead41f1daefe3f3c4ca1c141743ac7eb9e3d",
+    "examples/mixed_profile.rs": "c45771c1451761b604d6fa73873ef7dfeb63d12efb5cc8ac5df4900d8ae97ff2",
+    "examples/paired_runner.rs": "b740c6e1e7026b6a58bc5602dd8613435bb46c74f22db0c7d05acc487566c060",
+    "examples/profile_ab.rs": "b470291be443c9ef26cc12ed004ae1cdb639eac46ac15b501898d84ea4925717",
+    "examples/profile_mir.rs": "8a418529481febf2ab71b0c9546ac151ab0a51d86a694059fe68a68d9e1535e9",
+    "examples/reclaim.rs": "6885e14ca92dd4fc16246c8c429f033011855ef1320d9cc426a8e1f6f72c71fd",
+    "examples/resource_analysis.rs": "21e32e7f608e8e7cd9c10e3e6a27f00734506acd9aaaacd42186db7647c0edb5",
+    "examples/runtime_whv.rs": "ead753ddadbddbb8885a30ddcb6f26c37b65117dccce7da0d92020c7f23650fd",
+    "examples/sweep_detail.rs": "97ea6cae2eaa44c82557ac96120001c9945b9ca29e36382188adbb87dd43898f",
+    "examples/warm_heap.rs": "9cc5d1018fac86bf72372ba151c74696f6525f88390029397022a6d9caa5a5f0",
+    "src/arena.rs": "48a163a4d18a3578d11311bfc4a706153df0047ff201e136df4db9f06f503879",
+    "src/arena_heap.rs": "373bb9c14a2ec8a5b6b5ba8e51fdd3ad6156fc048e8b07abc5266e17a6a3e602",
+    "src/decimal.rs": "e86e7883bfa19fc1fd5575f529dfefa2bb178d7b6553a24c581642c0e5fecba0",
+    "src/exceptional.rs": "608acd52169d93508805a60f09e5ed8d597d0c577062ae47b38e954c147f7813",
+    "src/flow_resource.rs": "267c99a5ddf31180068ad4ab344b34039e1a2e6879e1e6d30c3d2347c4c777b6",
+    "src/heap.rs": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b",
+    "src/ir.rs": "647af019cb5c640c775c6cdbf06cf56e61b9b4571c6c3cf54f0dd4072a1fc683",
+    "src/lib.rs": "cd684ca8878cabc1b356e337d44a78f8341db2c48423018f6743ad3e85a43fa9",
+    "src/linking.rs": "faf40e9d6301a04d52a5f78b79aab82b238d9e290e6e5d1a9790867deaddb598",
+    "src/main.rs": "fdade67f4693dff4c3df931b078d584546eae7703829198ff003a9787d51cb9d",
+    "src/mir.rs": "ba2b40a87ebe30292aea874e2118e73c4e02eb9309391f0e8f37dca3f08b4f68",
+    "src/modules.rs": "bb536585fbbd2edee4227af477d8cedf6dbe54ec91cd811e0edc5216b76e5790",
+    "src/parser.rs": "ed64871c95aa2816965891376b7cb067b3bb80f992402d8fcbf0efbe13c5e956",
+    "src/resource.rs": "79a50d63511b1e43420dabed6da63ddfce0fb0ea62b116fce3ff99db016e08aa",
+    "src/resource_analysis.rs": "547214390555831bc224043c1b0a3abfeca647f22e3f46092627bf6b8d61363b",
+    "src/runtime.rs": "ee853f5400181fca91e478caa23a56ce68a69b03df70a52f512cae471703881a",
+    "src/semantic.rs": "1b7bc8073993aa3188c7368e9551935737dbc53317b6b76b4629a586ceafc268",
+    "src/specialize.rs": "3efb76b719292763d789bebde2d563a231106e46078c93c4d53bc11dd1d3d3e0",
+    "src/stdlib.rs": "683fc015607c605d64da4a1fc493b05c100376a883dc1c8a7e0a0796bce8f9d9",
+    "tests/aggregates.rs": "9d3b8c28dd5b8a4bcef720638b64973ebfea2455ebc74ee12286c7e4625596d6",
+    "tests/arena279.rs": "4cdd98b891c8758f0ed6c093406bbbf6355059f976afd73c1dcdae4d2ac0d1fc",
+    "tests/completion.rs": "f3f173f316d4cf265da1e34c20b6a47665ce15e8ba3074303a5f24be9b74f4b7",
+    "tests/core_closure.rs": "77aa2e7f1cb00f3aadc9746881d419225a5618ac1d3f64ec52ef4be8c3029007",
+    "tests/debt27.rs": "0857f5e625a49fc4aa1cdf9b526c1b158ca32c060ed1ad8ba80afc0a116beb47",
+    "tests/decimal.rs": "f1de67930b3d082ee4b47877c496e9d203ae76aab0547c6f40695f0478b4f533",
+    "tests/decimal_reference.tsv": "010db2c78616fadd940bca5763207af52f3c12f9ae5e622a4b4c55d917d22a4e",
+    "tests/ecf284.rs": "9f0a1bbd3d67a0131c8f48b5aa7b700f909e8c7c551f54faa95f3a3a915373f3",
+    "tests/ecv29723.rs": "04167812efed456f679ddeb1691d1a475b9badaf45aecbd1eeb0daa5bae2b608",
+    "tests/frc293.rs": "ab63e1a8082a7321212ba0ca4ab24332ced906e5678e5a7c28dbc91880897e2c",
+    "tests/frc_decimal_reference.tsv": "fd8ab9ee418a32473588baf5b492c81d3f11a887d74c84df9355840ae844c4ac",
+    "tests/fsa283.rs": "f70a7de61a3998cd0c9fa899801e53edc6760282c5b449ac9f4704936f91e662",
+    "tests/gc2711.rs": "7529ff89b92bcd184a65b56b7334e3cce0e181087f887501e46c4c11c1e76ec9",
+    "tests/gc2712.rs": "1c909a5cdcba80667167933f09ff07be527254874426b012dfbf16dee4e1dd90",
+    "tests/gc2713.rs": "97e633168bb9e11b8c2969e18715efed5747731ffc776b56164281981c26c331",
+    "tests/gc2716.rs": "f58a8bd504f2c5b33c4ec09d28bc41805c0b6fdbdeebb1585be88823e62f076e",
+    "tests/gc2717.rs": "864ed289ab800612dd4025b4e08134809f5697dbd0b92e0aff2df55d37f4a105",
+    "tests/gc2718.rs": "88c73eb850b4ca033b017c71fb1eb7568022cc88de39ac563ffa7ff2758bb31c",
+    "tests/gc2719.rs": "626bbb38fbebc90be278e4ed417f4eeaadb8e0c36df2fc1725b53733d339bba5",
+    "tests/gc2720.rs": "176ed2f07df55314434bab911d20d880e7f6569d037d52e60a9fdf58b9f26b78",
+    "tests/gc274.rs": "a9fd637d8951f47719b20673be9218da6711e417c03ac65aa03f52528ae7a162",
+    "tests/gc_runtime.rs": "6e420303ad55426a8b84f91d7111eb9b93a34b0a6eb6df294eb021d357a4e186",
+    "tests/generic.rs": "65df5693f582ed787b26bbb1f27337c1fb46a3fbf1bfce8b4eb57fa8c0b431ee",
+    "tests/hardening.rs": "8c8b1e633a8669be5f65fc453a008ef9d383f077f461941d29e8bc7c3cff8fb8",
+    "tests/heap.rs": "81e5af965c00f0ea30bdb4c2b4df6e4134deaaccb521688c6c96ed8caa21ca65",
+    "tests/heap278.rs": "d125d00aa293b0525498e597de74b46095318ff028529f0a84c490d64ac7f055",
+    "tests/ir.rs": "40e3b258adef8d703ee371594ab2a5039fa4f1b91e70a6783c373d86f428560f",
+    "tests/lat275.rs": "0d1d00dc4e05bd2e5b601d1dbaa20e8d571c90c5e75cdeabda7236afb4c1439d",
+    "tests/lexer.rs": "219df6c9cbcf2c64601bf4ac1e0cc88a01b65f8511bbd086de3babc122e9d0ed",
+    "tests/lifecycle26.rs": "5a8eda4c2918e8103811700f83d2832d61dde64e4b95f6a7b0eb0600ed86c836",
+    "tests/mem277.rs": "396707b47d00658fbcb355d4f37844bce0f1530a920efe385a6d4f70d5d51b22",
+    "tests/memory_budget.rs": "0537cbfb43e6094b0d639a24b41bb698c8e59bbb2dba8db6b661b0ad05217600",
+    "tests/mir.rs": "93b4bd7cc9c28b56d295331be4547d827b7ca4f8535062c21fbd2bc8392073f1",
+    "tests/mir_cleanup.rs": "5facea94a7a4d83a983291a54f40927def8ab397e3ac22a5d86078a6da0453bc",
+    "tests/mir_managed.rs": "cf0c5b8c1612aa5ce78a61af984313d858193540086aa5359b96432587169ada",
+    "tests/mir_nominal.rs": "764d872bb401b51d491f58501fb08a67745968b50fd25f664124df91103c342c",
+    "tests/mir_resources.rs": "f52934859c0ec4b6c7308ab8c6cef20661df6429b68acb1ace5e014b2f214a61",
+    "tests/mir_unwind.rs": "e897c2e48af220c477a7dd5c1826c06c4004b7a0d760489e6d453dae1b063501",
+    "tests/modules.rs": "61d9ffc6b889ce4f5dd6725e434cea68bdccb118d61287af12f7fc52d2c645b2",
+    "tests/numeric.rs": "fe8a2c7cad40e582091c2ebecc18f7800f97f6d16c2ab8957a8995338f2a6785",
+    "tests/opt273.rs": "c6ace7b6c08be49223b0866e5653e62e7b4a63cd7c6a75eff1517f018037c7b0",
+    "tests/parser.rs": "4a2e765b7e8026410b382873a58ff8b9dccc03c432f74f4321599a4497d74a3f",
+    "tests/payload2710.rs": "97d5a3cd7dd277cc00844a63bbc696ab1a164520a4a52de755c7c6d859d4f9b1",
+    "tests/precise_gc.rs": "f3ca2c38a2e27ff974d9e4e8ec96e3a66a72ad86e7138c72e7aee9aea6da3d95",
+    "tests/r1.rs": "8bffbb14e9fc0d45dae83101d0c050805f28f19aa620d49d6a00f64469b811f0",
+    "tests/rcs29722.rs": "5a7ac46d6e987b42bc6c0f724a26465eff3fd3193ad5c0838c94aa20a9780eb5",
+    "tests/resource.rs": "f48916b1cf3e00772d2b54d58d3627aad39bb80a5ccd0f3e1c237c963a6e4c21",
+    "tests/resource_language.rs": "3925f06952298f6b5416579ca59525fcf4405d1ab3cace25667cf1bc6c3655b4",
+    "tests/resource_security.rs": "d41c49dea7703411e1b912a91e6724fae21543354198c699561dce996cf28e39",
+    "tests/rsc281.rs": "d32e33feb6b07db90d1ad3039bc3328e7aa7cc9ef0878953194763341f1312bc",
+    "tests/rsc294.rs": "ec8b112826a7b865df6aac328c85d301be6cd1d680f879acdfce81c777119c76",
+    "tests/rsp29724.rs": "f1b37469291af45681bf91e400f2397d2b7aee08a821d97703479106077bda25",
+    "tests/rss285.rs": "e5d8d6c83ccb422a0f6d04379d4ddb53ae875ef5710ff946679623ddcc88583c",
+    "tests/runtime.rs": "7aa62082983ad72af7c6366b456e90c7d1dfadf7e402283a7fd0affaff9bb049",
+    "tests/runtime_safety.rs": "b31638beec8445904ac7d7c01ae74c11990b9440a7b4cdcf8c6e6059ec008dc0",
+    "tests/semantic.rs": "360242e2271ef9552029f9f8173de9c6802612fb3dfba18192de9fa12b82602f",
+    "tests/specialize.rs": "db269a0bb1068d71f0b9a0465f3a76bd701efefbf203c405c3379e321a23e16b",
+    "tests/sra282.rs": "3f24f0aa1825fab0fdf53c3fffa590801c2dd494b1b7d441c51880519fe2b44b",
+    "tests/stb28.rs": "065cfcdd73cf454bcf725b61457e58267a73ead23ca9ea03bae545817fc5a3d0",
+    "tests/stdlib.rs": "fd74745cdfcbe0f347d6e567f187da1304b9ca492980f346152359ea5147c037",
+    "tests/uce29725.rs": "4dc56ac060f4ef9dc5585a40afdcdf6b0ab71fbfa7024501fd01f4eee3a0d397",
+    "tests/vm276.rs": "47dfd80f2948acf13423ea13d0e573bdf9631cfe85f7e10b630b83c968f59e21",
+    "tests/wp01.rs": "5da7dd236cfd4cdac36ad1b67ab07359e221ff36ec0ecb51718e9f70d2b79616",
+    "verify-local2720.sh": "278385cfa6503cd902928580fd3393c234647e4e1e0cf876c7342fa483900172",
+    "verify-local28.sh": "b792fa5d4cad407fc16265d112e47c485068ba04de9f61a8577b51feb337b52a",
+    "verify-local281.sh": "127391205e8f4652116545a5b1f0f2b2282c4aa4fe923d883c4b63318fc767f8",
+    "verify-local282.sh": "216e1dd1f42a56e84ca5c97ec581e175a4e59b9af20bb74893fa3e30015d6e42",
+    "verify-local283.sh": "d67b3c6914b7b23195e0da6058487936b2ec43452cbd81118b216cfe894ecd2d",
+    "verify-local284.sh": "99fbfcadb665e1a7b8e71f55dbe8a3874a03e117195b0201f9b17b9afc9607ed",
+    "verify-local285.sh": "c3c4e89fe96e2f81f35cbb54d09b7d55ad297606a69e72721b53a19f7e4fc9b5",
+    "verify-local286.sh": "8471c5bdc2c03191c985d025ea3e14e188adeffb50276085585a1e35e2744192",
+    "verify-local291.sh": "b7b58b0b8a32cfaa6bbc59757238a3370ca2557b04dc1e6fdf95044743413692",
+    "verify-local292.sh": "8e7e9df8c010dbc48eea898e8fcd7a9f4b3c3313e2b9439859eaa946e654f500",
+    "verify-local293.sh": "be79553276b81cb302f6b34ff4eabc1a4f25ea8c4fc7506d61f9a1032a4b0c8e",
+    "verify-local294.sh": "a5026522acb0380eac3a88b2d2108ce2215665ca22c88484793aa14baa5de64c",
+    "verify-local295.sh": "971c3a10b1fe8cfa0d4609e102cb8bc0690f516e0e420d4437a1d1c16c42b632",
+    "verify-local2951.sh": "088210bc84c10bc806be73bdc8d956097388b00f38e31ed0e55c9de6ffbbba0c",
+    "verify-local296.sh": "8f8138b868f4824077b738ec24d2db76a50511afdc3fdb0a81e636eeaee13f2e",
+    "verify-local2971.sh": "7895afcefaa7f93d58d7e42307dc664147521b05fd8542f6e5dac3e61d2dd741",
+    "verify-local2972.sh": "c65fc3001b355519b59e9ad722ff520c4b14671c6014936ed5ae57f660c09db6",
+    "verify-local29721.sh": "ada443e12f2cc7e95dc367874ff4b4696fe4e85a96a1136fa733f76309c9e5a3",
+    "verify-local29722.sh": "743e0f0960908fcf99125f2a6bd31601bc50e161c1f2da6194dae8ca3dc9607d",
+    "verify-local29723.sh": "b4f4b9336e88efc198d768f3da468aa5a719013b6d3f96eb85008bb6954deaa4",
+    "verify-local29724.sh": "2842c0759f3e99b165877cb7d317b41e5c68a1e7b0673d9b18f2ad432fd9f682",
+    "verify-local29725.sh": "36019bd1cd6da5f5c7130de45add6a6284f73bad566b9531a6590b4cbb8794c1",
+    "verify.sh": "fa2d8ec50798e882586722ae0df3d271a4d6cef69ce39b6770f7aede4855f597"
+  },
+  "platform": "Linux-6.11.11-061111-generic-x86_64-with-glibc2.39",
+  "binary_sha256": "099c90b7699e9a48df39af54af1b51d4398349510c31968cc64402019454402a",
+  "results": [
+    {
+      "id": "runtime:heap_cycle_roots",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest heap_cycle_roots ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.32s\n     Running tests/rsc294.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/9393c979a1695d80/out/rsc294-9393c979a1695d80)\n"
+    },
+    {
+      "id": "runtime:byte_budget",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest byte_budget ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/rsc294.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/9393c979a1695d80/out/rsc294-9393c979a1695d80)\n"
+    },
+    {
+      "id": "runtime:invalid_root_atomic",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest invalid_root_atomic ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/rsc294.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/9393c979a1695d80/out/rsc294-9393c979a1695d80)\n"
+    },
+    {
+      "id": "runtime:fac_modules_linked_execution",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest linked_execution ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.55s\n     Running tests/modules.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6d1f3ececbf83626/out/modules-6d1f3ececbf83626)\n"
+    },
+    {
+      "id": "runtime:fac_modules_escape",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest escape ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 10 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/modules.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6d1f3ececbf83626/out/modules-6d1f3ececbf83626)\n"
+    },
+    {
+      "id": "runtime:fac_precise_gc_call_live",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest call_live ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.10s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.67s\n     Running tests/precise_gc.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/0bf5ed32db047e36/out/precise_gc-0bf5ed32db047e36)\n"
+    },
+    {
+      "id": "runtime:fac_precise_gc_cleanup_live",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest cleanup_live ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.11s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/precise_gc.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/0bf5ed32db047e36/out/precise_gc-0bf5ed32db047e36)\n"
+    },
+    {
+      "id": "runtime:fac_mir_cleanup_mir_gc_pressure",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest mir_gc_pressure ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.10s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.70s\n     Running tests/mir_cleanup.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/c615ea96aae0fd52/out/mir_cleanup-c615ea96aae0fd52)\n"
+    },
+    {
+      "id": "runtime:fac_ecf284_recursive_unwind",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest recursive_unwind ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.75s\n     Running tests/ecf284.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e3d9a95c83cb1e49/out/ecf284-e3d9a95c83cb1e49)\n"
+    },
+    {
+      "id": "runtime:fac_ecf284_nested_cleanup",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest nested_cleanup ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/ecf284.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e3d9a95c83cb1e49/out/ecf284-e3d9a95c83cb1e49)\n"
+    },
+    {
+      "id": "runtime:fac_mir_cleanup_defer_return",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest defer_return ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/mir_cleanup.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/c615ea96aae0fd52/out/mir_cleanup-c615ea96aae0fd52)\n"
+    },
+    {
+      "id": "runtime:fac_decimal_exponent_bounds",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest exponent_bounds ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.58s\n     Running tests/decimal.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/7747c407e193484a/out/decimal-7747c407e193484a)\n"
+    },
+    {
+      "id": "runtime:fac_decimal_subnormal",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest subnormal ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/decimal.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/7747c407e193484a/out/decimal-7747c407e193484a)\n"
+    },
+    {
+      "id": "runtime:fac_decimal_ties_even",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest ties_even ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/decimal.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/7747c407e193484a/out/decimal-7747c407e193484a)\n"
+    },
+    {
+      "id": "runtime:fac_decimal_zero_rejected",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest zero_rejected ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/decimal.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/7747c407e193484a/out/decimal-7747c407e193484a)\n"
+    },
+    {
+      "id": "runtime:fac_parser_invalid",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest invalid ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.18s\n     Running tests/parser.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/3cf311121e42d7d7/out/parser-3cf311121e42d7d7)\n"
+    },
+    {
+      "id": "runtime:fac_parser_nesting_limit",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest nesting_limit ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/parser.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/3cf311121e42d7d7/out/parser-3cf311121e42d7d7)\n"
+    },
+    {
+      "id": "runtime:rcs_stale_and_foreign_handles",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest stale_and_foreign_handles ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.74s\n     Running tests/rcs29722.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6e046c8e0139ffc1/out/rcs29722-6e046c8e0139ffc1)\n"
+    },
+    {
+      "id": "runtime:rcs_forged_mir_handle",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest forged_mir_handle ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/rcs29722.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6e046c8e0139ffc1/out/rcs29722-6e046c8e0139ffc1)\n"
+    },
+    {
+      "id": "ecv29723",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 4 tests\ntest reject_unbalanced_cleanup_return ... ok\ntest unwind_projection ... ok\ntest cleanup_paths ... ok\ntest managed_error_payload ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.75s\n     Running tests/ecv29723.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/ba7b50acb156bb2d/out/ecv29723-ba7b50acb156bb2d)\n"
+    },
+    {
+      "id": "rsp29724",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 4 tests\ntest shared_budget_rejection ... ok\ntest exact_panic_target ... ok\ntest duplicate_registration_identity ... ok\ntest valid_large_cfg ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.54s\n     Running tests/rsp29724.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/02dc0401c9bc4953/out/rsp29724-02dc0401c9bc4953)\n"
+    },
+    {
+      "id": "uce29725",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 7 tests\ntest duplicate_execution ... ok\ntest canonical_body ... ok\ntest direct_entry ... ok\ntest wrong_identity ... ok\ntest nested_normal ... ok\ntest nested_unwind ... ok\ntest continuation_root ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.82s\n     Running tests/uce29725.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/b74ba9d4dd508949/out/uce29725-b74ba9d4dd508949)\n"
+    },
+    {
+      "id": "rcs29722",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 6 tests\ntest forged_mir_handle ... ok\ntest stale_and_foreign_handles ... ok\ntest nested_double_panic ... ok\ntest verifier_work_limit ... ok\ntest managed_return_survives_cleanup_pressure ... ok\ntest propagated_managed_error_survives_cleanup ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/rcs29722.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6e046c8e0139ffc1/out/rcs29722-6e046c8e0139ffc1)\n"
+    },
+    {
+      "id": "fac296_selftest",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.026s\n\nOK\n"
+    },
+    {
+      "id": "rsh2972_selftest",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "...\n----------------------------------------------------------------------\nRan 3 tests in 0.212s\n\nOK\n"
+    },
+    {
+      "id": "tbc2971_selftest",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.035s\n\nOK\n"
+    },
+    {
+      "id": "mic2951_selftest",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 1.763s\n\nOK\n"
+    },
+    {
+      "id": "sec2952_selftest",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "....\n----------------------------------------------------------------------\nRan 4 tests in 0.030s\n\nOK\n"
+    },
+    {
+      "id": "rsc294",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 3 tests\ntest byte_budget ... ok\ntest invalid_root_atomic ... ok\ntest heap_cycle_roots ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/rsc294.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/9393c979a1695d80/out/rsc294-9393c979a1695d80)\n"
+    },
+    {
+      "id": "frc_decimal_corpus",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest independent_decimal_corpus ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.18s\n     Running tests/frc293.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/d502f1cf45e2aa36/out/frc293-d502f1cf45e2aa36)\n"
+    },
+    {
+      "id": "stb_freeze",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "GC freeze and feature isolation: PASS\n",
+      "stderr": ""
+    },
+    {
+      "id": "atomic_gate_selftest",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.128s\n\nOK\n"
+    },
+    {
+      "id": "rsc281",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 6 tests\ntest payload_exactly_once ... ok\ntest shared_quota_and_accounting ... ok\ntest interprocedural_aggregate_alias ... ok\ntest panic_resource_cleanup ... ok\ntest double_panic_subprocess ... ok\ntest result_resource_cleanup ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.86s\n     Running tests/rsc281.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/72f69577bb490318/out/rsc281-72f69577bb490318)\n"
+    },
+    {
+      "id": "sra282",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 5 tests\ntest shared_lifetime ... ok\ntest invalid_mir ... ok\ntest call_and_aggregate ... ok\ntest branch_union ... ok\ntest recursive_summary ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.20s\n     Running tests/sra282.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/48095bdc1e974f2e/out/sra282-48095bdc1e974f2e)\n"
+    },
+    {
+      "id": "rss285",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 8 tests\ntest double_panic_language ... ok\ntest nested_budget_escape ... ok\ntest cleanup_cycles ... ok\ntest execution_limits ... ok\ntest heap_cycles ... ok\ntest malformed_mir ... ok\ntest resource_cycles ... ok\ntest filesystem_stress ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.02s\n     Running tests/rss285.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/3dab85a342767838/out/rss285-3dab85a342767838)\n"
+    },
+    {
+      "id": "ecf284",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 6 tests\ntest graph_panic_edge ... ok\ntest reject_outer_pop ... ok\ntest cleanup_calls ... ok\ntest nested_cleanup ... ok\ntest budget_end_to_end ... ok\ntest recursive_unwind ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/ecf284.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e3d9a95c83cb1e49/out/ecf284-e3d9a95c83cb1e49)\n"
+    },
+    {
+      "id": "fsa283",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 5 tests\ntest invalid ... ok\ntest scoped_budget ... ok\ntest local_state ... ok\ntest overwrite ... ok\ntest join ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.20s\n     Running tests/fsa283.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/82d54d9db7d82d52/out/fsa283-82d54d9db7d82d52)\n"
+    },
+    {
+      "id": "stb28",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 7 tests\ntest grant_unwind ... ok\ntest quota_alias_lifecycle ... ok\ntest malformed_span ... ok\ntest malformed_cleanup_target ... ok\ntest cleanup_result_once ... ok\ntest exhaustion_recovery ... ok\ntest concurrent_symlink_swap ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.85s\n     Running tests/stb28.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/72607d22c57fe498/out/stb28-72607d22c57fe498)\n"
+    },
+    {
+      "id": "rtm_structure",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "{\n  \"parent_count\": true,\n  \"parent_coverage\": true,\n  \"unique_requirements\": true,\n  \"unique_fixtures\": true,\n  \"linked_product_cases\": true,\n  \"nonempty_fields\": true,\n  \"no_false_pass\": true,\n  \"library_coverage\": true,\n  \"security_coverage\": true,\n  \"principles_separate\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "rust_version",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "rustc 1.100.1 (20ddd0171 2026-11-25)\n",
+      "stderr": ""
+    },
+    {
+      "id": "cargo_version",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "cargo 1.100.1 (3acc79c0c 2026-11-05)\n",
+      "stderr": ""
+    },
+    {
+      "id": "cargo_check",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "    Checking aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.32s\n"
+    },
+    {
+      "id": "cargo_test",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 1 test\ntest mir::lazy_pressure_tests::exact_pressure_pins_prospective_edges ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 9 tests\ntest enum_mismatch ... ok\ntest enum_missing_context ... ok\ntest contextual_record ... ok\ntest enum_context ... ok\ntest mismatch ... ok\ntest concrete_layouts ... ok\ntest repeated_parameter ... ok\ntest inferred_record ... ok\ntest nested_generic_function ... ok\n\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 4 tests\ntest cycle ... ok\ntest budget_atomic ... ok\ntest stale_and_foreign ... ok\ntest pressure ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 5 tests\ntest no_context ... ok\ntest some ... ok\ntest wrong_error_type ... ok\ntest result_err_cleanup ... ok\ntest result_ok ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 8 tests\ntest missing_rewrite ... ok\ntest duplicate_signature ... ok\ntest layout_closure ... ok\ntest recursive_layout ... ok\ntest symbolic_body ... ok\ntest wrong_argument ... ok\ntest wrong_return ... ok\ntest nested_concrete ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 3 tests\ntest close_alias_twice ... ok\ntest repeated_quota_release ... ok\ntest suspended_roots ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 14 tests\ntest boundary_carry ... ok\ntest exponent_bounds ... ok\ntest negative_subnormal_tie ... ok\ntest exact_add ... ok\ntest exponent_literal ... ok\ntest multiply ... ok\ntest division ... ok\ntest ties_even ... ok\ntest subnormal ... ok\ntest wide_intermediate ... ok\ntest nonterminating_rounded ... ok\ntest zero_rejected ... ok\ntest wide_alignment ... ok\ntest reference_corpus ... ok\n\ntest result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 6 tests\ntest graph_panic_edge ... ok\ntest reject_outer_pop ... ok\ntest nested_cleanup ... ok\ntest cleanup_calls ... ok\ntest budget_end_to_end ... ok\ntest recursive_unwind ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 4 tests\ntest reject_unbalanced_cleanup_return ... ok\ntest unwind_projection ... ok\ntest cleanup_paths ... ok\ntest managed_error_payload ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 1 test\ntest independent_decimal_corpus ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s\n\n\nrunning 5 tests\ntest invalid ... ok\ntest scoped_budget ... ok\ntest local_state ... ok\ntest overwrite ... ok\ntest join ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 4 tests\ntest invalid_root_atomic ... ok\ntest dense_swap_remove ... ok\ntest repeated_cycles ... ok\ntest sparse_sweep ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 2 tests\ntest profiled_cycle ... ok\ntest profiled_invalid_root ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 1 test\ntest runtime_gc_phases ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 3 tests\ntest payload_dropped_once ... ok\ntest threshold_and_profile_equivalence ... ok\ntest all_small_survival_patterns ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 1 test\ntest detailed_batch_patterns ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 2 tests\ntest transitive_and_threshold ... ok\ntest mortality_patterns ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 2 tests\ntest destructor_panic ... ok\ntest variants ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 1 test\ntest repeated_cycles ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 2 tests\ntest lazy_scan ... ok\ntest lazy_cleanup ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 7 tests\ntest call_temporary ... ok\ntest alias_survives ... ok\ntest defer_root ... ok\ntest nested_list ... ok\ntest argument_survives_collection ... ok\ntest return_survives_defer_collection ... ok\ntest allocation_pressure ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s\n\n\nrunning 4 tests\ntest unsupported_operation ... ok\ntest mismatch ... ok\ntest identity ... ok\ntest list ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 11 tests\ntest invalid_quota ... ok\ntest missing_instance ... ok\ntest invalid_string_op ... ok\ntest pinned_root ... ok\ntest quota ... ok\ntest strings ... ok\ntest nested ... ok\ntest linked_generic ... ok\ntest recursive ... ok\ntest successful_read ... ok\ntest result_cleanup ... ok\n\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 5 tests\ntest foreign_handle ... ok\ntest limit ... ok\ntest stale_root ... ok\ntest rooted_cycle ... ok\ntest reuse_capacity ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 3 tests\ntest foreign ... ok\ntest stale ... ok\ntest pressure ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 1 test\ntest concrete_body ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 4 tests\ntest adaptive_panic ... ok\ntest adaptive_scans ... ok\ntest adaptive_cleanup ... ok\ntest adaptive_suspended ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 15 tests\ntest bad_escape ... ok\ntest bad_string ... ok\ntest block ... ok\ntest comments ... ok\ntest continuation ... ok\ntest crlf ... ok\ntest empty ... ok\ntest explicit ... ok\ntest invalid_utf8 ... ok\ntest grouping ... ok\ntest keywords ... ok\ntest longest ... ok\ntest numeric_kinds ... ok\ntest unicode ... ok\ntest unicode_id ... ok\n\ntest result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 6 tests\ntest alias_drop ... ok\ntest orphan_cleanup_end ... ok\ntest unbalanced_cleanup ... ok\ntest cleanup_order ... ok\ntest quota_reuse ... ok\ntest loop_join ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 3 tests\ntest cached_managed ... ok\ntest scalar_calls ... ok\ntest managed_frame_reuse ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 6 tests\ntest live_edges ... ok\ntest overflow ... ok\ntest oversized ... ok\ntest reclaim ... ok\ntest edge_update_atomic ... ok\ntest pressure ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 18 tests\ntest bad_target ... ok\ntest invalid_call_target ... ok\ntest bad_type ... ok\ntest missing_terminator ... ok\ntest invalid_return_type ... ok\ntest explicit_unit ... ok\ntest overflow ... ok\ntest recursive_depth_limit ... ok\ntest factorial ... ok\ntest scalar_generic ... ok\ntest uninitialized_join ... ok\ntest unsupported ... ok\ntest source_span ... ok\ntest verifier_limit ... ok\ntest scalar_calls ... ok\ntest mutual_recursion ... ok\ntest equivalence ... ok\ntest short_circuit ... ok\n\ntest result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 10 tests\ntest defer_capture ... ok\ntest defer_lifo ... ok\ntest invalid_field_layout ... ok\ntest defer_loop ... ok\ntest defer_return ... ok\ntest defer_scope ... ok\ntest invalid_enum_layout ... ok\ntest invalid_record_layout ... ok\ntest defer_result ... ok\ntest mir_gc_pressure ... ok\n\ntest result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s\n\n\nrunning 8 tests\ntest invalid_list ... ok\ntest invalid_wrap ... ok\ntest list ... ok\ntest bounds ... ok\ntest nested ... ok\ntest generic_list ... ok\ntest result_construction ... ok\ntest optional ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 5 tests\ntest record_field ... ok\ntest generic_enum ... ok\ntest generic_record ... ok\ntest result_try_err ... ok\ntest result_try_ok ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 9 tests\ntest invalid_file_close ... ok\ntest file_missing ... ok\ntest file_defer ... ok\ntest file_alias ... ok\ntest file_closed_read ... ok\ntest file_panic ... ok\ntest linked_mir ... ok\ntest text_utf8 ... ok\ntest file_gc ... ok\n\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s\n\n\nrunning 7 tests\ntest cleanup_underflow_rejected ... ok\ntest panic_defer ... ok\ntest assert_cleanup ... ok\ntest panic_frames ... ok\ntest panic_normal_defer ... ok\ntest panic_double ... ok\ntest panic_gc_roots ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s\n\n\nrunning 11 tests\ntest cycle ... ok\ntest entry_type_not_visible ... ok\ntest entry_enum_not_visible ... ok\ntest graph ... ok\ntest escape ... ok\ntest missing_export ... ok\ntest exported_factory_type ... ok\ntest linked_execution ... ok\ntest unknown_qualified_type ... ok\ntest qualified_generic_record ... ok\ntest qualified_enum ... ok\n\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 5 tests\ntest byte_overflow ... ok\ntest byte ... ok\ntest float32 ... ok\ntest float64 ... ok\ntest ieee_zero ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 2 tests\ntest scalar_no_gc ... ok\ntest modes_agree ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 6 tests\ntest precedence ... ok\ntest invalid ... ok\ntest right_assoc ... ok\ntest syntax_not_types ... ok\ntest valid ... ok\ntest nesting_limit ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 6 tests\ntest foreign_payload ... ok\ntest payload_budget ... ok\ntest payload_lifetime ... ok\ntest single_operations ... ok\ntest mixed_single ... ok\ntest nested_single ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 5 tests\ntest branch_live ... ok\ntest overwrite_live ... ok\ntest cleanup_live ... ok\ntest loop_live ... ok\ntest call_live ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s\n\n\nrunning 5 tests\ntest missing_field ... ok\ntest optional_none ... ok\ntest record ... ok\ntest enum_values ... ok\ntest record_parameter ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 6 tests\ntest forged_mir_handle ... ok\ntest stale_and_foreign_handles ... ok\ntest nested_double_panic ... ok\ntest verifier_work_limit ... ok\ntest propagated_managed_error_survives_cleanup ... ok\ntest managed_return_survives_cleanup_pressure ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s\n\n\nrunning 1 test\ntest alias_close ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 8 tests\ntest closed_error ... ok\ntest wrong_handle ... ok\ntest panic_cleanup ... ok\ntest missing_file ... ok\ntest defer_alias ... ok\ntest result_cleanup ... ok\ntest read_and_alias ... ok\ntest gc_alias ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s\n\n\nrunning 8 tests\ntest absolute ... ok\ntest directory ... ok\ntest grant_restored ... ok\ntest default_deny ... ok\ntest traversal ... ok\ntest symlink ... ok\ntest both_default_deny ... ok\ntest quota_alias ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 6 tests\ntest payload_exactly_once ... ok\ntest shared_quota_and_accounting ... ok\ntest panic_resource_cleanup ... ok\ntest interprocedural_aggregate_alias ... ok\ntest result_resource_cleanup ... ok\ntest double_panic_subprocess ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 3 tests\ntest byte_budget ... ok\ntest heap_cycle_roots ... ok\ntest invalid_root_atomic ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 4 tests\ntest shared_budget_rejection ... ok\ntest duplicate_registration_identity ... ok\ntest exact_panic_target ... ok\ntest valid_large_cfg ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 8 tests\ntest double_panic_language ... ok\ntest nested_budget_escape ... ok\ntest cleanup_cycles ... ok\ntest heap_cycles ... ok\ntest execution_limits ... ok\ntest malformed_mir ... ok\ntest resource_cycles ... ok\ntest filesystem_stress ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s\n\n\nrunning 12 tests\ntest arithmetic ... ok\ntest cleanup ... ok\ntest bounds ... ok\ntest float32_supported ... ok\ntest double_panic_stops_outer_cleanup ... ok\ntest hello ... ok\ntest function ... ok\ntest list ... ok\ntest short_circuit ... ok\ntest panic_cleanup ... ok\ntest loops ... ok\ntest limits ... ok\n\ntest result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 15 tests\ntest bad_builtin ... ok\ntest hard_link_denied ... ok\ntest convert_text ... ok\ntest convert_bool ... ok\ntest convert_int ... ok\ntest list_len ... ok\ntest list_length ... ok\ntest math_abs ... ok\ntest math_max ... ok\ntest math_min ... ok\ntest list_nested ... ok\ntest replace_empty ... ok\ntest replace_unicode ... ok\ntest list_pop ... ok\ntest list_push ... ok\n\ntest result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 2 tests\ntest invalid ... ok\ntest valid ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 3 tests\ntest nested ... ok\ntest dedup ... ok\ntest growth ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 5 tests\ntest invalid_mir ... ok\ntest shared_lifetime ... ok\ntest call_and_aggregate ... ok\ntest recursive_summary ... ok\ntest branch_union ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 7 tests\ntest grant_unwind ... ok\ntest quota_alias_lifecycle ... ok\ntest malformed_span ... ok\ntest malformed_cleanup_target ... ok\ntest cleanup_result_once ... ok\ntest exhaustion_recovery ... ok\ntest concurrent_symlink_swap ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 7 tests\ntest assertion ... ok\ntest bad_types ... ok\ntest math ... ok\ntest panic ... ok\ntest lists ... ok\ntest strings ... ok\ntest example ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 7 tests\ntest canonical_body ... ok\ntest duplicate_execution ... ok\ntest direct_entry ... ok\ntest wrong_identity ... ok\ntest nested_normal ... ok\ntest nested_unwind ... ok\ntest continuation_root ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s\n\n\nrunning 4 tests\ntest reject_invalid ... ok\ntest repeated ... ok\ntest managed_fallback ... ok\ntest scalar_equivalence ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 2 tests\ntest panic_cleanup ... ok\ntest cleanup_profile ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 13.71s\n     Running unittests src/lib.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/605b03634be3e051/out/aiplus-605b03634be3e051)\n     Running unittests src/main.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/da74a14367066811/out/aiplus-da74a14367066811)\n     Running tests/aggregates.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/0bcbf2a1b6f8703b/out/aggregates-0bcbf2a1b6f8703b)\n     Running tests/arena279.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/4aeee63980b14bb2/out/arena279-4aeee63980b14bb2)\n     Running tests/completion.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/36e30efba7e5d86d/out/completion-36e30efba7e5d86d)\n     Running tests/core_closure.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/efc24c155bfdcdda/out/core_closure-efc24c155bfdcdda)\n     Running tests/debt27.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/35346984b1852357/out/debt27-35346984b1852357)\n     Running tests/decimal.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/7747c407e193484a/out/decimal-7747c407e193484a)\n     Running tests/ecf284.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e3d9a95c83cb1e49/out/ecf284-e3d9a95c83cb1e49)\n     Running tests/ecv29723.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/ba7b50acb156bb2d/out/ecv29723-ba7b50acb156bb2d)\n     Running tests/frc293.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/d502f1cf45e2aa36/out/frc293-d502f1cf45e2aa36)\n     Running tests/fsa283.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/82d54d9db7d82d52/out/fsa283-82d54d9db7d82d52)\n     Running tests/gc2711.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/b1d3d24f2f6b90e6/out/gc2711-b1d3d24f2f6b90e6)\n     Running tests/gc2712.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6df265a25c5cbf82/out/gc2712-6df265a25c5cbf82)\n     Running tests/gc2713.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/9551e68a9839ad1a/out/gc2713-9551e68a9839ad1a)\n     Running tests/gc2716.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/a39fe16466ec5573/out/gc2716-a39fe16466ec5573)\n     Running tests/gc2717.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/3448bae12fbc2bf7/out/gc2717-3448bae12fbc2bf7)\n     Running tests/gc2718.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6071c76a9aaca941/out/gc2718-6071c76a9aaca941)\n     Running tests/gc2719.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e940f726686a2272/out/gc2719-e940f726686a2272)\n     Running tests/gc2720.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/2d4699d672119212/out/gc2720-2d4699d672119212)\n     Running tests/gc274.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6c13090ff989dbf3/out/gc274-6c13090ff989dbf3)\n     Running tests/gc_runtime.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/38493672805d3747/out/gc_runtime-38493672805d3747)\n     Running tests/generic.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/ddc2b3d3833bca97/out/generic-ddc2b3d3833bca97)\n     Running tests/hardening.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/f9b94d35da6d0138/out/hardening-f9b94d35da6d0138)\n     Running tests/heap.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/25e52ce7222af514/out/heap-25e52ce7222af514)\n     Running tests/heap278.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/9b9e2edfd3815a63/out/heap278-9b9e2edfd3815a63)\n     Running tests/ir.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/ecdcab5ccf254360/out/ir-ecdcab5ccf254360)\n     Running tests/lat275.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/54e61b535b58118a/out/lat275-54e61b535b58118a)\n     Running tests/lexer.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/1038f9cfa479db85/out/lexer-1038f9cfa479db85)\n     Running tests/lifecycle26.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/a5ee5a5c11418984/out/lifecycle26-a5ee5a5c11418984)\n     Running tests/mem277.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/092e3b72944fd02d/out/mem277-092e3b72944fd02d)\n     Running tests/memory_budget.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/7e5f7709daccfdd5/out/memory_budget-7e5f7709daccfdd5)\n     Running tests/mir.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/9a01dc4402f6ba8a/out/mir-9a01dc4402f6ba8a)\n     Running tests/mir_cleanup.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/c615ea96aae0fd52/out/mir_cleanup-c615ea96aae0fd52)\n     Running tests/mir_managed.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/3e39a3d56f4858fa/out/mir_managed-3e39a3d56f4858fa)\n     Running tests/mir_nominal.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/19685be491a35102/out/mir_nominal-19685be491a35102)\n     Running tests/mir_resources.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/8d94f90314f68c1d/out/mir_resources-8d94f90314f68c1d)\n     Running tests/mir_unwind.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/305bcf7c475fb2c7/out/mir_unwind-305bcf7c475fb2c7)\n     Running tests/modules.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6d1f3ececbf83626/out/modules-6d1f3ececbf83626)\n     Running tests/numeric.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/97e38cee3dbc6e28/out/numeric-97e38cee3dbc6e28)\n     Running tests/opt273.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/ed70eed3a12aa192/out/opt273-ed70eed3a12aa192)\n     Running tests/parser.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/3cf311121e42d7d7/out/parser-3cf311121e42d7d7)\n     Running tests/payload2710.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/084a1117afa6f83a/out/payload2710-084a1117afa6f83a)\n     Running tests/precise_gc.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/0bf5ed32db047e36/out/precise_gc-0bf5ed32db047e36)\n     Running tests/r1.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/cce914937d8b08b2/out/r1-cce914937d8b08b2)\n     Running tests/rcs29722.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6e046c8e0139ffc1/out/rcs29722-6e046c8e0139ffc1)\n     Running tests/resource.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e24a3aa359c9376f/out/resource-e24a3aa359c9376f)\n     Running tests/resource_language.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/63cf32a963327a9f/out/resource_language-63cf32a963327a9f)\n     Running tests/resource_security.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/14dd0d880ac73e12/out/resource_security-14dd0d880ac73e12)\n     Running tests/rsc281.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/72f69577bb490318/out/rsc281-72f69577bb490318)\n     Running tests/rsc294.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/9393c979a1695d80/out/rsc294-9393c979a1695d80)\n     Running tests/rsp29724.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/02dc0401c9bc4953/out/rsp29724-02dc0401c9bc4953)\n     Running tests/rss285.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/3dab85a342767838/out/rss285-3dab85a342767838)\n     Running tests/runtime.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e2beb9a1f4a861cf/out/runtime-e2beb9a1f4a861cf)\n     Running tests/runtime_safety.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6887065b804839fe/out/runtime_safety-6887065b804839fe)\n     Running tests/semantic.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/55005c8020ed2c56/out/semantic-55005c8020ed2c56)\n     Running tests/specialize.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e21e679e7a6c0926/out/specialize-e21e679e7a6c0926)\n     Running tests/sra282.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/48095bdc1e974f2e/out/sra282-48095bdc1e974f2e)\n     Running tests/stb28.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/72607d22c57fe498/out/stb28-72607d22c57fe498)\n     Running tests/stdlib.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/09ae25b7d6a1f411/out/stdlib-09ae25b7d6a1f411)\n     Running tests/uce29725.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/b74ba9d4dd508949/out/uce29725-b74ba9d4dd508949)\n     Running tests/vm276.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/e2846159f566a821/out/vm276-e2846159f566a821)\n     Running tests/wp01.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/71c00eae5c093cfa/out/wp01-71c00eae5c093cfa)\n   Doc-tests aiplus\n"
+    },
+    {
+      "id": "cargo_build",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "   Compiling aiplus v0.1.29-rc.7.2.5 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.29.7.2.5)\n    Finished `release` profile [optimized] target(s) in 7.58s\n"
+    },
+    {
+      "id": "binary_version",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "aiplus 0.1.29-rc.7.2.5\n",
+      "stderr": ""
+    },
+    {
+      "id": "fac_cli_determinism",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "{\"ast_repeat\": \"PASS\", \"diagnostic_repeat\": \"PASS\", \"changed_input\": \"PASS\", \"scope\": \"R1 CLI only\"}\n",
+      "stderr": ""
+    },
+    {
+      "id": "crs:grammar_valid",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "CRS OK grammar_valid\n",
+      "stderr": ""
+    },
+    {
+      "id": "crs:grammar_invalid",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "CRS OK grammar_invalid\n",
+      "stderr": ""
+    },
+    {
+      "id": "crs:missing",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "CRS OK missing\n",
+      "stderr": ""
+    },
+    {
+      "id": "crs:correct",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "CRS OK correct\n",
+      "stderr": ""
+    },
+    {
+      "id": "crs:tamper",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "CRS OK tamper\n",
+      "stderr": ""
+    },
+    {
+      "id": "crs:direct",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "CRS OK direct\n",
+      "stderr": ""
+    },
+    {
+      "id": "tbc2971_locked_cli",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "locked compiler integration OK\n",
+      "stderr": ""
+    },
+    {
+      "id": "source_acceptance",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "{'PASS': 15, 'FAIL': 0, 'BLOCKED': 0}\n",
+      "stderr": ""
+    },
+    {
+      "id": "resource_language",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 8 tests\ntest missing_file ... ok\ntest closed_error ... ok\ntest defer_alias ... ok\ntest panic_cleanup ... ok\ntest read_and_alias ... ok\ntest wrong_handle ... ok\ntest result_cleanup ... ok\ntest gc_alias ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/resource_language.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/63cf32a963327a9f/out/resource_language-63cf32a963327a9f)\n"
+    },
+    {
+      "id": "qualified_modules",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 11 tests\ntest cycle ... ok\ntest graph ... ok\ntest entry_enum_not_visible ... ok\ntest entry_type_not_visible ... ok\ntest escape ... ok\ntest linked_execution ... ok\ntest exported_factory_type ... ok\ntest missing_export ... ok\ntest unknown_qualified_type ... ok\ntest qualified_enum ... ok\ntest qualified_generic_record ... ok\n\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/modules.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6d1f3ececbf83626/out/modules-6d1f3ececbf83626)\n"
+    },
+    {
+      "id": "resource_security",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 8 tests\ntest default_deny ... ok\ntest absolute ... ok\ntest directory ... ok\ntest grant_restored ... ok\ntest traversal ... ok\ntest symlink ... ok\ntest both_default_deny ... ok\ntest quota_alias ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/resource_security.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/14dd0d880ac73e12/out/resource_security-14dd0d880ac73e12)\n"
+    },
+    {
+      "id": "wp01",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 2 tests\ntest panic_cleanup ... ok\ntest cleanup_profile ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/wp01.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/71c00eae5c093cfa/out/wp01-71c00eae5c093cfa)\n"
+    },
+    {
+      "id": "debt27",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 3 tests\ntest close_alias_twice ... ok\ntest repeated_quota_release ... ok\ntest suspended_roots ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/debt27.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/35346984b1852357/out/debt27-35346984b1852357)\n"
+    },
+    {
+      "id": "lifecycle26",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 6 tests\ntest alias_drop ... ok\ntest orphan_cleanup_end ... ok\ntest unbalanced_cleanup ... ok\ntest cleanup_order ... ok\ntest quota_reuse ... ok\ntest loop_join ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/lifecycle26.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/a5ee5a5c11418984/out/lifecycle26-a5ee5a5c11418984)\n"
+    },
+    {
+      "id": "precise_gc",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 5 tests\ntest branch_live ... ok\ntest overwrite_live ... ok\ntest cleanup_live ... ok\ntest loop_live ... ok\ntest call_live ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/precise_gc.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/0bf5ed32db047e36/out/precise_gc-0bf5ed32db047e36)\n"
+    },
+    {
+      "id": "memory_budget",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 6 tests\ntest live_edges ... ok\ntest overflow ... ok\ntest oversized ... ok\ntest reclaim ... ok\ntest edge_update_atomic ... ok\ntest pressure ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/memory_budget.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/7e5f7709daccfdd5/out/memory_budget-7e5f7709daccfdd5)\n"
+    },
+    {
+      "id": "core_closure",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 8 tests\ntest missing_rewrite ... ok\ntest duplicate_signature ... ok\ntest layout_closure ... ok\ntest recursive_layout ... ok\ntest symbolic_body ... ok\ntest wrong_argument ... ok\ntest wrong_return ... ok\ntest nested_concrete ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/core_closure.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/efc24c155bfdcdda/out/core_closure-efc24c155bfdcdda)\n"
+    },
+    {
+      "id": "runtime_safety",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 15 tests\ntest bad_builtin ... ok\ntest hard_link_denied ... ok\ntest convert_int ... ok\ntest convert_bool ... ok\ntest convert_text ... ok\ntest list_len ... ok\ntest list_length ... ok\ntest math_abs ... ok\ntest math_min ... ok\ntest math_max ... ok\ntest list_nested ... ok\ntest replace_empty ... ok\ntest list_push ... ok\ntest list_pop ... ok\ntest replace_unicode ... ok\n\ntest result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/runtime_safety.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/6887065b804839fe/out/runtime_safety-6887065b804839fe)\n"
+    },
+    {
+      "id": "hardening",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 11 tests\ntest invalid_quota ... ok\ntest quota ... ok\ntest missing_instance ... ok\ntest invalid_string_op ... ok\ntest pinned_root ... ok\ntest linked_generic ... ok\ntest strings ... ok\ntest nested ... ok\ntest recursive ... ok\ntest result_cleanup ... ok\ntest successful_read ... ok\n\ntest result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/hardening.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/f9b94d35da6d0138/out/hardening-f9b94d35da6d0138)\n"
+    },
+    {
+      "id": "mir_resources",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 9 tests\ntest invalid_file_close ... ok\ntest file_missing ... ok\ntest file_defer ... ok\ntest file_alias ... ok\ntest text_utf8 ... ok\ntest file_closed_read ... ok\ntest linked_mir ... ok\ntest file_panic ... ok\ntest file_gc ... ok\n\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s\n     Running tests/mir_resources.rs (/tmp/aiplus-rc-build-1k1xgh48/debug/build/aiplus/8d94f90314f68c1d/out/mir_resources-8d94f90314f68c1d)\n"
+    },
+    {
+      "id": "arithmetic:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "14\n",
+      "stderr": ""
+    },
+    {
+      "id": "arithmetic:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "14\n",
+      "stderr": ""
+    },
+    {
+      "id": "loop:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "5\n",
+      "stderr": ""
+    },
+    {
+      "id": "loop:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "5\n",
+      "stderr": ""
+    },
+    {
+      "id": "branch:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "branch:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "shadow:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n1\n",
+      "stderr": ""
+    },
+    {
+      "id": "shadow:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n1\n",
+      "stderr": ""
+    },
+    {
+      "id": "explicit_unit:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "explicit_unit:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "overflow:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..37: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "overflow:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..37: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "divide_zero:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..19: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "divide_zero:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..19: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "partial_output:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "7\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:25..28: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "partial_output:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "7\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:25..28: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "short_and:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "false\n",
+      "stderr": ""
+    },
+    {
+      "id": "short_and:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "false\n",
+      "stderr": ""
+    },
+    {
+      "id": "short_or:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "short_or:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "required_rhs:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:25..28: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "required_rhs:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:25..28: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "scalar_call:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "6\n",
+      "stderr": ""
+    },
+    {
+      "id": "scalar_call:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "6\n",
+      "stderr": ""
+    },
+    {
+      "id": "unit_call:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": ""
+    },
+    {
+      "id": "unit_call:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": ""
+    },
+    {
+      "id": "call_error:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:24..27: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "call_error:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:24..27: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "generic_scalar:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "generic_scalar:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "factorial:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "120\n",
+      "stderr": ""
+    },
+    {
+      "id": "factorial:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "120\n",
+      "stderr": ""
+    },
+    {
+      "id": "mutual_recursion:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\nfalse\n",
+      "stderr": ""
+    },
+    {
+      "id": "mutual_recursion:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\nfalse\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_round:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0.3333333333333333333333333333333333\n0.6666666666666666666666666666666667\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_round:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0.3333333333333333333333333333333333\n0.6666666666666666666666666666666667\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_mixed:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7.5\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_mixed:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7.5\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_zero:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..21: RUN002: decimal overflow or division by zero\n"
+    },
+    {
+      "id": "decimal_zero:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..21: RUN002: decimal overflow or division by zero\n"
+    },
+    {
+      "id": "decimal_subnormal:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0\n2e-6176\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_subnormal:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0\n2e-6176\n",
+      "stderr": ""
+    },
+    {
+      "id": "list_index:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "list_index:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "nested_list:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "nested_list:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "generic_list:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "generic_list:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "optional_lazy:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n9\n",
+      "stderr": ""
+    },
+    {
+      "id": "optional_lazy:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n9\n",
+      "stderr": ""
+    },
+    {
+      "id": "list_bounds:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:26..30: RUN002: index out of bounds\n"
+    },
+    {
+      "id": "list_bounds:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:26..30: RUN002: index out of bounds\n"
+    },
+    {
+      "id": "result_construct:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n",
+      "stderr": ""
+    },
+    {
+      "id": "result_construct:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n",
+      "stderr": ""
+    },
+    {
+      "id": "record_field:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "record_field:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "generic_record:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "generic_record:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "generic_enum:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n",
+      "stderr": ""
+    },
+    {
+      "id": "generic_enum:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n",
+      "stderr": ""
+    },
+    {
+      "id": "result_try_ok:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": ""
+    },
+    {
+      "id": "result_try_ok:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": ""
+    },
+    {
+      "id": "result_try_err:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\n",
+      "stderr": ""
+    },
+    {
+      "id": "result_try_err:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_lifo:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\n2\n1\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_lifo:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\n2\n1\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_scope:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n2\n3\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_scope:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n2\n3\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_return:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "9\n7\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_return:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "9\n7\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_result:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n3\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_result:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n3\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_loop:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n2\n3\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_loop:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n2\n3\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_capture:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "8\n",
+      "stderr": ""
+    },
+    {
+      "id": "defer_capture:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "8\n",
+      "stderr": ""
+    },
+    {
+      "id": "mir_gc_pressure:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "mir_gc_pressure:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "panic_defer:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "1\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:32..35: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "panic_defer:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "1\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:32..35: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "panic_frames:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "2\n1\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:23..37: RUN006: explicit panic\n"
+    },
+    {
+      "id": "panic_frames:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "2\n1\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:23..37: RUN006: explicit panic\n"
+    },
+    {
+      "id": "panic_double:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:29..44: RUN006: explicit panic\n"
+    },
+    {
+      "id": "panic_double:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:29..44: RUN006: explicit panic\n"
+    },
+    {
+      "id": "assert_cleanup:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "1\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:26..39: RUN006: assertion failed\n"
+    },
+    {
+      "id": "assert_cleanup:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "1\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:26..39: RUN006: assertion failed\n"
+    },
+    {
+      "id": "panic_normal_defer:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "1\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:32..46: RUN006: explicit panic\n"
+    },
+    {
+      "id": "panic_normal_defer:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "1\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:32..46: RUN006: explicit panic\n"
+    },
+    {
+      "id": "panic_gc_roots:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "42\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:103..106: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "panic_gc_roots:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "42\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:103..106: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "file_wrong_type:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:21..22: SEM003: type mismatch\n"
+    },
+    {
+      "id": "file_wrong_type:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:21..22: SEM003: type mismatch\n"
+    },
+    {
+      "id": "qualified_unknown:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..28: SEM008: unknown or unsupported type\n"
+    },
+    {
+      "id": "qualified_unknown:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..28: SEM008: unknown or unsupported type\n"
+    },
+    {
+      "id": "text_utf8:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "merhaba d\u00fcnya\nAI++\n",
+      "stderr": ""
+    },
+    {
+      "id": "text_utf8:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "merhaba d\u00fcnya\nAI++\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_alias:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_alias:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_closed_read:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_closed_read:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_defer:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_defer:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_panic:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "true\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:109..119: RUN006: explicit panic\n"
+    },
+    {
+      "id": "file_panic:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "true\n",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:109..119: RUN006: explicit panic\n"
+    },
+    {
+      "id": "file_missing:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_missing:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_gc:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_gc:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "default_deny_resource:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "default_deny_resource:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "nested_generic:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "nested_generic:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "recursive_generic:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "recursive_generic:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "string_ops:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n1\nx\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "string_ops:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n1\nx\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_success_read:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_success_read:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_result_cleanup:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "file_result_cleanup:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_replace_unicode:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "xax\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_replace_unicode:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "xax\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_replace_empty:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "-a-b-\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_replace_empty:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "-a-b-\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_convert_int:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_convert_int:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_convert_bool:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_convert_bool:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_convert_text:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "abc\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_convert_text:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "abc\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_math_abs:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_math_abs:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_math_min:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_math_min:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_math_max:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_math_max:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_length:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_length:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_len:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_len:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_push:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n1\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_push:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n1\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_pop:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_pop:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_nested:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v22_list_nested:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "v23_nested_concrete:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "v23_nested_concrete:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "v24_nested_alias:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n7\n",
+      "stderr": ""
+    },
+    {
+      "id": "v24_nested_alias:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n7\n",
+      "stderr": ""
+    },
+    {
+      "id": "v25_branch_live:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "v25_branch_live:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "v26_cleanup_order:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n42\n",
+      "stderr": ""
+    },
+    {
+      "id": "v26_cleanup_order:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n42\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_infer:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_infer:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "1\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_mutable:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_mutable:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_add:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "5\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_add:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "5\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_wrong_arg:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:26..29: SEM003: type mismatch\n"
+    },
+    {
+      "id": "frc_wrong_arg:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:26..29: SEM003: type mismatch\n"
+    },
+    {
+      "id": "frc_worker:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:10..18: SEM001: unknown function\n"
+    },
+    {
+      "id": "frc_worker:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:10..18: SEM001: unknown function\n"
+    },
+    {
+      "id": "frc_message:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:10..17: SEM001: unknown function\n"
+    },
+    {
+      "id": "frc_message:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:10..17: SEM001: unknown function\n"
+    },
+    {
+      "id": "frc_hello:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "hello\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_hello:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "hello\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_empty:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_empty:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_utf8:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_utf8:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_decimal_add:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3.5\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_decimal_add:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3.5\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_decimal_sub:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2.25\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_decimal_sub:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2.25\n",
+      "stderr": ""
+    },
+    {
+      "id": "frc_decimal_overflow:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..27: RUN002: decimal overflow or division by zero\n"
+    },
+    {
+      "id": "frc_decimal_overflow:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:16..27: RUN002: decimal overflow or division by zero\n"
+    },
+    {
+      "id": "frc_decimal_float:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:24..27: SEM003: type mismatch\n"
+    },
+    {
+      "id": "frc_decimal_float:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmpjaxc5zwe/case.aipp:24..27: SEM003: type mismatch\n"
+    }
+  ],
+  "gate": "APPROVAL BLOCKED",
+  "reason": "Full R1 scope, independent approval and atomic evidence remain open",
+  "supplementary_atomic_evidence": [
+    {
+      "id": "MIR14-01",
+      "requirement": "MEM-002",
+      "evidence": "list_index:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR14-02",
+      "requirement": "MEM-002",
+      "evidence": "list_bounds:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR14-03",
+      "requirement": "TYP-003",
+      "evidence": "generic_list:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR14-04",
+      "requirement": "MEM-003",
+      "evidence": "cargo_test",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR15-01",
+      "requirement": "TYP-003",
+      "evidence": "record_field:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR15-02",
+      "requirement": "TYP-003",
+      "evidence": "generic_record:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR15-03",
+      "requirement": "TYP-003",
+      "evidence": "generic_enum:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR15-04",
+      "requirement": "ERR-001",
+      "evidence": "result_try_ok:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR15-05",
+      "requirement": "ERR-001",
+      "evidence": "result_try_err:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR16-01",
+      "requirement": "ERR-003",
+      "evidence": "defer_lifo:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR16-02",
+      "requirement": "ERR-003",
+      "evidence": "defer_scope:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR16-03",
+      "requirement": "ERR-003",
+      "evidence": "defer_return:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR16-04",
+      "requirement": "ERR-003",
+      "evidence": "defer_result:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR16-05",
+      "requirement": "ERR-003",
+      "evidence": "defer_loop:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR16-06",
+      "requirement": "ERR-003",
+      "evidence": "defer_capture:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR16-07",
+      "requirement": "MEM-002",
+      "evidence": "mir_gc_pressure:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR17-01",
+      "requirement": "ERR-003",
+      "evidence": "panic_defer:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR17-02",
+      "requirement": "ERR-003",
+      "evidence": "panic_frames:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR17-03",
+      "requirement": "ERR-003",
+      "evidence": "panic_double:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR17-04",
+      "requirement": "ERR-003",
+      "evidence": "assert_cleanup:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR17-05",
+      "requirement": "ERR-003",
+      "evidence": "panic_normal_defer:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR17-06",
+      "requirement": "MEM-002",
+      "evidence": "panic_gc_roots:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR18-01",
+      "requirement": "MEM-003",
+      "evidence": "resource_language",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR18-02",
+      "requirement": "MOD-001",
+      "evidence": "qualified_modules",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR18-03",
+      "requirement": "MEM-003",
+      "evidence": "file_wrong_type:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR18-04",
+      "requirement": "MOD-001",
+      "evidence": "qualified_unknown:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR19-01",
+      "requirement": "TYP-001",
+      "evidence": "text_utf8:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR19-02",
+      "requirement": "MEM-003",
+      "evidence": "file_alias:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR19-03",
+      "requirement": "MEM-003",
+      "evidence": "file_closed_read:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR19-04",
+      "requirement": "MEM-003",
+      "evidence": "file_defer:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR19-05",
+      "requirement": "MEM-003",
+      "evidence": "file_panic:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR19-06",
+      "requirement": "MEM-003",
+      "evidence": "file_missing:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR19-07",
+      "requirement": "MEM-003",
+      "evidence": "file_gc:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR19-08",
+      "requirement": "MOD-001",
+      "evidence": "mir_resources",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR20-01",
+      "requirement": "MEM-003",
+      "evidence": "default_deny_resource:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR21-01",
+      "requirement": "TYP-003",
+      "evidence": "nested_generic:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR21-02",
+      "requirement": "TYP-003",
+      "evidence": "recursive_generic:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR21-03",
+      "requirement": "TYP-001",
+      "evidence": "string_ops:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR21-04",
+      "requirement": "MEM-003",
+      "evidence": "file_success_read:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR21-05",
+      "requirement": "ERR-003",
+      "evidence": "file_result_cleanup:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-01",
+      "requirement": "TYP-001",
+      "evidence": "v22_replace_unicode:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-02",
+      "requirement": "TYP-001",
+      "evidence": "v22_replace_empty:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-03",
+      "requirement": "TYP-001",
+      "evidence": "v22_convert_int:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-04",
+      "requirement": "TYP-001",
+      "evidence": "v22_convert_bool:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-05",
+      "requirement": "TYP-001",
+      "evidence": "v22_convert_text:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-06",
+      "requirement": "TYP-001",
+      "evidence": "v22_math_abs:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-07",
+      "requirement": "TYP-001",
+      "evidence": "v22_math_min:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-08",
+      "requirement": "TYP-001",
+      "evidence": "v22_math_max:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-09",
+      "requirement": "TYP-001",
+      "evidence": "v22_list_length:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-10",
+      "requirement": "TYP-001",
+      "evidence": "v22_list_len:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-11",
+      "requirement": "TYP-001",
+      "evidence": "v22_list_push:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-12",
+      "requirement": "TYP-001",
+      "evidence": "v22_list_pop:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR22-13",
+      "requirement": "TYP-001",
+      "evidence": "v22_list_nested:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR23-01",
+      "requirement": "TYP-003",
+      "evidence": "v23_nested_concrete:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR25-01",
+      "requirement": "MEM-002",
+      "evidence": "v25_branch_live:run-mir",
+      "status": "PASS"
+    },
+    {
+      "id": "MIR26-01",
+      "requirement": "ERR-003",
+      "evidence": "v26_cleanup_order:run-mir",
+      "status": "PASS"
+    }
+  ]
+}

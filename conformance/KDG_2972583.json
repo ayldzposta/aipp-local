@@ -1,0 +1,150 @@
+{
+  "version": "0.1.29-rc.7.2.5.83",
+  "production_approval": "BLOCKED",
+  "gaps_closed": 0,
+  "production_po_closed": 0,
+  "normative_promotion": 0,
+  "independent_approval": false,
+  "requirements": [
+    {
+      "id": "KDG-01",
+      "name": "ECR8 binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "KDG-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "KDG-03",
+      "name": "Lean pin",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-04",
+      "name": "Exact roots",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-05",
+      "name": "Environment inspection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-06",
+      "name": "Expression traversal",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-07",
+      "name": "Direct constants",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-08",
+      "name": "Theorem edges",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-09",
+      "name": "Definition edges",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-10",
+      "name": "Transitive closure",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-11",
+      "name": "Axiom classification",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-12",
+      "name": "Unknown rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-13",
+      "name": "Missing nodes",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-14",
+      "name": "Deterministic serialization",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-15",
+      "name": "Graph hash",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-16",
+      "name": "Source binding",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-17",
+      "name": "Cross namespace inventory",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-18",
+      "name": "Axiom comparison",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-19",
+      "name": "Missing edge mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-20",
+      "name": "Forged edge mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-21",
+      "name": "Hidden axiom mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-22",
+      "name": "Coordinated mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-23",
+      "name": "Unsupported declaration",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-24",
+      "name": "Strict audit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-25",
+      "name": "Regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "KDG-26",
+      "name": "Non-vacuity",
+      "status": "OPEN"
+    },
+    {
+      "id": "KDG-27",
+      "name": "Rust Lean linkage",
+      "status": "OPEN"
+    },
+    {
+      "id": "KDG-28",
+      "name": "Universal correspondence",
+      "status": "OPEN"
+    }
+  ]
+}

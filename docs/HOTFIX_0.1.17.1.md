@@ -1,0 +1,1 @@
+Dispatch hotfix: move generic call match arm after assert and panic arms. All existing tests and expected outputs unchanged. Cargo version 0.1.17-hotfix.1 (valid SemVer). Rust execution pending. Previous failed report archived.

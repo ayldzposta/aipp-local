@@ -1,0 +1,92 @@
+[
+  {
+    "id": "QG-10",
+    "requirements": [
+      "LIB-001",
+      "LIB-006",
+      "LIB-007",
+      "LIB-008"
+    ],
+    "complete": false,
+    "remaining": "Independent review and complete evidence"
+  },
+  {
+    "id": "QG-11",
+    "requirements": [
+      "FR-032-A",
+      "NFR-018-R1-A"
+    ],
+    "complete": false,
+    "remaining": "Independent ADR and reviewer approvals"
+  },
+  {
+    "id": "QG-15",
+    "requirements": [
+      "FR-001-A",
+      "FR-015-A"
+    ],
+    "complete": false,
+    "remaining": "Full normative atomization and oracle review"
+  },
+  {
+    "id": "RC-01",
+    "requirements": [
+      "FR-032-A",
+      "FR-032-B"
+    ],
+    "complete": false,
+    "remaining": "Independent review and complete evidence"
+  },
+  {
+    "id": "SCOPE-CON",
+    "requirements": [
+      "NFR-018-R1-A",
+      "NFR-018-R1-B"
+    ],
+    "complete": false,
+    "remaining": "Independent review and complete evidence"
+  },
+  {
+    "id": "VAL-05",
+    "requirements": [
+      "NFR-017-A",
+      "FR-040-B"
+    ],
+    "complete": false,
+    "remaining": "Production isolation and threat model; R1 applicability review"
+  },
+  {
+    "id": "RSS-13",
+    "requirements": [
+      "NFR-019-A",
+      "NFR-019-B"
+    ],
+    "complete": false,
+    "remaining": "Static analysis memory and work limits"
+  },
+  {
+    "id": "ECF",
+    "requirements": [
+      "FR-035-A",
+      "FR-035-B"
+    ],
+    "complete": false,
+    "remaining": "Finite cleanup regressions; exceptional CFG completeness and exactly-once proof absent"
+  },
+  {
+    "id": "PERF",
+    "requirements": [],
+    "complete": false,
+    "remaining": "Separate retrospective performance evidence; independent prospective calibration and Loop MIR unresolved"
+  },
+  {
+    "id": "R1-SCOPE",
+    "requirements": [
+      "FR-032-A",
+      "NFR-018-R1-A",
+      "AIR-005-A"
+    ],
+    "complete": false,
+    "remaining": "Complete release allocation review"
+  }
+]

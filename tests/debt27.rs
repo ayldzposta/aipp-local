@@ -1,0 +1,4 @@
+use aiplus::{mir,runtime,resource::FileHandle};
+#[test] fn suspended_roots(){let s=b"fn work()->Int{var i=0;while i<1000{let x=[i];i+=1};return 7};fn main(){let keep=[42];let n=work();print(keep[0]);print(n)}";let mut a=vec![];let mut b=vec![];runtime::run(s,&mut a).unwrap();mir::run(&mir::lower(s).unwrap(),&mut b).unwrap();assert_eq!(a,b"42\n7\n");assert_eq!(a,b);}
+#[test] fn close_alias_twice(){let p=std::path::Path::new(concat!(env!("CARGO_MANIFEST_DIR"),"/Cargo.toml"));let a=FileHandle::open_read(p).unwrap();let b=a.clone();a.close();b.close();assert!(a.is_closed());assert_eq!(b.read_text().unwrap_err().kind(),std::io::ErrorKind::BrokenPipe);}
+#[test] fn repeated_quota_release(){let p=std::path::Path::new(concat!(env!("CARGO_MANIFEST_DIR"),"/Cargo.toml"));for _ in 0..1024{let a=FileHandle::open_read(p).unwrap();let b=a.clone();drop(a);drop(b);}}

@@ -1,0 +1,12 @@
+import std.math
+import std.string
+import std.collections
+fn main() {
+    print(abs(-42))
+    print(byte_length("é"))
+    print(len("é"))
+    let xs = push([1, 2], 3)
+    print(length(xs))
+    print(trim("  AI++  "))
+    assert(contains("AI++", "AI"))
+}

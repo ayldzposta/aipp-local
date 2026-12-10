@@ -1,0 +1,26 @@
+{
+  "files": {
+    "ECFR.lean": "5db615900665cbb22a8361121d5a97e2e30732296240c377bd3ed088844ef88e",
+    "RTR.lean": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099",
+    "ecfr-manifest.json": "e3499f294b2d8978bf34aaac81e3fea2301b7ba75dd8cd5f27fee2959ec5fd3a",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "theorems": {
+    "AIpp.RTR.commitCharge": [],
+    "AIpp.RTR.conservation": [],
+    "AIpp.RTR.drain": [],
+    "AIpp.RTR.failedNoStep": [],
+    "AIpp.RTR.history": [],
+    "AIpp.RTR.historyBudget": [],
+    "AIpp.RTR.monotone": [],
+    "AIpp.RTR.positiveNoReject": [],
+    "AIpp.RTR.rejectBudget": [],
+    "AIpp.RTR.rejectCount": [],
+    "AIpp.RTR.rejectedSequence": [],
+    "AIpp.RTR.rollback": [],
+    "AIpp.RTR.tickBudget": [],
+    "AIpp.RTR.tickCount": [],
+    "AIpp.RTR.witness": [],
+    "AIpp.RTR.zeroNoTick": []
+  }
+}

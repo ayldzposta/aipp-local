@@ -1,0 +1,13 @@
+//! Bounded composed observations; no production extraction.
+use aiplus::{mir, cleanup_audit::{self,Lifecycle}, exceptional_machine::{TraceStep,PanicState}, semantic_correspondence as sc, resource_accounting as ra};
+use std::collections::HashSet;
+const LIMIT:usize=20_000_000;
+fn run(src:&str)->(mir::Mir,Vec<TraceStep>,Vec<u8>,Option<&'static str>){let m=mir::lower(src.as_bytes()).unwrap();let mut t=vec![];let mut o=vec![];let e=mir::run_exceptional_trace(&m,&mut o,&mut t).err().map(|e|e.code);(m,t,o,e)}
+fn lifecycle(m:&mir::Mir,t:&[TraceStep],n:usize){let l=cleanup_audit::audit(m,t,LIMIT).unwrap();assert_eq!(l.instances.len(),n);let mut ids=HashSet::new();for i in &l.instances{assert!(ids.insert((i.frame,i.registration)));assert!(i.history.iter().filter(|&&x|x==Lifecycle::Executing).count()<=1);}cleanup_audit::validate_terminal(&l,&mut {LIMIT}).unwrap();}
+const RETURN:&str="fn f(a:List[Int])->List[Int]{defer{print(1)};return a}\nfn main(){let a=[42];let b=f(a);print(b[0])}";
+#[test]fn composed_return(){let(m,t,o,e)=run(RETURN);assert_eq!(e,None);assert_eq!(o,b"1\n42\n");lifecycle(&m,&t,1);sc::tac_check(&m,&t,&o,LIMIT).unwrap();assert_eq!(ra::audit_runtime_attempts(&t,LIMIT).unwrap().committed,1);assert!(t.iter().any(|s|!s.payload_values.is_empty()));}
+#[test]fn nested_unwind(){let(m,t,o,e)=run("fn f(){defer{print(2)};panic(\"x\")}\nfn main(){defer{print(1)};f()}");assert_eq!(e,Some("RUN006"));assert_eq!(o,b"2\n1\n");lifecycle(&m,&t,2);sc::tac_check(&m,&t,&o,LIMIT).unwrap();}
+#[test]fn double_panic(){let(m,t,o,e)=run("fn main(){defer{print(1)};defer{panic(\"y\")};panic(\"x\")}");assert_eq!(e,Some("RUN006"));assert!(o.is_empty());assert_eq!(t.last().unwrap().terminal,Some(PanicState::Aborted));lifecycle(&m,&t,2);sc::tac_check(&m,&t,&o,LIMIT).unwrap();}
+#[test]fn interrupted_return(){let(m,t,o,e)=run("fn f()->String{defer{panic(\"x\")};return \"value\"}\nfn main(){print(f())}");assert_eq!(e,Some("RUN006"));assert!(o.is_empty());assert!(t.iter().all(|s|s.return_transfer.is_none()));lifecycle(&m,&t,1);sc::tac_check(&m,&t,&o,LIMIT).unwrap();}
+#[test]fn coordinated_mutation(){let(m,mut t,o,_)=run(RETURN);sc::tac_check(&m,&t,&o,LIMIT).unwrap();t.iter_mut().find(|s|!s.payload_values.is_empty()).unwrap().payload_values.clear();t.iter_mut().find_map(|s|s.allocation_attempts.first_mut()).unwrap().before+=1;assert!(sc::tac_check(&m,&t,&o,LIMIT).is_err());assert!(ra::audit_runtime_attempts(&t,LIMIT).is_err());}
+#[test]fn lifo(){let(m,t,o,e)=run("fn main(){defer{print(1)};defer{print(2)};print(3)}");assert_eq!(e,None);assert_eq!(o,b"3\n2\n1\n");lifecycle(&m,&t,2);sc::tac_check(&m,&t,&o,LIMIT).unwrap();}

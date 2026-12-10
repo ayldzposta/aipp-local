@@ -1,0 +1,9 @@
+{
+  "production_approval": "BLOCKED",
+  "universal_correspondence": "OPEN",
+  "independent_approval": false,
+  "gaps_closed": 0,
+  "production_po_closed": 0,
+  "normative_promotion": 0,
+  "scope": "canonical TSV streaming Lean checker; row soundness only; no IO/parser refinement proof"
+}

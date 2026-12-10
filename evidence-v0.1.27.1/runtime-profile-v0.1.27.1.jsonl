@@ -1,0 +1,12 @@
+{"lower_ns":181978,"verify_ns":15393,"maps_ns":10277,"execute_ns":1850371,"gc_ns":283553,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":12591,"maps_ns":4982,"execute_ns":2049727,"gc_ns":324405,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":16621,"maps_ns":8145,"execute_ns":1805825,"gc_ns":277027,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":22105,"maps_ns":8641,"execute_ns":1769105,"gc_ns":263871,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":21188,"maps_ns":8988,"execute_ns":1848266,"gc_ns":280418,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":18728,"maps_ns":7307,"execute_ns":1794650,"gc_ns":264470,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":22310,"maps_ns":8822,"execute_ns":1908998,"gc_ns":311214,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":16425,"maps_ns":7820,"execute_ns":2412384,"gc_ns":393929,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":19027,"maps_ns":8828,"execute_ns":1807669,"gc_ns":284176,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":22246,"maps_ns":8550,"execute_ns":2013686,"gc_ns":330965,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":18868,"maps_ns":7334,"execute_ns":1743009,"gc_ns":268641,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}
+{"lower_ns":181978,"verify_ns":18790,"maps_ns":4721,"execute_ns":1710101,"gc_ns":262420,"collections":125,"allocations":4000,"peak_bytes":10296,"root_scans":4125,"steps":32008,"precise":true}

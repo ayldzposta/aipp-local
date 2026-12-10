@@ -1,0 +1,122 @@
+[
+  {
+    "id": "PRC2-R01",
+    "target": "modelCorrespondence",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R02",
+    "target": "i64Sound",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R03",
+    "target": "u8Sound",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R04",
+    "target": "i64Roundtrip",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R05",
+    "target": "u8Roundtrip",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R06",
+    "target": "modelCanonical",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R07",
+    "target": "modelComplete",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R08",
+    "target": "modelInjective",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R09",
+    "target": "modelNonempty",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R10",
+    "target": "modelZero",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R11",
+    "target": "modelLeadingZeroReject",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R12",
+    "target": "observedCorrespondence",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R13",
+    "target": "historical binding",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R14",
+    "target": "source immutability",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R15",
+    "target": "i64 domain",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R16",
+    "target": "u8 domain",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R17",
+    "target": "Rust probe",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R18",
+    "target": "Lean differential replay",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R19",
+    "target": "boundary replay",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R20",
+    "target": "strict audit",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R21",
+    "target": "MSRV pin",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R22",
+    "target": "freeze",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R23",
+    "target": "production correspondence OPEN",
+    "status": "PHASE_A_PENDING"
+  },
+  {
+    "id": "PRC2-R24",
+    "target": "UDC acceptance binding",
+    "status": "PHASE_A_PENDING"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "QG-10",
+    "status": "OPEN",
+    "detail": "API contracts and fixtures approval"
+  },
+  {
+    "id": "QG-11",
+    "status": "OPEN",
+    "detail": "Independent approval and ADR decisions"
+  },
+  {
+    "id": "QG-15",
+    "status": "OPEN",
+    "detail": "Atomicity and oracle review; normative clauses beyond RTM"
+  },
+  {
+    "id": "RC-01",
+    "status": "OWNER_APPROVED_TECHNICAL_PENDING",
+    "detail": "Decimal R1/R8 conflict"
+  },
+  {
+    "id": "SCOPE-CON",
+    "status": "OWNER_APPROVED_TECHNICAL_PENDING",
+    "detail": "NFR-018 worker scenario vs single-thread MVP"
+  },
+  {
+    "id": "VAL-05",
+    "status": "OPEN",
+    "detail": "Production isolation not established"
+  },
+  {
+    "id": "RSS-13",
+    "status": "OPEN",
+    "detail": "Static analysis resource limits"
+  },
+  {
+    "id": "ECF",
+    "status": "OPEN",
+    "detail": "Exceptional CFG and exactly-once proof"
+  },
+  {
+    "id": "PERF",
+    "status": "OPEN",
+    "detail": "Full performance gate not run"
+  },
+  {
+    "id": "R1-SCOPE",
+    "status": "OPEN",
+    "detail": "Reconcile normative clauses, proposed release allocations and API scope"
+  }
+]

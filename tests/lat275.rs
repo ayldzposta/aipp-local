@@ -1,0 +1,6 @@
+use aiplus::mir;
+fn compare(s:&[u8],expected:&[u8]){let m=mir::lower(s).unwrap();let mut a=vec![];let mut b=vec![];mir::run(&m,&mut a).unwrap();mir::run_adaptive(&m,&mut b).unwrap();assert_eq!(a,expected);assert_eq!(a,b);}
+#[test]fn adaptive_cleanup(){compare(b"fn main(){let keep=[[42]];defer{print(keep[0][0])};var i=0;while i<4000{let x=[i];i+=1}}",b"42\n");}
+#[test]fn adaptive_suspended(){compare(b"fn work(){var i=0;while i<4000{let x=[i];i+=1}};fn main(){let keep=[[42]];work();print(keep[0][0])}",b"42\n");}
+#[test]fn adaptive_panic(){let m=mir::lower(b"fn main(){let keep=[42];defer{print(keep[0])};var i=0;while i<1000{let x=[i];i+=1};panic(\"stop\")}").unwrap();let mut a=vec![];let mut b=vec![];let x=mir::run(&m,&mut a).unwrap_err();let y=mir::run_adaptive(&m,&mut b).unwrap_err();assert_eq!(x.code,y.code);assert_eq!(a,b);assert_eq!(b,b"42\n");}
+#[test]fn adaptive_scans(){let m=mir::lower(b"fn main(){var i=0;while i<4000{let x=[i];i+=1};print(i)}").unwrap();let mut out=vec![];let p=mir::profile_adaptive(&m,&mut out).unwrap();assert_eq!(out,b"4000\n");assert!(p.root_scans<=125);assert_eq!(p.gc_samples_ns.len(),p.collections);assert_eq!(p.allocation_samples_ns.len(),p.allocations);}

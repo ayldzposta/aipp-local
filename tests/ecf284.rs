@@ -1,0 +1,9 @@
+use aiplus::{mir,runtime,exceptional,resource};
+use std::path::Path;
+fn both(s:&str,expected:&[u8],code:Option<&str>){let mut a=vec![];let mut b=vec![];let x=runtime::run(s.as_bytes(),&mut a);let y=mir::run(&mir::lower(s.as_bytes()).unwrap(),&mut b);assert_eq!(a,expected);assert_eq!(a,b);assert_eq!(x.err().map(|e|e.code),code);assert_eq!(y.err().map(|e|e.code),code);}
+#[test]fn recursive_unwind(){both("fn f(n:Int){defer{print(n)};if n==0{panic(\"x\")};f(n-1)}\nfn main(){defer{print(9)};f(3)}",b"0\n1\n2\n3\n9\n",Some("RUN006"));}
+#[test]fn cleanup_calls(){both("fn g(){print(2)}\nfn main(){defer{print(1)};defer{g()};panic(\"x\")}",b"2\n1\n",Some("RUN006"));}
+#[test]fn nested_cleanup(){both("fn main(){defer{defer{print(2)};print(3)};defer{print(4)};panic(\"x\")}",b"4\n3\n2\n",Some("RUN006"));}
+#[test]fn reject_outer_pop(){let mut m=mir::lower(b"fn main(){defer{print(1)};defer{print(2)}}").unwrap();let targets:Vec<_>=m.blocks.iter().flat_map(|b|b.instructions.iter()).filter_map(|i|if let mir::Inst::PushCleanup(t)=i{Some(*t)}else{None}).collect();m.blocks[targets[1]].instructions.insert(0,mir::Inst::PopCleanup);assert_eq!(mir::verify(&m).unwrap_err().code,"MIR002");}
+#[test]fn graph_panic_edge(){let m=mir::lower(b"fn main(){defer{print(1)};panic(\"x\")}").unwrap();let r=exceptional::analyze(&m).unwrap();let target=r.edges.iter().find(|e|e.kind==exceptional::Kind::Register).unwrap().target;assert!(target.is_some());assert!(r.edges.iter().any(|e|e.kind==exceptional::Kind::Panic&&e.target==target));assert!(!r.complete);}
+#[test]fn budget_end_to_end(){resource::with_read_root(Path::new("."),||{resource::with_shared_budget(0,||both("fn f()->Result[Bool,String]{let h=file_open(\"Cargo.toml\")?;print(1);return Ok(true)}\nfn main(){f();print(2)}",b"2\n",None)).unwrap();assert_eq!(resource::FileHandle::open_count(),0);}).unwrap();}

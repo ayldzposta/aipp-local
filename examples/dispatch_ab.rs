@@ -1,0 +1,2 @@
+use aiplus::mir::{self,PreparedMir};
+fn main(){let m=mir::lower(b"fn main(){var i=0;while i<4000{i+=1};print(i)}").unwrap();let p=PreparedMir::new(&m).unwrap();assert!(p.is_scalar());for i in 0..110{for j in 0..3{let mode=(j+i)%3;let mut out=Vec::new();let t=std::time::Instant::now();match mode{0=>mir::run(&m,&mut out).unwrap(),1=>p.run(&mut out).unwrap(),_=>p.run_general(&mut out).unwrap()};let ns=t.elapsed().as_nanos();assert_eq!(out,b"4000\n");if i>=10{println!("{{\"mode\":{},\"ns\":{}}}",mode,ns);}}}}

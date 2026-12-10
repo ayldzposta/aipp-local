@@ -1,0 +1,9 @@
+# v0.1.18 — experimental partial implementation
+
+Baseline: v0.1.17.1, 65 reported hashes matched before editing. All 157 prior test cases retained (modules.rs appended only). New tests: eight resource-language and three module tests. Two negative differential pairs added. Resource operations are AST-only; MIR rejects unsupported resource types. No claim of full R1 conformance.
+
+Proposed syntax: `import std.io`, `file_open(path): Result[File,String]`, `file_read(handle): Result[String,String]`, `file_close(handle): Unit`, `file_closed(handle): Bool`. Intrinsics are bare names consistent with existing stdlib. Read-only, UTF-8, maximum 1 MiB per read, cursor advances; aliases share state, close is idempotent. Host filesystem access uses process permissions, not a sandbox; trusted source only. Regular-file metadata checks are not race-proof. No write API or stable structured IO error taxonomy. Implicit drop is not a language cleanup guarantee. File handles may remain retained in unreachable managed lists until collection.
+
+Qualified types and constructors: `util.Box[Int]`, `util.Box{value:42}`, `util.Choice.Yes(42)`, `util.Choice.No`. Experimental grammar extension requires baseline approval. Linked AST execution only; no linked MIR execution. Existing linker limitations remain, including global conservative binding shadow rejection. Full specialization rewrite not implemented. Existing MIR verifier and GC preserved; new resource GC stress is AST-only. New supplementary evidence maps suite-level tests, not full atomic requirement closure.
+
+Rust 1.75 target retained; CI workflow already pins 1.75.0. Local verification requires installed Rust. Run `bash verify.sh`; optionally `cargo +1.75.0 test --locked --offline` and `cargo +1.75.0 build --release --locked --offline`. No claim of MSRV verification without actual results.

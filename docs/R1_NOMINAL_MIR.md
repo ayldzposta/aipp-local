@@ -1,0 +1,3 @@
+# v0.1.15 — partial nominal MIR implementation
+
+Added managed record/enum construction, field access, generic aggregate calls and Result propagation without defer. Source semantic checking supplies nominal member types. Public MIR verifier currently checks slot bounds, initialization and nominal category only, not full declared field/variant layouts; malformed MIR is not a trusted input. No full layout verification, defer/panic unwinding, language resource API, qualified module types or cross-module constructors. Existing conservative GC traces record and enum payloads. No new GC stress validation. Rust compilation and all new tests pending. R1 approval blocked.

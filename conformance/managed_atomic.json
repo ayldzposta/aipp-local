@@ -1,0 +1,519 @@
+[
+  {
+    "id": "MIR14-01",
+    "requirement": "MEM-002",
+    "precondition": "List[Int] with three elements",
+    "input": "differential:list_index",
+    "oracle": "stdout 2 newline",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:list_index:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR14-02",
+    "requirement": "MEM-002",
+    "precondition": "List[Int] length one",
+    "input": "differential:list_bounds",
+    "oracle": "RUN002, exit 1",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:list_bounds:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR14-03",
+    "requirement": "TYP-003",
+    "precondition": "generic function with List[T] parameter",
+    "input": "differential:generic_list",
+    "oracle": "stdout 7 newline true newline",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:generic_list:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR14-04",
+    "requirement": "MEM-003",
+    "precondition": "host file handle with alias",
+    "input": "cargo test --test resource alias_close",
+    "oracle": "closed alias read returns BrokenPipe",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:cargo_test",
+    "status": "NOT-RUN",
+    "scope": "host primitive only"
+  },
+  {
+    "id": "MIR15-01",
+    "requirement": "TYP-003",
+    "precondition": "well-typed source",
+    "input": "differential:record_field",
+    "oracle": "'42\\ntrue\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:record_field:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR15-02",
+    "requirement": "TYP-003",
+    "precondition": "well-typed source",
+    "input": "differential:generic_record",
+    "oracle": "'42\\ntrue\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:generic_record:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR15-03",
+    "requirement": "TYP-003",
+    "precondition": "well-typed source",
+    "input": "differential:generic_enum",
+    "oracle": "'1\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:generic_enum:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR15-04",
+    "requirement": "ERR-001",
+    "precondition": "well-typed source",
+    "input": "differential:result_try_ok",
+    "oracle": "'7\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:result_try_ok:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR15-05",
+    "requirement": "ERR-001",
+    "precondition": "well-typed source",
+    "input": "differential:result_try_err",
+    "oracle": "'3\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:result_try_err:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR16-01",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:defer_lifo",
+    "oracle": "'3\\n2\\n1\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:defer_lifo:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR16-02",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:defer_scope",
+    "oracle": "'1\\n2\\n3\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:defer_scope:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR16-03",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:defer_return",
+    "oracle": "'9\\n7\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:defer_return:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR16-04",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:defer_result",
+    "oracle": "'2\\n3\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:defer_result:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR16-05",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:defer_loop",
+    "oracle": "'1\\n2\\n3\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:defer_loop:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR16-06",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:defer_capture",
+    "oracle": "'8\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:defer_capture:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR16-07",
+    "requirement": "MEM-002",
+    "precondition": "well-typed source",
+    "input": "differential:mir_gc_pressure",
+    "oracle": "'42\\n'",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:mir_gc_pressure:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR17-01",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:panic_defer",
+    "oracle": "'1\\n' RUN002",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:panic_defer:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR17-02",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:panic_frames",
+    "oracle": "'2\\n1\\n' RUN006",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:panic_frames:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR17-03",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:panic_double",
+    "oracle": "'' RUN006",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:panic_double:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR17-04",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:assert_cleanup",
+    "oracle": "'1\\n' RUN006",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:assert_cleanup:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR17-05",
+    "requirement": "ERR-003",
+    "precondition": "well-typed source",
+    "input": "differential:panic_normal_defer",
+    "oracle": "'1\\n' RUN006",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:panic_normal_defer:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR17-06",
+    "requirement": "MEM-002",
+    "precondition": "well-typed source",
+    "input": "differential:panic_gc_roots",
+    "oracle": "42 then RUN002",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:panic_gc_roots:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR18-01",
+    "requirement": "MEM-003",
+    "precondition": "experimental subset",
+    "input": "resource_language",
+    "oracle": "AST resource lifecycle suite",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:resource_language",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR18-02",
+    "requirement": "MOD-001",
+    "precondition": "experimental subset",
+    "input": "qualified_modules",
+    "oracle": "qualified module suite",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:qualified_modules",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR18-03",
+    "requirement": "MEM-003",
+    "precondition": "experimental subset",
+    "input": "file_wrong_type:run-mir",
+    "oracle": "SEM003",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:file_wrong_type:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR18-04",
+    "requirement": "MOD-001",
+    "precondition": "experimental subset",
+    "input": "qualified_unknown:run-mir",
+    "oracle": "SEM008",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:qualified_unknown:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR19-01",
+    "requirement": "TYP-001",
+    "precondition": "experimental subset",
+    "input": "text_utf8:run-mir",
+    "oracle": "expected stdout, exit and diagnostic",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:text_utf8:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR19-02",
+    "requirement": "MEM-003",
+    "precondition": "experimental subset",
+    "input": "file_alias:run-mir",
+    "oracle": "expected stdout, exit and diagnostic",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:file_alias:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR19-03",
+    "requirement": "MEM-003",
+    "precondition": "experimental subset",
+    "input": "file_closed_read:run-mir",
+    "oracle": "expected stdout, exit and diagnostic",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:file_closed_read:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR19-04",
+    "requirement": "MEM-003",
+    "precondition": "experimental subset",
+    "input": "file_defer:run-mir",
+    "oracle": "expected stdout, exit and diagnostic",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:file_defer:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR19-05",
+    "requirement": "MEM-003",
+    "precondition": "experimental subset",
+    "input": "file_panic:run-mir",
+    "oracle": "expected stdout, exit and diagnostic",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:file_panic:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR19-06",
+    "requirement": "MEM-003",
+    "precondition": "experimental subset",
+    "input": "file_missing:run-mir",
+    "oracle": "expected stdout, exit and diagnostic",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:file_missing:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR19-07",
+    "requirement": "MEM-003",
+    "precondition": "experimental subset",
+    "input": "file_gc:run-mir",
+    "oracle": "expected stdout, exit and diagnostic",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:file_gc:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR19-08",
+    "requirement": "MOD-001",
+    "precondition": "experimental subset",
+    "input": "mir_resources",
+    "oracle": "linked MIR and resource suite",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:mir_resources",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR20-01",
+    "requirement": "MEM-003",
+    "evidence": "report.json:default_deny_resource:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR21-01",
+    "requirement": "TYP-003",
+    "evidence": "report.json:nested_generic:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR21-02",
+    "requirement": "TYP-003",
+    "evidence": "report.json:recursive_generic:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR21-03",
+    "requirement": "TYP-001",
+    "evidence": "report.json:string_ops:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR21-04",
+    "requirement": "MEM-003",
+    "evidence": "report.json:file_success_read:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR21-05",
+    "requirement": "ERR-003",
+    "evidence": "report.json:file_result_cleanup:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-01",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_replace_unicode:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-02",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_replace_empty:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-03",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_convert_int:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-04",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_convert_bool:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-05",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_convert_text:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-06",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_math_abs:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-07",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_math_min:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-08",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_math_max:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-09",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_list_length:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-10",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_list_len:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-11",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_list_push:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-12",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_list_pop:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR22-13",
+    "requirement": "TYP-001",
+    "evidence": "report.json:v22_list_nested:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR23-01",
+    "requirement": "TYP-003",
+    "evidence": "report.json:v23_nested_concrete:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR25-01",
+    "requirement": "MEM-002",
+    "precondition": "Two managed lists across branch",
+    "input": "differential:v25_branch_live",
+    "oracle": "stdout 42 newline",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:v25_branch_live:run-mir",
+    "status": "NOT-RUN"
+  },
+  {
+    "id": "MIR26-01",
+    "requirement": "ERR-003",
+    "precondition": "Two registered defers",
+    "input": "differential:v26_cleanup_order",
+    "oracle": "7 then 42",
+    "release": "R1",
+    "owner": "QA",
+    "evidence": "report.json:v26_cleanup_order:run-mir",
+    "status": "NOT-RUN"
+  }
+]

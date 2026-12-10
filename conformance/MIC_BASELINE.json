@@ -1,0 +1,20 @@
+{
+  "Cargo.lock": "d6918fa780c0218f6f2b9c6877d66dba24e09291e5a9af683b4aef0002bd5293",
+  "Cargo.toml": "e66ee69e40907f5dab021435bfeec5f6a3e9b30e8291b1730d45eb113b7f6b79",
+  "src/arena.rs": "cc8446ffce4a744ccd16a1c5e9528a930900987024da4a08abdc2fb4793b92a9",
+  "src/arena_heap.rs": "faffaba1a677e5b2c9ce8456c94dcd15ec7626651da502bb2c95a5b39c9be18f",
+  "src/decimal.rs": "e86e7883bfa19fc1fd5575f529dfefa2bb178d7b6553a24c581642c0e5fecba0",
+  "src/heap.rs": "2ea6e5accc73d7ad033d014f62a1e90eac80650dcff80a5db86ce2f9dc25775a",
+  "src/ir.rs": "647af019cb5c640c775c6cdbf06cf56e61b9b4571c6c3cf54f0dd4072a1fc683",
+  "src/lib.rs": "a8f8bbbc8b3e06f49cd597589e9cc20b4f88e047c1976b0bdfc61771c11ffefa",
+  "src/linking.rs": "faf40e9d6301a04d52a5f78b79aab82b238d9e290e6e5d1a9790867deaddb598",
+  "src/main.rs": "d56b06c7cd43786fa4f2014094de5b1b4429ed2275836b31c15da6a981b98345",
+  "src/mir.rs": "b5f348ee8b5866efbae2e7e3a15a1459cf0c27f098fd77d5e0140247c9b33fc2",
+  "src/modules.rs": "bb536585fbbd2edee4227af477d8cedf6dbe54ec91cd811e0edc5216b76e5790",
+  "src/parser.rs": "ed64871c95aa2816965891376b7cb067b3bb80f992402d8fcbf0efbe13c5e956",
+  "src/resource.rs": "c938fb27444c379bc5ef793e3190d3463803138f6081da33d6541bf4ab0aeb0b",
+  "src/runtime.rs": "1ae7007f82392671639e079ce214652e8390f9f7884c7f3452a8da65999d9dd6",
+  "src/semantic.rs": "1b7bc8073993aa3188c7368e9551935737dbc53317b6b76b4629a586ceafc268",
+  "src/specialize.rs": "3efb76b719292763d789bebde2d563a231106e46078c93c4d53bc11dd1d3d3e0",
+  "src/stdlib.rs": "683fc015607c605d64da4a1fc493b05c100376a883dc1c8a7e0a0796bce8f9d9"
+}

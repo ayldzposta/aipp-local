@@ -1,0 +1,28 @@
+{
+  "baseline_sha256": "e4c5216a154798d8f00a2711393092f5f41b8e2ac5d69169b5ccbcc5851d7e1e",
+  "decisions": [
+    {
+      "id": "RC-01",
+      "owner": "APPROVED",
+      "technical": "PENDING",
+      "decision": "Decimal primitive R1; std.decimal extended R8",
+      "clauses": [
+        "§35.2",
+        "§42",
+        "§47",
+        "§49",
+        "§51"
+      ]
+    },
+    {
+      "id": "SCOPE-CON",
+      "owner": "APPROVED",
+      "technical": "PENDING",
+      "decision": "R1 single-thread; worker and message passing R8",
+      "clauses": [
+        "§17.3 CON-001"
+      ]
+    }
+  ],
+  "approval": "BLOCKED"
+}

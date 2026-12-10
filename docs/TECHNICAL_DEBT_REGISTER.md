@@ -1,0 +1,2 @@
+# Technical debt register (initial consolidation)
+See conformance/R1_BLOCKERS.json. Additional unresolved items: full generic specialization, namespace isolation, resource must-alias and field-sensitive analysis, automatic VM budget isolation, exceptional interprocedural flow, filesystem race telemetry, byte-budget exhaustion, OS descriptor measurement, fuzzing, independent performance calibration. Existing tests are supporting evidence only. Review against every normative clause before closure.

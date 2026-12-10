@@ -1,0 +1,231 @@
+parent_id,source_text,role_proposed,release,design,test_plan,atomicity_review,evidence_status
+DC-001,Simplicity First,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-001: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-002,AI-Native,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-002: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-003,AI Optional,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-003: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-004,Safety First,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-004: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-005,Deterministic Core,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-005: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-006,Human Readable,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-006: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-007,Machine Readable,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-007: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-008,Explicit Behavior,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-008: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-009,Minimal Syntax,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-009: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-010,No Vendor Lock-In,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-010: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-011,Offline First,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-011: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-012,Privacy First,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-012: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-013,Secure by Default,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-013: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-014,One Toolchain,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-014: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-015,Portable by Design,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-015: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-016,Backward Compatibility,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-016: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-017,Open Ecosystem,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-017: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-018,Resource Efficiency,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-018: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-019,Human Control,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-019: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+DC-020,Verifiable AI,Ürün sahibi,Tüm profiller,"§4, §34–46",VT-DC-020: ADR review: ilkeye aykırı karar gerekçesiz kabul edilmez,REVIEW_REQUIRED,NOT-RUN
+FR-001,Minimal ve tutarlı syntax,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41",VT-FR-001: CT-QA-01 + CT-SYN-01,REVIEW_REQUIRED,NOT-RUN
+FR-002,Statik tip kontrolü,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-002: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-003,Type inference,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-003: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-004,Değişken ve sabit tanımlama,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-004: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-005,Fonksiyonlar,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-005: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-006,Lambda expressions,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-006: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-007,Struct ve enum,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41",VT-FR-007: struct ve enum ayrı pozitif/negatif fixture (A/B),REVIEW_REQUIRED,NOT-RUN
+FR-008,Generics,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-008: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-009,Interface,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-009: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-010,Composition,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-010: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-011,Pattern matching,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-011: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-012,Null safety,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-012: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-013,Result tabanlı hata yönetimi,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-013: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-014,Modüler programlama,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-014: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-015,Otomatik bellek yönetimi,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-015: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-016,Bounds checking,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-016: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-017,String interpolation,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-017: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-018,Unicode desteği,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-018: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-019,Structured concurrency,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-019: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-020,Async/await,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-020: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-021,Multithreading,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-021: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-022,C ABI interoperability,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-022: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-023,Python interoperability,Dil geliştiricisi,POST,"§9.9–9.12, §17, §35, §41","VT-FR-023: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-024,JavaScript interoperability,Dil geliştiricisi,POST,"§9.9–9.12, §17, §35, §41","VT-FR-024: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-025,WebAssembly,Dil geliştiricisi,POST,"§9.9–9.12, §17, §35, §41","VT-FR-025: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-026,Cross-compilation,Dil geliştiricisi,POST,"§9.9–9.12, §17, §35, §41","VT-FR-026: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-027,Reflection,Dil geliştiricisi,POST,"§9.9–9.12, §17, §35, §41",VT-FR-027: CT-META-01: metadata sınırı,REVIEW_REQUIRED,NOT-RUN
+FR-028,Compile-time execution,Dil geliştiricisi,POST,"§9.9–9.12, §17, §35, §41",VT-FR-028: CT-META-02: saf evaluator,REVIEW_REQUIRED,NOT-RUN
+FR-029,SIMD,Dil geliştiricisi,POST,"§9.9–9.12, §17, §35, §41","VT-FR-029: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-030,GPU computing,Dil geliştiricisi,POST,"§9.9–9.12, §17, §35, §41","VT-FR-030: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-031,Kontrollü unsafe blokları,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-031: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-032,Decimal veri tipi,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41","VT-FR-032: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-033,REPL,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-033: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-034,Incremental compilation,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-034: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-035,Deterministik kaynak temizleme,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41",VT-FR-035: CT-MEM-01: LIFO cleanup,REVIEW_REQUIRED,NOT-RUN
+FR-036,Design by Contract,Dil geliştiricisi,R6,"§9.9–9.12, §17, §35, §41","VT-FR-036: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-037,Effect system,Dil geliştiricisi,R6,"§9.9–9.12, §17, §35, §41","VT-FR-037: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-038,Native shared library üretimi,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-038: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-039,Static linking,Dil geliştiricisi,R8,"§9.9–9.12, §17, §35, §41","VT-FR-039: conformance: geçerli örnek kabul, geçersiz örnek diagnostic; profil semantiğiyle eşleşme",REVIEW_REQUIRED,NOT-RUN
+FR-040,Explicit resource management,Dil geliştiricisi,R1,"§9.9–9.12, §17, §35, §41",VT-FR-040: CT-MEM-01: explicit cleanup,REVIEW_REQUIRED,NOT-RUN
+AIR-001,Yerleşik AI standart kütüphanesi,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-001: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-002,Universal AI provider interface,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-002: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-003,Local LLM desteği,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-003: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-004,Cloud LLM desteği,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-004: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-005,AI olmadan derleme,AI geliştiricisi,R1,"§10–15, §36, §41",VT-AIR-005: ağ ve provider kapalı interpreter/check; R2 offline AOT; R3 tekrar; CT-REPRO-01,REVIEW_REQUIRED,NOT-RUN
+AIR-006,Deterministik compiler,AI geliştiricisi,R1,"§10–15, §36, §41",VT-AIR-006: aynı girdide AST/diagnostic eşitliği R1; R2 iki temiz binary SHA-256; R3 tekrar,REVIEW_REQUIRED,NOT-RUN
+AIR-007,AI çıktılarının tip doğrulaması,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-007: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-008,AI kaynak kodu üretimi,AI geliştiricisi,R4,"§10–15, §36, §41","VT-AIR-008: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-009,Intent-based programming,AI geliştiricisi,R5,"§10–15, §36, §41","VT-AIR-009: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-010,AI hata analizi,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-010: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-011,AI kod optimizasyonu,AI geliştiricisi,R4,"§10–15, §36, §41","VT-AIR-011: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-012,AI test üretimi,AI geliştiricisi,R4,"§10–15, §36, §41","VT-AIR-012: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-013,AI dokümantasyon üretimi,AI geliştiricisi,R4,"§10–15, §36, §41","VT-AIR-013: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-014,Agent programming,AI geliştiricisi,R7,"§10–15, §36, §41","VT-AIR-014: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-015,AI sandbox,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-015: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-016,AI permission management,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-016: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-017,Token kontrolü,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-017: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-018,AI maliyet kontrolü,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-018: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-019,Model değiştirme,AI geliştiricisi,R3,"§10–15, §36, §41",VT-AIR-019: CT-QL-01: alias geçişi,REVIEW_REQUIRED,NOT-RUN
+AIR-020,Audit logging,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-020: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-021,AI response caching,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-021: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-022,Kaynak kodu gizliliği,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-022: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-023,Human approval mechanism,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-023: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-024,Prompt injection risk kontrolleri,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-024: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-025,AI kod versiyonlama,AI geliştiricisi,R4,"§10–15, §36, §41","VT-AIR-025: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-026,Contract-based AI,AI geliştiricisi,R6,"§10–15, §36, §41","VT-AIR-026: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-027,AI fallback mekanizması,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-027: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-028,Prompt versiyonlama,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-028: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-029,Model versiyonlama,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-029: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-030,Structured output,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-030: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-031,Multimodal AI,AI geliştiricisi,POST,"§10–15, §36, §41","VT-AIR-031: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-032,MCP entegrasyonu,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-032: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-033,RAG desteği,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-033: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-034,AI benchmarking,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-034: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-035,Tekrarlanabilir derleme,AI geliştiricisi,R3,"§10–15, §36, §41",VT-AIR-035: CT-REPRO-01: SHA-256 eşitliği,REVIEW_REQUIRED,NOT-RUN
+AIR-036,AI code migration,AI geliştiricisi,POST,"§10–15, §36, §41","VT-AIR-036: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-037,Multi-agent orchestration,AI geliştiricisi,POST,"§10–15, §36, §41","VT-AIR-037: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-038,Hassas veri maskeleme,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-038: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-039,Embedding desteği,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-039: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-040,Vector database interface,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-040: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-041,Streaming AI responses,AI geliştiricisi,R8,"§10–15, §36, §41",VT-AIR-041: CT-QL-02: parçalı akış ve iptal,REVIEW_REQUIRED,NOT-RUN
+AIR-042,AI timeout ve cancellation,AI geliştiricisi,R3,"§10–15, §36, §41",VT-AIR-042: timeout ve cancellation ayrı mock fixture (A/B),REVIEW_REQUIRED,NOT-RUN
+AIR-043,AI model capability detection,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-043: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-044,AI kullanım politikaları,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-044: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-045,AI model routing,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-045: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-046,AI hallucination risk kontrolleri,AI geliştiricisi,R8,"§10–15, §36, §41",VT-AIR-046: CT-QA-05: etiketli hata ve policy testleri,REVIEW_REQUIRED,NOT-RUN
+AIR-047,AI response provenance,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-047: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-048,Tool calling,AI geliştiricisi,R7,"§10–15, §36, §41","VT-AIR-048: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-049,AI evaluation framework,AI geliştiricisi,R8,"§10–15, §36, §41","VT-AIR-049: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AIR-050,AI mock provider,AI geliştiricisi,R3,"§10–15, §36, §41","VT-AIR-050: mock integration: başarı, provider hata ve policy reddi; ilgili capability",REVIEW_REQUIRED,NOT-RUN
+AGT-001,Agent tanımlama,Agent geliştiricisi,R7,"§12, §36",VT-AGT-001: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-002,Goal management,Agent geliştiricisi,R7,"§12, §36",VT-AGT-002: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-003,Tool calling,Agent geliştiricisi,R7,"§12, §36",VT-AGT-003: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-004,Agent memory,Agent geliştiricisi,R7,"§12, §36",VT-AGT-004: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-005,Agent lifecycle,Agent geliştiricisi,R7,"§12, §36",VT-AGT-005: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-006,Permission management,Agent geliştiricisi,R7,"§12, §36",VT-AGT-006: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-007,Execution sandbox,Agent geliştiricisi,R7,"§12, §36",VT-AGT-007: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-008,Timeout,Agent geliştiricisi,R7,"§12, §36",VT-AGT-008: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-009,Iteration limits,Agent geliştiricisi,R7,"§12, §36",VT-AGT-009: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-010,Cost limits,Agent geliştiricisi,R7,"§12, §36",VT-AGT-010: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-011,Human approval,Agent geliştiricisi,R7,"§12, §36",VT-AGT-011: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-012,Multi-agent communication,Agent geliştiricisi,POST,"§12, §36",VT-AGT-012: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-013,Agent orchestration,Agent geliştiricisi,POST,"§12, §36",VT-AGT-013: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-014,Audit logging,Agent geliştiricisi,R7,"§12, §36",VT-AGT-014: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-015,Agent testing,Agent geliştiricisi,R7,"§12, §36",VT-AGT-015: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-016,Agent cancellation,Agent geliştiricisi,R7,"§12, §36",VT-AGT-016: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-017,Agent isolation,Agent geliştiricisi,R7,"§12, §36",VT-AGT-017: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-018,Structured output,Agent geliştiricisi,R7,"§12, §36",VT-AGT-018: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-019,Agent checkpoint,Agent geliştiricisi,POST,"§12, §36",VT-AGT-019: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AGT-020,Agent recovery,Agent geliştiricisi,POST,"§12, §36",VT-AGT-020: agent integration: ilgili yetenek başarı ve limit/izin reddi,REVIEW_REQUIRED,NOT-RUN
+AIF-001,Az sayıda syntax kuralı,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-001: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-002,Tutarlı anahtar kelimeler,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-002: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-003,Açık tip sistemi,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-003: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-004,Standart proje yapısı,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-004: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-005,Makine tarafından okunabilir gramer,Araç geliştiricisi,R1,"§13, §41–42",VT-AIF-005: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-006,JSON formatında AST,Araç geliştiricisi,R3,"§13, §41–42",VT-AIF-006: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-007,JSON formatında compiler diagnostics,Araç geliştiricisi,R3,"§13, §41–42",VT-AIF-007: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-008,Makine tarafından okunabilir API dokümantasyonu,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-008: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-009,Yapılandırılmış sembol tablosu,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-009: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-010,Dependency graph API,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-010: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-011,Type information API,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-011: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-012,AI tarafından erişilebilir LSP,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-012: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-013,Standart kod formatı,Araç geliştiricisi,R3,"§13, §41–42",VT-AIF-013: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-014,AI context export,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-014: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-015,AI kod doğrulama API,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-015: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-016,AI refactoring API,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-016: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-017,AI test execution API,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-017: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-018,Semantik kod arama,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-018: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-019,Project context indexing,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-019: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-020,Token verimliliği,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-020: CT-QA-03: tokenizer/corpus raporu,REVIEW_REQUIRED,NOT-RUN
+AIF-021,AI eğitim veri seti,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-021: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-022,Kod üretim benchmark veri seti,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-022: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-023,Compiler tabanlı AI feedback loop,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-023: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-024,Güvenli otomatik kod düzeltme,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-024: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+AIF-025,AI tarafından okunabilir dil spesifikasyonu,Araç geliştiricisi,R8,"§13, §41–42",VT-AIF-025: schema/golden fixture: belgelenmiş çıktı ve geçersiz girdi,REVIEW_REQUIRED,NOT-RUN
+NFR-001,Hello World derleme süresi,QA,R2,"§17–18, §38, §41",VT-NFR-001: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-002,Incremental build,QA,R8,"§17–18, §38, §41",VT-NFR-002: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-003,CLI startup,QA,R2,"§17–18, §38, §41",VT-NFR-003: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-004,Minimal CLI RAM,QA,R2,"§17–18, §38, §41",VT-NFR-004: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-005,Minimal binary,QA,R2,"§17–18, §38, §41",VT-NFR-005: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-006,Sayısal işlem performansı,QA,R2,"§17–18, §38, §41",VT-NFR-006: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-007,AI olmayan uygulama overhead,QA,R3,"§17–18, §38, §41",VT-NFR-007: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-008,Compiler test coverage,QA,R9,"§17–18, §38, §41",VT-NFR-008: CT-QA-02: line coverage ≥ %85,REVIEW_REQUIRED,NOT-RUN
+NFR-009,Reproducible build,QA,R2,"§17–18, §38, §41",VT-NFR-009: CT-REPRO-01: SHA-256 eşitliği,REVIEW_REQUIRED,NOT-RUN
+NFR-010,Offline compilation,QA,R3,"§17–18, §38, §41",VT-NFR-010: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-011,AI lazy loading,QA,R3,"§17–18, §38, §41",VT-NFR-011: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-012,Model unloading,QA,R8,"§17–18, §38, §41",VT-NFR-012: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-013,CPU / RAM / VRAM limits,QA,R8,"§17–18, §38, §41",VT-NFR-013: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-014,Streaming AI output,QA,R8,"§17–18, §38, §41",VT-NFR-014: CT-QL-02: AIR-041 ortak test,REVIEW_REQUIRED,NOT-RUN
+NFR-015,AI caching,QA,R8,"§17–18, §38, §41",VT-NFR-015: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-016,Concurrent AI requests,QA,R8,"§17–18, §38, §41",VT-NFR-016: R3 tek aktif istek ve ledger iç stress testi; R8 public concurrency limit testi,REVIEW_REQUIRED,NOT-RUN
+NFR-017,Safe subset memory safety (§17.2 SAFE-001),QA,R1,"§17–18, §38, §41",VT-NFR-017: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-018,Safe concurrency sınırı (§17.3 CON-001),QA,R1,"§17–18, §38, §41",VT-NFR-018: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-019,Compiler crash resistance,QA,R1,"§17–18, §38, §41",VT-NFR-019: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-020,Dependency integrity,QA,R1,"§17–18, §38, §41","VT-NFR-020: R1–R3 yerel bağımlılık hash eşleşmesi, değiştirilmiş içerik reddi; R8 registry integrity",REVIEW_REQUIRED,NOT-RUN
+NFR-021,Package signing,QA,R8,"§17–18, §38, §41",VT-NFR-021: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-022,SBOM generation,QA,R8,"§17–18, §38, §41",VT-NFR-022: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-023,Secure defaults,QA,R3,"§17–18, §38, §41",VT-NFR-023: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-024,Backward compatibility,QA,R9,"§17–18, §38, §41",VT-NFR-024: CT-COMP-02: stable corpus,REVIEW_REQUIRED,NOT-RUN
+NFR-025,LTS desteği,QA,R9,"§17–18, §38, §41",VT-NFR-025: onaylı bakım planı ve kapasite kaydı; süre onaysız taahhüt edilmez,REVIEW_REQUIRED,NOT-RUN
+NFR-026,Telemetri varsayılan olarak kapalı,QA,R3,"§17–18, §38, §41",VT-NFR-026: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-027,Platform bağımsızlık,QA,POST,"§17–18, §38, §41",VT-NFR-027: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-028,x86_64 ve ARM64 desteği,QA,POST,"§17–18, §38, §41",VT-NFR-028: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+NFR-029,Erişilebilirlik,QA,R8,"§17–18, §38, §41",VT-NFR-029: CT-UXQ-02: erişilebilirlik görevleri,REVIEW_REQUIRED,NOT-RUN
+NFR-030,Çok dilli dokümantasyon,QA,R8,"§17–18, §38, §41",VT-NFR-030: §18 hedefi ve §38 ölçüm protokolü; ilgili profil raporu,REVIEW_REQUIRED,NOT-RUN
+SEC-001,Default deny permissions,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-001: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-002,AI filesystem isolation,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-002: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-003,AI network isolation,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-003: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-004,Process execution control,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-004: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-005,Prompt injection risk mitigation,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-005: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-006,Secret management,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-006: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-007,Sensitive data masking,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-007: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-008,API key protection,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-008: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-009,Model access control,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-009: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-010,AI sandbox,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-010: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-011,Human approval,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-011: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-012,AI output validation,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-012: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-013,Package signature verification,Güvenlik sorumlusu,R8,"§19, §36–37","VT-SEC-013: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-014,Dependency vulnerability scanning,Güvenlik sorumlusu,R8,"§19, §36–37","VT-SEC-014: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-015,Audit logging,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-015: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-016,Rate limiting,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-016: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-017,Cost limiting,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-017: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-018,Model provenance,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-018: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-019,Generated code provenance,Güvenlik sorumlusu,R4,"§19, §36–37",VT-SEC-019: R3 generation reddi; R4 kaynak/model/prompt/hash/onay provenance ve eksik kayıt reddi,REVIEW_REQUIRED,NOT-RUN
+SEC-020,Secure offline operation,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-020: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-021,Least privilege,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-021: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-022,Supply-chain security,Güvenlik sorumlusu,R8,"§19, §36–37","VT-SEC-022: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-023,Cache isolation,Güvenlik sorumlusu,R8,"§19, §36–37",VT-SEC-023: R3 response cache kapalı; R8 tenant/policy/model ayrımı ve çapraz erişim reddi,REVIEW_REQUIRED,NOT-RUN
+SEC-024,Secure tool calling,Güvenlik sorumlusu,R7,"§19, §36–37","VT-SEC-024: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+SEC-025,AI policy enforcement,Güvenlik sorumlusu,R3,"§19, §36–37","VT-SEC-025: adversarial test: izinli işlem başarılı, yetkisiz işlem reddedilir ve audit kaydı",REVIEW_REQUIRED,NOT-RUN
+UX-001,Tek komutla kurulum,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-001: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-002,Tek komutla proje oluşturma,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-002: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-003,Minimal yapılandırma,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-003: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-004,Açıklayıcı compiler mesajları,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-004: CT-UXQ-01: kod, aralık, açıklama",REVIEW_REQUIRED,NOT-RUN
+UX-005,Otomatik düzeltme önerileri,Geliştirici deneyimi,R4,"§20–21, §41–42","VT-UX-005: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-006,AI destekli hata açıklamaları,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-006: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-007,IDE autocomplete,Geliştirici deneyimi,R8,"§20–21, §41–42","VT-UX-007: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-008,Syntax highlighting,Geliştirici deneyimi,R8,"§20–21, §41–42","VT-UX-008: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-009,Offline geliştirme,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-009: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-010,Browser playground,Geliştirici deneyimi,R8,"§20–21, §41–42","VT-UX-010: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-011,Resmi eğitim dokümanları,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-011: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-012,Otomatik formatter,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-012: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-013,Erişilebilirlik,Geliştirici deneyimi,R8,"§20–21, §41–42","VT-UX-013: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-014,Özelleştirilebilir kısayollar,Geliştirici deneyimi,R8,"§20–21, §41–42","VT-UX-014: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-015,Mouse ağırlıklı kullanım desteği,Geliştirici deneyimi,R8,"§20–21, §41–42","VT-UX-015: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-016,Çok dilli hata mesajları,Geliştirici deneyimi,R8,"§20–21, §41–42",VT-UX-016: CT-UXQ-03: en/tr locale,REVIEW_REQUIRED,NOT-RUN
+UX-017,AI destekli refactoring,Geliştirici deneyimi,R4,"§20–21, §41–42","VT-UX-017: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-018,AI destekli test üretimi,Geliştirici deneyimi,R4,"§20–21, §41–42","VT-UX-018: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-019,AI destekli kod inceleme,Geliştirici deneyimi,R4,"§20–21, §41–42","VT-UX-019: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN
+UX-020,AI kullanım maliyetlerinin görüntülenmesi,Geliştirici deneyimi,R3,"§20–21, §41–42","VT-UX-020: görev testi: belgelenmiş iş akışı tamamlanır, hata anlaşılır biçimde raporlanır",REVIEW_REQUIRED,NOT-RUN

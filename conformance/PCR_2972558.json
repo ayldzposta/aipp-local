@@ -1,0 +1,13 @@
+{
+  "version": "0.1.29-rc.7.2.5.58",
+  "scope": "bounded scalar general MIR trace",
+  "tests_expected": 10,
+  "rust_execution": "PENDING",
+  "formal_theorems_retained": 54,
+  "new_theorems": 0,
+  "production_correspondence": "OPEN",
+  "gap11": "OPEN",
+  "po01": "OPEN",
+  "complete": false,
+  "normative_promotion": 0
+}
