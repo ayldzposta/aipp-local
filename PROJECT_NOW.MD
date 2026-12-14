@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [RSS-13 crash classification trial](evidence/p1-rss13-crash-oracles/README.md) separates exact compiler diagnostics from abnormal subprocess outcomes.
 The [six-criterion coverage review](evidence/p1-six-criterion-coverage-review/README.md) maps available evidence and remaining fixture decisions for FR-035, FR-040 and NFR-019.
 The [RSS-13 parser replay](evidence/p1-rss13-parser-boundary/README.md) records exact nesting-limit diagnostics and per-process memory observations. The [specialization replay](evidence/p1-rss13-specialization-boundary/README.md) verifies adjacent depth and instance-count limits.
 The [static type replay](evidence/p1-static-type-oracles/README.md) checks TYP-001 and TYP-002 in both execution modes.

@@ -1,0 +1,30 @@
+b800e00b3b83a8a0e545e57d6539bec38c886a0f
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 compiler valid: MATCH
+echo2 compiler non-bool-condition: MATCH
+echo3 compiler nesting-limit: MATCH
+echo4 compiler specialization-limit: MATCH
+echo5 isolated control ice-exit: COMPILER_CRASH
+echo6 isolated control signal: SIGNAL
+echo7 isolated control timeout: TIMEOUT
+echo8 isolated control wrong-diagnostic: ORACLE_MISMATCH
+echo9 isolated control unexpected-exit: UNEXPECTED_EXIT
+echo10 isolated control wrong-success-output: ORACLE_MISMATCH
+CRASH_ORACLE_REPLAY_EXIT=0
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
+ATOMIC_PREFLIGHT_EXIT=2
