@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [BEN-002 cross-root build replay](evidence/p1-ben002-cross-root-build/README.md) records the default path difference and matching normalized release outputs.
 The [PERF bootstrap engine matrix](evidence/p1-perf-boundary-engine-matrix/README.md) checks the threshold arithmetic candidate on 108 synthetic paired cases.
 The [MIR failure boundary probe](evidence/p1-mir-failure-trace-scope/README.md) distinguishes terminal language panic traces from writer, fuel and call-depth failure prefixes.
 The [prepared MIR trace scope probe](evidence/p1-prepared-mir-trace-scope/README.md) compares three execution paths on five fixtures and documents the limits of P2 input evidence.
