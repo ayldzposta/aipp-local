@@ -1,0 +1,25 @@
+428051dd1e99b77f74e3c3ce63d4b5d5f514de93
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+scalar-loop scalar_fast_eligible=true steps=22 max_depth=1 terminal=Finished transfers=[] status=None
+nested-scalar-return scalar_fast_eligible=false steps=16 max_depth=3 terminal=Finished transfers=[Int(6), Int(7)] status=None
+nested-cleanup-return scalar_fast_eligible=false steps=19 max_depth=2 terminal=Finished transfers=[Int(7)] status=None
+nested-panic scalar_fast_eligible=false steps=13 max_depth=2 terminal=Unhandled transfers=[] status=Some(("RUN006", 23, 37, "explicit panic"))
+nested-double-panic scalar_fast_eligible=false steps=10 max_depth=2 terminal=Aborted transfers=[] status=Some(("RUN006", 22, 37, "explicit panic"))
+PREPARED_MIR_REPLAY_EXIT=0
+BOUND_FULL_GATE_EVIDENCE_CHECK_EXIT=0
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
+ATOMIC_PREFLIGHT_EXIT=2
