@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+Reviewer recruitment is deferred by the project owner. Local P1 evidence work continues without changing the independent acceptance requirement. The [MEM-003 replay](evidence/p1-mem003-resource-oracles/README.md) checks resource lifetime in both CLI modes.
 Use the [first review batch](evidence/p1-first-review-batch/README.md) to assign the three roles and identify exactly which evidence to review.
 
 Run the following from the P1 worktree after receiving independently provided review material. Current preflight is `PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-approval-intake/check.py --preflight`.
