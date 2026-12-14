@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [RSS-13 parser replay](evidence/p1-rss13-parser-boundary/README.md) records exact nesting-limit diagnostics and per-process memory observations.
 The [static type replay](evidence/p1-static-type-oracles/README.md) checks TYP-001 and TYP-002 in both execution modes.
 The [MEM-002 replay](evidence/p1-mem002-copy-semantics/README.md) records scalar copy, list rebinding and persistent operations. PO-09 correspondence remains open.
 The [ERR-003 replay](evidence/p1-err003-cleanup-oracles/README.md) records five cleanup and exit paths through the interpreter and MIR.
