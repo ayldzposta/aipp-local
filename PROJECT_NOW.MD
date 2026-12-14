@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [static type replay](evidence/p1-static-type-oracles/README.md) checks TYP-001 and TYP-002 in both execution modes.
 The [MEM-002 replay](evidence/p1-mem002-copy-semantics/README.md) records scalar copy, list rebinding and persistent operations. PO-09 correspondence remains open.
 The [ERR-003 replay](evidence/p1-err003-cleanup-oracles/README.md) records five cleanup and exit paths through the interpreter and MIR.
 Reviewer recruitment is deferred by the project owner. Local P1 evidence work continues without changing the independent acceptance requirement. The [MEM-003 replay](evidence/p1-mem003-resource-oracles/README.md) checks resource lifetime in both CLI modes.
