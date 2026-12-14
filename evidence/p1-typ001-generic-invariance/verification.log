@@ -1,0 +1,53 @@
+0f6548f6e6de2f1676ffd7235696da7b0bec55b5
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+same-list run exit=0 stdout=b'1\n' stderr=b''
+same-list run-mir exit=0 stdout=b'1\n' stderr=b''
+mismatched-list run exit=1 stdout=b'' stderr=b'<source>:47..48: SEM003: type mismatch\n'
+mismatched-list run-mir exit=1 stdout=b'' stderr=b'<source>:47..48: SEM003: type mismatch\n'
+same-record run exit=0 stdout=b'1\n' stderr=b''
+same-record run-mir exit=0 stdout=b'1\n' stderr=b''
+mismatched-record run exit=1 stdout=b'' stderr=b'<source>:77..78: SEM003: type mismatch\n'
+mismatched-record run-mir exit=1 stdout=b'' stderr=b'<source>:77..78: SEM003: type mismatch\n'
+same-argument run exit=0 stdout=b'1\n' stderr=b''
+same-argument run-mir exit=0 stdout=b'1\n' stderr=b''
+mismatched-argument run exit=1 stdout=b'' stderr=b'<source>:93..94: SEM003: type mismatch\n'
+mismatched-argument run-mir exit=1 stdout=b'' stderr=b'<source>:93..94: SEM003: type mismatch\n'
+GENERIC_COMPATIBILITY_REPLAY_EXIT=0
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 2.11s
+     Running tests/mir_managed.rs (target/debug/deps/mir_managed-e3a1cb3d65f0a344)
+
+running 8 tests
+test invalid_list ... ok
+test invalid_wrap ... ok
+test bounds ... ok
+test list ... ok
+test result_construction ... ok
+test nested ... ok
+test optional ... ok
+test generic_list ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_nominal.rs (target/debug/deps/mir_nominal-f4f494de245d6826)
+
+running 5 tests
+test generic_enum ... ok
+test record_field ... ok
+test generic_record ... ok
+test result_try_ok ... ok
+test result_try_err ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/semantic.rs (target/debug/deps/semantic-e6e212d5ec80bf71)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TARGETED_RUST_TEST_EXIT=0
