@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [SYN-001 source bytes replay](evidence/p1-syn001-source-bytes/README.md) checks line endings, UTF-8 and identifier diagnostics in both CLI modes.
 The [project import budget replay](evidence/p1-mod001-project-budgets/README.md) records three adjacent boundaries for MOD-001 and RSS-13.
 The [MOD-001 canonical identity replay](evidence/p1-mod001-module-identity/README.md) verifies one shared discovery entry across three local import graphs.
 The [MOD-001 replay](evidence/p1-mod001-project-cli/README.md) checks local import success and exact linker refusals in both project CLI modes.
