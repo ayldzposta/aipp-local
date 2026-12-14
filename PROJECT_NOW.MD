@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [EXE-001 backend boundary replay](evidence/p1-exe001-backend-boundary/README.md) separates current MIR scope decisions from native AOT equivalence.
 The [TYP-002 contextual inference replay](evidence/p1-typ002-contextual-inference/README.md) checks expected types for generic enum, record, and empty list expressions.
 The [TYP-002 recursive signature replay](evidence/p1-typ002-recursive-signatures/README.md) records the observed default Unit behavior and the remaining scope decision.
 The [TYP-001 generic compatibility replay](evidence/p1-typ001-generic-invariance/README.md) checks three paired generic binding and argument cases.
