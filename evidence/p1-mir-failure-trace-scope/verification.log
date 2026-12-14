@@ -1,0 +1,9 @@
+dd86446e00d3098fbdbfd450d9f60c56039a84f9
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+division-zero diagnostic=("RUN002", 25, 28, "integer overflow or division by zero") trace_rows=6 max_depth=1 terminal=Some(Unhandled) failure=None
+output-failure diagnostic=("RUN005", 0, 0, "output failure") trace_rows=4 max_depth=1 terminal=None failure=Some("RUN005")
+fuel diagnostic=("RUN004", 0, 0, "MIR fuel exhausted") trace_rows=100001 max_depth=1 terminal=None failure=Some("RUN004")
+call-depth diagnostic=("RUN004", 7, 10, "call depth limit") trace_rows=66 max_depth=64 terminal=None failure=Some("RUN004")
+FAILURE_TRACE_REPLAY_EXIT=0
+BOUND_FULL_GATE_EVIDENCE_CHECK_EXIT=0
