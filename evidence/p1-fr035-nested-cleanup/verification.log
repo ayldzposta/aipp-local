@@ -1,0 +1,15 @@
+b957e1b5c60672dc52c658431d60af33c753ed42
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 fallthrough run exit=0 stdout=b'5\n2\n1\n6\n4\n3\n' stderr=b''
+echo2 fallthrough run-mir exit=0 stdout=b'5\n2\n1\n6\n4\n3\n' stderr=b''
+echo3 return run exit=0 stdout=b'2\n1\n4\n3\n5\n' stderr=b''
+echo4 return run-mir exit=0 stdout=b'2\n1\n4\n3\n5\n' stderr=b''
+echo5 propagated-err run exit=0 stdout=b'2\n1\n4\n3\n6\n' stderr=b''
+echo6 propagated-err run-mir exit=0 stdout=b'2\n1\n4\n3\n6\n' stderr=b''
+echo7 panic run exit=1 stdout=b'2\n1\n4\n3\n' stderr=b'<source>:43..57: RUN006: explicit panic\n'
+echo8 panic run-mir exit=1 stdout=b'2\n1\n4\n3\n' stderr=b'<source>:43..57: RUN006: explicit panic\n'
+echo9 double-panic run exit=1 stdout=b'2\n' stderr=b'<source>:42..57: RUN006: explicit panic\n'
+echo10 double-panic run-mir exit=1 stdout=b'2\n' stderr=b'<source>:42..57: RUN006: explicit panic\n'
+NESTED_CLEANUP_REPLAY_EXIT=0

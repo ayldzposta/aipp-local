@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [FR-035 nested cleanup replay](evidence/p1-fr035-nested-cleanup/README.md) checks five control flow outcomes across two call frames.
 The [FR-040 descriptor probe](evidence/p1-fr040-file-descriptor/README.md) confirms Linux descriptor release and checks exact resource-library read errors.
 The [RSS-13 crash classification trial](evidence/p1-rss13-crash-oracles/README.md) separates exact compiler diagnostics from abnormal subprocess outcomes.
 The [six-criterion coverage review](evidence/p1-six-criterion-coverage-review/README.md) maps available evidence and remaining fixture decisions for FR-035, FR-040 and NFR-019.
