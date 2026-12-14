@@ -1,0 +1,17 @@
+45a9e0341a6cfd030ba86f13c50c6512271aab16
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+depth=64 modules exit=0 stdout_lines=65 stderr=b''
+depth=64 check-project exit=0 stdout_lines=1 stderr=b''
+depth=65 modules exit=1 stdout_lines=0 stderr=b'MOD005: module graph limit\n'
+depth=65 check-project exit=1 stdout_lines=0 stderr=b'0..0: MOD005: module graph limit\n'
+files=256 modules exit=0 stdout_lines=256 stderr=b''
+files=256 check-project exit=0 stdout_lines=1 stderr=b''
+files=257 modules exit=1 stdout_lines=0 stderr=b'MOD005: module graph limit\n'
+files=257 check-project exit=1 stdout_lines=0 stderr=b'0..0: MOD005: module graph limit\n'
+bytes=1048576 modules exit=0 stdout_lines=2 stderr=b''
+bytes=1048576 check-project exit=0 stdout_lines=1 stderr=b''
+bytes=1048577 modules exit=1 stdout_lines=0 stderr=b'MOD005: module size limit\n'
+bytes=1048577 check-project exit=1 stdout_lines=0 stderr=b'0..0: MOD005: module size limit\n'
+PROJECT_BUDGET_REPLAY_EXIT=0
