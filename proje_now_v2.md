@@ -1,64 +1,64 @@
-# AI++ project status and completion forecast
+# AI++ proje durumu ve bitiş öngörüsü
 
-**Snapshot** 14 December 2026, Europe/Istanbul. Branch `assessment/29725120-p1`, assessed through commit `1a419ee`. The forecast covers R1 production closure. The broader language roadmap has no defensible completion date from the current evidence.
+**Rapor tarihi** 14 Aralık 2026, Türkiye saati. Değerlendirme, `assessment/29725120-p1` dalında `1a419ee` commit’ine kadar olan çalışmaları kapsar. Bitiş öngörüsü R1’in üretim kabulüyle sınırlıdır. Mevcut kanıtlar, dilin daha geniş yol haritası için güvenilir bir bitiş tarihi vermeye yetmiyor.
 
-## Executive summary
+## Genel durum
 
-The .119-Fix1 baseline has a reproducible compiler and a passing Full Gate. Local migration and the .120 Final Closure Assessment received scoped acceptance. P1 is active and has a technically reviewed dossier, additional local test evidence and a first independent-review batch. Its formal closure is pending. Reviewer recruitment is deferred at the project owner's request.
+.119-Fix1 temel sürümünün derleyicisi yeniden üretilebiliyor ve Full Gate doğrulamasını geçti. Yerel geçiş ve .120 nihai kapanış değerlendirmesi (FCA), kendi kapsamlarında kabul edildi. P1 etkin. Teknik dosyası incelendi, ek yerel test kanıtları üretildi ve ilk bağımsız inceleme paketi hazırlandı. P1’in resmî kapanışı bekliyor. Proje sahibinin isteğiyle incelemeci arayışı ertelendi.
 
-**Estimated overall R1 closure work completed is about 5%.** This engineering estimate covers roadmap packages P1–P9. **Verified production closure is 0%.** The gate records 0 of 12 GAPs, 0 of 12 production proof obligations and 0 of 10 blockers closed. These figures measure different things. The working compiler and accepted baseline predate the estimated closure workload.
+**R1’i üretime hazırlamak için planlanan mühendislik işinin yaklaşık %5’i tamamlandı.** Bu tahmin P1–P9 iş paketlerini kapsar. **Doğrulanmış üretim kapanışı %0.** Kayıtlara göre 12 açık maddeden (GAP), 12 üretim ispat yükümlülüğünden (PO) ve 10 üretim engelinden hiçbiri kapanmadı. Çalışan derleyici ve kabul edilmiş temel sürüm, bu kapanış iş yükü tahmininden önce tamamlanan çalışmalardır.
 
-## Completed work
+## Tamamlanan işler
 
-| Work | Verified outcome |
+| İş | Doğrulanmış sonuç |
 | --- | --- |
-| Baseline and migration | .119-Fix1 and local migration accepted in scope. The FCA identified the 12 GAPs, 12 production proof obligations, 10 blockers and the dependency chain through P9. [FCA assessment](docs/FCA29725120.md) |
-| Compiler and Full Gate | Fresh Full Gate exited 0. Each of five Rust configurations passed 780 tests. The run passed 298 functional checks and 15 source fixtures and verified 852 source hashes and 303 archive entries. [Full Gate report](evidence/p1-full-gate.fMvNkx7g/README.md) |
-| Formal and replay baseline | Lean audited 148 public and 169 extended axiom records. The run verified 15 Phase A source bindings and replayed 4,202 production cases and 4,458 historical cases. [Full Gate summary](evidence/p1-full-gate.fMvNkx7g/postgate-verification.json) |
-| P1 scope and review preparation | Prepared R1 applicability and fixture crosswalks, 12 ADR decision inputs, Decimal and concurrency candidates, API contracts and a first batch of 11 criteria with 33 role entries. The technical dossier at commit `ab38ae1` received scoped technical acceptance. [Technical review](evidence/p1-independent-review/DECISION.md) · [ADR decision inputs](evidence/p1-adr-decision-inputs/README.md) · [First review batch](evidence/p1-first-review-batch/README.md) |
-| P1 execution evidence | Ran additional paired interpreter/MIR checks for evaluation order, generic specialization, Optional/Result, numeric and list boundaries, external resource lifecycle, cleanup including double panic, copy and rebinding behavior, nominal types and contextual inference. The four latest batches contributed 48 CLI observations and 65 targeted Rust test passes. The observed MIR gaps include prefix operators, supported-source list/range iteration and contextual Byte values. [Recent status](PROJECT_NOW.MD) · [Static type replay](evidence/p1-static-type-oracles/README.md) |
-| Performance preparation | Reproduced rounding at inclusive percentage thresholds and tested an in-memory correction against synthetic samples. Prospective benchmark acceptance remains open. [Threshold evidence](evidence/p1-perf-threshold-exactness/README.md) |
+| Temel sürüm ve yerel geçiş | .119-Fix1 ve yerel geçiş kendi kapsamlarında kabul edildi. FCA, 12 GAP, 12 üretim ispat yükümlülüğü, 10 engel ve P9’a kadar uzanan bağımlılık zincirini belirledi. [FCA değerlendirmesi](docs/FCA29725120.md) |
+| Derleyici ve Full Gate | Yeni çalıştırma `0` koduyla tamamlandı. Beş Rust yapılandırmasının her birinde 780 test geçti. 298 işlevsel kontrol ve 15 kaynak örneği geçti. 852 kaynak özeti ve 303 arşiv girdisi doğrulandı. [Full Gate raporu](evidence/p1-full-gate.fMvNkx7g/README.md) |
+| Biçimsel doğrulama ve yeniden yürütme | Lean denetiminde 148 kamuya açık ve 169 genişletilmiş aksiyom kaydı incelendi. Faz A’nın 15 kaynak bağı doğrulandı. 4.202 üretim ve 4.458 tarihsel örnek yeniden yürütüldü. [Full Gate özeti](evidence/p1-full-gate.fMvNkx7g/postgate-verification.json) |
+| P1 kapsamı ve inceleme hazırlığı | R1 kapsam ve test eşlemeleri, 12 mimari karar girdisi, Decimal ve eşzamanlılık inceleme adayları, API sözleşmeleri ve 11 ölçüt için 33 rol kaydı hazırlandı. `ab38ae1` commit’indeki teknik dosya kendi kapsamında kabul edildi. [Teknik inceleme](evidence/p1-independent-review/DECISION.md) · [Mimari karar girdileri](evidence/p1-adr-decision-inputs/README.md) · [İlk inceleme paketi](evidence/p1-first-review-batch/README.md) |
+| P1 yürütme kanıtları | Yorumlayıcı ve MIR’da değerlendirme sırası, generic uzmanlaştırma, Optional/Result, sayısal sınırlar, liste sınırları, dosya yaşam döngüsü, ikinci panic dâhil temizleme, kopyalama ve yeniden bağlama, nominal tipler ve bağlamsal tip çıkarımı sınandı. Son dört çalışma 48 CLI gözlemi ve 65 başarılı hedefli Rust testi sağladı. MIR’da önek işleçleri, liste ve aralık üzerinde dolaşma ve bağlamdan `Byte` tipi alan sabitler için açık noktalar görüldü. [Güncel durum](PROJECT_NOW.MD) · [Statik tip denetimi](evidence/p1-static-type-oracles/README.md) |
+| Performans hazırlığı | Yüzde sınırına tam eşit değerlerdeki yuvarlama sorunu yeniden üretildi. Bir düzeltme adayı, bellekte sentetik örneklerle sınandı. Aday sürümün performans kabulü açık. [Eşik doğrulaması](evidence/p1-perf-threshold-exactness/README.md) |
 
-## Started and unfinished
+## Başlanan ve bitmeyen işler
 
-- **P1 scope and acceptance.** Ratify R1 clause allocations, applicable API contracts and oracles, the individual ADR decisions and the proof, safety and performance boundaries. Resolve Decimal and concurrency scope criteria and approve any fixture mapping changes. The migration packet has 11 of 56 evidence-ready criteria and zero signed approvals. The unsigned atomic gate remains blocked with exit 2. The first independent review can resume when three independent role holders and the trust registry are in place. [Current dependencies](PROJECT_NOW.MD) · [Signed intake](evidence/p1-approval-intake/README.md)
-- **Release blockers.** QG-10, QG-11, QG-15, RC-01, SCOPE-CON and R1-SCOPE have P1 work in progress. VAL-05 and RSS-13 have baseline evidence and scope work. ECF has bounded evidence and formal groundwork. PERF has protocol and threshold analysis. All ten remain open. [Blocker register](requirements/PRODUCTION_BLOCKERS.md)
-- **Release proof and freeze boundaries.** Universal Rust correspondence remains open. GC and feature freezes remain active. Production approval remains blocked. [Proof matrix](requirements/PRODUCTION_PO_CLOSURE.md)
+- **P1 kapsamı ve kabulü.** R1’e uygulanacak hükümler, API sözleşmeleri ve testlerin beklenen sonuçları, tekil mimari kararlar ve ispat, güvenlik ve performans sınırları onaylanmalı. Decimal ve eşzamanlılık kapsam ölçütleri çözüme kavuşturulmalı. Test eşlemesindeki değişiklikler incelemeden geçmeli. Yerel geçiş kanıt paketinde 56 ölçütün 11’i incelemeye hazır ve imzalı onay sayısı sıfır. İmzasız geçidin çıkış kodu `2`; kabul engeli sürüyor. Üç bağımsız rol atanıp güven kaydı hazırlandığında ilk inceleme başlayabilir. [Güncel bağımlılıklar](PROJECT_NOW.MD) · [İmzalı inceleme yönergesi](evidence/p1-approval-intake/README.md)
+- **Üretim engelleri.** QG-10, QG-11, QG-15, RC-01, SCOPE-CON ve R1-SCOPE için P1 çalışmaları sürüyor. VAL-05 ve RSS-13 için temel sürüm kanıtı ve kapsam çalışması var. ECF için sınırlı kanıt ve biçimsel ön çalışma var. PERF için protokol ve eşik incelemesi yapıldı. On engelin tamamı açık. [Engel listesi](requirements/PRODUCTION_BLOCKERS.md)
+- **Sürüm ispatı ve dondurma kuralları.** Rust uygulamasının biçimsel modelle genel uyumu henüz ispatlanmadı. Çöp toplayıcı ve özellik dondurmaları etkin. Üretim onayı bekliyor. [İspat yükümlülükleri](requirements/PRODUCTION_PO_CLOSURE.md)
 
-## Work packages with formal execution still pending
+## Resmî yürütmesi başlamamış iş paketleri
 
-The roadmap records P2–P9 as future work. P1 feasibility probes and historical evidence provide inputs to these packages.
+P2–P9 yol haritasında gelecek işler olarak yer alıyor. P1’deki uygulanabilirlik denemeleri ve tarihsel kanıtlar bu iş paketlerine girdi sağlıyor.
 
-| Package | Work remaining | Roadmap effort |
+| Paket | Kalan iş | Yol haritasındaki iş yükü |
 | --- | --- | ---: |
-| P2 | Bind verified Rust MIR transitions and exceptional edges to the checked relation. Start with a scalar slice. | 5–9 engineer-weeks |
-| P3 | Prove root projection, reachability and collection correspondence on the approved backends. | 3–6 |
-| P4 | Prove cleanup dispatch, LIFO ordering, terminal identity and progress for the approved transition profile. | 5–9 |
-| P5 | Prove resource conservation and failed-allocation rollback across the approved boundaries. | 4–8 |
-| P6 | Prove exact transfer identity and expand independent adversarial coverage. | 3–6 |
-| P7 | Complete production isolation and static-analysis resource limits for VAL-05 and RSS-13. | 4–8 |
-| P8 | Ratify the performance protocol and run prospective calibrated measurements. | 2–5 |
-| P9 | Run integrated candidate verification and obtain final role-based attestations and release authorization. | 2–4 |
+| P2 | Doğrulanmış Rust MIR geçişlerini ve istisnai akış kenarlarını denetlenen bağıntıya bağlamak. Önce skaler işlemlerle sınırlı bir örnek üzerinde çalışmak. | 5–9 mühendis-hafta |
+| P3 | Onaylanan arka uçlarda GC köklerinin çözümlenmesini, erişilebilirliği ve toplama davranışının modelle uyumunu ispatlamak. | 3–6 |
+| P4 | Onaylanan geçiş profilinde temizleme çağrılarını, ters kayıt sırasını, sonlanma kimliğini ve ilerlemeyi ispatlamak. | 5–9 |
+| P5 | Onaylanan sınırlar içinde kaynak korunmasını ve başarısız ayırmada önceki duruma dönüşü ispatlamak. | 4–8 |
+| P6 | Aktarımlarda nesne kimliğinin aynen korunduğunu ispatlamak ve bağımsız olumsuz senaryoları genişletmek. | 3–6 |
+| P7 | VAL-05 ve RSS-13 için üretim yalıtımı ve statik analiz kaynak sınırlarını tamamlamak. | 4–8 |
+| P8 | Performans protokolünü onaylayıp aday sürüm için kalibre edilmiş ölçümleri yapmak. | 2–5 |
+| P9 | Aday sürümün bütünleşik doğrulamasını çalıştırmak, gerekli rol imzalarını ve sürüm yetkisini almak. | 2–4 |
 
-## Progress calculation
+## Tamamlanma yüzdesi
 
-| Indicator | Result | Basis |
+| Gösterge | Sonuç | Hesaplama |
 | --- | ---: | --- |
-| R1 closure engineering work | **About 5%** | P1 midpoint weight is 3 of 44.5 engineer-weeks. Credit 70% of P1 for the completed assessment, reproducible evidence and review preparation. P2–P9 receive zero formal execution credit. The estimated weighted result is 2.1 / 44.5 = 4.7%. |
-| Sensitivity at midpoint effort | **4.0–5.4%** | Vary P1 credit from 60% to 80%. P1 credit is an explicit judgment. The range varies that assumption alone. |
-| Evidence-ready criteria | **19.6%** | 11 / 56 on the bound packet. |
-| Signed criteria | **0%** | 0 / 56. |
-| GAP, production PO and blocker closure | **0% each** | 0 / 12, 0 / 12 and 0 / 10. |
+| R1 kapanış mühendisliği | **Yaklaşık %5** | Yol haritasının orta değerlerine göre P1, toplam 44,5 mühendis-haftanın 3’ünü oluşturuyor. Değerlendirme, yeniden üretilebilir kanıt ve inceleme hazırlığı için P1’e %70 tamamlanma payı verdim. P2–P9’un resmî yürütme payı sıfır. Ağırlıklı tahmin 2,1 / 44,5 = %4,7. |
+| P1 varsayımına duyarlılık | **%4,0–%5,4** | İş yükü orta değeri sabitken P1 tamamlanma payı %60 ile %80 arasında değiştirildi. P1 payı mühendislik değerlendirmesine dayanıyor. |
+| Kanıtı incelemeye hazır ölçüt | **%19,6** | Mevcut kanıt paketinde 11 / 56. |
+| İmzalı ölçüt onayı | **%0** | 0 / 56. |
+| GAP, üretim PO ve engel kapanışı | **Her biri %0** | Sırasıyla 0 / 12, 0 / 12 ve 0 / 10. |
 
-The engineering estimate excludes historical baseline effort and future-profile features. No timesheet or completed downstream proof package supports a more precise estimate. [Roadmap estimates](FINAL_ROADMAP.md)
+Mühendislik tahmini, temel sürüme ulaşmak için geçmişte harcanan emeği ve gelecekteki sürüm profillerinin özelliklerini kapsamıyor. Zaman kayıtları veya tamamlanmış sonraki ispat paketleri olmadan daha kesin bir oran vermek mümkün değil. [Yol haritası tahminleri](FINAL_ROADMAP.md)
 
-## Completion projection
+## Bitiş öngörüsü
 
-There is **no scheduled R1 release date** while scope approval and reviewer staffing are unresolved. The following are conditional planning windows. The clock starts when staffing is available and the project can proceed through the remaining P1 decisions toward P2. The critical path is P1 → P2 → P3 → P5 → P6 → P8 → P9, with P4 and P7 also required for integration.
+Kapsam onayı ve incelemeci takvimi belli olmadığı için **R1’in planlanmış bir yayın tarihi yok**. Aşağıdaki aralıklar koşullu planlama tahminidir. Süre, mühendisler hazır olduğunda ve proje kalan P1 kararları üzerinden P2’ye ilerleyebildiğinde başlar. Kritik yol P1 → P2 → P3 → P5 → P6 → P8 → P9. Bütünleştirme ayrıca P4 ve P7’nin tamamlanmasına bağlıdır.
 
-| Scenario | Working window | Illustrative date if work resumes 11 January 2027 |
+| Senaryo | Tahmini süre | Çalışma 11 Ocak 2027’de yeniden başlarsa |
 | --- | ---: | --- |
-| Two engineers with Rust and Lean expertise, available reviewers and planned overlap | **25–51 weeks** | **5 July 2027 to 3 January 2028**. Midpoint is **4 October 2027**. |
-| One full-time engineer, mostly sequential delivery, with reviewers available | **34–70 weeks** | **6 September 2027 to 15 May 2028**. |
+| Rust ve Lean uzmanlığına sahip iki mühendis, uygun incelemeciler ve planlanan paralel çalışma | **25–51 hafta** | **5 Temmuz 2027–3 Ocak 2028**. Aralığın ortası **4 Ekim 2027**. |
+| Tam zamanlı tek mühendis, ağırlıklı olarak sıralı yürütme ve uygun incelemeciler | **34–70 hafta** | **6 Eylül 2027–15 Mayıs 2028**. |
 
-The two-person band uses the roadmap's critical path with reserve. The one-person band rounds the remaining mostly sequential effort and reserve. The dates apply those week counts as calendar offsets and assume continuous staffing. Holidays, review queues, scope changes, and proof rework can extend them. The 11 January start is illustrative. The highest-impact schedule uncertainty is P2 feasibility, especially whether the relation can capture actual Rust executor transitions and exceptional edges. Re-estimate after the first checked production slice. [Roadmap dependencies and assumptions](FINAL_ROADMAP.md)
+İki kişilik aralık, yol haritasındaki kritik yol ve süre payına dayanıyor. Tek kişilik aralık, işlerin ağırlıklı olarak sıralı yapılacağı varsayımıyla kalan iş yükünü ve süre payını yuvarlıyor. Tarihler, bu hafta aralıklarının varsayımsal başlangıç tarihine eklenmesiyle hesaplandı. Tatiller, inceleme beklemeleri, kapsam değişiklikleri ve ispatların yeniden ele alınması takvimi uzatabilir. En önemli teknik belirsizlik, P2’deki bağıntının gerçek Rust yürütücü geçişlerini ve istisnai akışları kapsayıp kapsayamayacağı. İlk üretim örneği doğrulandıktan sonra tahmin güncellenmeli. [Yol haritası ve bağımlılıklar](FINAL_ROADMAP.md)
