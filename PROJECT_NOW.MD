@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [TYP-002 contextual inference replay](evidence/p1-typ002-contextual-inference/README.md) checks expected types for generic enum, record, and empty list expressions.
 The [TYP-002 recursive signature replay](evidence/p1-typ002-recursive-signatures/README.md) records the observed default Unit behavior and the remaining scope decision.
 The [TYP-001 generic compatibility replay](evidence/p1-typ001-generic-invariance/README.md) checks three paired generic binding and argument cases.
 The [SYN-001 source bytes replay](evidence/p1-syn001-source-bytes/README.md) checks line endings, UTF-8 and identifier diagnostics in both CLI modes.
