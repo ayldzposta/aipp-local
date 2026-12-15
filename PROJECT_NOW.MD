@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [PERF host preflight](evidence/p1-perf-host-prerequisites/README.md) records selected CPU telemetry and the current thermal admission checks without a timed workload.
 The [PERF point-estimate trial](evidence/p1-perf-point-estimate-policy/README.md) isolates a prospective observed-limit decision independently of confidence interval arithmetic.
 The [late P1 integration replay](evidence/p1-late-integration/README.md) combines ten recent replays and nine targeted Rust integration suites.
 The [TYP-004 type boundary replay](evidence/p1-typ004-option-result-types/README.md) checks both Optional and Result conversion directions and coalescing operand types.

@@ -1,0 +1,10 @@
+282781c46e504f48657a4bf72f5956495c09aa01
+Python 3.12.3
+{"allowed_cpus": [0, 1, 2, 3, 4, 5, 6, 7], "kernel": "6.11.11-061111-generic", "profile": {"/sys/devices/system/cpu/cpu7/cpufreq/scaling_driver": "intel_cpufreq", "/sys/devices/system/cpu/cpu7/cpufreq/scaling_governor": "schedutil", "/sys/devices/system/cpu/cpu7/cpufreq/scaling_max_freq": "3900000", "/sys/devices/system/cpu/cpu7/cpufreq/scaling_min_freq": "1600000", "/sys/devices/system/cpu/cpu7/topology/thread_siblings_list": "3,7", "/sys/devices/system/cpu/intel_pstate/no_turbo": "0", "/sys/devices/system/cpu/online": "0-7"}, "selected_cpu": 7}
+{"counter_entries": 16, "counters_equal": true, "host_guard": "PASS", "telemetry": {"/sys/class/thermal/thermal_zone0/temp": "27800", "/sys/class/thermal/thermal_zone1/temp": "29800", "/sys/class/thermal/thermal_zone2/temp": "65000", "/sys/devices/system/cpu/cpu7/cpufreq/scaling_cur_freq": "3748887", "/sys/devices/system/cpu/cpu7/cpufreq/scaling_governor": "schedutil"}}
+missing-sensor: CPU package sensor missing
+below-limit: ready
+at-limit: ready
+above-limit: benchmark temperature exceeds 75 C
+missing-counters: thermal counters missing
+HOST_PREREQUISITE_REPLAY_EXIT=0
