@@ -1,0 +1,43 @@
+f246b862eba72e081e458371b827cfc6c38b4cc5
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.07s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 optional-control run exit=0 stdout=b'7\n' stderr=b''
+echo2 optional-control run-mir exit=0 stdout=b'7\n' stderr=b''
+echo3 result-control run exit=0 stdout=b'1\n' stderr=b''
+echo4 result-control run-mir exit=0 stdout=b'1\n' stderr=b''
+echo5 result-to-optional run exit=1 stdout=b'' stderr=b'<source>:50..51: SEM003: type mismatch\n'
+echo6 result-to-optional run-mir exit=1 stdout=b'' stderr=b'<source>:50..51: SEM003: type mismatch\n'
+echo7 optional-to-result run exit=1 stdout=b'' stderr=b'<source>:52..53: SEM003: type mismatch\n'
+echo8 optional-to-result run-mir exit=1 stdout=b'' stderr=b'<source>:52..53: SEM003: type mismatch\n'
+echo9 coalesce-wrong-type run exit=1 stdout=b'' stderr=b'<source>:38..42: SEM003: type mismatch\n'
+echo10 coalesce-wrong-type run-mir exit=1 stdout=b'' stderr=b'<source>:38..42: SEM003: type mismatch\n'
+OPTION_RESULT_TYPE_REPLAY_EXIT=0
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 3.34s
+     Running tests/completion.rs (target/debug/deps/completion-3735ecb5cae73748)
+
+running 5 tests
+test result_err_cleanup ... ok
+test no_context ... ok
+test some ... ok
+test wrong_error_type ... ok
+test result_ok ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_managed.rs (target/debug/deps/mir_managed-e3a1cb3d65f0a344)
+
+running 8 tests
+test invalid_list ... ok
+test invalid_wrap ... ok
+test list ... ok
+test result_construction ... ok
+test nested ... ok
+test generic_list ... ok
+test optional ... ok
+test bounds ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+TARGETED_RUST_TEST_EXIT=0

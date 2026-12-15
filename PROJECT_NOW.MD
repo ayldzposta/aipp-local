@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [TYP-004 type boundary replay](evidence/p1-typ004-option-result-types/README.md) checks both Optional and Result conversion directions and coalescing operand types.
 The [RSS-13 gate verdict comparison](evidence/p1-rss13-gate-verdicts/README.md) checks ten isolated controls against current producer and source-runner logic.
 The [MIR cardinality probe](evidence/p1-rss13-mir-cardinality/README.md) isolates adjacent verifier and preparation limits for slots, blocks, and instructions.
 The [BEN-002 cross-root build replay](evidence/p1-ben002-cross-root-build/README.md) records the default path difference and matching normalized release outputs.
