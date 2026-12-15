@@ -1,6 +1,6 @@
 # AI++ — Autonomous Development Constitution
 
-**Document Version:** 1.0.0  
+**Document Version:** 1.1.0  
 **Project:** AI++ Programming Language and Compiler  
 **Project Root:** `/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/`  
 **Accepted Baseline:** v0.1.29.7.2.5.119-Fix1  
@@ -208,10 +208,12 @@ Investigate the root cause, implement a permitted correction and rerun the affec
 Continue the development cycle until:
 
 - Acceptance criteria are satisfied.
-- A genuine engineering blocker is identified.
+- A genuine engineering blocker prevents all remaining authorized work.
 - A mandatory constraint prevents further progress.
-- User approval is required.
+- Essential user approval is required and no independent authorized task can proceed.
 - Available resources are insufficient.
+
+An intermediate milestone, progress report, routine failure or non-blocking question is not a stop condition. Isolate blocked tasks and continue independent authorized work.
 
 Avoid repeating an identical failed approach.
 
@@ -241,7 +243,7 @@ Explicit approval is required before:
 - Promoting normative requirements.
 - Declaring production approval.
 
-Do not confuse autonomous development with unrestricted system access.
+Do not confuse autonomous development with unrestricted system access. These boundaries apply to the affected operation; continue independent authorized work while awaiting approval. Batch essential questions rather than interrupting for each routine decision.
 
 ---
 
@@ -777,7 +779,7 @@ For each approved work package:
 19. Update current project status.
 20. Prepare an acceptance report.
 21. Request independent acceptance.
-22. Wait for merge authorization.
+22. Wait for merge authorization before merging; continue other already authorized independent tasks where safe.
 
 Routine compilation and proof correction cycles should be autonomous.
 
@@ -916,11 +918,11 @@ Before starting .120 FCA:
 7. Verify Rust and Lean versions.
 8. Verify existing project management documents.
 9. Report any local migration inconsistencies.
-10. Obtain approval to begin FCA.
+10. Obtain approval to begin FCA if not already explicitly granted after migration acceptance.
 
 The proposed .120 FCA stage must assess existing closure obligations rather than introduce speculative features or unnecessary theorem expansion.
 
-Do not begin .120 implementation until the migration assessment is accepted.
+Do not begin .120 implementation until the migration assessment is accepted. Once the owner has explicitly accepted migration and authorized FCA, do not request the same approval again. This section is a historical startup checkpoint, not a recurring gate after documented acceptance. Recover the current authorized assignment from PROJECT_NOW.MD and actual evidence.
 
 ---
 
@@ -949,3 +951,37 @@ PRODUCTION APPROVAL = BLOCKED
 The ultimate objective is not to produce more development releases.
 
 The ultimate objective is to complete AI++ with demonstrable correctness, reproducible evidence and independently verified production readiness.
+
+---
+
+## 31. Autonomous Continuous Execution
+
+### 31.1 Authorization and scope
+
+An approved work package authorizes routine planning, implementation, local testing, debugging, permitted corrections, evidence generation and local commits within its scope. Do not ask for repeated approval of those operations. Sections 6, 8, 12, 14, 18, 22, 27 and 30 remain binding. Platform permissions cannot be overridden by this document.
+
+### 31.2 Execution loop
+
+Execute the complete authorized work package, not merely its first step. Continue from analysis to implementation to targeted verification, correction, integration verification and mandatory Full Gate. Do not end a turn solely because a plan, intermediate milestone, progress report, compilation error, proof failure or test failure has been reached. Use existing repository conventions and choose the smallest reversible correct solution for routine decisions. Record material assumptions.
+
+On failure, inspect actual diagnostics, identify the root cause, make a permitted correction and rerun the affected checks. Change strategy when evidence invalidates an approach. Do not repeat identical failed commands without a reason, weaken checks, or manufacture evidence.
+
+### 31.3 Blocker isolation
+
+Maintain a task dependency list. Record each blocker, its evidence, affected tasks, attempted remedies and the action needed to unblock it. Continue independent authorized tasks. Do not invent independent reviewers, trust registries, signatures or approvals. Missing P1 independent acceptance remains BLOCKED until genuine evidence is verified.
+
+### 31.4 Questions and stop conditions
+
+Read repository documents and inspect actual state before asking questions. Resolve low-risk reversible decisions within scope autonomously. Consolidate non-blocking questions into the final report. Ask only when an essential decision cannot be resolved from authoritative evidence or an approval boundary applies.
+
+Stop only when the authorized work is complete, all remaining work is genuinely blocked, an essential approval or security boundary prevents further progress, or actual tool, context, usage or resource limits prevent continuation. Never bypass those limits. Do not request a generic continue confirmation for already authorized work.
+
+### 31.5 Persistent checkpoints and recovery
+
+Update PROJECT_NOW.MD at meaningful milestones and before a planned stop with the approved objective, branch, completed and pending tasks, actual verification results, blockers, evidence paths and exact next executable action. On a new session, inspect actual repository state and recover the approved work package from this checkpoint. Do not repeat completed checks unnecessarily; rerun mandatory or invalidated checks. Never treat a checkpoint as independent acceptance.
+
+### 31.6 Completion and reporting
+
+Progress updates are informational, not approval gates. Continue execution after intermediate reports whenever tools and permissions permit. At completion, provide the consolidated report specified in Section 28, including actual results and unresolved blockers. Distinguish implementation completion, verification completion and independent acceptance. Production approval remains BLOCKED until Section 30 is satisfied.
+
+**Execution directive: EXECUTE, VERIFY, FIX, REPEAT, CONTINUE — within the approved scope and all mandatory boundaries.**
