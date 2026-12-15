@@ -1,0 +1,7 @@
+'AIpp.EWR.initialInvariant' does not depend on any axioms
+'AIpp.EWR.stepPreserve' depends on axioms: [propext, Quot.sound]
+'AIpp.EWR.runPreserve' depends on axioms: [propext, Quot.sound]
+'AIpp.EWR.terminalAccounting' depends on axioms: [propext, Quot.sound]
+'AIpp.EWR.dispatchLifo' does not depend on any axioms
+'AIpp.EWR.registrationFresh' does not depend on any axioms
+EWR connected frame replay PASS

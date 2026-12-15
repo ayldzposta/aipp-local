@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.TCR.sourceExact' does not depend on any axioms
+'AIpp.TCR.targetExact' does not depend on any axioms
+'AIpp.TCR.slotExact' does not depend on any axioms
+'AIpp.TCR.payloadExact' does not depend on any axioms
+'AIpp.TCR.aliasPreserve' does not depend on any axioms
+'AIpp.TCR.coordinatedReject' does not depend on any axioms
+'AIpp.TCR.interruptedNoCommit' does not depend on any axioms
+'AIpp.TCR.historyPreserve' does not depend on any axioms
+'AIpp.TCR.witness' does not depend on any axioms
+TCR strict audit: 9 exact theorem names and axiom sets PASS

@@ -1,0 +1,15 @@
+{
+  "axiom_log": [
+    "'AIpp.MIT.initialInvariant' does not depend on any axioms",
+    "'AIpp.MIT.stepPreserve' does not depend on any axioms",
+    "'AIpp.MIT.runPreserve' does not depend on any axioms",
+    "'AIpp.MIT.allocationFresh' does not depend on any axioms"
+  ],
+  "connected_runs": 3,
+  "copy_semantics": "OPEN",
+  "production_approval": "BLOCKED",
+  "retirement": "OPEN",
+  "rows": 18,
+  "universal_correspondence": "OPEN",
+  "witness_sha256": "6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17"
+}

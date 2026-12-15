@@ -1,0 +1,297 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "mappings": [
+    {
+      "limitation": "fuel not directly observed; no general runtime simulation",
+      "observation": "trace sequence projects consumed fuel for closed scalar loop",
+      "references": [
+        {
+          "anchor": "theorem conservation ",
+          "path": "formal/RTR.lean",
+          "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+        },
+        {
+          "anchor": "fn execute",
+          "path": "src/mir.rs",
+          "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+        },
+        {
+          "anchor": "fn fuel_instruction_boundary(",
+          "path": "tests/rtr2972581.rs",
+          "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+        }
+      ],
+      "state_or_property": "fuel remaining + consumed steps",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.RTR.conservation"
+    },
+    {
+      "limitation": "other RUN004 causes not modeled",
+      "observation": "100001 trace rows with RUN004 at final attempt",
+      "references": [
+        {
+          "anchor": "theorem rejectBudget ",
+          "path": "formal/RTR.lean",
+          "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+        },
+        {
+          "anchor": "fn run_exceptional_trace",
+          "path": "src/mir.rs",
+          "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+        },
+        {
+          "anchor": "fn fuel_terminator_boundary(",
+          "path": "tests/rtr2972581.rs",
+          "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+        }
+      ],
+      "state_or_property": "zero fuel rejection",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.RTR.rejectBudget"
+    },
+    {
+      "limitation": "not runtime rollback after GC",
+      "observation": "live count, bytes and prior payload unchanged on direct heap rejection",
+      "references": [
+        {
+          "anchor": "theorem rollback ",
+          "path": "formal/RTR.lean",
+          "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+        },
+        {
+          "anchor": "fn alloc_value",
+          "path": "src/heap.rs",
+          "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+        },
+        {
+          "anchor": "fn object_limit_identity(",
+          "path": "tests/rtr2972581.rs",
+          "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+        }
+      ],
+      "state_or_property": "rejected transaction leaves old count",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.RTR.rollback"
+    },
+    {
+      "limitation": "abstract count not heap identity or automatic collection",
+      "observation": "explicit graph collection fixtures",
+      "references": [
+        {
+          "anchor": "theorem historyPreserve ",
+          "path": "formal/AFR.lean",
+          "sha256": "c0a902e3fcfffdd50eb6b6ec8577b95814addb995fbb82e4fd949bbfeb80d2e4"
+        },
+        {
+          "anchor": "fn collect",
+          "path": "src/heap.rs",
+          "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+        },
+        {
+          "anchor": "fn explicit_collection_matrix(",
+          "path": "tests/afr2972574.rs",
+          "sha256": "972b5beb505b90be6669c59f9508c105a9b1e7d8345f58708fa831e4be139fe6"
+        }
+      ],
+      "state_or_property": "issued/live/reclaimed conservation",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.AFR.historyPreserve"
+    },
+    {
+      "limitation": "no general mapping from workload list to MIR",
+      "observation": "bounded countdown fixture with independent scalar replay",
+      "references": [
+        {
+          "anchor": "theorem historyRank ",
+          "path": "formal/PLR.lean",
+          "sha256": "f6679f5bd73b9e3638f246231909fc82b5952f8d5bf7ea0aeff765116116cd08"
+        },
+        {
+          "anchor": "fn run_exceptional_trace",
+          "path": "src/mir.rs",
+          "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+        },
+        {
+          "anchor": "fn countdown_progress(",
+          "path": "tests/plr2972576.rs",
+          "sha256": "f4f93f61fc0ba6d422011e1c84f0d866ac3abb79cdf945335bc9a89fafa451b9"
+        }
+      ],
+      "state_or_property": "rank decreases along finite run",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.PLR.historyRank"
+    },
+    {
+      "limitation": "Lean tag model does not represent MIR frames",
+      "observation": "scalar replay compares block, instruction and frame IDs",
+      "references": [
+        {
+          "anchor": "theorem simulation ",
+          "path": "formal/PRB.lean",
+          "sha256": "718ecbee3d683a72d084041dc94aebc1eae18fda264f1a2585aae8d86b633c85"
+        },
+        {
+          "anchor": "fn run_exceptional_trace",
+          "path": "src/mir.rs",
+          "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+        },
+        {
+          "anchor": "fn initial_and_scalar(",
+          "path": "tests/prb2972578.rs",
+          "sha256": "f8ad7a31e77ba7c8d790287d8b85086d635e54f64509aeedbaefe32431b5a81d"
+        }
+      ],
+      "state_or_property": "concrete tag erased to remaining count",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.PRB.simulation"
+    },
+    {
+      "limitation": "ordinal to handle binding derived from trace",
+      "observation": "distinct handles for equal payloads",
+      "references": [
+        {
+          "anchor": "theorem freshness ",
+          "path": "formal/MIO.lean",
+          "sha256": "2dee6f8beb5a85fa094a3b9d37f9a1e23e5650db4c6614cd737c0feecedc90e9"
+        },
+        {
+          "anchor": "fn alloc_value",
+          "path": "src/heap.rs",
+          "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+        },
+        {
+          "anchor": "fn fresh_equal_payload(",
+          "path": "tests/mio2972579.rs",
+          "sha256": "50affc9832fae348a21433e8eaa8645fb3f1a4e66cdd62e4c880097892a98a5e"
+        }
+      ],
+      "state_or_property": "fresh ordinal distinct from prior valid ordinal",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.MIO.freshness"
+    },
+    {
+      "limitation": "reflexivity is not a copy transition proof",
+      "observation": "fixture checks copied handle equality",
+      "references": [
+        {
+          "anchor": "theorem copyIdentity ",
+          "path": "formal/MIO.lean",
+          "sha256": "2dee6f8beb5a85fa094a3b9d37f9a1e23e5650db4c6614cd737c0feecedc90e9"
+        },
+        {
+          "anchor": "fn execute",
+          "path": "src/mir.rs",
+          "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+        },
+        {
+          "anchor": "fn alias_copy(",
+          "path": "tests/mio2972579.rs",
+          "sha256": "50affc9832fae348a21433e8eaa8645fb3f1a4e66cdd62e4c880097892a98a5e"
+        }
+      ],
+      "state_or_property": "reflexive encoding equality",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.MIO.copyIdentity"
+    },
+    {
+      "limitation": "Dispatch relation separate from Step; dynamic registration not represented",
+      "observation": "fixture observes dispatch IDs 2,1,0",
+      "references": [
+        {
+          "anchor": "theorem lifo ",
+          "path": "formal/ECFR.lean",
+          "sha256": "5db615900665cbb22a8361121d5a97e2e30732296240c377bd3ed088844ef88e"
+        },
+        {
+          "anchor": "fn execute",
+          "path": "src/mir.rs",
+          "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+        },
+        {
+          "anchor": "fn nested_unwind(",
+          "path": "tests/ecfr2972580.rs",
+          "sha256": "10a1c5db399d6fab469030131e2cd94761755e6a1c423865df6633a4ef404aed"
+        }
+      ],
+      "state_or_property": "abstract top dispatch",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.ECFR.lifo"
+    },
+    {
+      "limitation": "second panic and payload not represented",
+      "observation": "fixture checks aborted terminal and lifecycle events",
+      "references": [
+        {
+          "anchor": "theorem abortWitness ",
+          "path": "formal/ECFR.lean",
+          "sha256": "5db615900665cbb22a8361121d5a97e2e30732296240c377bd3ed088844ef88e"
+        },
+        {
+          "anchor": "fn execute",
+          "path": "src/mir.rs",
+          "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+        },
+        {
+          "anchor": "fn double_panic(",
+          "path": "tests/ecfr2972580.rs",
+          "sha256": "10a1c5db399d6fab469030131e2cd94761755e6a1c423865df6633a4ef404aed"
+        }
+      ],
+      "state_or_property": "abstract abort path",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.ECFR.abortWitness"
+    },
+    {
+      "limitation": "formal record not linked to runtime slot semantics",
+      "observation": "independent scalar MIR oracle checks transfer tuple",
+      "references": [
+        {
+          "anchor": "theorem payloadExact ",
+          "path": "formal/TCR.lean",
+          "sha256": "0cb613fe11fe97c4405e1f1ef64d64340a821c7e6c51287b3e8cdc92a3279a25"
+        },
+        {
+          "anchor": "fn tac_check",
+          "path": "src/semantic_correspondence.rs",
+          "sha256": "7103bcb41d528b01ab7449d79286d3123b2ca089123f2229afe0fd29c2ef04a0"
+        },
+        {
+          "anchor": "fn exact_scalar_transfer(",
+          "path": "tests/tcr2972575.rs",
+          "sha256": "82bf837087c75e5489a5798d8f9f0acdef9843f72687414aa8a72d5c61205110"
+        }
+      ],
+      "state_or_property": "transfer record payload preservation",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.TCR.payloadExact"
+    },
+    {
+      "limitation": "no universal exceptional CFG proof",
+      "observation": "fixture observes absent transfer and rejects injected transfer",
+      "references": [
+        {
+          "anchor": "theorem interruptedNoCommit ",
+          "path": "formal/TCR.lean",
+          "sha256": "0cb613fe11fe97c4405e1f1ef64d64340a821c7e6c51287b3e8cdc92a3279a25"
+        },
+        {
+          "anchor": "fn execute",
+          "path": "src/mir.rs",
+          "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+        },
+        {
+          "anchor": "fn interrupted_return_transfer(",
+          "path": "tests/tcr2972575.rs",
+          "sha256": "82bf837087c75e5489a5798d8f9f0acdef9843f72687414aa8a72d5c61205110"
+        }
+      ],
+      "state_or_property": "interrupted transfer cannot commit",
+      "status": "PARTIAL_MAPPING",
+      "theorem": "AIpp.TCR.interruptedNoCommit"
+    }
+  ],
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_po_closed": 0
+}

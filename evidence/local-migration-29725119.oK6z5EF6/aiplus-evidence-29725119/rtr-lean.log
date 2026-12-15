@@ -1,0 +1,18 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.RTR.conservation' does not depend on any axioms
+'AIpp.RTR.history' does not depend on any axioms
+'AIpp.RTR.monotone' does not depend on any axioms
+'AIpp.RTR.historyBudget' does not depend on any axioms
+'AIpp.RTR.failedNoStep' does not depend on any axioms
+'AIpp.RTR.zeroNoTick' does not depend on any axioms
+'AIpp.RTR.positiveNoReject' does not depend on any axioms
+'AIpp.RTR.rejectCount' does not depend on any axioms
+'AIpp.RTR.rejectBudget' does not depend on any axioms
+'AIpp.RTR.tickBudget' does not depend on any axioms
+'AIpp.RTR.tickCount' does not depend on any axioms
+'AIpp.RTR.drain' does not depend on any axioms
+'AIpp.RTR.rollback' does not depend on any axioms
+'AIpp.RTR.commitCharge' does not depend on any axioms
+'AIpp.RTR.rejectedSequence' does not depend on any axioms
+'AIpp.RTR.witness' does not depend on any axioms
+RTR strict audit: 16 exact theorem names and axiom sets PASS

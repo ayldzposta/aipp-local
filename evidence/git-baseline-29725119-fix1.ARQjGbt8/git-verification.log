@@ -1,0 +1,13 @@
+Git archive preflight exit code: 0
+Git init exit code: 0
+Git add and index verification exit code: 0
+Git commit exit code: 0
+Git commit verification exit code: 0
+Git fsck --full --strict: PASS
+Git branch: baseline/29725119-fix1
+Git root commit: 9bec66887555cf2b536c910904c1181c0298b27e
+Commit path set, file modes and blob SHA-256: 1198/1198 PASS
+Tracked worktree and Git index: clean
+Git remotes: 0
+Accepted source archive SHA-256: d82c0384007d291930f89f9872d6d50e744a85f94b837466aefb81c77aea81b2
+Accepted evidence archive SHA-256: ef8fbad1dea94c80cedfe46e0f214bae986b5584940ca7fffb5688f4a053f48a

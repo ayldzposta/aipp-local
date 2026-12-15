@@ -1,0 +1,8 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/mlr2972597.rs (/tmp/aiplus-vih-Q4RwyrQT/default/debug/deps/mlr2972597-2045262521d743be)
+
+running 1 test
+test connected_lifetime ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

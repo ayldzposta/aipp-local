@@ -1,0 +1,91 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_po_closed": 0,
+  "requirements": [
+    {
+      "description": "baseline archive binding",
+      "id": "FNR-01",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "source binding",
+      "id": "FNR-02",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "graph binding",
+      "id": "FNR-03",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "root inventory",
+      "id": "FNR-04",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "axiom inventory",
+      "id": "FNR-05",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "explicit unreviewed classification",
+      "id": "FNR-06",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "selected RTR positive premise witnesses",
+      "id": "FNR-07",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "selected PLR positive premise witnesses",
+      "id": "FNR-08",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "selected MIO positive premise witnesses",
+      "id": "FNR-09",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "selected negative premise classification",
+      "id": "FNR-10",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "mutation rejection",
+      "id": "FNR-11",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "historical regression",
+      "id": "FNR-12",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "universal premise satisfiability",
+      "id": "FNR-13",
+      "status": "OPEN"
+    },
+    {
+      "description": "universal reachability",
+      "id": "FNR-14",
+      "status": "OPEN"
+    },
+    {
+      "description": "cross-model consistency",
+      "id": "FNR-15",
+      "status": "OPEN"
+    },
+    {
+      "description": "production correspondence",
+      "id": "FNR-16",
+      "status": "OPEN"
+    }
+  ],
+  "review_scope": "187 roots inventoried; selected concrete premise witnesses only; universal non-vacuity OPEN",
+  "stage": "FNR"
+}

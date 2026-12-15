@@ -1,0 +1,17 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/tcr2972575.rs (/tmp/aiplus-vih-Q4RwyrQT/default/debug/deps/tcr2972575-ce8c36a965e912f7)
+
+running 10 tests
+test nested_return_transfer ... ok
+test exact_scalar_transfer ... ok
+test destination_slot_mutation ... ok
+test coordinated_transfer_mutation ... ok
+test panic_payload_transfer ... ok
+test source_frame_mutation ... ok
+test interrupted_return_transfer ... ok
+test cleanup_transfer_isolation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

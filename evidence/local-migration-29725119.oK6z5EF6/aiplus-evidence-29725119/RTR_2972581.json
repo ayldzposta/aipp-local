@@ -1,0 +1,190 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "RTR-01",
+      "name": "ECFR binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "RTR-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "RTR-03",
+      "name": "Resource schema",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-04",
+      "name": "Independent fuel oracle",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-05",
+      "name": "Fuel correspondence",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-06",
+      "name": "Exact fuel boundary",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-07",
+      "name": "Failure identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-08",
+      "name": "Allocation failure",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-09",
+      "name": "Attempt accounting",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-10",
+      "name": "Failed allocation atomicity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-11",
+      "name": "Rollback correspondence",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-12",
+      "name": "Resource event accounting",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-13",
+      "name": "Pending obligations",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-14",
+      "name": "Managed identity preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-15",
+      "name": "Root preservation",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-16",
+      "name": "Failure during cleanup",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-17",
+      "name": "Failure during unwind",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-18",
+      "name": "Failure during return",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-19",
+      "name": "Failure exclusivity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-20",
+      "name": "Terminal field completeness",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-21",
+      "name": "No false success",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-22",
+      "name": "Missing failure mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-23",
+      "name": "Duplicate failure mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-24",
+      "name": "Rollback mutation",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-25",
+      "name": "Coordinated mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-26",
+      "name": "Unsupported fail closed",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-27",
+      "name": "Formal conservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-28",
+      "name": "Formal budget monotonicity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-29",
+      "name": "Formal failure exclusion",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-30",
+      "name": "Formal rollback atomicity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-31",
+      "name": "Formal finite history",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-32",
+      "name": "Strict audit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-33",
+      "name": "Regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "RTR-34",
+      "name": "Universal resource refinement",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-35",
+      "name": "Universal failure atomicity",
+      "status": "OPEN"
+    },
+    {
+      "id": "RTR-36",
+      "name": "Mechanized linkage",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.81"
+}

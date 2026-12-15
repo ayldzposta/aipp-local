@@ -1,0 +1,8 @@
+{
+  "stage": "MLR",
+  "baseline": "96",
+  "scope": "direct Heap fixture, independent graph replay, abstract length monotonicity",
+  "production": "BLOCKED",
+  "universal_gc": "OPEN",
+  "mechanized_correspondence": "OPEN"
+}

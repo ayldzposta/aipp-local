@@ -1,0 +1,15 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cpr2972571.rs (/tmp/aiplus-vih-Q4RwyrQT/default/debug/deps/cpr2972571-a07d76b2acdb3a0e)
+
+running 8 tests
+test coordinated_frame_mutation ... ok
+test wrong_terminal ... ok
+test transfer_mutation ... ok
+test missing_terminal ... ok
+test panic_edge ... ok
+test abort ... ok
+test normal ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

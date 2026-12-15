@@ -1,0 +1,11 @@
+test_binding (prp_extended_audit_test.PRP.test_binding) ... ok
+test_extended (prp_extended_audit_test.PRP.test_extended) ... ok
+test_production_mutations (prp_extended_audit_test.PRP.test_production_mutations) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.531s
+
+OK
+PRC2 Phase B baseline PASS
+PRP Phase B baseline PASS
+PRP_TEST_EXIT_CODE=0

@@ -1,0 +1,6 @@
+'AIpp.FTS.sound' does not depend on any axioms
+'AIpp.FTS.complete' does not depend on any axioms
+'AIpp.FTS.canonicalLength' does not depend on any axioms
+'AIpp.FTS.lengthSound' does not depend on any axioms
+'AIpp.FTS.runSound' does not depend on any axioms
+FTS full chunk replay PASS; 300003 rows

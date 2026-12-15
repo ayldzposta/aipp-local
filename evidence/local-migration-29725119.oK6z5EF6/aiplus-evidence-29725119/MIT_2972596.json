@@ -1,0 +1,9 @@
+{
+  "stage": "MIT",
+  "baseline": "95",
+  "production_approval": "BLOCKED",
+  "normative_promotion": 0,
+  "formal_target": 4,
+  "scope": "normalized snapshot ordinal bounds",
+  "retirement": "OPEN"
+}

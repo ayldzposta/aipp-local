@@ -1,0 +1,19 @@
+{
+  "lean_output": [
+    "'AIpp.FTC.rowSound' does not depend on any axioms",
+    "'AIpp.FTC.tickSound' does not depend on any axioms",
+    "'AIpp.FTC.rejectSound' does not depend on any axioms",
+    "FTC Lean full trace PASS; 300003 rows"
+  ],
+  "production_approval": "BLOCKED",
+  "rows": 300003,
+  "sources": {
+    "formal/RTR.lean": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099",
+    "formal/ftc/FTC.lean": "d9b294ef1953b61def5db90355f98c5d463badb8f59b9c0d2b4b1f6651dfcdd2",
+    "formal/ftc_audit.py": "5140bb708d273e041551dcd9eb874253545c269a70f26c2eff9f5fe9c9dd3056",
+    "src/mir.rs": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196",
+    "tests/mcb2972587.rs": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+  },
+  "universal_correspondence": "OPEN",
+  "witness_sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+}

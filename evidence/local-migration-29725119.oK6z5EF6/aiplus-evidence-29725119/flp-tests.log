@@ -1,0 +1,12 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/flp2972569.rs (/tmp/aiplus-vih-Q4RwyrQT/default/debug/deps/flp2972569-19847ce506bca217)
+
+running 5 tests
+test empty_terminal ... ok
+test finite_drain ... ok
+test abort_terminal ... ok
+test nested_drain ... ok
+test truncated_trace ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

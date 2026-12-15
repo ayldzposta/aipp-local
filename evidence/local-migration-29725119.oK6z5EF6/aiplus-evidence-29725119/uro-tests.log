@@ -1,0 +1,17 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/uro2972572.rs (/tmp/aiplus-vih-Q4RwyrQT/default/debug/deps/uro2972572-cddd796e68ad8bbe)
+
+running 10 tests
+test dangling_and_stale ... ok
+test cyclic_heap_matrix ... ok
+test suspended_payload_cleanup ... ok
+test same_length_frame_substitution ... ok
+test coordinated_payload_substitution ... ok
+test duplicate_graph ... ok
+test edge_omission ... ok
+test exact_periodic ... ok
+test coordinated_root_graph ... ok
+test temporary_contract ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+

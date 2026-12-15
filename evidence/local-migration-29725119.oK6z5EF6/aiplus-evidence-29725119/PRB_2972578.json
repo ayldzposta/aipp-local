@@ -1,0 +1,150 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "PRB-01",
+      "name": "ECR7 binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "PRB-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "PRB-03",
+      "name": "Concrete trace schema",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-04",
+      "name": "Abstract control schema",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-05",
+      "name": "Projection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-06",
+      "name": "Supported transition inventory",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-07",
+      "name": "Fail closed",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-08",
+      "name": "Independent expected replay",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-09",
+      "name": "Initial correspondence",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-10",
+      "name": "Scalar refinement",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-11",
+      "name": "Branch refinement",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-12",
+      "name": "Frame creation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-13",
+      "name": "Return transfer",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-14",
+      "name": "Terminal correspondence",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-15",
+      "name": "Stutter classification",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-16",
+      "name": "Finite history",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-17",
+      "name": "State mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-18",
+      "name": "Transition mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-19",
+      "name": "Coordinated mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-20",
+      "name": "Formal single step",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-21",
+      "name": "Formal finite history",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-22",
+      "name": "Formal terminal",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-23",
+      "name": "Formal progress",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-24",
+      "name": "Strict audit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-25",
+      "name": "Full regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "PRB-26",
+      "name": "Universal production refinement",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRB-27",
+      "name": "Managed identity",
+      "status": "OPEN"
+    },
+    {
+      "id": "PRB-28",
+      "name": "Cross backend",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.78"
+}

@@ -1,0 +1,39 @@
+{
+  "witness_sha256": "08a0029a5b9b1b08183acd8370bc73742526857dffb5654c427e0517ae99a5d5",
+  "source_sha256": {
+    "formal/mlr/MLR.lean": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8",
+    "formal/gld/GLD.lean": "70dbda66088926fd2594fcc079a180f887fc0d0ad0005d127832807e92c29c51",
+    "formal/dcp/DCP.lean": "a08e5859d59b64dffa4dcb05c8e08c7d7ef55a84cd313b0655efb25cd1d501c1"
+  },
+  "theorems": [
+    "AIpp.DCP.Pure.numericSound",
+    "AIpp.DCP.Pure.numericComplete",
+    "AIpp.DCP.Pure.canonicality",
+    "AIpp.DCP.Pure.roundtrip",
+    "AIpp.DCP.Pure.sequenceRoundtrip"
+  ],
+  "primitive_names": [
+    "digit",
+    "parseDigits",
+    "pureToNat",
+    "splitChars",
+    "pureSplit",
+    "number",
+    "numbers",
+    "refs",
+    "parse",
+    "decode",
+    "decodeRows",
+    "NumericWire",
+    "Compatible"
+  ],
+  "differential_numeric": 4106,
+  "differential_rows": 18,
+  "differential_sequences": 1,
+  "numeric_cases": 4097,
+  "numeric_negative": 9,
+  "row_positive": 4,
+  "row_negative": 7,
+  "scope": "pure decoder conditional parser compatibility; historical semantic equivalence OPEN; independent row grammar OPEN; universal correspondence OPEN",
+  "production_approval": "BLOCKED"
+}

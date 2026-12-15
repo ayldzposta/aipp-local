@@ -1,0 +1,48 @@
+{
+    "editor.fontSize": 16,
+    "terminal.integrated.fontSize": 16,
+    "editor.formatOnSave": false,
+    "files.autoSave": "off",
+
+    "git.autofetch": false,
+    "git.confirmSync": true,
+    "git.enableSmartCommit": false,
+
+    "terminal.integrated.env.linux": {
+        "RUSTUP_TOOLCHAIN": "1.75.0",
+        "PATH": "${env:HOME}/.elan/bin:${env:PATH}"
+    },
+
+    "files.exclude": {
+        "**/target": true,
+        "**/__pycache__": true,
+        "**/evidence-v*": true,
+        "**/old_verify-locals": true,
+        "**/old_evidence_uploads": true,
+        "**/old_evidences": true,
+        "**/audit-history": true,
+        "**/*-CANDIDATE.md": true,
+        "**/*-NOTES.md": true
+    },
+
+    "files.watcherExclude": {
+        "**/target/**": true,
+        "**/__pycache__/**": true,
+        "**/.git/objects/**": true,
+        "**/audit-history/**": true,
+        "**/evidence-v*/**": true,
+        "**/old_evidences/**": true,
+        "**/old_evidence_uploads/**": true,
+        "**/old_verify-locals/**": true
+    },
+
+    "search.exclude": {
+        "**/target": true,
+        "**/__pycache__": true,
+        "**/audit-history": true,
+        "**/evidence-v*": true,
+        "**/old_evidences": true,
+        "**/old_evidence_uploads": true,
+        "**/old_verify-locals": true
+    }
+}

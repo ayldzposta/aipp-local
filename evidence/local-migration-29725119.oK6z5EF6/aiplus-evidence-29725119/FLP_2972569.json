@@ -1,0 +1,110 @@
+{
+  "formal_baseline": 82,
+  "gaps_closed": 0,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "FLP-01",
+      "name": "ELC acceptance binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "FLP-02",
+      "name": "Closed drain phase",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "FLP-03",
+      "name": "Ranking function",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "FLP-04",
+      "name": "Strict decrease",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "FLP-05",
+      "name": "Terminal no step",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "FLP-06",
+      "name": "Progress",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "FLP-07",
+      "name": "Finite drain witness",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "FLP-08",
+      "name": "Local LIFO",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "FLP-09",
+      "name": "Registration uniqueness",
+      "status": "OPEN"
+    },
+    {
+      "id": "FLP-10",
+      "name": "At-most-once dispatch",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "FLP-11",
+      "name": "Terminal disposition",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "FLP-12",
+      "name": "Interrupted transfer progress",
+      "status": "OPEN"
+    },
+    {
+      "id": "FLP-13",
+      "name": "Nested runtime fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "FLP-14",
+      "name": "Abort fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "FLP-15",
+      "name": "Adversarial trace truncation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "FLP-16",
+      "name": "Formal exact audit",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "FLP-17",
+      "name": "Full regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "FLP-18",
+      "name": "MSRV and freeze",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "FLP-19",
+      "name": "Production refinement",
+      "status": "OPEN"
+    },
+    {
+      "id": "FLP-20",
+      "name": "Residual assessment",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.69"
+}

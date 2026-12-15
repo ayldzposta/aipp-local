@@ -1,0 +1,6 @@
+{
+  "witness_sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264",
+  "generated_sha256": "4e27611e9a77d39bd82ded1dcb724486c5d9b5c30c85101dbb243e9241bd841d",
+  "primitive_steps": 11,
+  "scope": "fixed fixture, Python decoding trusted, no universal correspondence"
+}

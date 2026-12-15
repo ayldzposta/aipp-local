@@ -1,0 +1,8 @@
+{
+  "stage": "LCP",
+  "baseline": "97-Fix2",
+  "scope": "fixed fixture connected Run",
+  "production": "BLOCKED",
+  "universal_gc": "OPEN",
+  "decoder_soundness": "OPEN"
+}

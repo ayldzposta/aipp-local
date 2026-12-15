@@ -1,0 +1,1481 @@
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local)
+warning: unused import: `Heap`
+ --> tests/mcb_mio2972590.rs:2:81
+  |
+2 | use aiplus::{mir::{self,Mir,Block,Inst,Term,Value},semantic::Type,heap::{Handle,Heap},exceptional_machine::{TraceStep,PanicState}};
+  |                                                                                 ^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: `aiplus` (test "mcb_mio2972590") generated 1 warning (run `cargo fix --test "mcb_mio2972590"` to apply 1 suggestion)
+    Finished test [unoptimized + debuginfo] target(s) in 3m 17s
+     Running unittests src/lib.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/aiplus-a49a6ac13a31fbc8)
+
+running 80 tests
+test heap_provenance::tests::temporary_release_and_stale_edges ... ok
+test esl::ecp_certificate_mutations ... ok
+test esl::its_exceptional_mutation_and_scope ... ok
+test esl::ecp_liveness_certificate_mutation ... ok
+test esl::its_independent_panic ... ok
+test esl::ipv_liveness_and_scope ... ok
+test esl::ipv_root_projection_differential ... ok
+test mir::afc_coordinated_collection ... ok
+test mir::afc_infeasible_branch ... ok
+test mir::aca_coordinated_resource_history ... ok
+test mir::afc_premature_cut ... ok
+test mir::afc_scalar_destination_invalid ... ok
+test mir::afc_coordinated_charge ... ok
+test mir::afc_file_read_matrix ... ok
+test mir::cfr_cleanup_failure ... ok
+test mir::cfp_branch_prediction ... ok
+test mir::cfr_concrete_failure ... ok
+test mir::cfp_recipe_matrix ... ok
+test mir::cfp_loop_prediction ... ok
+test mir::dlc_interruption_and_abort ... ok
+test mir::cpi_managed_return_cleanup ... ok
+test mir::eca_repeated_invocation ... ok
+test mir::afc_periodic_rollback ... ok
+test mir::efp_noncapacity_scope ... ok
+test mir::eca_frame_history_and_budget ... ok
+test mir::fcs_pressure_causes ... ok
+test mir::dlc_recursive_conservation ... ok
+test mir::fcs_strict_failure ... ok
+test mir::cfp_periodic_and_both ... ok
+test mir::efp_cleanup_prediction ... ok
+test mir::frs_multiframe_cleanup ... ok
+test mir::aca_recursive_identity_and_payload ... ok
+test mir::frs_runtime_byte_limits ... ok
+test mir::frc_fallback_reject_precise ... ok
+test mir::efp_multiframe_abort ... ok
+test mir::hda_dead_destination ... ok
+test mir::hsr_prior_pressure_rollback ... ok
+test mir::frs_request_matrix ... ok
+test mir::hda_retained_destination ... ok
+test mir::ifp_collection_and_limits ... ok
+test mir::ifp_unsupported_scope ... ok
+test mir::lazy_pressure_tests::observed_pressure_edges ... ok
+test mir::lazy_pressure_tests::exact_pressure_pins_prospective_edges ... ok
+test mir::ich_pressure_history ... ok
+test mir::ifp_first_failure ... ok
+test mir::mfp_callee_failure ... ok
+test mir::mac_cleanup_abort ... ok
+test mir::mfp_managed_return ... ok
+test mir::mfp_suspended_caller ... ok
+test mir::mac_file_partial_rejection ... ok
+test mir::aca_successful_collection_history ... ok
+test mir::nci_nested_double_panic ... ok
+test mir::prc_failure_causes ... ok
+test mir::olf_failure_correspondence ... ok
+test mir::nci_nested_lifo ... ok
+test mir::nci_interrupted_return ... ok
+test mir::pva_recursive_success ... ok
+test mir::pva_scalar_payloads ... ok
+test mir::roc_actual_abort ... ok
+test mir::rca_recursive_managed_return ... ok
+test mir::rta_recursive_scalar ... ok
+test mir::pac_fallback_exact_request ... ok
+test mir::rca_recursive_unwind_capacity ... ok
+test mir::rta_scalar_failure ... ok
+test mir::rta_scalar_overwrite ... ok
+test mir::slr_dead_alias ... ok
+test mir::slr_managed_wrap ... ok
+test mir::slr_pruned_destination ... ok
+test mir::tac_interrupted_managed_return ... ok
+test mir::slr_file_read_partial ... ok
+test mir::tor_actual_allocation_rejection ... ok
+test mir::ich_periodic_pressure_history ... ok
+test resource_accounting::pac_portable_units ... ok
+test mir::usc_actual_pressure_pair_removal ... ok
+test mir::tac_retained_destination_differential ... ok
+test mir::tac_result_propagation_identity ... ok
+test mir::rrf_fallback_pressure ... ok
+test mir::prc_success_conservation ... ok
+test mir::rrf_root_map_budget ... ok
+test mir::frc_fallback_natural_graph ... ok
+
+test result: ok. 80 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.50s
+
+     Running unittests src/main.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/aiplus-be9c5bd4b5af4cd6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/afr2972574.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/afr2972574-290063d1313905b5)
+
+running 8 tests
+test portable_units ... ok
+test repeat_rejection_then_success ... ok
+test stale_edge_rejection ... ok
+test zero_capacity ... ok
+test coordinated_alias_mutation ... ok
+test byte_limit_after_reclaim ... ok
+test pressure_object_limit ... ok
+test explicit_collection_matrix ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/aggregates.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/aggregates-43d89091a617483f)
+
+running 9 tests
+test enum_missing_context ... ok
+test enum_mismatch ... ok
+test contextual_record ... ok
+test concrete_layouts ... ok
+test mismatch ... ok
+test inferred_record ... ok
+test enum_context ... ok
+test repeated_parameter ... ok
+test nested_generic_function ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/arc2972562.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/arc2972562-8fff456cf15f8121)
+
+running 10 tests
+test active_byte_boundary ... ok
+test arena_byte_boundary ... ok
+test active_heap_rollback_matrix ... ok
+test arena_heap_rollback_matrix ... ok
+test portable_units_matrix ... ok
+test forged_pressure ... ok
+test forged_before ... ok
+test budget_rejection ... ok
+test forged_after ... ok
+test production_success ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.67s
+
+     Running tests/arena279.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/arena279-cd2fd4025f8fece2)
+
+running 4 tests
+test cycle ... ok
+test budget_atomic ... ok
+test stale_and_foreign ... ok
+test pressure ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/completion.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/completion-af742572488380c4)
+
+running 5 tests
+test no_context ... ok
+test some ... ok
+test wrong_error_type ... ok
+test result_ok ... ok
+test result_err_cleanup ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/core_closure.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/core_closure-c2d6b0af4d56e0af)
+
+running 8 tests
+test symbolic_body ... ok
+test duplicate_signature ... ok
+test wrong_argument ... ok
+test wrong_return ... ok
+test missing_rewrite ... ok
+test recursive_layout ... ok
+test layout_closure ... ok
+test nested_concrete ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+     Running tests/cpr2972571.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/cpr2972571-b6ade0072327af94)
+
+running 8 tests
+test coordinated_frame_mutation ... ok
+test missing_terminal ... ok
+test wrong_terminal ... ok
+test transfer_mutation ... ok
+test panic_edge ... ok
+test normal ... ok
+test abort ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ctr2972565.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ctr2972565-3e4dfb3b288d15bf)
+
+running 7 tests
+test stutter_observation_only ... ok
+test scalar_mutation ... ok
+test initial_projection ... ok
+test exceptional_witness ... ok
+test identity_mutation ... ok
+test scalar_output_witness ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.51s
+
+     Running tests/dcr297256.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/dcr297256-ec2cc900b6f4142f)
+
+running 6 tests
+test unhandled_accounting ... ok
+test double_panic_accounting ... ok
+test forged_suspended_root ... ok
+test combined_root_forgery ... ok
+test recursive_instances ... ok
+test small_state_oracle ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/debt27.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/debt27-2ee9c7ccc592d6ab)
+
+running 3 tests
+test close_alias_twice ... ok
+test repeated_quota_release ... ok
+test suspended_roots ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/decimal.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/decimal-00004d0225ed2899)
+
+running 14 tests
+test boundary_carry ... ok
+test exponent_bounds ... ok
+test negative_subnormal_tie ... ok
+test exact_add ... ok
+test exponent_literal ... ok
+test division ... ok
+test subnormal ... ok
+test multiply ... ok
+test ties_even ... ok
+test wide_intermediate ... ok
+test zero_rejected ... ok
+test nonterminating_rounded ... ok
+test wide_alignment ... ok
+test reference_corpus ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/eam297253.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/eam297253-0a958354b74c7238)
+
+running 7 tests
+test budget_fail_closed ... ok
+test malformed_cleanup ... ok
+test double_panic ... ok
+test normal_cleanup ... ok
+test unwind_cleanup ... ok
+test call_during_unwind ... ok
+test recursive_cutoff ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ecf284.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ecf284-ccbd920b182f11fd)
+
+running 6 tests
+test graph_panic_edge ... ok
+test reject_outer_pop ... ok
+test cleanup_calls ... ok
+test nested_cleanup ... ok
+test budget_end_to_end ... ok
+test recursive_unwind ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ecfr2972580.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ecfr2972580-f192f6e68bfc1f7a)
+
+running 16 tests
+test assert_unwind ... ok
+test double_panic ... ok
+test duplicate_dispatch ... ok
+test coordinated_history ... ok
+test interrupted_return ... ok
+test dynamic_registration ... ok
+test interrupted_transfer_mutation ... ok
+test missing_dispatch ... ok
+test normal ... ok
+test normal_cleanup_panics ... ok
+test non_lifo ... ok
+test reason_mutation ... ok
+test nested_unwind ... ok
+test pending_mutation ... ok
+test terminal_mutation ... ok
+test unsupported ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/ecs297252.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ecs297252-ec6abcbf226cd730)
+
+running 5 tests
+test guarded_panic ... ok
+test forged_ok_propagation ... ok
+test swapped_branch ... ok
+test canonical_propagation ... ok
+test differential_recursive ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ecv29723.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ecv29723-713d7a0e88b2df42)
+
+running 4 tests
+test reject_unbalanced_cleanup_return ... ok
+test unwind_projection ... ok
+test cleanup_paths ... ok
+test managed_error_payload ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests/ehp297258.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ehp297258-92797967711455a3)
+
+running 8 tests
+test provenance_positive ... ok
+test all_events_removed ... ok
+test allocation_edge_forgery ... ok
+test moved_event ... ok
+test missing_allocation ... ok
+test graph_edge_and_survivor ... ok
+test stale_allocation ... ok
+test duplicated_event ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/elc2972568.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/elc2972568-320decd09b9316db)
+
+running 6 tests
+test double_panic ... ok
+test interrupted_return ... ok
+test nested_unwind ... ok
+test lifo ... ok
+test composed_return ... ok
+test coordinated_mutation ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/elr2972517.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/elr2972517-32c819db9c7bfddb)
+
+running 6 tests
+test budget ... ok
+test terminal_injection ... ok
+test metadata ... ok
+test normal_root ... ok
+test unwind_live ... ok
+test suspended_root ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/erh2972551.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/erh2972551-fd93ec65a835103b)
+
+running 5 tests
+test explicit_terminal ... ok
+test terminal_forgery ... ok
+test reference_oracle ... ok
+test resequenced_duplicate ... ok
+test resequenced_reorder ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/esl2972511.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/esl2972511-73705a191d0d8a13)
+
+running 6 tests
+test temporary_protocol ... ok
+test budget ... ok
+test unwind ... ok
+test normal ... ok
+test managed ... ok
+test recursive ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ewr2972595.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ewr2972595-c11874b252bcde28)
+
+running 1 test
+test export_ewr_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/flp2972569.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/flp2972569-a35a999742662f39)
+
+running 5 tests
+test empty_terminal ... ok
+test finite_drain ... ok
+test abort_terminal ... ok
+test nested_drain ... ok
+test truncated_trace ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/frc293.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/frc293-08d29d8413f73a05)
+
+running 1 test
+test independent_decimal_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/fsa283.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/fsa283-3a1f7c2eb34549d2)
+
+running 5 tests
+test invalid ... ok
+test scoped_budget ... ok
+test local_state ... ok
+test overwrite ... ok
+test join ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/gc2711.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc2711-a72269d91d411468)
+
+running 4 tests
+test dense_swap_remove ... ok
+test invalid_root_atomic ... ok
+test repeated_cycles ... ok
+test sparse_sweep ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2712.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc2712-dc465f6416de1f2b)
+
+running 2 tests
+test profiled_cycle ... ok
+test profiled_invalid_root ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc2713.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc2713-2739f989d95cf648)
+
+running 1 test
+test runtime_gc_phases ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2716.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc2716-1a5801181ee97282)
+
+running 3 tests
+test payload_dropped_once ... ok
+test threshold_and_profile_equivalence ... ok
+test all_small_survival_patterns ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc2717.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc2717-813ef5ec88649a59)
+
+running 1 test
+test detailed_batch_patterns ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2718.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc2718-cc5e541ad5c1fccd)
+
+running 2 tests
+test transitive_and_threshold ... ok
+test mortality_patterns ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2719.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc2719-9e3b56f799d2eea1)
+
+running 2 tests
+test destructor_panic ... ok
+test variants ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/gc2720.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc2720-7b0df01ec129cfa5)
+
+running 1 test
+test repeated_cycles ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc274.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc274-e7c8ea1cb0671eac)
+
+running 2 tests
+test lazy_cleanup ... ok
+test lazy_scan ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/gc_runtime.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/gc_runtime-a0381ff7b3729872)
+
+running 7 tests
+test alias_survives ... ok
+test defer_root ... ok
+test call_temporary ... ok
+test nested_list ... ok
+test allocation_pressure ... ok
+test return_survives_defer_collection ... ok
+test argument_survives_collection ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/generic.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/generic-60cbf54c3265fffa)
+
+running 4 tests
+test unsupported_operation ... ok
+test mismatch ... ok
+test list ... ok
+test identity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hac2972567.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/hac2972567-8845c554fd1a4c1c)
+
+running 7 tests
+test allocation_and_transitive_reclaim ... ok
+test adversarial_charges ... ok
+test edge_update_rollback ... ok
+test overflow ... ok
+test exact_budget_and_zero_commit ... ok
+test portable_contract ... ok
+test pressure_then_reject ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hardening.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/hardening-7e93b17859c5fde3)
+
+running 11 tests
+test invalid_quota ... ok
+test quota ... ok
+test pinned_root ... ok
+test missing_instance ... ok
+test invalid_string_op ... ok
+test nested ... ok
+test linked_generic ... ok
+test recursive ... ok
+test strings ... ok
+test result_cleanup ... ok
+test successful_read ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.45s
+
+     Running tests/heap.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/heap-e0d3237de06f491d)
+
+running 5 tests
+test foreign_handle ... ok
+test limit ... ok
+test rooted_cycle ... ok
+test stale_root ... ok
+test reuse_capacity ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/heap278.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/heap278-e6b2d90b54c6221f)
+
+running 3 tests
+test stale ... ok
+test foreign ... ok
+test pressure ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ies297259.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ies297259-83372d2b74d1c7ef)
+
+running 8 tests
+test pressure_pair_removal ... ok
+test resource_overflow ... ok
+test double_panic ... ok
+test oracle_mismatch ... ok
+test differential_matrix ... ok
+test recursive_normal ... ok
+test result_propagation ... ok
+test recursive_unwind ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ilc2972573.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ilc2972573-489b7d7c26445c22)
+
+running 10 tests
+test duplicate_registration ... ok
+test double_dispatch ... ok
+test non_lifo ... ok
+test double_panic ... ok
+test normal ... ok
+test coordinated_mutation ... ok
+test nested_unwind ... ok
+test interrupted_return ... ok
+test missing_terminal ... ok
+test finite_histories ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/ils297257.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ils297257-3934dcbaeee23871)
+
+running 6 tests
+test slot_join ... ok
+test independent_live_use ... ok
+test budget_failure ... ok
+test runtime_identity_forgery ... ok
+test scalar_oracle ... ok
+test actual_safepoint ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/ir.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ir-3b808a50221bc666)
+
+running 1 test
+test concrete_body ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ira2972566.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ira2972566-61ee8a40dafa08dd)
+
+running 9 tests
+test exceptional_cleanup ... ok
+test frame_and_payload ... ok
+test missing_root ... ok
+test file_fallback_no_periodic ... ok
+test coordinated_edge_omission ... ok
+test mode_mutation ... ok
+test spurious_root ... ok
+test unreachable_handle_substitution ... ok
+test exact_roots_and_transitive ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/lat275.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/lat275-371eb6c84201de41)
+
+running 4 tests
+test adaptive_panic ... ok
+test adaptive_scans ... ok
+test adaptive_suspended ... ok
+test adaptive_cleanup ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/lcc2972559.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/lcc2972559-65603901a9fc9ea6)
+
+running 12 tests
+test nested_abort_conservation ... ok
+test duplicate_registration ... ok
+test missing_terminal ... ok
+test nested_unwind_order ... ok
+test interruption ... ok
+test budget_and_output ... ok
+test normal_nested_order ... ok
+test missing_completion ... ok
+test wrong_frame ... ok
+test wrong_dispatch_identity ... ok
+test wrong_reason ... ok
+test recursive_return_order ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.46s
+
+     Running tests/lexer.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/lexer-0fa49ce7f7e88235)
+
+running 15 tests
+test bad_escape ... ok
+test bad_string ... ok
+test comments ... ok
+test block ... ok
+test continuation ... ok
+test crlf ... ok
+test empty ... ok
+test explicit ... ok
+test grouping ... ok
+test invalid_utf8 ... ok
+test keywords ... ok
+test longest ... ok
+test numeric_kinds ... ok
+test unicode ... ok
+test unicode_id ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lifecycle26.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/lifecycle26-85968c2d2488d66d)
+
+running 6 tests
+test alias_drop ... ok
+test orphan_cleanup_end ... ok
+test unbalanced_cleanup ... ok
+test cleanup_order ... ok
+test quota_reuse ... ok
+test loop_join ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/lpc2972515.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/lpc2972515-1255b8a1954ce8d0)
+
+running 5 tests
+test event_reason ... ok
+test coordinated_site ... ok
+test registration_substitution ... ok
+test event_sequence ... ok
+test canonical_recursive ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lrc29725104.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/lrc29725104-b2ca42e7d731a1fa)
+
+running 1 test
+test runtime_lifetime_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/mac2972522.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mac2972522-acee50ca4c2f9da7)
+
+running 3 tests
+test wrong_wrapper ... ok
+test missing_intermediate ... ok
+test file_wrappers ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mcb2972587.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mcb2972587-37bfeb4540cf1a2f)
+
+running 1 test
+test export_mcb_witnesses ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.04s
+
+     Running tests/mcb_ecfr2972591.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mcb_ecfr2972591-542b6904be64f06e)
+
+running 1 test
+test export_cleanup_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.85s
+
+     Running tests/mcb_mio2972590.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mcb_mio2972590-7727adb390373d65)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mem277.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mem277-28d61206dcb5435d)
+
+running 3 tests
+test cached_managed ... ok
+test scalar_calls ... ok
+test managed_frame_reuse ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.46s
+
+     Running tests/memory_budget.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/memory_budget-2fa9732e2ecfcbf1)
+
+running 6 tests
+test live_edges ... ok
+test overflow ... ok
+test edge_update_atomic ... ok
+test oversized ... ok
+test reclaim ... ok
+test pressure ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mio2972579.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mio2972579-6318f3abfeef11e0)
+
+running 14 tests
+test alias_copy ... ok
+test edge_multiplicity ... ok
+test fresh_equal_payload ... ok
+test multiplicity ... ok
+test alias_mutation ... ok
+test coordinated_mutation ... ok
+test collision ... ok
+test argument_identity ... ok
+test no_handle_reuse ... ok
+test stale_heap_handle ... ok
+test unsupported ... ok
+test overwrite ... ok
+test root_slots ... ok
+test return_identity ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/mir.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mir-762dbb5f39972ae6)
+
+running 18 tests
+test bad_type ... ok
+test bad_target ... ok
+test invalid_call_target ... ok
+test missing_terminator ... ok
+test invalid_return_type ... ok
+test overflow ... ok
+test explicit_unit ... ok
+test scalar_generic ... ok
+test factorial ... ok
+test recursive_depth_limit ... ok
+test mutual_recursion ... ok
+test uninitialized_join ... ok
+test unsupported ... ok
+test verifier_limit ... ok
+test scalar_calls ... ok
+test short_circuit ... ok
+test source_span ... ok
+test equivalence ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.62s
+
+     Running tests/mir_cleanup.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mir_cleanup-6fc94a3fb80f1b43)
+
+running 10 tests
+test invalid_enum_layout ... ok
+test invalid_field_layout ... ok
+test invalid_record_layout ... ok
+test defer_lifo ... ok
+test defer_loop ... ok
+test defer_return ... ok
+test defer_capture ... ok
+test defer_scope ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.92s
+
+     Running tests/mir_managed.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mir_managed-5edbaa7f3878bd28)
+
+running 8 tests
+test invalid_wrap ... ok
+test invalid_list ... ok
+test list ... ok
+test bounds ... ok
+test nested ... ok
+test generic_list ... ok
+test optional ... ok
+test result_construction ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.60s
+
+     Running tests/mir_nominal.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mir_nominal-624adf3e9466e18b)
+
+running 5 tests
+test record_field ... ok
+test generic_enum ... ok
+test generic_record ... ok
+test result_try_ok ... ok
+test result_try_err ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_resources.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mir_resources-9e244c0f983559f1)
+
+running 9 tests
+test invalid_file_close ... ok
+test linked_mir ... ok
+test text_utf8 ... ok
+test file_missing ... ok
+test file_alias ... ok
+test file_panic ... ok
+test file_defer ... ok
+test file_closed_read ... ok
+test file_gc ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running tests/mir_unwind.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mir_unwind-08937278dd340d1f)
+
+running 7 tests
+test cleanup_underflow_rejected ... ok
+test panic_defer ... ok
+test assert_cleanup ... ok
+test panic_normal_defer ... ok
+test panic_double ... ok
+test panic_frames ... ok
+test panic_gc_roots ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/mit2972596.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mit2972596-c805ebe2f0dff5ef)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mlr2972597.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/mlr2972597-e7596627f0edf085)
+
+running 1 test
+test connected_lifetime ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/modules.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/modules-4dd1b79b07b47154)
+
+running 11 tests
+test cycle ... ok
+test escape ... ok
+test graph ... ok
+test entry_enum_not_visible ... ok
+test entry_type_not_visible ... ok
+test linked_execution ... ok
+test missing_export ... ok
+test exported_factory_type ... ok
+test qualified_enum ... ok
+test unknown_qualified_type ... ok
+test qualified_generic_record ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/numeric.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/numeric-b60b4485932b2755)
+
+running 5 tests
+test byte_overflow ... ok
+test byte ... ok
+test float32 ... ok
+test float64 ... ok
+test ieee_zero ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/olf2972520.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/olf2972520-9bbbf207cc6c6a17)
+
+running 2 tests
+test success_not_failure ... ok
+test forged_failure ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/opt273.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/opt273-dab9cc6a8d363281)
+
+running 2 tests
+test scalar_no_gc ... ok
+test modes_agree ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/parser.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/parser-c8f43789aca81fae)
+
+running 6 tests
+test precedence ... ok
+test right_assoc ... ok
+test syntax_not_types ... ok
+test invalid ... ok
+test valid ... ok
+test nesting_limit ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/payload2710.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/payload2710-edcb98aec1740348)
+
+running 6 tests
+test foreign_payload ... ok
+test payload_lifetime ... ok
+test payload_budget ... ok
+test single_operations ... ok
+test mixed_single ... ok
+test nested_single ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+     Running tests/pcr2972558.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/pcr2972558-b8292700a3c9f3a0)
+
+running 10 tests
+test budget_exhaustion ... ok
+test branch_mutation ... ok
+test exact_return_mutation ... ok
+test frame_identity_mutation ... ok
+test old_destination_mutation ... ok
+test output_mutation ... ok
+test unsupported_rejected ... ok
+test terminal_mutation ... ok
+test truncated_trace ... ok
+test both_branches_and_panic ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/plr2972576.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/plr2972576-32caf765088fd881)
+
+running 10 tests
+test premature_terminal ... ok
+test budget_rejection ... ok
+test unsupported_rejection ... ok
+test stutter_rejection ... ok
+test countdown_progress ... ok
+test double_panic_terminal ... ok
+test bounded_recursion ... ok
+test interrupted_return_terminal ... ok
+test cleanup_progress ... ok
+test resource_exhaustion ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.75s
+
+     Running tests/prb2972578.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/prb2972578-0fabd24addd2baf3)
+
+running 12 tests
+test budget ... ok
+test state_mutation ... ok
+test stutter ... ok
+test branch_paths ... ok
+test coordinated_mutation ... ok
+test unsupported ... ok
+test terminal ... ok
+test transition_mutation ... ok
+test return_transfer ... ok
+test transfer_mutation ... ok
+test frame_creation ... ok
+test initial_and_scalar ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/prc2972560.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/prc2972560-005e01c66bde7e10)
+
+running 8 tests
+test independent_graph_matrix ... ok
+test wrong_collection_mode ... ok
+test budget_rejection ... ok
+test periodic_transitive ... ok
+test missing_roots ... ok
+test coordinated_child_omission ... ok
+test missing_survivor ... ok
+test missing_event ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/precise_gc.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/precise_gc-4005d9c976bc97a7)
+
+running 5 tests
+test branch_live ... ok
+test overwrite_live ... ok
+test call_live ... ok
+test loop_live ... ok
+test cleanup_live ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/prp29725119.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/prp29725119-7cea0b080c2c01f5)
+
+running 1 test
+test production_paths ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.84s
+
+     Running tests/psv297254.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/psv297254-7403d27d57cbc107)
+
+running 8 tests
+test malformed_cleanup ... ok
+test recursive_no_base ... ok
+test pending_context ... ok
+test budget_rejection ... ok
+test recursive_fixed_point ... ok
+test malformed_trace ... ok
+test managed_payload_trace ... ok
+test generated_small_cleanup_programs ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests/r1.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/r1-391624d975147a22)
+
+running 5 tests
+test missing_field ... ok
+test enum_values ... ok
+test record_parameter ... ok
+test optional_none ... ok
+test record ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/rcs29722.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rcs29722-8dc7857d1a260ec7)
+
+running 6 tests
+test forged_mir_handle ... ok
+test stale_and_foreign_handles ... ok
+test nested_double_panic ... ok
+test verifier_work_limit ... ok
+test propagated_managed_error_survives_cleanup ... ok
+test managed_return_survives_cleanup_pressure ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/resource.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/resource-367c6f08751568d4)
+
+running 1 test
+test alias_close ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource_language.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/resource_language-1b632493d565c7ac)
+
+running 8 tests
+test missing_file ... ok
+test closed_error ... ok
+test defer_alias ... ok
+test panic_cleanup ... ok
+test wrong_handle ... ok
+test read_and_alias ... ok
+test result_cleanup ... ok
+test gc_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/resource_security.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/resource_security-d8e0e1d9d91ace78)
+
+running 8 tests
+test absolute ... ok
+test directory ... ok
+test default_deny ... ok
+test grant_restored ... ok
+test traversal ... ok
+test symlink ... ok
+test both_default_deny ... ok
+test quota_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/rir2972518.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rir2972518-2b1915fb0806274b)
+
+running 6 tests
+test scalar ... ok
+test integrated ... ok
+test omission ... ok
+test identity ... ok
+test budget ... ok
+test managed_return ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rle2972516.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rle2972516-8050633b1cc456b2)
+
+running 7 tests
+test multi_frame_unwind ... ok
+test ledger_contract ... ok
+test double_panic_order ... ok
+test missing_event ... ok
+test reason_mutation ... ok
+test duplicate_event ... ok
+test identity_and_order ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+
+     Running tests/roc2972521.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/roc2972521-8511f7d5c84221dc)
+
+running 6 tests
+test identity ... ok
+test destination ... ok
+test integrated ... ok
+test order_and_duplicate ... ok
+test missing_created ... ok
+test budget ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rsc281.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rsc281-04a31f3c76bc719b)
+
+running 6 tests
+test shared_quota_and_accounting ... ok
+test payload_exactly_once ... ok
+test double_panic_subprocess ... ok
+test panic_resource_cleanup ... ok
+test interprocedural_aggregate_alias ... ok
+test result_resource_cleanup ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/rsc294.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rsc294-73f74c20378abbf7)
+
+running 3 tests
+test byte_budget ... ok
+test heap_cycle_roots ... ok
+test invalid_root_atomic ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rsp29724.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rsp29724-b68260a51e1f00c7)
+
+running 4 tests
+test shared_budget_rejection ... ok
+test exact_panic_target ... ok
+test duplicate_registration_identity ... ok
+test valid_large_cfg ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/rss285.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rss285-2374cc41722014c0)
+
+running 8 tests
+test double_panic_language ... ok
+test nested_budget_escape ... ok
+test cleanup_cycles ... ok
+test heap_cycles ... ok
+test execution_limits ... ok
+test resource_cycles ... ok
+test malformed_mir ... ok
+test filesystem_stress ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.30s
+
+     Running tests/rtr2972581.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rtr2972581-a9f0813bfddc36e9)
+
+running 18 tests
+test byte_limit ... ok
+test object_limit_identity ... ok
+test overflow_rejection ... ok
+test fuel_empty_loop ... ok
+test fuel_instruction_boundary ... ok
+test rejected_edge_update ... ok
+test rejection_then_recovery ... ok
+test fuel_terminator_boundary ... ok
+test unsupported ... ok
+test coordinated_position ... ok
+test zero_objects ... ok
+test pending_mutation ... ok
+test false_success ... ok
+test missing_failure ... ok
+test duplicate_failure ... ok
+test premature_failure ... ok
+test trailing_row ... ok
+test wrong_code ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.14s
+
+     Running tests/rtw2972514.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/rtw2972514-644cf3e5ba7c301e)
+
+running 5 tests
+test boundaries ... ok
+test missing_registration ... ok
+test terminal_witness ... ok
+test unwind_chain ... ok
+test recursive_chain ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/runtime.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/runtime-cb2dec5f64791abd)
+
+running 12 tests
+test arithmetic ... ok
+test bounds ... ok
+test cleanup ... ok
+test float32_supported ... ok
+test double_panic_stops_outer_cleanup ... ok
+test function ... ok
+test hello ... ok
+test panic_cleanup ... ok
+test list ... ok
+test short_circuit ... ok
+test loops ... ok
+test limits ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/runtime_safety.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/runtime_safety-2a07e3b38580633b)
+
+running 15 tests
+test bad_builtin ... ok
+test hard_link_denied ... ok
+test convert_bool ... ok
+test convert_int ... ok
+test convert_text ... ok
+test list_length ... ok
+test list_len ... ok
+test math_abs ... ok
+test list_pop ... ok
+test list_push ... ok
+test math_min ... ok
+test replace_empty ... ok
+test list_nested ... ok
+test math_max ... ok
+test replace_unicode ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/semantic.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/semantic-ef7ed1e55ee47876)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/specialize.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/specialize-afdcc98dffc2326a)
+
+running 3 tests
+test dedup ... ok
+test nested ... ok
+test growth ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/sra282.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/sra282-ab4079b4727145df)
+
+running 5 tests
+test invalid_mir ... ok
+test shared_lifetime ... ok
+test call_and_aggregate ... ok
+test branch_union ... ok
+test recursive_summary ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stb28.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/stb28-d88c4ba321da66fe)
+
+running 7 tests
+test grant_unwind ... ok
+test quota_alias_lifecycle ... ok
+test malformed_cleanup_target ... ok
+test malformed_span ... ok
+test cleanup_result_once ... ok
+test exhaustion_recovery ... ok
+test concurrent_symlink_swap ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/stdlib.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/stdlib-0e175839e9f34add)
+
+running 7 tests
+test assertion ... ok
+test panic ... ok
+test bad_types ... ok
+test math ... ok
+test lists ... ok
+test strings ... ok
+test example ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tcl2972513.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/tcl2972513-1e0422788271e87a)
+
+running 5 tests
+test skipped_transition ... ok
+test lifecycle_abort ... ok
+test lifecycle_history ... ok
+test transition_chain ... ok
+test reference_schedule ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tcr2972575.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/tcr2972575-75102f09381822c8)
+
+running 10 tests
+test nested_return_transfer ... ok
+test exact_scalar_transfer ... ok
+test panic_payload_transfer ... ok
+test source_frame_mutation ... ok
+test destination_slot_mutation ... ok
+test coordinated_transfer_mutation ... ok
+test interrupted_return_transfer ... ok
+test cleanup_transfer_isolation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+     Running tests/tef2972512.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/tef2972512-05ce785797a4362a)
+
+running 5 tests
+test shared_budget ... ok
+test recursive_dependency ... ok
+test typed_unwind ... ok
+test typed_return ... ok
+test typed_result ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.59s
+
+     Running tests/tor2972519.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/tor2972519-ffeefcff8e172827)
+
+running 6 tests
+test duplicate_attempt ... ok
+test byte_mutation ... ok
+test terminal_injection ... ok
+test integrated ... ok
+test missing_attempt ... ok
+test budget ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/trc2972561.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/trc2972561-32bc3273604836dc)
+
+running 10 tests
+test interrupted_no_commit ... ok
+test interrupted_forged_commit ... ok
+test scalar_substitution ... ok
+test result_propagation ... ok
+test coordinated_payload_return ... ok
+test recursive_exact_identity ... ok
+test coordinated_frame_lifecycle ... ok
+test same_type_return_substitution ... ok
+test missing_transfer ... ok
+test exact_budget ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/tsr297255.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/tsr297255-5fcdcb1a3c45c4d8)
+
+running 9 tests
+test recursive_worklist ... ok
+test empty ... ok
+test resequenced_skip ... ok
+test forged_depth ... ok
+test forged_call ... ok
+test missing_terminal ... ok
+test truncated ... ok
+test reordered ... ok
+test duplicated ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running tests/uce29725.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/uce29725-76ada0956b655db5)
+
+running 7 tests
+test canonical_body ... ok
+test direct_entry ... ok
+test duplicate_execution ... ok
+test wrong_identity ... ok
+test nested_unwind ... ok
+test nested_normal ... ok
+test continuation_root ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/ucv297251.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/ucv297251-be9fa8f1a164daed)
+
+running 13 tests
+test illegal_region_exit ... ok
+test interior_entry ... ok
+test invalid_exit_reason ... ok
+test invalid_payload_slot ... ok
+test payload_overwrite ... ok
+test typed_return_and_resume ... ok
+test recursive_double_panic ... ok
+test recursive_cleanup_during_unwind ... ok
+test typed_error_reason ... ok
+test nested_error_payload ... ok
+test recursive_unwind_roots ... ok
+test nested_return_roots ... ok
+test suspended_caller_roots ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/uro2972572.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/uro2972572-b85d2bcd0afd85e2)
+
+running 10 tests
+test dangling_and_stale ... ok
+test cyclic_heap_matrix ... ok
+test coordinated_payload_substitution ... ok
+test suspended_payload_cleanup ... ok
+test same_length_frame_substitution ... ok
+test duplicate_graph ... ok
+test exact_periodic ... ok
+test temporary_contract ... ok
+test coordinated_root_graph ... ok
+test edge_omission ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/usc2972510.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/usc2972510-c7983b78c6d2c345)
+
+running 8 tests
+test budget ... ok
+test arithmetic_panic ... ok
+test charge_forgery ... ok
+test handle_renaming ... ok
+test edge_forgery ... ok
+test alias_break ... ok
+test managed_return ... ok
+test periodic_removal ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/vm276.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/vm276-e04d2008eb38d3a3)
+
+running 4 tests
+test repeated ... ok
+test reject_invalid ... ok
+test managed_fallback ... ok
+test scalar_equivalence ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/wp01.rs (/tmp/aiplus-vih-Q4RwyrQT/combined/debug/deps/wp01-24b9de385b954930)
+
+running 2 tests
+test panic_cleanup ... ok
+test cleanup_profile ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests aiplus
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,24 @@
+2026-12-09T17:36:35+03:00
+PROJECT_DIR=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local
+RUSTUP_TOOLCHAIN=1.75.0
+GATE_COMMAND=bash -c (gate-runner.sh contents) $PWD/verify-local29725119.sh
+rustc 1.75.0 (82e1608df 2023-12-21)
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Python 3.12.3
+d2f146a1b66b81b0a94a5ea764894b4ce21128979881a8b79c60f89d215eec8c  verify-local29725119.sh
+81ebe30659df7ec82b350a5b758c0c6b82951a633bedbfff6887ab7d0e394eca  /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/gate-runner.sh
+ef8fbad1dea94c80cedfe46e0f214bae986b5584940ca7fffb5688f4a053f48a  audit-history/aiplus-evidence-29725119.zip
+--- verify-local29725119.sh	2026-12-09 12:43:52.000000000 +0300
++++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/gate-runner.sh	2026-12-09 17:36:35.584256981 +0300
+@@ -10,7 +10,7 @@
+ if v!='0.1.29-rc.7.2.5.119': raise SystemExit('verification script version mismatch')
+ print('Version preflight: '+v)
+ PREFLIGHT
+-E="$HOME/Desktop/aiplus-evidence-29725119"; mkdir "$E"
++E="${AIPP_MIGRATION_RUN_DIR:?}/aiplus-evidence-29725119"; mkdir "$E"
+ # Private workspace for all nested temporary allocations.
+ BASE=$(realpath -e -- "${VIH_TMPDIR:-${TMPDIR:-/tmp}}")
+ MIN=${VIH_MIN_FREE_GIB:-25}
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

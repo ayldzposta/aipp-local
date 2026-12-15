@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.FLP.decreases' does not depend on any axioms
+'AIpp.FLP.terminalNoStep' does not depend on any axioms
+'AIpp.FLP.progress' does not depend on any axioms
+'AIpp.FLP.drain' does not depend on any axioms
+'AIpp.FLP.lifo' does not depend on any axioms
+'AIpp.FLP.witness' does not depend on any axioms
+FLP strict audit: 6 exact theorem names and axiom sets PASS

@@ -1,0 +1,17 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/ilc2972573.rs (/tmp/aiplus-vih-Q4RwyrQT/default/debug/deps/ilc2972573-8c31159b5978472c)
+
+running 10 tests
+test double_dispatch ... ok
+test duplicate_registration ... ok
+test non_lifo ... ok
+test double_panic ... ok
+test coordinated_mutation ... ok
+test missing_terminal ... ok
+test interrupted_return ... ok
+test nested_unwind ... ok
+test normal ... ok
+test finite_histories ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+

@@ -1,0 +1,4 @@
+'AIpp.FTC.rowSound' does not depend on any axioms
+'AIpp.FTC.tickSound' does not depend on any axioms
+'AIpp.FTC.rejectSound' does not depend on any axioms
+FTC Lean full trace PASS; 300003 rows

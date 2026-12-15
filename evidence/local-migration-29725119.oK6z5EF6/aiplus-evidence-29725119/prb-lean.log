@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.PRB.simulation' does not depend on any axioms
+'AIpp.PRB.history' does not depend on any axioms
+'AIpp.PRB.decrease' does not depend on any axioms
+'AIpp.PRB.terminal' does not depend on any axioms
+'AIpp.PRB.progress' does not depend on any axioms
+'AIpp.PRB.noStutter' does not depend on any axioms
+'AIpp.PRB.accounting' does not depend on any axioms
+'AIpp.PRB.terminalExact' does not depend on any axioms
+'AIpp.PRB.tagErasure' does not depend on any axioms
+'AIpp.PRB.witness' does not depend on any axioms
+PRB strict audit: 10 exact theorem names and axiom sets PASS

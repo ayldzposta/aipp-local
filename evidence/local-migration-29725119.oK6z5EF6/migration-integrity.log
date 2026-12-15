@@ -1,0 +1,11 @@
+Archive SHA-256 PASS d82c0384007d291930f89f9872d6d50e744a85f94b837466aefb81c77aea81b2  /home/kuvars/Downloads/AIpp_Compiler_v0.1.29.7.2.5.119-Fix1.zip
+Archive SHA-256 PASS ef8fbad1dea94c80cedfe46e0f214bae986b5584940ca7fffb5688f4a053f48a  /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/audit-history/aiplus-evidence-29725119.zip
+Accepted evidence manifest PASS 303/303
+Phase A source binding PASS 15/15
+Current source inventory PASS 852/852
+Accepted source ZIP inventory matches working tree PASS 852/852
+Source ZIP missing files in working tree: []
+Source ZIP files with local differences: []
+old_verify-locals PASS 156/156 relative root copies match
+old_evidence_uploads PASS 80/80 relative root copies match
+old_evidences PASS 52/52 relative root copies match

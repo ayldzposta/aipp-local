@@ -1,0 +1,16 @@
+{
+  "theorems": [
+    "disjoint",
+    "deadAppend",
+    "retirePermanent",
+    "stepPermanent",
+    "runPermanent",
+    "noResurrection",
+    "conservation",
+    "freshLive",
+    "deadBound",
+    "freshNotDead"
+  ],
+  "source_sha256": "6e810833be7de809e864649b102f88c61e7badd78accce62120e4909291f4ca8",
+  "scope": "abstract MLR only; runtime correspondence open"
+}

@@ -1,0 +1,9 @@
+{
+  "stage": "LIP",
+  "baseline": "98",
+  "status": "PENDING",
+  "scope": "abstract MLR",
+  "production": "BLOCKED",
+  "runtime_correspondence": "OPEN",
+  "retirement_count_monotonicity": "OPEN"
+}

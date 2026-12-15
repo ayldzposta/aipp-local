@@ -1,0 +1,8 @@
+{
+  "witness_sha256": "08a0029a5b9b1b08183acd8370bc73742526857dffb5654c427e0517ae99a5d5",
+  "generated_sha256": "7339b4f6f6ae58061bb1716aad5f813873a68611ff9474bde218b1f33b7754a8",
+  "primitive_steps": 5,
+  "collection_records": 2,
+  "unchanged_collections": 1,
+  "scope": "fixed runtime projection; inferred retirement; universal linkage OPEN"
+}

@@ -1,0 +1,14 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.MIO.freshness' does not depend on any axioms
+'AIpp.MIO.oldValid' does not depend on any axioms
+'AIpp.MIO.newValid' does not depend on any axioms
+'AIpp.MIO.injectivity' does not depend on any axioms
+'AIpp.MIO.aliasForward' does not depend on any axioms
+'AIpp.MIO.aliasBackward' does not depend on any axioms
+'AIpp.MIO.distinct' does not depend on any axioms
+'AIpp.MIO.copyIdentity' does not depend on any axioms
+'AIpp.MIO.multiplicity' does not depend on any axioms
+'AIpp.MIO.history' does not depend on any axioms
+'AIpp.MIO.zeroFresh' does not depend on any axioms
+'AIpp.MIO.witness' does not depend on any axioms
+MIO strict audit: 12 exact theorem names and axiom sets PASS

@@ -1,0 +1,14 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/hac2972567.rs (/tmp/aiplus-vih-Q4RwyrQT/default/debug/deps/hac2972567-6b28a13f5f7a7a4f)
+
+running 7 tests
+test adversarial_charges ... ok
+test allocation_and_transitive_reclaim ... ok
+test edge_update_rollback ... ok
+test exact_budget_and_zero_commit ... ok
+test overflow ... ok
+test portable_contract ... ok
+test pressure_then_reject ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

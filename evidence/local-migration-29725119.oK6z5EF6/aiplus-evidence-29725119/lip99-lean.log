@@ -1,0 +1,14 @@
+'AIpp.MLR.retirementLength' does not depend on any axioms
+'AIpp.MLR.stepMonotone' does not depend on any axioms
+'AIpp.MLR.runMonotone' does not depend on any axioms
+'AIpp.LIP99.disjoint' does not depend on any axioms
+'AIpp.LIP99.deadAppend' does not depend on any axioms
+'AIpp.LIP99.retirePermanent' does not depend on any axioms
+'AIpp.LIP99.stepPermanent' does not depend on any axioms
+'AIpp.LIP99.runPermanent' does not depend on any axioms
+'AIpp.LIP99.noResurrection' does not depend on any axioms
+'AIpp.LIP99.conservation' does not depend on any axioms
+'AIpp.LIP99.freshLive' does not depend on any axioms
+'AIpp.LIP99.deadBound' does not depend on any axioms
+'AIpp.LIP99.freshNotDead' does not depend on any axioms
+LIP invariant audit PASS

@@ -1,0 +1,23 @@
+{
+  "lean_output": [
+    "'AIpp.FTS.sound' does not depend on any axioms",
+    "'AIpp.FTS.complete' does not depend on any axioms",
+    "'AIpp.FTS.canonicalLength' does not depend on any axioms",
+    "'AIpp.FTS.lengthSound' does not depend on any axioms",
+    "'AIpp.FTS.runSound' does not depend on any axioms",
+    "FTS full chunk replay PASS; 300003 rows"
+  ],
+  "production_approval": "BLOCKED",
+  "rows": 300003,
+  "sources": {
+    "formal/RTR.lean": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099",
+    "formal/ftc/FTC.lean": "d9b294ef1953b61def5db90355f98c5d463badb8f59b9c0d2b4b1f6651dfcdd2",
+    "formal/fts/FTS.lean": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185",
+    "formal/fts_audit.py": "cd7950d306b4ce7206b1f34749e649dcf268ae19d6d77380ba99d1bf2118da2a",
+    "src/mir.rs": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196",
+    "tests/mcb2972587.rs": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+  },
+  "universal_correspondence": "OPEN",
+  "whole_io_soundness": "OPEN",
+  "witness_sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+}

@@ -1,0 +1,110 @@
+{
+  "formal_baseline": 75,
+  "gaps_closed": 0,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "ELC-01",
+      "name": "HAC acceptance binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "ELC-02",
+      "name": "Unified exceptional lifecycle state",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "ELC-03",
+      "name": "Cross-model composition invariant",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "ELC-04",
+      "name": "Cleanup registration uniqueness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-05",
+      "name": "At-most-once cleanup dispatch",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-06",
+      "name": "Nested exceptional unwind",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-07",
+      "name": "LIFO preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-08",
+      "name": "Transfer interruption safety",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-09",
+      "name": "Exceptional root preservation",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "ELC-10",
+      "name": "Heap accounting conservation",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "ELC-11",
+      "name": "Failed allocation zero commit",
+      "status": "OPEN"
+    },
+    {
+      "id": "ELC-12",
+      "name": "Terminal disposition conservation",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "ELC-13",
+      "name": "Panic / abort composition",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-14",
+      "name": "Coordinated adversarial mutations",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-15",
+      "name": "Formal composition theorems",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "ELC-16",
+      "name": "Nonvacuity witnesses",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "ELC-17",
+      "name": "Strict theorem and axiom audit",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "ELC-18",
+      "name": "Full regression verification",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-19",
+      "name": "Freeze and MSRV preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ELC-20",
+      "name": "Residual gap assessment",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.68"
+}

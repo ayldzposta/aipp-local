@@ -1,0 +1,5 @@
+CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS
+ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN
+ECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN
+CTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN
+IRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN

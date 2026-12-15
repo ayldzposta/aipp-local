@@ -1,0 +1,419 @@
+{
+  "version": "0.1.13",
+  "source_sha256": {
+    "Cargo.lock": "cb76077a5e2d209618f4279dd7f250b47f3331dd0141ed1854eb448864fd21f5",
+    "Cargo.toml": "416b306eec3ee9f52c2a47f85fbcbb784f55519bfb791923343a6d7e01464730",
+    "conformance/ATOMIC_RTM.csv": "aff2d4328fa7630d09998cb66f18195030c105dfb8dc07504bee8432d7c22856",
+    "conformance/PARENT_RTM.csv": "11c8029beab2de699db4ecafd746b9f94d56c85757c47e7501cc76fbe8a25c5a",
+    "conformance/differential.json": "22782fca99f368eb40717136c98765e22efa80cab810327f634363790cc6e6eb",
+    "conformance/fixtures.json": "3b26f873c4a90b3c222d03f76afd4c981a5a58104d356c585926338fdce3fb92",
+    "conformance/release_gate.py": "e7813039512be03b2f8a51851367adb11ef0a3cf863a32cad8559a5cd5daaa0f",
+    "conformance/run_r1.py": "5aa2189c55c733c0a92b15762290b7cc48541571636b874cb9ba935ed0ee33c8",
+    "conformance/run_source.py": "0dae7ed43f9fe2e2c8ce349e622eb3fd8df79e0ebd17783ab0dbb271d4e39b12",
+    "conformance/source/enum_bad.aipp": "7ed98b2b98bc1498c85e1eb943564b8e91b3b8ae3e9e6fdc67741c1ff8bc55cf",
+    "conformance/source/enum_ok.aipp": "5150da669c255294254b88852a5020fccd0c39e786021fe15c99b76ff2667c3c",
+    "conformance/source/field_separator.aipp": "e39b6ff8d0fb5299d2f4f4c5b3dbfd9e644615af0ab83d0c122cd9b40e1d605f",
+    "conformance/source/if_block.aipp": "a7ee8506ca73b1c4ff6b135f13971c6db11548c81fd27a4422900425761e15df",
+    "conformance/source/infer_none.aipp": "41eb4582aaf9b01c44bd75c8a6b65b44175323c022db5d2e972ccece8d9ff6b3",
+    "conformance/source/let_reassign.aipp": "7009991478b1ff7c3f39840d6360a8dda9ac987b2081752e2777c9f4bfb899e0",
+    "conformance/source/missing_brace.aipp": "c598fac269cc6e17eda47fa099e4b89ffc6ff28842fc37e618b92ea4b9c831c3",
+    "conformance/source/record_duplicate.aipp": "79b34c765be91b5660507a7d149d4ddd4c869e656e80891dd4b367029a79b5ca",
+    "conformance/source/record_missing.aipp": "525a146d9ee1230056d6911078edf9e8240bb7400b34aa1942ec5b615f63a0ec",
+    "conformance/source/record_ok.aipp": "e31c2d14edc5ab52fa44c2d3618aa91e237f05648035e09d9df0aa47c823232d",
+    "conformance/source/syntax_crlf.aipp": "f80d11727b7240435ba425314902633ff4ced9b95c124d92c0774feec0d2102f",
+    "conformance/source/syntax_lf.aipp": "4d3a9732d51de75eb67fac199f2984c4c0b849a7793dc02e4b2f95959b636ef3",
+    "conformance/source/type_bad.aipp": "aafd4bc0d4cc780f9de2ff6bdc876438d35f68fc4470b280185747631e8600fc",
+    "conformance/source/type_ok.aipp": "1e9b72998a725fbfa49092aa230709680831b5e75406e3bbc88d634d41cb2c0b",
+    "conformance/source_manifest.json": "9df25f288c3ff48314365f8d8710345cbe5053629cf5cdcef79f0e483a327f08",
+    "conformance/suite_validation.json": "21b84eeedb6f62e9c32a5cf2888dd7e1ae5d8b6daf396db5efc1f4299d2055ed",
+    "conformance/validate_suite.py": "8c5f48e13347b15ee7b27adaad70733c4267b5316b7bca0a49d7f5cd80db203d",
+    "src/decimal.rs": "e86e7883bfa19fc1fd5575f529dfefa2bb178d7b6553a24c581642c0e5fecba0",
+    "src/heap.rs": "51fe496b63c4ee4ae9dbaa4d05c55d6071dd01ef4584b64b4860c2ff19e2f833",
+    "src/ir.rs": "5f67e68927491dd37f703e524e323ba95e2e76bd27d7996b40f9c78bfa5ea95b",
+    "src/lib.rs": "af0001bc0bf00ea5c2f8ccdef33800efb31101b5be9b8a74b0265a72442f2593",
+    "src/linking.rs": "a41174f0675a88e9140bea18cf8c8922e9f76a5323434452859e4e7225cfe345",
+    "src/main.rs": "3ab0c1a99de2a3c82c0a4d691d1523278284c7ddf6ea3f9f61a26ca48b2e2bde",
+    "src/mir.rs": "afa69d4b4d3e57d0e6152cff77690f20651ac9a5f1e4fff6d47e98d299e1d211",
+    "src/modules.rs": "bb536585fbbd2edee4227af477d8cedf6dbe54ec91cd811e0edc5216b76e5790",
+    "src/parser.rs": "c1e1472ceaf834a7a34045aa126737ba73373cb1d9328fcc68d01f4e6a9e50b1",
+    "src/runtime.rs": "ede3cb8976f145ed99af01d0398c74f2f8e33612abe17ca074d4fa94f6590603",
+    "src/semantic.rs": "c6f3f95b7f769527db1c7167b06fd8aa4e7f5313bcab00896984ef8a0e1fbe27",
+    "src/specialize.rs": "425c1e292266d191816c9b09216c9d4a1f88f7383e5c14f82fb1bb87e7ebd483",
+    "src/stdlib.rs": "9c6f07eb6f7843f96784541d4228e9a7ad0491d08f1b2dc4a0ce143a48d99fe8",
+    "tests/aggregates.rs": "9d3b8c28dd5b8a4bcef720638b64973ebfea2455ebc74ee12286c7e4625596d6",
+    "tests/completion.rs": "f3f173f316d4cf265da1e34c20b6a47665ce15e8ba3074303a5f24be9b74f4b7",
+    "tests/decimal.rs": "16188245cd8b2783348a3f6a605e0b285abf9e7f57c2e1f46f6e5530718480c7",
+    "tests/decimal_reference.tsv": "010db2c78616fadd940bca5763207af52f3c12f9ae5e622a4b4c55d917d22a4e",
+    "tests/gc_runtime.rs": "6e420303ad55426a8b84f91d7111eb9b93a34b0a6eb6df294eb021d357a4e186",
+    "tests/generic.rs": "65df5693f582ed787b26bbb1f27337c1fb46a3fbf1bfce8b4eb57fa8c0b431ee",
+    "tests/heap.rs": "81e5af965c00f0ea30bdb4c2b4df6e4134deaaccb521688c6c96ed8caa21ca65",
+    "tests/ir.rs": "40e3b258adef8d703ee371594ab2a5039fa4f1b91e70a6783c373d86f428560f",
+    "tests/lexer.rs": "219df6c9cbcf2c64601bf4ac1e0cc88a01b65f8511bbd086de3babc122e9d0ed",
+    "tests/mir.rs": "93b4bd7cc9c28b56d295331be4547d827b7ca4f8535062c21fbd2bc8392073f1",
+    "tests/modules.rs": "92f24053bb840a372d581f7223e687c766033dd09560fd7d44e2f86daf454ac8",
+    "tests/numeric.rs": "fe8a2c7cad40e582091c2ebecc18f7800f97f6d16c2ab8957a8995338f2a6785",
+    "tests/parser.rs": "4a2e765b7e8026410b382873a58ff8b9dccc03c432f74f4321599a4497d74a3f",
+    "tests/r1.rs": "8bffbb14e9fc0d45dae83101d0c050805f28f19aa620d49d6a00f64469b811f0",
+    "tests/runtime.rs": "7aa62082983ad72af7c6366b456e90c7d1dfadf7e402283a7fd0affaff9bb049",
+    "tests/semantic.rs": "360242e2271ef9552029f9f8173de9c6802612fb3dfba18192de9fa12b82602f",
+    "tests/specialize.rs": "db269a0bb1068d71f0b9a0465f3a76bd701efefbf203c405c3379e321a23e16b",
+    "tests/stdlib.rs": "fd74745cdfcbe0f347d6e567f187da1304b9ca492980f346152359ea5147c037",
+    "verify.sh": "fa2d8ec50798e882586722ae0df3d271a4d6cef69ce39b6770f7aede4855f597"
+  },
+  "platform": "Linux-6.11.11-061111-generic-x86_64-with-glibc2.39",
+  "binary_sha256": "f9759b423c83e24474e140170abdf9d871c740f7b518429c4ef2576102a17701",
+  "results": [
+    {
+      "id": "rtm_structure",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "{\n  \"parent_count\": true,\n  \"parent_coverage\": true,\n  \"unique_requirements\": true,\n  \"unique_fixtures\": true,\n  \"linked_product_cases\": true,\n  \"nonempty_fields\": true,\n  \"no_false_pass\": true,\n  \"library_coverage\": true,\n  \"security_coverage\": true,\n  \"principles_separate\": true\n}\n",
+      "stderr": ""
+    },
+    {
+      "id": "rust_version",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "rustc 1.100.1 (20ddd0171 2026-11-25)\n",
+      "stderr": ""
+    },
+    {
+      "id": "cargo_version",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "cargo 1.100.1 (3acc79c0c 2026-11-05)\n",
+      "stderr": ""
+    },
+    {
+      "id": "cargo_check",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "    Checking aiplus v0.1.13 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.13)\n    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.67s\n"
+    },
+    {
+      "id": "cargo_test",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 9 tests\ntest enum_missing_context ... ok\ntest enum_mismatch ... ok\ntest concrete_layouts ... ok\ntest contextual_record ... ok\ntest inferred_record ... ok\ntest enum_context ... ok\ntest mismatch ... ok\ntest nested_generic_function ... ok\ntest repeated_parameter ... ok\n\ntest result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 5 tests\ntest no_context ... ok\ntest some ... ok\ntest result_err_cleanup ... ok\ntest wrong_error_type ... ok\ntest result_ok ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 12 tests\ntest exponent_bounds ... ok\ntest exponent_literal ... ok\ntest exact_add ... ok\ntest division ... ok\ntest multiply ... ok\ntest ties_even ... ok\ntest subnormal ... ok\ntest nonterminating_rounded ... ok\ntest wide_intermediate ... ok\ntest zero_rejected ... ok\ntest wide_alignment ... ok\ntest reference_corpus ... ok\n\ntest result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s\n\n\nrunning 7 tests\ntest call_temporary ... ok\ntest alias_survives ... ok\ntest defer_root ... ok\ntest nested_list ... ok\ntest argument_survives_collection ... ok\ntest return_survives_defer_collection ... ok\ntest allocation_pressure ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s\n\n\nrunning 4 tests\ntest mismatch ... ok\ntest unsupported_operation ... ok\ntest identity ... ok\ntest list ... ok\n\ntest result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 5 tests\ntest foreign_handle ... ok\ntest limit ... ok\ntest rooted_cycle ... ok\ntest stale_root ... ok\ntest reuse_capacity ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 1 test\ntest concrete_body ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 15 tests\ntest bad_escape ... ok\ntest bad_string ... ok\ntest comments ... ok\ntest block ... ok\ntest continuation ... ok\ntest empty ... ok\ntest crlf ... ok\ntest explicit ... ok\ntest invalid_utf8 ... ok\ntest grouping ... ok\ntest keywords ... ok\ntest longest ... ok\ntest numeric_kinds ... ok\ntest unicode ... ok\ntest unicode_id ... ok\n\ntest result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 18 tests\ntest bad_target ... ok\ntest bad_type ... ok\ntest invalid_call_target ... ok\ntest missing_terminator ... ok\ntest invalid_return_type ... ok\ntest explicit_unit ... ok\ntest overflow ... ok\ntest recursive_depth_limit ... ok\ntest factorial ... ok\ntest scalar_generic ... ok\ntest uninitialized_join ... ok\ntest unsupported ... ok\ntest scalar_calls ... ok\ntest source_span ... ok\ntest verifier_limit ... ok\ntest mutual_recursion ... ok\ntest equivalence ... ok\ntest short_circuit ... ok\n\ntest result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 8 tests\ntest cycle ... ok\ntest entry_enum_not_visible ... ok\ntest escape ... ok\ntest entry_type_not_visible ... ok\ntest missing_export ... ok\ntest exported_factory_type ... ok\ntest graph ... ok\ntest linked_execution ... ok\n\ntest result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 5 tests\ntest byte_overflow ... ok\ntest float32 ... ok\ntest byte ... ok\ntest float64 ... ok\ntest ieee_zero ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 6 tests\ntest precedence ... ok\ntest invalid ... ok\ntest right_assoc ... ok\ntest syntax_not_types ... ok\ntest valid ... ok\ntest nesting_limit ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 5 tests\ntest missing_field ... ok\ntest optional_none ... ok\ntest record ... ok\ntest enum_values ... ok\ntest record_parameter ... ok\n\ntest result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 12 tests\ntest arithmetic ... ok\ntest cleanup ... ok\ntest float32_supported ... ok\ntest bounds ... ok\ntest double_panic_stops_outer_cleanup ... ok\ntest function ... ok\ntest hello ... ok\ntest list ... ok\ntest short_circuit ... ok\ntest panic_cleanup ... ok\ntest loops ... ok\ntest limits ... ok\n\ntest result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s\n\n\nrunning 2 tests\ntest invalid ... ok\ntest valid ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 3 tests\ntest nested ... ok\ntest dedup ... ok\ntest growth ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 7 tests\ntest assertion ... ok\ntest bad_types ... ok\ntest panic ... ok\ntest math ... ok\ntest lists ... ok\ntest example ... ok\ntest strings ... ok\n\ntest result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n\nrunning 0 tests\n\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "   Compiling aiplus v0.1.13 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.13)\n    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.32s\n     Running unittests src/lib.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/a27c2bfa80403ffe/out/aiplus-a27c2bfa80403ffe)\n     Running unittests src/main.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/02f75576e925f716/out/aiplus-02f75576e925f716)\n     Running tests/aggregates.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/a08083cbf413d5eb/out/aggregates-a08083cbf413d5eb)\n     Running tests/completion.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/7c50463b29179be1/out/completion-7c50463b29179be1)\n     Running tests/decimal.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/f8569cff798bc887/out/decimal-f8569cff798bc887)\n     Running tests/gc_runtime.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/2760c021e43aff11/out/gc_runtime-2760c021e43aff11)\n     Running tests/generic.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/c834a85e5e0fcd66/out/generic-c834a85e5e0fcd66)\n     Running tests/heap.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/c14913765ed4679f/out/heap-c14913765ed4679f)\n     Running tests/ir.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/43f3171d206fe80f/out/ir-43f3171d206fe80f)\n     Running tests/lexer.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/b4f7fe544313477a/out/lexer-b4f7fe544313477a)\n     Running tests/mir.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/bb34d83db27db423/out/mir-bb34d83db27db423)\n     Running tests/modules.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/47d4b515abd7a429/out/modules-47d4b515abd7a429)\n     Running tests/numeric.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/f51d72c813141efe/out/numeric-f51d72c813141efe)\n     Running tests/parser.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/70783cee02de4127/out/parser-70783cee02de4127)\n     Running tests/r1.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/7331abaec1667cc9/out/r1-7331abaec1667cc9)\n     Running tests/runtime.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/f24a7def2d4f1c92/out/runtime-f24a7def2d4f1c92)\n     Running tests/semantic.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/661d1d30bf7ce1b8/out/semantic-661d1d30bf7ce1b8)\n     Running tests/specialize.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/353ef9ea2409c6a2/out/specialize-353ef9ea2409c6a2)\n     Running tests/stdlib.rs (/tmp/aiplus-rc-build-mfe1_3k3/debug/build/aiplus/96962347ba0b41b5/out/stdlib-96962347ba0b41b5)\n   Doc-tests aiplus\n"
+    },
+    {
+      "id": "cargo_build",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "",
+      "stderr": "   Compiling aiplus v0.1.13 (/home/kuvars/Documents/Vipe_Coding_WS/AI-PP/100rc/aiplus-0.1.13)\n    Finished `release` profile [optimized] target(s) in 3.99s\n"
+    },
+    {
+      "id": "binary_version",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "aiplus 0.1.13\n",
+      "stderr": ""
+    },
+    {
+      "id": "source_acceptance",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "{'PASS': 14, 'FAIL': 0, 'BLOCKED': 0}\n",
+      "stderr": ""
+    },
+    {
+      "id": "arithmetic:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "14\n",
+      "stderr": ""
+    },
+    {
+      "id": "arithmetic:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "14\n",
+      "stderr": ""
+    },
+    {
+      "id": "loop:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "5\n",
+      "stderr": ""
+    },
+    {
+      "id": "loop:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "5\n",
+      "stderr": ""
+    },
+    {
+      "id": "branch:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "branch:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": ""
+    },
+    {
+      "id": "shadow:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n1\n",
+      "stderr": ""
+    },
+    {
+      "id": "shadow:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "2\n1\n",
+      "stderr": ""
+    },
+    {
+      "id": "explicit_unit:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "explicit_unit:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "42\n",
+      "stderr": ""
+    },
+    {
+      "id": "overflow:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:16..37: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "overflow:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:16..37: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "divide_zero:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:16..19: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "divide_zero:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:16..19: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "partial_output:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "7\n",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:25..28: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "partial_output:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "7\n",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:25..28: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "short_and:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "false\n",
+      "stderr": ""
+    },
+    {
+      "id": "short_and:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "false\n",
+      "stderr": ""
+    },
+    {
+      "id": "short_or:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "short_or:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\n",
+      "stderr": ""
+    },
+    {
+      "id": "required_rhs:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:25..28: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "required_rhs:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:25..28: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "scalar_call:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "6\n",
+      "stderr": ""
+    },
+    {
+      "id": "scalar_call:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "6\n",
+      "stderr": ""
+    },
+    {
+      "id": "unit_call:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": ""
+    },
+    {
+      "id": "unit_call:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": ""
+    },
+    {
+      "id": "call_error:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:24..27: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "call_error:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:24..27: RUN002: integer overflow or division by zero\n"
+    },
+    {
+      "id": "generic_scalar:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "generic_scalar:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "3\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "factorial:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "120\n",
+      "stderr": ""
+    },
+    {
+      "id": "factorial:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "120\n",
+      "stderr": ""
+    },
+    {
+      "id": "mutual_recursion:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\nfalse\n",
+      "stderr": ""
+    },
+    {
+      "id": "mutual_recursion:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "true\nfalse\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_round:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0.3333333333333333333333333333333333\n0.6666666666666666666666666666666667\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_round:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0.3333333333333333333333333333333333\n0.6666666666666666666666666666666667\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_mixed:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7.5\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_mixed:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "7.5\ntrue\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_zero:run",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:16..21: RUN002: decimal overflow or division by zero\n"
+    },
+    {
+      "id": "decimal_zero:run-mir",
+      "status": "PASS",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/tmp4ltad59q/case.aipp:16..21: RUN002: decimal overflow or division by zero\n"
+    },
+    {
+      "id": "decimal_subnormal:run",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0\n2e-6176\n",
+      "stderr": ""
+    },
+    {
+      "id": "decimal_subnormal:run-mir",
+      "status": "PASS",
+      "exit": 0,
+      "stdout": "0\n2e-6176\n",
+      "stderr": ""
+    }
+  ],
+  "gate": "APPROVAL BLOCKED",
+  "reason": "Full R1 scope, independent approval and atomic evidence remain open"
+}

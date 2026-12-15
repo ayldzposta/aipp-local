@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.PLR.decreases' does not depend on any axioms
+'AIpp.PLR.progress' does not depend on any axioms
+'AIpp.PLR.terminalNoStep' does not depend on any axioms
+'AIpp.PLR.deterministic' does not depend on any axioms
+'AIpp.PLR.historyRank' does not depend on any axioms
+'AIpp.PLR.exactDrain' does not depend on any axioms
+'AIpp.PLR.terminalExact' does not depend on any axioms
+'AIpp.PLR.zeroRank' does not depend on any axioms
+'AIpp.PLR.noStutter' does not depend on any axioms
+'AIpp.PLR.witness' does not depend on any axioms
+PLR strict audit: 10 exact theorem names and axiom sets PASS

@@ -1,0 +1,13 @@
+Accepted source ZIP and evidence ZIP SHA-256 PASS
+Accepted source archive files match working tree byte-for-byte: 1198/1198
+Fresh ZIP CRC, content inventory and SHA-256 manifest PASS: 303/303
+Release gate functional checks PASS: 298/298; exact current source inventory PASS: 852/852
+Exact axiom audit PASS: 148 public and 169 extended records
+PRP Phase A bindings PASS: 15/15; production replay PASS: 4202; historical replay PASS: 4458; adversarial tests PASS: 3/3
+Atomic gate PASS for expected APPROVAL BLOCKED, 10 open blockers, freeze and cleanup PASS
+Rust 1.75.0 default: 780 passed, 0 ignored
+Rust 1.75.0 arena: 780 passed, 0 ignored
+Rust 1.75.0 reserve: 780 passed, 0 ignored
+Rust 1.75.0 all_dead: 780 passed, 0 ignored
+Rust 1.75.0 combined: 780 passed, 0 ignored
+Fresh gate archive SHA-256 acd9f2a5ecbe130dc9025b8bc16a0961fff0f82c5be5a3e0dff27638894c955e

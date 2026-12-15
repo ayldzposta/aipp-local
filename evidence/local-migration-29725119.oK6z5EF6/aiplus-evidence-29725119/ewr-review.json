@@ -1,0 +1,16 @@
+{
+  "axiom_log": [
+    "'AIpp.EWR.initialInvariant' does not depend on any axioms",
+    "'AIpp.EWR.stepPreserve' depends on axioms: [propext, Quot.sound]",
+    "'AIpp.EWR.runPreserve' depends on axioms: [propext, Quot.sound]",
+    "'AIpp.EWR.terminalAccounting' depends on axioms: [propext, Quot.sound]",
+    "'AIpp.EWR.dispatchLifo' does not depend on any axioms",
+    "'AIpp.EWR.registrationFresh' does not depend on any axioms"
+  ],
+  "connected_frame_runs": 7,
+  "global_mode": "OPEN",
+  "production_approval": "BLOCKED",
+  "rows": 31,
+  "universal_correspondence": "OPEN",
+  "witness_sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+}

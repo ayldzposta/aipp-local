@@ -1,0 +1,17 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/plr2972576.rs (/tmp/aiplus-vih-Q4RwyrQT/default/debug/deps/plr2972576-966fbd39c142ef53)
+
+running 10 tests
+test budget_rejection ... ok
+test double_panic_terminal ... ok
+test bounded_recursion ... ok
+test interrupted_return_terminal ... ok
+test premature_terminal ... ok
+test unsupported_rejection ... ok
+test stutter_rejection ... ok
+test cleanup_progress ... ok
+test countdown_progress ... ok
+test resource_exhaustion ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s
+
