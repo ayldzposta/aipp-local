@@ -1,0 +1,29 @@
+exit 2 {
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
+exit 3 {
+  "intake": "INVALID",
+  "reason": "signed intake requires a registry, an independent registry pin and signed approvals"
+}
+exit 3 {
+  "intake": "INVALID",
+  "reason": "trust registry pin mismatch"
+}
+Unsigned evidence binding, missing inputs and incorrect registry pin checked.
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.062s
+
+OK
+P1_APPROVAL_INTAKE_CHECKS_EXIT_CODE=0

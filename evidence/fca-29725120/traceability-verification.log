@@ -1,0 +1,11 @@
+Atomic evidence archive entry: aiplus-evidence-29725119/REQUIREMENT_STATUS.json
+Atomic evidence entry SHA-256: eec8ced74467f078f2b3e58dadf2b15f37d5b45b5c72d31b6cc506e6add5a509
+Current accepted source inventory: 852/852 PASS
+Traceability export: 450 atomic rows and 6 support criteria, 456 total
+Atomic statuses: {'BLOCKED': 22, 'PARTIAL': 43, 'SCOPE REVIEW': 380, 'NOT RUN': 5}
+Criterion statuses: {'PARTIAL': 50, 'NOT RUN': 6}
+Evidence-ready criteria: 11/56
+Independently approved criteria: 0/56
+Production blockers open: 10/10
+Atomic decision: APPROVAL BLOCKED (exit 2)
+FCA_TRACEABILITY_EXIT_CODE=0

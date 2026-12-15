@@ -1,0 +1,8 @@
+Functional replay exit 0. Initial strict whole-process trace exit 1, with all functional outcomes matching and Python-local AF_UNIX calls present. Process-attributed host retrace exit 0.
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.773s
+
+OK
+9 functional cases, 10 process traces, 90 review groups and 852 protected source bindings verified
+P1_OFFLINE_COVERAGE_EXIT_CODE=0

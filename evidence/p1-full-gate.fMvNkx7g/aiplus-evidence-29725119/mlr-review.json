@@ -1,0 +1,59 @@
+{
+  "rows": 9,
+  "states": [
+    [],
+    [
+      true
+    ],
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true
+    ],
+    [
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ],
+    [
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false,
+      false
+    ]
+  ],
+  "witness_sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264",
+  "theorems": [
+    "retirementLength",
+    "stepMonotone",
+    "runMonotone"
+  ],
+  "scope": "direct Heap fixture; no mechanized witness linkage"
+}

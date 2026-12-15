@@ -1,0 +1,1481 @@
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+warning: unused import: `Heap`
+ --> tests/mcb_mio2972590.rs:2:81
+  |
+2 | use aiplus::{mir::{self,Mir,Block,Inst,Term,Value},semantic::Type,heap::{Handle,Heap},exceptional_machine::{TraceStep,PanicState}};
+  |                                                                                 ^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: `aiplus` (test "mcb_mio2972590") generated 1 warning (run `cargo fix --test "mcb_mio2972590"` to apply 1 suggestion)
+    Finished test [unoptimized + debuginfo] target(s) in 2m 42s
+     Running unittests src/lib.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/aiplus-a6d05bf32badf8a8)
+
+running 80 tests
+test heap_provenance::tests::temporary_release_and_stale_edges ... ok
+test esl::its_exceptional_mutation_and_scope ... ok
+test esl::ecp_certificate_mutations ... ok
+test esl::ipv_liveness_and_scope ... ok
+test esl::ecp_liveness_certificate_mutation ... ok
+test esl::its_independent_panic ... ok
+test mir::aca_coordinated_resource_history ... ok
+test esl::ipv_root_projection_differential ... ok
+test mir::afc_premature_cut ... ok
+test mir::afc_scalar_destination_invalid ... ok
+test mir::afc_coordinated_collection ... ok
+test mir::afc_infeasible_branch ... ok
+test mir::cfp_branch_prediction ... ok
+test mir::afc_coordinated_charge ... ok
+test mir::afc_file_read_matrix ... ok
+test mir::cfp_loop_prediction ... ok
+test mir::cfr_cleanup_failure ... ok
+test mir::cfp_recipe_matrix ... ok
+test mir::cfr_concrete_failure ... ok
+test mir::dlc_interruption_and_abort ... ok
+test mir::eca_repeated_invocation ... ok
+test mir::cpi_managed_return_cleanup ... ok
+test mir::eca_frame_history_and_budget ... ok
+test mir::efp_noncapacity_scope ... ok
+test mir::efp_cleanup_prediction ... ok
+test mir::cfp_periodic_and_both ... ok
+test mir::fcs_pressure_causes ... ok
+test mir::frc_fallback_reject_precise ... ok
+test mir::efp_multiframe_abort ... ok
+test mir::afc_periodic_rollback ... ok
+test mir::aca_recursive_identity_and_payload ... ok
+test mir::fcs_strict_failure ... ok
+test mir::frs_multiframe_cleanup ... ok
+test mir::dlc_recursive_conservation ... ok
+test mir::frs_runtime_byte_limits ... ok
+test mir::hda_dead_destination ... ok
+test mir::hsr_prior_pressure_rollback ... ok
+test mir::hda_retained_destination ... ok
+test mir::ifp_collection_and_limits ... ok
+test mir::ifp_unsupported_scope ... ok
+test mir::lazy_pressure_tests::exact_pressure_pins_prospective_edges ... ok
+test mir::lazy_pressure_tests::observed_pressure_edges ... ok
+test mir::ich_pressure_history ... ok
+test mir::ifp_first_failure ... ok
+test mir::mfp_callee_failure ... ok
+test mir::mac_cleanup_abort ... ok
+test mir::mfp_managed_return ... ok
+test mir::mfp_suspended_caller ... ok
+test mir::frs_request_matrix ... ok
+test mir::mac_file_partial_rejection ... ok
+test mir::nci_nested_double_panic ... ok
+test mir::nci_nested_lifo ... ok
+test mir::pac_fallback_exact_request ... ok
+test mir::aca_successful_collection_history ... ok
+test mir::olf_failure_correspondence ... ok
+test mir::nci_interrupted_return ... ok
+test mir::prc_failure_causes ... ok
+test mir::roc_actual_abort ... ok
+test mir::rca_recursive_unwind_capacity ... ok
+test mir::pva_recursive_success ... ok
+test mir::pva_scalar_payloads ... ok
+test mir::rta_scalar_failure ... ok
+test mir::rca_recursive_managed_return ... ok
+test mir::rta_scalar_overwrite ... ok
+test mir::slr_dead_alias ... ok
+test mir::rta_recursive_scalar ... ok
+test mir::slr_managed_wrap ... ok
+test mir::slr_file_read_partial ... ok
+test mir::rrf_fallback_pressure ... ok
+test mir::slr_pruned_destination ... ok
+test mir::tor_actual_allocation_rejection ... ok
+test mir::tac_retained_destination_differential ... ok
+test resource_accounting::pac_portable_units ... ok
+test mir::usc_actual_pressure_pair_removal ... ok
+test mir::tac_interrupted_managed_return ... ok
+test mir::tac_result_propagation_identity ... ok
+test mir::ich_periodic_pressure_history ... ok
+test mir::prc_success_conservation ... ok
+test mir::rrf_root_map_budget ... ok
+test mir::frc_fallback_natural_graph ... ok
+
+test result: ok. 80 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.44s
+
+     Running unittests src/main.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/aiplus-b510c4588dde17f4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/afr2972574.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/afr2972574-d18e1219e409f9b7)
+
+running 8 tests
+test zero_capacity ... ok
+test stale_edge_rejection ... ok
+test repeat_rejection_then_success ... ok
+test portable_units ... ok
+test pressure_object_limit ... ok
+test coordinated_alias_mutation ... ok
+test byte_limit_after_reclaim ... ok
+test explicit_collection_matrix ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/aggregates.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/aggregates-e8cc83ab030d45f8)
+
+running 9 tests
+test enum_mismatch ... ok
+test enum_missing_context ... ok
+test contextual_record ... ok
+test concrete_layouts ... ok
+test mismatch ... ok
+test inferred_record ... ok
+test enum_context ... ok
+test repeated_parameter ... ok
+test nested_generic_function ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/arc2972562.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/arc2972562-0bf92fd9ab945813)
+
+running 10 tests
+test active_byte_boundary ... ok
+test arena_byte_boundary ... ok
+test active_heap_rollback_matrix ... ok
+test arena_heap_rollback_matrix ... ok
+test portable_units_matrix ... ok
+test forged_pressure ... ok
+test budget_rejection ... ok
+test forged_after ... ok
+test forged_before ... ok
+test production_success ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.48s
+
+     Running tests/arena279.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/arena279-1922e92b02b68d6c)
+
+running 4 tests
+test cycle ... ok
+test budget_atomic ... ok
+test stale_and_foreign ... ok
+test pressure ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/completion.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/completion-b9e199e5418fb8f5)
+
+running 5 tests
+test no_context ... ok
+test wrong_error_type ... ok
+test some ... ok
+test result_ok ... ok
+test result_err_cleanup ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/core_closure.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/core_closure-d375a2764ee6c872)
+
+running 8 tests
+test duplicate_signature ... ok
+test missing_rewrite ... ok
+test recursive_layout ... ok
+test layout_closure ... ok
+test symbolic_body ... ok
+test wrong_return ... ok
+test wrong_argument ... ok
+test nested_concrete ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cpr2972571.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/cpr2972571-10e9d1ee05bc2ee1)
+
+running 8 tests
+test wrong_terminal ... ok
+test transfer_mutation ... ok
+test coordinated_frame_mutation ... ok
+test missing_terminal ... ok
+test panic_edge ... ok
+test abort ... ok
+test normal ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+     Running tests/ctr2972565.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ctr2972565-d87b1f9327ed288e)
+
+running 7 tests
+test initial_projection ... ok
+test stutter_observation_only ... ok
+test scalar_mutation ... ok
+test identity_mutation ... ok
+test exceptional_witness ... ok
+test scalar_output_witness ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.23s
+
+     Running tests/dcr297256.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/dcr297256-3348234ce7dd6489)
+
+running 6 tests
+test unhandled_accounting ... ok
+test double_panic_accounting ... ok
+test forged_suspended_root ... ok
+test combined_root_forgery ... ok
+test recursive_instances ... ok
+test small_state_oracle ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+     Running tests/debt27.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/debt27-fd77615885f326b9)
+
+running 3 tests
+test close_alias_twice ... ok
+test repeated_quota_release ... ok
+test suspended_roots ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+     Running tests/decimal.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/decimal-4dbc87ec48b28edb)
+
+running 14 tests
+test boundary_carry ... ok
+test exponent_bounds ... ok
+test negative_subnormal_tie ... ok
+test exact_add ... ok
+test subnormal ... ok
+test exponent_literal ... ok
+test division ... ok
+test multiply ... ok
+test ties_even ... ok
+test nonterminating_rounded ... ok
+test wide_intermediate ... ok
+test zero_rejected ... ok
+test wide_alignment ... ok
+test reference_corpus ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/eam297253.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/eam297253-ec2b8f524698f3c0)
+
+running 7 tests
+test budget_fail_closed ... ok
+test malformed_cleanup ... ok
+test double_panic ... ok
+test unwind_cleanup ... ok
+test normal_cleanup ... ok
+test recursive_cutoff ... ok
+test call_during_unwind ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/ecf284.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ecf284-a92e27c4d5e1fc5f)
+
+running 6 tests
+test graph_panic_edge ... ok
+test reject_outer_pop ... ok
+test cleanup_calls ... ok
+test nested_cleanup ... ok
+test recursive_unwind ... ok
+test budget_end_to_end ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/ecfr2972580.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ecfr2972580-0d03928d15ac00e2)
+
+running 16 tests
+test assert_unwind ... ok
+test double_panic ... ok
+test duplicate_dispatch ... ok
+test coordinated_history ... ok
+test interrupted_return ... ok
+test interrupted_transfer_mutation ... ok
+test dynamic_registration ... ok
+test missing_dispatch ... ok
+test nested_unwind ... ok
+test normal_cleanup_panics ... ok
+test normal ... ok
+test non_lifo ... ok
+test pending_mutation ... ok
+test reason_mutation ... ok
+test unsupported ... ok
+test terminal_mutation ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/ecs297252.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ecs297252-64834f3dbc74a1c4)
+
+running 5 tests
+test guarded_panic ... ok
+test swapped_branch ... ok
+test forged_ok_propagation ... ok
+test canonical_propagation ... ok
+test differential_recursive ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.21s
+
+     Running tests/ecv29723.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ecv29723-aaae4fac1df3518f)
+
+running 4 tests
+test reject_unbalanced_cleanup_return ... ok
+test unwind_projection ... ok
+test cleanup_paths ... ok
+test managed_error_payload ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+
+     Running tests/ehp297258.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ehp297258-39e73c654019b2fc)
+
+running 8 tests
+test provenance_positive ... ok
+test missing_allocation ... ok
+test all_events_removed ... ok
+test graph_edge_and_survivor ... ok
+test moved_event ... ok
+test stale_allocation ... ok
+test allocation_edge_forgery ... ok
+test duplicated_event ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.24s
+
+     Running tests/elc2972568.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/elc2972568-aa6aeba1558d8c42)
+
+running 6 tests
+test nested_unwind ... ok
+test double_panic ... ok
+test interrupted_return ... ok
+test lifo ... ok
+test coordinated_mutation ... ok
+test composed_return ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.56s
+
+     Running tests/elr2972517.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/elr2972517-0e085f0e33b3f128)
+
+running 6 tests
+test budget ... ok
+test terminal_injection ... ok
+test normal_root ... ok
+test metadata ... ok
+test unwind_live ... ok
+test suspended_root ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.61s
+
+     Running tests/erh2972551.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/erh2972551-727406b6f2952cc7)
+
+running 5 tests
+test reference_oracle ... ok
+test explicit_terminal ... ok
+test terminal_forgery ... ok
+test resequenced_reorder ... ok
+test resequenced_duplicate ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.31s
+
+     Running tests/esl2972511.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/esl2972511-77cae164079188ca)
+
+running 6 tests
+test temporary_protocol ... ok
+test budget ... ok
+test normal ... ok
+test unwind ... ok
+test managed ... ok
+test recursive ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ewr2972595.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ewr2972595-65f085edb694bbee)
+
+running 1 test
+test export_ewr_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.62s
+
+     Running tests/flp2972569.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/flp2972569-ad5fd5f53f043756)
+
+running 5 tests
+test empty_terminal ... ok
+test finite_drain ... ok
+test abort_terminal ... ok
+test nested_drain ... ok
+test truncated_trace ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/frc293.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/frc293-cebc8121acb872a6)
+
+running 1 test
+test independent_decimal_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/fsa283.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/fsa283-f2403074fa2cc2bb)
+
+running 5 tests
+test invalid ... ok
+test scoped_budget ... ok
+test local_state ... ok
+test overwrite ... ok
+test join ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc2711.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc2711-ea442f8ed088bbd1)
+
+running 4 tests
+test invalid_root_atomic ... ok
+test dense_swap_remove ... ok
+test repeated_cycles ... ok
+test sparse_sweep ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc2712.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc2712-fdecfad8b53302b3)
+
+running 2 tests
+test profiled_invalid_root ... ok
+test profiled_cycle ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/gc2713.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc2713-7f1a3f5ac4b3ec61)
+
+running 1 test
+test runtime_gc_phases ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2716.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc2716-2e65f9ab32dc0c9b)
+
+running 3 tests
+test payload_dropped_once ... ok
+test threshold_and_profile_equivalence ... ok
+test all_small_survival_patterns ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/gc2717.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc2717-02b2f24991c791f8)
+
+running 1 test
+test detailed_batch_patterns ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/gc2718.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc2718-8eed317246d4e2e8)
+
+running 2 tests
+test transitive_and_threshold ... ok
+test mortality_patterns ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2719.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc2719-c7197c06e5463cbf)
+
+running 2 tests
+test variants ... ok
+test destructor_panic ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/gc2720.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc2720-d24cc2058923ae75)
+
+running 1 test
+test repeated_cycles ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/gc274.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc274-f08fbb9c1e98b863)
+
+running 2 tests
+test lazy_cleanup ... ok
+test lazy_scan ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/gc_runtime.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/gc_runtime-341c5817d7fd1cc7)
+
+running 7 tests
+test nested_list ... ok
+test call_temporary ... ok
+test alias_survives ... ok
+test defer_root ... ok
+test argument_survives_collection ... ok
+test return_survives_defer_collection ... ok
+test allocation_pressure ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.32s
+
+     Running tests/generic.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/generic-4d2cc6e39476c354)
+
+running 4 tests
+test mismatch ... ok
+test unsupported_operation ... ok
+test list ... ok
+test identity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+     Running tests/hac2972567.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/hac2972567-43e67af5ca79c631)
+
+running 7 tests
+test allocation_and_transitive_reclaim ... ok
+test overflow ... ok
+test pressure_then_reject ... ok
+test exact_budget_and_zero_commit ... ok
+test portable_contract ... ok
+test edge_update_rollback ... ok
+test adversarial_charges ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/hardening.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/hardening-40f0a12650b7419a)
+
+running 11 tests
+test invalid_quota ... ok
+test quota ... ok
+test missing_instance ... ok
+test pinned_root ... ok
+test invalid_string_op ... ok
+test nested ... ok
+test linked_generic ... ok
+test strings ... ok
+test result_cleanup ... ok
+test recursive ... ok
+test successful_read ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/heap.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/heap-35097e03cc4ed1d1)
+
+running 5 tests
+test foreign_handle ... ok
+test limit ... ok
+test rooted_cycle ... ok
+test stale_root ... ok
+test reuse_capacity ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/heap278.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/heap278-e17a9df4be79a9ee)
+
+running 3 tests
+test foreign ... ok
+test stale ... ok
+test pressure ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ies297259.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ies297259-15a8c9f0a8cf919f)
+
+running 8 tests
+test resource_overflow ... ok
+test pressure_pair_removal ... ok
+test double_panic ... ok
+test oracle_mismatch ... ok
+test result_propagation ... ok
+test recursive_unwind ... ok
+test recursive_normal ... ok
+test differential_matrix ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s
+
+     Running tests/ilc2972573.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ilc2972573-ca7bbd15e6a093c0)
+
+running 10 tests
+test double_dispatch ... ok
+test duplicate_registration ... ok
+test non_lifo ... ok
+test normal ... ok
+test double_panic ... ok
+test nested_unwind ... ok
+test coordinated_mutation ... ok
+test missing_terminal ... ok
+test interrupted_return ... ok
+test finite_histories ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+
+     Running tests/ils297257.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ils297257-57c62d9d65f8737f)
+
+running 6 tests
+test slot_join ... ok
+test independent_live_use ... ok
+test budget_failure ... ok
+test runtime_identity_forgery ... ok
+test scalar_oracle ... ok
+test actual_safepoint ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/ir.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ir-4425e41e47de639c)
+
+running 1 test
+test concrete_body ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/ira2972566.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ira2972566-e53238624feea410)
+
+running 9 tests
+test exceptional_cleanup ... ok
+test frame_and_payload ... ok
+test missing_root ... ok
+test coordinated_edge_omission ... ok
+test spurious_root ... ok
+test file_fallback_no_periodic ... ok
+test unreachable_handle_substitution ... ok
+test mode_mutation ... ok
+test exact_roots_and_transitive ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/lat275.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/lat275-499502eed0d2a03a)
+
+running 4 tests
+test adaptive_panic ... ok
+test adaptive_scans ... ok
+test adaptive_cleanup ... ok
+test adaptive_suspended ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/lcc2972559.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/lcc2972559-9006746b3e471653)
+
+running 12 tests
+test nested_abort_conservation ... ok
+test missing_completion ... ok
+test missing_terminal ... ok
+test nested_unwind_order ... ok
+test duplicate_registration ... ok
+test normal_nested_order ... ok
+test interruption ... ok
+test budget_and_output ... ok
+test wrong_dispatch_identity ... ok
+test wrong_frame ... ok
+test wrong_reason ... ok
+test recursive_return_order ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/lexer.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/lexer-cf5e32797aacdcd6)
+
+running 15 tests
+test bad_escape ... ok
+test bad_string ... ok
+test block ... ok
+test comments ... ok
+test continuation ... ok
+test crlf ... ok
+test explicit ... ok
+test empty ... ok
+test invalid_utf8 ... ok
+test keywords ... ok
+test grouping ... ok
+test longest ... ok
+test numeric_kinds ... ok
+test unicode ... ok
+test unicode_id ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lifecycle26.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/lifecycle26-68bcfa04d7ea08e4)
+
+running 6 tests
+test alias_drop ... ok
+test orphan_cleanup_end ... ok
+test unbalanced_cleanup ... ok
+test cleanup_order ... ok
+test quota_reuse ... ok
+test loop_join ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/lpc2972515.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/lpc2972515-4983025eaeef22e7)
+
+running 5 tests
+test coordinated_site ... ok
+test event_reason ... ok
+test event_sequence ... ok
+test registration_substitution ... ok
+test canonical_recursive ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/lrc29725104.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/lrc29725104-f345d1193b026f32)
+
+running 1 test
+test runtime_lifetime_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/mac2972522.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mac2972522-be686576e8ac10fc)
+
+running 3 tests
+test wrong_wrapper ... ok
+test missing_intermediate ... ok
+test file_wrappers ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mcb2972587.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mcb2972587-c9c6c333e0ee67fa)
+
+running 1 test
+test export_mcb_witnesses ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.25s
+
+     Running tests/mcb_ecfr2972591.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mcb_ecfr2972591-c5a4a0b828b85870)
+
+running 1 test
+test export_cleanup_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/mcb_mio2972590.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mcb_mio2972590-d4497d13c97e0c38)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mem277.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mem277-78a2d8950d0aefe3)
+
+running 3 tests
+test cached_managed ... ok
+test scalar_calls ... ok
+test managed_frame_reuse ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/memory_budget.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/memory_budget-a8be23dc193510b5)
+
+running 6 tests
+test live_edges ... ok
+test edge_update_atomic ... ok
+test overflow ... ok
+test oversized ... ok
+test reclaim ... ok
+test pressure ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mio2972579.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mio2972579-fd6fa91f3abd511d)
+
+running 14 tests
+test fresh_equal_payload ... ok
+test multiplicity ... ok
+test edge_multiplicity ... ok
+test alias_copy ... ok
+test argument_identity ... ok
+test collision ... ok
+test alias_mutation ... ok
+test coordinated_mutation ... ok
+test no_handle_reuse ... ok
+test stale_heap_handle ... ok
+test unsupported ... ok
+test overwrite ... ok
+test return_identity ... ok
+test root_slots ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mir-79df3c04bfb81a3c)
+
+running 18 tests
+test invalid_call_target ... ok
+test bad_type ... ok
+test missing_terminator ... ok
+test bad_target ... ok
+test invalid_return_type ... ok
+test overflow ... ok
+test explicit_unit ... ok
+test scalar_generic ... ok
+test recursive_depth_limit ... ok
+test factorial ... ok
+test uninitialized_join ... ok
+test verifier_limit ... ok
+test source_span ... ok
+test mutual_recursion ... ok
+test scalar_calls ... ok
+test unsupported ... ok
+test short_circuit ... ok
+test equivalence ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mir_cleanup.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mir_cleanup-4545c38519de064d)
+
+running 10 tests
+test invalid_enum_layout ... ok
+test invalid_field_layout ... ok
+test defer_capture ... ok
+test defer_lifo ... ok
+test defer_return ... ok
+test defer_scope ... ok
+test defer_loop ... ok
+test invalid_record_layout ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/mir_managed.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mir_managed-c11b6be039184b8d)
+
+running 8 tests
+test invalid_list ... ok
+test invalid_wrap ... ok
+test bounds ... ok
+test list ... ok
+test nested ... ok
+test optional ... ok
+test result_construction ... ok
+test generic_list ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_nominal.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mir_nominal-38728c357747904d)
+
+running 5 tests
+test record_field ... ok
+test generic_enum ... ok
+test result_try_ok ... ok
+test result_try_err ... ok
+test generic_record ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mir_resources.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mir_resources-09eceef49913f222)
+
+running 9 tests
+test invalid_file_close ... ok
+test text_utf8 ... ok
+test linked_mir ... ok
+test file_panic ... ok
+test file_missing ... ok
+test file_closed_read ... ok
+test file_alias ... ok
+test file_defer ... ok
+test file_gc ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/mir_unwind.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mir_unwind-b94572227c006985)
+
+running 7 tests
+test cleanup_underflow_rejected ... ok
+test panic_normal_defer ... ok
+test panic_defer ... ok
+test assert_cleanup ... ok
+test panic_frames ... ok
+test panic_double ... ok
+test panic_gc_roots ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+
+     Running tests/mit2972596.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mit2972596-6adf5d118686249e)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mlr2972597.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/mlr2972597-ed109a62794b2681)
+
+running 1 test
+test connected_lifetime ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/modules.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/modules-de563e6081e3c23f)
+
+running 11 tests
+test cycle ... ok
+test graph ... ok
+test escape ... ok
+test entry_enum_not_visible ... ok
+test missing_export ... ok
+test linked_execution ... ok
+test entry_type_not_visible ... ok
+test unknown_qualified_type ... ok
+test exported_factory_type ... ok
+test qualified_enum ... ok
+test qualified_generic_record ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/numeric.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/numeric-cac345277c71f27b)
+
+running 5 tests
+test byte_overflow ... ok
+test byte ... ok
+test float32 ... ok
+test float64 ... ok
+test ieee_zero ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/olf2972520.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/olf2972520-c6286a451f740d07)
+
+running 2 tests
+test success_not_failure ... ok
+test forged_failure ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/opt273.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/opt273-ef80c3d9f5fba021)
+
+running 2 tests
+test scalar_no_gc ... ok
+test modes_agree ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/parser.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/parser-0a03fec49636eb7c)
+
+running 6 tests
+test precedence ... ok
+test right_assoc ... ok
+test syntax_not_types ... ok
+test invalid ... ok
+test valid ... ok
+test nesting_limit ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/payload2710.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/payload2710-25c073d18a7a29c1)
+
+running 6 tests
+test payload_budget ... ok
+test payload_lifetime ... ok
+test foreign_payload ... ok
+test single_operations ... ok
+test mixed_single ... ok
+test nested_single ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/pcr2972558.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/pcr2972558-fedfc9fcef7f4626)
+
+running 10 tests
+test branch_mutation ... ok
+test old_destination_mutation ... ok
+test frame_identity_mutation ... ok
+test exact_return_mutation ... ok
+test output_mutation ... ok
+test budget_exhaustion ... ok
+test terminal_mutation ... ok
+test unsupported_rejected ... ok
+test truncated_trace ... ok
+test both_branches_and_panic ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/plr2972576.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/plr2972576-d8ba9e337b350bcb)
+
+running 10 tests
+test premature_terminal ... ok
+test budget_rejection ... ok
+test double_panic_terminal ... ok
+test bounded_recursion ... ok
+test stutter_rejection ... ok
+test unsupported_rejection ... ok
+test interrupted_return_terminal ... ok
+test cleanup_progress ... ok
+test countdown_progress ... ok
+test resource_exhaustion ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s
+
+     Running tests/prb2972578.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/prb2972578-94956ddae66058a0)
+
+running 12 tests
+test state_mutation ... ok
+test stutter ... ok
+test coordinated_mutation ... ok
+test budget ... ok
+test unsupported ... ok
+test branch_paths ... ok
+test terminal ... ok
+test transition_mutation ... ok
+test return_transfer ... ok
+test transfer_mutation ... ok
+test frame_creation ... ok
+test initial_and_scalar ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/prc2972560.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/prc2972560-473fc1195f905b88)
+
+running 8 tests
+test independent_graph_matrix ... ok
+test missing_survivor ... ok
+test periodic_transitive ... ok
+test budget_rejection ... ok
+test missing_event ... ok
+test coordinated_child_omission ... ok
+test missing_roots ... ok
+test wrong_collection_mode ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/precise_gc.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/precise_gc-ac9d32e43b13ec0c)
+
+running 5 tests
+test branch_live ... ok
+test cleanup_live ... ok
+test call_live ... ok
+test overwrite_live ... ok
+test loop_live ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/prp29725119.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/prp29725119-4c79d191e106cd86)
+
+running 1 test
+test production_paths ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.46s
+
+     Running tests/psv297254.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/psv297254-4acb8c2c2368f777)
+
+running 8 tests
+test budget_rejection ... ok
+test recursive_no_base ... ok
+test malformed_cleanup ... ok
+test pending_context ... ok
+test recursive_fixed_point ... ok
+test malformed_trace ... ok
+test managed_payload_trace ... ok
+test generated_small_cleanup_programs ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/r1.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/r1-7b2cc4ca3850a18a)
+
+running 5 tests
+test missing_field ... ok
+test optional_none ... ok
+test record ... ok
+test enum_values ... ok
+test record_parameter ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rcs29722.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rcs29722-72c1a6ee5da1da30)
+
+running 6 tests
+test forged_mir_handle ... ok
+test stale_and_foreign_handles ... ok
+test nested_double_panic ... ok
+test verifier_work_limit ... ok
+test propagated_managed_error_survives_cleanup ... ok
+test managed_return_survives_cleanup_pressure ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/resource.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/resource-6051597e87019aeb)
+
+running 1 test
+test alias_close ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource_language.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/resource_language-8bf3bc1d0c91e3fe)
+
+running 8 tests
+test wrong_handle ... ok
+test missing_file ... ok
+test closed_error ... ok
+test panic_cleanup ... ok
+test defer_alias ... ok
+test result_cleanup ... ok
+test read_and_alias ... ok
+test gc_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/resource_security.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/resource_security-457810fc0ba64209)
+
+running 8 tests
+test default_deny ... ok
+test absolute ... ok
+test traversal ... ok
+test directory ... ok
+test grant_restored ... ok
+test symlink ... ok
+test both_default_deny ... ok
+test quota_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rir2972518.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rir2972518-5b5c8d1ca559ccdf)
+
+running 6 tests
+test scalar ... ok
+test integrated ... ok
+test omission ... ok
+test budget ... ok
+test identity ... ok
+test managed_return ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rle2972516.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rle2972516-fa4a6271b59e24db)
+
+running 7 tests
+test ledger_contract ... ok
+test multi_frame_unwind ... ok
+test duplicate_event ... ok
+test missing_event ... ok
+test double_panic_order ... ok
+test reason_mutation ... ok
+test identity_and_order ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/roc2972521.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/roc2972521-a62d91c2226a1779)
+
+running 6 tests
+test destination ... ok
+test identity ... ok
+test integrated ... ok
+test missing_created ... ok
+test budget ... ok
+test order_and_duplicate ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rsc281.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rsc281-28149b0830ecb8ff)
+
+running 6 tests
+test shared_quota_and_accounting ... ok
+test payload_exactly_once ... ok
+test double_panic_subprocess ... ok
+test panic_resource_cleanup ... ok
+test interprocedural_aggregate_alias ... ok
+test result_resource_cleanup ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rsc294.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rsc294-d26d75e0f0727a7d)
+
+running 3 tests
+test heap_cycle_roots ... ok
+test byte_budget ... ok
+test invalid_root_atomic ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rsp29724.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rsp29724-45e0a5d6abe523a3)
+
+running 4 tests
+test shared_budget_rejection ... ok
+test exact_panic_target ... ok
+test duplicate_registration_identity ... ok
+test valid_large_cfg ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/rss285.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rss285-eb0369f89ee8d7cb)
+
+running 8 tests
+test nested_budget_escape ... ok
+test double_panic_language ... ok
+test cleanup_cycles ... ok
+test heap_cycles ... ok
+test execution_limits ... ok
+test resource_cycles ... ok
+test malformed_mir ... ok
+test filesystem_stress ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running tests/rtr2972581.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rtr2972581-842e98238c69b9f8)
+
+running 18 tests
+test byte_limit ... ok
+test object_limit_identity ... ok
+test overflow_rejection ... ok
+test fuel_empty_loop ... ok
+test duplicate_failure ... ok
+test rejected_edge_update ... ok
+test rejection_then_recovery ... ok
+test fuel_instruction_boundary ... ok
+test unsupported ... ok
+test fuel_terminator_boundary ... ok
+test zero_objects ... ok
+test missing_failure ... ok
+test pending_mutation ... ok
+test coordinated_position ... ok
+test false_success ... ok
+test trailing_row ... ok
+test premature_failure ... ok
+test wrong_code ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.06s
+
+     Running tests/rtw2972514.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/rtw2972514-2009e94b938c6ad0)
+
+running 5 tests
+test boundaries ... ok
+test unwind_chain ... ok
+test terminal_witness ... ok
+test missing_registration ... ok
+test recursive_chain ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/runtime.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/runtime-531527a527102333)
+
+running 12 tests
+test hello ... ok
+test float32_supported ... ok
+test cleanup ... ok
+test arithmetic ... ok
+test double_panic_stops_outer_cleanup ... ok
+test function ... ok
+test bounds ... ok
+test panic_cleanup ... ok
+test short_circuit ... ok
+test list ... ok
+test loops ... ok
+test limits ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/runtime_safety.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/runtime_safety-d9039273d221ae44)
+
+running 15 tests
+test hard_link_denied ... ok
+test bad_builtin ... ok
+test convert_bool ... ok
+test convert_int ... ok
+test convert_text ... ok
+test list_len ... ok
+test list_length ... ok
+test list_push ... ok
+test list_pop ... ok
+test list_nested ... ok
+test math_min ... ok
+test math_max ... ok
+test math_abs ... ok
+test replace_unicode ... ok
+test replace_empty ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/semantic.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/semantic-d015a0af53dc8d64)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/specialize.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/specialize-d9247c068f888203)
+
+running 3 tests
+test dedup ... ok
+test nested ... ok
+test growth ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/sra282.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/sra282-81c2736cdbad029f)
+
+running 5 tests
+test invalid_mir ... ok
+test shared_lifetime ... ok
+test call_and_aggregate ... ok
+test recursive_summary ... ok
+test branch_union ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stb28.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/stb28-3c7543e7bec71667)
+
+running 7 tests
+test quota_alias_lifecycle ... ok
+test grant_unwind ... ok
+test malformed_cleanup_target ... ok
+test malformed_span ... ok
+test exhaustion_recovery ... ok
+test cleanup_result_once ... ok
+test concurrent_symlink_swap ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/stdlib.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/stdlib-af3a4ae86fa50539)
+
+running 7 tests
+test assertion ... ok
+test panic ... ok
+test math ... ok
+test strings ... ok
+test lists ... ok
+test bad_types ... ok
+test example ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tcl2972513.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/tcl2972513-a432963b021c49c6)
+
+running 5 tests
+test skipped_transition ... ok
+test lifecycle_abort ... ok
+test transition_chain ... ok
+test lifecycle_history ... ok
+test reference_schedule ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tcr2972575.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/tcr2972575-75e68b17e2f67ae1)
+
+running 10 tests
+test nested_return_transfer ... ok
+test exact_scalar_transfer ... ok
+test destination_slot_mutation ... ok
+test coordinated_transfer_mutation ... ok
+test panic_payload_transfer ... ok
+test source_frame_mutation ... ok
+test interrupted_return_transfer ... ok
+test cleanup_transfer_isolation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/tef2972512.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/tef2972512-0f30a62d337629b4)
+
+running 5 tests
+test shared_budget ... ok
+test recursive_dependency ... ok
+test typed_unwind ... ok
+test typed_return ... ok
+test typed_result ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tor2972519.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/tor2972519-b617bb814c44e343)
+
+running 6 tests
+test byte_mutation ... ok
+test duplicate_attempt ... ok
+test terminal_injection ... ok
+test integrated ... ok
+test missing_attempt ... ok
+test budget ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/trc2972561.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/trc2972561-66bdca9bc08dffff)
+
+running 10 tests
+test interrupted_no_commit ... ok
+test interrupted_forged_commit ... ok
+test result_propagation ... ok
+test scalar_substitution ... ok
+test recursive_exact_identity ... ok
+test coordinated_frame_lifecycle ... ok
+test missing_transfer ... ok
+test coordinated_payload_return ... ok
+test same_type_return_substitution ... ok
+test exact_budget ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running tests/tsr297255.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/tsr297255-d6ca1ea4a27ddd12)
+
+running 9 tests
+test recursive_worklist ... ok
+test empty ... ok
+test resequenced_skip ... ok
+test forged_depth ... ok
+test missing_terminal ... ok
+test forged_call ... ok
+test reordered ... ok
+test truncated ... ok
+test duplicated ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/uce29725.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/uce29725-7cee9ff69abcb064)
+
+running 7 tests
+test direct_entry ... ok
+test canonical_body ... ok
+test duplicate_execution ... ok
+test wrong_identity ... ok
+test nested_normal ... ok
+test nested_unwind ... ok
+test continuation_root ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+     Running tests/ucv297251.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/ucv297251-6d4f63b3742405c6)
+
+running 13 tests
+test invalid_exit_reason ... ok
+test illegal_region_exit ... ok
+test invalid_payload_slot ... ok
+test interior_entry ... ok
+test payload_overwrite ... ok
+test typed_return_and_resume ... ok
+test typed_error_reason ... ok
+test recursive_double_panic ... ok
+test recursive_cleanup_during_unwind ... ok
+test nested_error_payload ... ok
+test recursive_unwind_roots ... ok
+test suspended_caller_roots ... ok
+test nested_return_roots ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests/uro2972572.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/uro2972572-12ca0d163e89d679)
+
+running 10 tests
+test dangling_and_stale ... ok
+test cyclic_heap_matrix ... ok
+test suspended_payload_cleanup ... ok
+test coordinated_payload_substitution ... ok
+test same_length_frame_substitution ... ok
+test temporary_contract ... ok
+test edge_omission ... ok
+test coordinated_root_graph ... ok
+test exact_periodic ... ok
+test duplicate_graph ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/usc2972510.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/usc2972510-9c44846a93f5b0ac)
+
+running 8 tests
+test budget ... ok
+test arithmetic_panic ... ok
+test edge_forgery ... ok
+test handle_renaming ... ok
+test charge_forgery ... ok
+test alias_break ... ok
+test managed_return ... ok
+test periodic_removal ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/vm276.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/vm276-21bcbc651460e76e)
+
+running 4 tests
+test reject_invalid ... ok
+test repeated ... ok
+test managed_fallback ... ok
+test scalar_equivalence ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/wp01.rs (/tmp/aiplus-vih-dEgl4ZCe/arena/debug/deps/wp01-9894dabac55028fa)
+
+running 2 tests
+test panic_cleanup ... ok
+test cleanup_profile ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests aiplus
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

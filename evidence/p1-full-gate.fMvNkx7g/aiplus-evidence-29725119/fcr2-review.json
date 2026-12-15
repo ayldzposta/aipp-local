@@ -1,0 +1,3132 @@
+{
+  "gaps_closed": 0,
+  "historical_partial": 12,
+  "inventory": 227,
+  "mechanized_linkage": "OPEN",
+  "new_partial": 31,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_po_closed": 0,
+  "rows": [
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "afr",
+      "theorem": "AIpp.AFR.failurePreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "afr",
+      "theorem": "AIpp.AFR.failureZeroCommit"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "abstract count not heap identity or automatic collection",
+        "observation": "explicit graph collection fixtures",
+        "references": [
+          {
+            "anchor": "theorem historyPreserve ",
+            "path": "formal/AFR.lean",
+            "sha256": "c0a902e3fcfffdd50eb6b6ec8577b95814addb995fbb82e4fd949bbfeb80d2e4"
+          },
+          {
+            "anchor": "fn collect",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "fn explicit_collection_matrix(",
+            "path": "tests/afr2972574.rs",
+            "sha256": "972b5beb505b90be6669c59f9508c105a9b1e7d8345f58708fa831e4be139fe6"
+          }
+        ],
+        "state_or_property": "issued/live/reclaimed conservation",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.AFR.historyPreserve"
+      },
+      "stage": "afr",
+      "theorem": "AIpp.AFR.historyPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "afr",
+      "theorem": "AIpp.AFR.initialInv"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "afr",
+      "theorem": "AIpp.AFR.reclaimPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "afr",
+      "theorem": "AIpp.AFR.rootPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "afr",
+      "theorem": "AIpp.AFR.successAccounting"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "afr",
+      "theorem": "AIpp.AFR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.aliasReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.beforeExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.duplicateReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.interruptedReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.noReplay"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.otherSlot"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.payloadExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.slotExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.sourceExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.targetExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.usedMono"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.writeExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.initialInvariant"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.nonemptyRun"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.preserve"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.pressureRejectBridge"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.rootBridge"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.runPreserve"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.transferBridge"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.transferSafe"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.simulation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalAborted"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalFinished"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalUnhandled"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.witness"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.forward"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.initial"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.nonempty"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.observation"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.simulation"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.writeRefines"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.forwardRun"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.initialWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.observe"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.projection"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.stutter"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "second panic and payload not represented",
+        "observation": "fixture checks aborted terminal and lifecycle events",
+        "references": [
+          {
+            "anchor": "theorem abortWitness ",
+            "path": "formal/ECFR.lean",
+            "sha256": "5db615900665cbb22a8361121d5a97e2e30732296240c377bd3ed088844ef88e"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn double_panic(",
+            "path": "tests/ecfr2972580.rs",
+            "sha256": "10a1c5db399d6fab469030131e2cd94761755e6a1c423865df6633a4ef404aed"
+          }
+        ],
+        "state_or_property": "abstract abort path",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.ECFR.abortWitness"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.abortWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.abortedNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.conservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.consumes"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.finishedNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.history"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "Dispatch relation separate from Step; dynamic registration not represented",
+        "observation": "fixture observes dispatch IDs 2,1,0",
+        "references": [
+          {
+            "anchor": "theorem lifo ",
+            "path": "formal/ECFR.lean",
+            "sha256": "5db615900665cbb22a8361121d5a97e2e30732296240c377bd3ed088844ef88e"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn nested_unwind(",
+            "path": "tests/ecfr2972580.rs",
+            "sha256": "10a1c5db399d6fab469030131e2cd94761755e6a1c423865df6633a4ef404aed"
+          }
+        ],
+        "state_or_property": "abstract top dispatch",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.ECFR.lifo"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.lifo"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.noEmpty"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.noRepeat"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.normalDrain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.panicWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unhandledNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unique"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unwindDrain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "elc",
+      "theorem": "AIpp.ELC.allocationCoupling"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "elc",
+      "theorem": "AIpp.ELC.authenticatedReach"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchAccount"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchPayload"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchTop"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "elc",
+      "theorem": "AIpp.ELC.rejectConservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "elc",
+      "theorem": "AIpp.ELC.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "ewr-witness.tsv",
+            "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+          },
+          {
+            "path": "ewr-review.json",
+            "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+          }
+        ],
+        "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+        "property": "Observed dispatch order",
+        "references": [
+          {
+            "anchor": "theorem dispatchLifo ",
+            "path": "formal/ewr/EWR.lean",
+            "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+          },
+          {
+            "anchor": "lifecycle_events",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_ewr_witness",
+            "path": "tests/ewr2972595.rs",
+            "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.EWR.dispatchLifo"
+      },
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.dispatchLifo"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.initialInvariant"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "ewr-witness.tsv",
+            "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+          },
+          {
+            "path": "ewr-review.json",
+            "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+          }
+        ],
+        "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+        "property": "Registration identity in exported events",
+        "references": [
+          {
+            "anchor": "theorem registrationFresh ",
+            "path": "formal/ewr/EWR.lean",
+            "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+          },
+          {
+            "anchor": "lifecycle_events",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_ewr_witness",
+            "path": "tests/ewr2972595.rs",
+            "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.EWR.registrationFresh"
+      },
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.registrationFresh"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "ewr-witness.tsv",
+            "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+          },
+          {
+            "path": "ewr-review.json",
+            "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+          }
+        ],
+        "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+        "property": "Connected per-frame event replay",
+        "references": [
+          {
+            "anchor": "theorem runPreserve ",
+            "path": "formal/ewr/EWR.lean",
+            "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+          },
+          {
+            "anchor": "lifecycle_events",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_ewr_witness",
+            "path": "tests/ewr2972595.rs",
+            "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.EWR.runPreserve"
+      },
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.runPreserve"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "ewr-witness.tsv",
+            "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+          },
+          {
+            "path": "ewr-review.json",
+            "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+          }
+        ],
+        "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+        "property": "Per-frame event accounting",
+        "references": [
+          {
+            "anchor": "theorem stepPreserve ",
+            "path": "formal/ewr/EWR.lean",
+            "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+          },
+          {
+            "anchor": "lifecycle_events",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_ewr_witness",
+            "path": "tests/ewr2972595.rs",
+            "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.EWR.stepPreserve"
+      },
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.stepPreserve"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "ewr-witness.tsv",
+            "sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+          },
+          {
+            "path": "ewr-review.json",
+            "sha256": "dfaf68fd1ff9dc3d4a107ef18256b647554793ad51f2c4fb2d0b70f33056ecea"
+          }
+        ],
+        "limitation": "Scalar fixtures only; no global frame ordering or eventual drain.",
+        "property": "Drained fixture ledgers",
+        "references": [
+          {
+            "anchor": "theorem terminalAccounting ",
+            "path": "formal/ewr/EWR.lean",
+            "sha256": "f8f1f55e13eab1786f6e0ceb4727c11b248bf354a4d6c0d938a5883957a5804d"
+          },
+          {
+            "anchor": "lifecycle_events",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_ewr_witness",
+            "path": "tests/ewr2972595.rs",
+            "sha256": "d12afda367b97475c80c2325a1844e1c1bda59012c013de2354ce4ef3454f1b9"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.EWR.terminalAccounting"
+      },
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.terminalAccounting"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "flp",
+      "theorem": "AIpp.FLP.decreases"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "flp",
+      "theorem": "AIpp.FLP.drain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "flp",
+      "theorem": "AIpp.FLP.lifo"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "flp",
+      "theorem": "AIpp.FLP.progress"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "flp",
+      "theorem": "AIpp.FLP.terminalNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "flp",
+      "theorem": "AIpp.FLP.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.FSS.fallbackIncludes"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.FSS.noRedispatch"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mcb-witness.tsv",
+            "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+          },
+          {
+            "path": "ftc-review.json",
+            "sha256": "54dc56b9be80c018b0d780ea766b5ca1efe30a76f8403068df099a2bcdee2417"
+          }
+        ],
+        "limitation": "Fuel inferred from sequence; canonical string equality not typed runtime semantics.",
+        "property": "Observed fuel exhaustion",
+        "references": [
+          {
+            "anchor": "theorem rejectSound ",
+            "path": "formal/ftc/FTC.lean",
+            "sha256": "d9b294ef1953b61def5db90355f98c5d463badb8f59b9c0d2b4b1f6651dfcdd2"
+          },
+          {
+            "anchor": "fuel.checked_sub(1)",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_mcb_witnesses",
+            "path": "tests/mcb2972587.rs",
+            "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.FTC.rejectSound"
+      },
+      "stage": "ftc",
+      "theorem": "AIpp.FTC.rejectSound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mcb-witness.tsv",
+            "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+          },
+          {
+            "path": "ftc-review.json",
+            "sha256": "54dc56b9be80c018b0d780ea766b5ca1efe30a76f8403068df099a2bcdee2417"
+          }
+        ],
+        "limitation": "Fuel inferred from sequence; canonical string equality not typed runtime semantics.",
+        "property": "Canonical trace row equality",
+        "references": [
+          {
+            "anchor": "theorem rowSound ",
+            "path": "formal/ftc/FTC.lean",
+            "sha256": "d9b294ef1953b61def5db90355f98c5d463badb8f59b9c0d2b4b1f6651dfcdd2"
+          },
+          {
+            "anchor": "fuel.checked_sub(1)",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_mcb_witnesses",
+            "path": "tests/mcb2972587.rs",
+            "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.FTC.rowSound"
+      },
+      "stage": "ftc",
+      "theorem": "AIpp.FTC.rowSound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mcb-witness.tsv",
+            "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+          },
+          {
+            "path": "ftc-review.json",
+            "sha256": "54dc56b9be80c018b0d780ea766b5ca1efe30a76f8403068df099a2bcdee2417"
+          }
+        ],
+        "limitation": "Fuel inferred from sequence; canonical string equality not typed runtime semantics.",
+        "property": "Observed scalar loop progress",
+        "references": [
+          {
+            "anchor": "theorem tickSound ",
+            "path": "formal/ftc/FTC.lean",
+            "sha256": "d9b294ef1953b61def5db90355f98c5d463badb8f59b9c0d2b4b1f6651dfcdd2"
+          },
+          {
+            "anchor": "fuel.checked_sub(1)",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_mcb_witnesses",
+            "path": "tests/mcb2972587.rs",
+            "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.FTC.tickSound"
+      },
+      "stage": "ftc",
+      "theorem": "AIpp.FTC.tickSound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mcb-witness.tsv",
+            "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+          },
+          {
+            "path": "fts-review.json",
+            "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+          }
+        ],
+        "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+        "property": "Canonical chunk size",
+        "references": [
+          {
+            "anchor": "theorem canonicalLength ",
+            "path": "formal/fts/FTS.lean",
+            "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+          },
+          {
+            "anchor": "fuel.checked_sub(1)",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_mcb_witnesses",
+            "path": "tests/mcb2972587.rs",
+            "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.FTS.canonicalLength"
+      },
+      "stage": "fts",
+      "theorem": "AIpp.FTS.canonicalLength"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mcb-witness.tsv",
+            "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+          },
+          {
+            "path": "fts-review.json",
+            "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+          }
+        ],
+        "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+        "property": "Canonical chunk accepted",
+        "references": [
+          {
+            "anchor": "theorem complete ",
+            "path": "formal/fts/FTS.lean",
+            "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+          },
+          {
+            "anchor": "fuel.checked_sub(1)",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_mcb_witnesses",
+            "path": "tests/mcb2972587.rs",
+            "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.FTS.complete"
+      },
+      "stage": "fts",
+      "theorem": "AIpp.FTS.complete"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mcb-witness.tsv",
+            "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+          },
+          {
+            "path": "fts-review.json",
+            "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+          }
+        ],
+        "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+        "property": "Accepted chunk size",
+        "references": [
+          {
+            "anchor": "theorem lengthSound ",
+            "path": "formal/fts/FTS.lean",
+            "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+          },
+          {
+            "anchor": "fuel.checked_sub(1)",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_mcb_witnesses",
+            "path": "tests/mcb2972587.rs",
+            "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.FTS.lengthSound"
+      },
+      "stage": "fts",
+      "theorem": "AIpp.FTS.lengthSound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mcb-witness.tsv",
+            "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+          },
+          {
+            "path": "fts-review.json",
+            "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+          }
+        ],
+        "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+        "property": "Canonical fixture associated with abstract drain",
+        "references": [
+          {
+            "anchor": "theorem runSound ",
+            "path": "formal/fts/FTS.lean",
+            "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+          },
+          {
+            "anchor": "fuel.checked_sub(1)",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_mcb_witnesses",
+            "path": "tests/mcb2972587.rs",
+            "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.FTS.runSound"
+      },
+      "stage": "fts",
+      "theorem": "AIpp.FTS.runSound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mcb-witness.tsv",
+            "sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+          },
+          {
+            "path": "fts-review.json",
+            "sha256": "4fb0c0cabeb57a4a114a4414a93c2a40d68096cd1a06dd2c249f5b7c4636ca20"
+          }
+        ],
+        "limitation": "Chunk IO composition and runtime fuel correspondence not mechanized.",
+        "property": "Canonical chunk equality",
+        "references": [
+          {
+            "anchor": "theorem sound ",
+            "path": "formal/fts/FTS.lean",
+            "sha256": "27d5e699cee2fb2e47c002cd7f25f0758fb1eb28442c64dae73c3a99c21f9185"
+          },
+          {
+            "anchor": "fuel.checked_sub(1)",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "export_mcb_witnesses",
+            "path": "tests/mcb2972587.rs",
+            "sha256": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.FTS.sound"
+      },
+      "stage": "fts",
+      "theorem": "AIpp.FTS.sound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "hac",
+      "theorem": "AIpp.HAC.allocationPreservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "hac",
+      "theorem": "AIpp.HAC.nonemptyWitness"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "hac",
+      "theorem": "AIpp.HAC.reclamationPreservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "hac",
+      "theorem": "AIpp.HAC.rollbackConservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.dispatchLifo"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.elcBridge"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.flpBridge"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.freshRegistration"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.historyPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.initialInv"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.preserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.terminalConservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ira",
+      "theorem": "AIpp.IRA.noSpurious"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ira",
+      "theorem": "AIpp.IRA.payloadWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ira",
+      "theorem": "AIpp.IRA.reachPreservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ira",
+      "theorem": "AIpp.IRA.rootCompleteness"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.conservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.dispatchTop"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.fresh"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.historyBound"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.noReturnToRegistered"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.rankIncreases"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.registerCount"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.registrationBound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.terminalHistory"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.terminalNoStep"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.updateCount"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lcp98-review.json",
+            "sha256": "5f16381f652b81aad7c7c76e8de2cf55b786d4a91a91e3be0cccd078b59c76eb"
+          }
+        ],
+        "limitation": "Generated fixed fixture proof; Python decoder trusted.",
+        "property": "Generated connected step chain",
+        "references": [
+          {
+            "anchor": "theorem prepend ",
+            "path": "formal/lcp98/LCP.lean",
+            "sha256": "04f9ac553b38dac37c43f5211479832dd1a363aeb9346cad2a66dd8d8121a94c"
+          },
+          {
+            "anchor": "pub fn collect",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LCP98.prepend"
+      },
+      "stage": "lcp98",
+      "theorem": "AIpp.LCP98.prepend"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lcp98-review.json",
+            "sha256": "5f16381f652b81aad7c7c76e8de2cf55b786d4a91a91e3be0cccd078b59c76eb"
+          }
+        ],
+        "limitation": "Generated fixed fixture proof; Python decoder trusted.",
+        "property": "Composition of primitive retirement and allocation steps",
+        "references": [
+          {
+            "anchor": "theorem two ",
+            "path": "formal/lcp98/LCP.lean",
+            "sha256": "04f9ac553b38dac37c43f5211479832dd1a363aeb9346cad2a66dd8d8121a94c"
+          },
+          {
+            "anchor": "pub fn collect",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LCP98.two"
+      },
+      "stage": "lcp98",
+      "theorem": "AIpp.LCP98.two"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "Observed live count and historical ordinal count",
+        "references": [
+          {
+            "anchor": "theorem conservation ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.conservation"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.conservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "Retired handle remains absent after allocation",
+        "references": [
+          {
+            "anchor": "theorem deadAppend ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.deadAppend"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.deadAppend"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "Retired ordinal belongs to history",
+        "references": [
+          {
+            "anchor": "theorem deadBound ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.deadBound"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.deadBound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "Observed membership versus retired ordinal",
+        "references": [
+          {
+            "anchor": "theorem disjoint ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.disjoint"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.disjoint"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "New allocation present in heap",
+        "references": [
+          {
+            "anchor": "theorem freshLive ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.freshLive"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.freshLive"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "New ordinal distinct from retired history",
+        "references": [
+          {
+            "anchor": "theorem freshNotDead ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.freshNotDead"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.freshNotDead"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "Stale handles rejected and new handles distinct",
+        "references": [
+          {
+            "anchor": "theorem noResurrection ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.noResurrection"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.noResurrection"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "Retired handle remains absent after collection",
+        "references": [
+          {
+            "anchor": "theorem retirePermanent ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.retirePermanent"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.retirePermanent"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "Retired membership across fixture run",
+        "references": [
+          {
+            "anchor": "theorem runPermanent ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.runPermanent"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.runPermanent"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "lip99-review.json",
+            "sha256": "c0ae1443199ad2c5fde747b2e9a505950c313ab5e82ab8c371fef9bf5e48976d"
+          }
+        ],
+        "limitation": "Abstract ordinal model; no universal handle correspondence; contradiction lemmas are conditional.",
+        "property": "Retired membership across fixture steps",
+        "references": [
+          {
+            "anchor": "theorem stepPermanent ",
+            "path": "formal/lip99/LIP.lean",
+            "sha256": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593"
+          },
+          {
+            "anchor": "pub fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.LIP99.stepPermanent"
+      },
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.stepPermanent"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mcb_ecfr",
+      "theorem": "AIpp.MCBECFR.completePop"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mcb_ecfr",
+      "theorem": "AIpp.MCBECFR.dispatchLifo"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mcb_ecfr",
+      "theorem": "AIpp.MCBECFR.dispatchPush"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mcb_ecfr",
+      "theorem": "AIpp.MCBECFR.registerFresh"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mcb_mio",
+      "theorem": "AIpp.MCBMIO.complete"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mcb_mio",
+      "theorem": "AIpp.MCBMIO.lengthSound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mcb_mio",
+      "theorem": "AIpp.MCBMIO.sound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.aliasBackward"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.aliasForward"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "reflexivity is not a copy transition proof",
+        "observation": "fixture checks copied handle equality",
+        "references": [
+          {
+            "anchor": "theorem copyIdentity ",
+            "path": "formal/MIO.lean",
+            "sha256": "2dee6f8beb5a85fa094a3b9d37f9a1e23e5650db4c6614cd737c0feecedc90e9"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn alias_copy(",
+            "path": "tests/mio2972579.rs",
+            "sha256": "50affc9832fae348a21433e8eaa8645fb3f1a4e66cdd62e4c880097892a98a5e"
+          }
+        ],
+        "state_or_property": "reflexive encoding equality",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MIO.copyIdentity"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.copyIdentity"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.distinct"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "ordinal to handle binding derived from trace",
+        "observation": "distinct handles for equal payloads",
+        "references": [
+          {
+            "anchor": "theorem freshness ",
+            "path": "formal/MIO.lean",
+            "sha256": "2dee6f8beb5a85fa094a3b9d37f9a1e23e5650db4c6614cd737c0feecedc90e9"
+          },
+          {
+            "anchor": "fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "fn fresh_equal_payload(",
+            "path": "tests/mio2972579.rs",
+            "sha256": "50affc9832fae348a21433e8eaa8645fb3f1a4e66cdd62e4c880097892a98a5e"
+          }
+        ],
+        "state_or_property": "fresh ordinal distinct from prior valid ordinal",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MIO.freshness"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.freshness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.history"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.injectivity"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.multiplicity"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.newValid"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.oldValid"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mio",
+      "theorem": "AIpp.MIO.zeroFresh"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mit-witness.tsv",
+            "sha256": "6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17"
+          },
+          {
+            "path": "mit-review.json",
+            "sha256": "222f37882fe2002fd453035f27496debc267f91220559de06f89e4a4cded9bdb"
+          }
+        ],
+        "limitation": "Straight-line snapshots; ordinal bounds do not prove runtime identity or GC behavior.",
+        "property": "Distinct observed allocation handles",
+        "references": [
+          {
+            "anchor": "theorem allocationFresh ",
+            "path": "formal/mit/MIT.lean",
+            "sha256": "7607f3b749e0656465e1f945a185893069f6cfe7c4c7127fa37c16486179bd4a"
+          },
+          {
+            "anchor": "frame_handles",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn audit",
+            "path": "tests/mit2972596.rs",
+            "sha256": "b6eb5a2630c84f7feb96c1a39356469c0ece0693b45ff37d8cae2b19ae19bc7f"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MIT.allocationFresh"
+      },
+      "stage": "mit",
+      "theorem": "AIpp.MIT.allocationFresh"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "mit",
+      "theorem": "AIpp.MIT.initialInvariant"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mit-witness.tsv",
+            "sha256": "6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17"
+          },
+          {
+            "path": "mit-review.json",
+            "sha256": "222f37882fe2002fd453035f27496debc267f91220559de06f89e4a4cded9bdb"
+          }
+        ],
+        "limitation": "Straight-line snapshots; ordinal bounds do not prove runtime identity or GC behavior.",
+        "property": "Connected snapshot bounds",
+        "references": [
+          {
+            "anchor": "theorem runPreserve ",
+            "path": "formal/mit/MIT.lean",
+            "sha256": "7607f3b749e0656465e1f945a185893069f6cfe7c4c7127fa37c16486179bd4a"
+          },
+          {
+            "anchor": "frame_handles",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn audit",
+            "path": "tests/mit2972596.rs",
+            "sha256": "b6eb5a2630c84f7feb96c1a39356469c0ece0693b45ff37d8cae2b19ae19bc7f"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MIT.runPreserve"
+      },
+      "stage": "mit",
+      "theorem": "AIpp.MIT.runPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mit-witness.tsv",
+            "sha256": "6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17"
+          },
+          {
+            "path": "mit-review.json",
+            "sha256": "222f37882fe2002fd453035f27496debc267f91220559de06f89e4a4cded9bdb"
+          }
+        ],
+        "limitation": "Straight-line snapshots; ordinal bounds do not prove runtime identity or GC behavior.",
+        "property": "Normalized binding ordinal bound",
+        "references": [
+          {
+            "anchor": "theorem stepPreserve ",
+            "path": "formal/mit/MIT.lean",
+            "sha256": "7607f3b749e0656465e1f945a185893069f6cfe7c4c7127fa37c16486179bd4a"
+          },
+          {
+            "anchor": "frame_handles",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn audit",
+            "path": "tests/mit2972596.rs",
+            "sha256": "b6eb5a2630c84f7feb96c1a39356469c0ece0693b45ff37d8cae2b19ae19bc7f"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MIT.stepPreserve"
+      },
+      "stage": "mit",
+      "theorem": "AIpp.MIT.stepPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "mlr-review.json",
+            "sha256": "d4506c3a80d6d661025d10d3130533ae756815208ed73dc71cec96dd35402bad"
+          }
+        ],
+        "limitation": "Direct heap fixture; history is external to heap; not a runtime refinement.",
+        "property": "Retirement retains historical ordinal count",
+        "references": [
+          {
+            "anchor": "theorem retirementLength ",
+            "path": "formal/mlr/MLR.lean",
+            "sha256": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8"
+          },
+          {
+            "anchor": "pub fn collect",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MLR.retirementLength"
+      },
+      "stage": "mlr",
+      "theorem": "AIpp.MLR.retirementLength"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "mlr-review.json",
+            "sha256": "d4506c3a80d6d661025d10d3130533ae756815208ed73dc71cec96dd35402bad"
+          }
+        ],
+        "limitation": "Direct heap fixture; history is external to heap; not a runtime refinement.",
+        "property": "Allocation history length across fixture run",
+        "references": [
+          {
+            "anchor": "theorem runMonotone ",
+            "path": "formal/mlr/MLR.lean",
+            "sha256": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8"
+          },
+          {
+            "anchor": "pub fn collect",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MLR.runMonotone"
+      },
+      "stage": "mlr",
+      "theorem": "AIpp.MLR.runMonotone"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "evidence": [
+          {
+            "path": "mlr-witness.tsv",
+            "sha256": "f5c498eac7c48032f277cefebc6c474cecaa1ca28bca25ce1ae3f18303001264"
+          },
+          {
+            "path": "mlr-review.json",
+            "sha256": "d4506c3a80d6d661025d10d3130533ae756815208ed73dc71cec96dd35402bad"
+          }
+        ],
+        "limitation": "Direct heap fixture; history is external to heap; not a runtime refinement.",
+        "property": "Allocation history length across fixture steps",
+        "references": [
+          {
+            "anchor": "theorem stepMonotone ",
+            "path": "formal/mlr/MLR.lean",
+            "sha256": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8"
+          },
+          {
+            "anchor": "pub fn collect",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "connected_lifetime",
+            "path": "tests/mlr2972597.rs",
+            "sha256": "28c244a4f83b52b7890455890096594500b7160e8662ae1a09e8c1ab9de743f3"
+          }
+        ],
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MLR.stepMonotone"
+      },
+      "stage": "mlr",
+      "theorem": "AIpp.MLR.stepMonotone"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.decreases"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.deterministic"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.exactDrain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "no general mapping from workload list to MIR",
+        "observation": "bounded countdown fixture with independent scalar replay",
+        "references": [
+          {
+            "anchor": "theorem historyRank ",
+            "path": "formal/PLR.lean",
+            "sha256": "f6679f5bd73b9e3638f246231909fc82b5952f8d5bf7ea0aeff765116116cd08"
+          },
+          {
+            "anchor": "fn run_exceptional_trace",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn countdown_progress(",
+            "path": "tests/plr2972576.rs",
+            "sha256": "f4f93f61fc0ba6d422011e1c84f0d866ac3abb79cdf945335bc9a89fafa451b9"
+          }
+        ],
+        "state_or_property": "rank decreases along finite run",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.PLR.historyRank"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.historyRank"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.noStutter"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.progress"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.terminalExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.terminalNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "plr",
+      "theorem": "AIpp.PLR.zeroRank"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.accounting"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.decrease"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.history"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.noStutter"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.progress"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "Lean tag model does not represent MIR frames",
+        "observation": "scalar replay compares block, instruction and frame IDs",
+        "references": [
+          {
+            "anchor": "theorem simulation ",
+            "path": "formal/PRB.lean",
+            "sha256": "718ecbee3d683a72d084041dc94aebc1eae18fda264f1a2585aae8d86b633c85"
+          },
+          {
+            "anchor": "fn run_exceptional_trace",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn initial_and_scalar(",
+            "path": "tests/prb2972578.rs",
+            "sha256": "f8ad7a31e77ba7c8d790287d8b85086d635e54f64509aeedbaefe32431b5a81d"
+          }
+        ],
+        "state_or_property": "concrete tag erased to remaining count",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.PRB.simulation"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.simulation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.tagErasure"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.terminal"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.terminalExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "prb",
+      "theorem": "AIpp.PRB.witness"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.attemptBalanced"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.commitBalanced"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.exactBudget"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.insufficientBudget"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.positiveCost"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.pressureCommit"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.pressureReject"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.reclaimBalanced"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.runBalanced"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.runBudget"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.stepBalanced"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.stepBudget"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.collectionSafe"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.fallbackReach"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.liveRoot"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.payloadRoot"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.pendingRoot"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.reachAfter"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.reachMono"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepDrops"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepIdempotent"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepKeeps"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.temporaryRoot"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.commitCharge"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "fuel not directly observed; no general runtime simulation",
+        "observation": "trace sequence projects consumed fuel for closed scalar loop",
+        "references": [
+          {
+            "anchor": "theorem conservation ",
+            "path": "formal/RTR.lean",
+            "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn fuel_instruction_boundary(",
+            "path": "tests/rtr2972581.rs",
+            "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+          }
+        ],
+        "state_or_property": "fuel remaining + consumed steps",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.RTR.conservation"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.conservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.drain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.failedNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.history"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.historyBudget"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.monotone"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.positiveNoReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "other RUN004 causes not modeled",
+        "observation": "100001 trace rows with RUN004 at final attempt",
+        "references": [
+          {
+            "anchor": "theorem rejectBudget ",
+            "path": "formal/RTR.lean",
+            "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+          },
+          {
+            "anchor": "fn run_exceptional_trace",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn fuel_terminator_boundary(",
+            "path": "tests/rtr2972581.rs",
+            "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+          }
+        ],
+        "state_or_property": "zero fuel rejection",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.RTR.rejectBudget"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectBudget"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectCount"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectedSequence"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "not runtime rollback after GC",
+        "observation": "live count, bytes and prior payload unchanged on direct heap rejection",
+        "references": [
+          {
+            "anchor": "theorem rollback ",
+            "path": "formal/RTR.lean",
+            "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+          },
+          {
+            "anchor": "fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "fn object_limit_identity(",
+            "path": "tests/rtr2972581.rs",
+            "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+          }
+        ],
+        "state_or_property": "rejected transaction leaves old count",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.RTR.rollback"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rollback"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.tickBudget"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.tickCount"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.zeroNoTick"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.aliasPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.coordinatedReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.historyPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "no universal exceptional CFG proof",
+        "observation": "fixture observes absent transfer and rejects injected transfer",
+        "references": [
+          {
+            "anchor": "theorem interruptedNoCommit ",
+            "path": "formal/TCR.lean",
+            "sha256": "0cb613fe11fe97c4405e1f1ef64d64340a821c7e6c51287b3e8cdc92a3279a25"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn interrupted_return_transfer(",
+            "path": "tests/tcr2972575.rs",
+            "sha256": "82bf837087c75e5489a5798d8f9f0acdef9843f72687414aa8a72d5c61205110"
+          }
+        ],
+        "state_or_property": "interrupted transfer cannot commit",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.TCR.interruptedNoCommit"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.interruptedNoCommit"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "formal record not linked to runtime slot semantics",
+        "observation": "independent scalar MIR oracle checks transfer tuple",
+        "references": [
+          {
+            "anchor": "theorem payloadExact ",
+            "path": "formal/TCR.lean",
+            "sha256": "0cb613fe11fe97c4405e1f1ef64d64340a821c7e6c51287b3e8cdc92a3279a25"
+          },
+          {
+            "anchor": "fn tac_check",
+            "path": "src/semantic_correspondence.rs",
+            "sha256": "7103bcb41d528b01ab7449d79286d3123b2ca089123f2229afe0fd29c2ef04a0"
+          },
+          {
+            "anchor": "fn exact_scalar_transfer(",
+            "path": "tests/tcr2972575.rs",
+            "sha256": "82bf837087c75e5489a5798d8f9f0acdef9843f72687414aa8a72d5c61205110"
+          }
+        ],
+        "state_or_property": "transfer record payload preservation",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.TCR.payloadExact"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.payloadExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.slotExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.sourceExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.targetExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "uro",
+      "theorem": "AIpp.URO.closedSound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "uro",
+      "theorem": "AIpp.URO.cycleWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "uro",
+      "theorem": "AIpp.URO.reachExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "uro",
+      "theorem": "AIpp.URO.reachMono"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "uro",
+      "theorem": "AIpp.URO.rootCompleteness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "stage": "uro",
+      "theorem": "AIpp.URO.rootSoundness"
+    }
+  ],
+  "unreviewed": 184
+}

@@ -1,0 +1,15 @@
+4f92f5f2e244164f101186fcbe3cb0982de11a28
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 explicit-int run exit=0 stdout=b'3\n' stderr=b''
+echo2 explicit-int run-mir exit=0 stdout=b'3\n' stderr=b''
+echo3 implicit-unit run exit=0 stdout=b'7\n' stderr=b''
+echo4 implicit-unit run-mir exit=0 stdout=b'7\n' stderr=b''
+echo5 explicit-unit run exit=0 stdout=b'7\n' stderr=b''
+echo6 explicit-unit run-mir exit=0 stdout=b'7\n' stderr=b''
+echo7 value-without-return-type run exit=1 stdout=b'' stderr=b'<source>:27..28: SEM003: type mismatch\n'
+echo8 value-without-return-type run-mir exit=1 stdout=b'' stderr=b'<source>:27..28: SEM003: type mismatch\n'
+echo9 untyped-parameter run exit=1 stdout=b'' stderr=b'<source>:6..7: PAR001: unexpected token\n'
+echo10 untyped-parameter run-mir exit=1 stdout=b'' stderr=b'<source>:6..7: PAR001: unexpected token\n'
+RECURSIVE_SIGNATURE_REPLAY_EXIT=0

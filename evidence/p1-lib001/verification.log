@@ -1,0 +1,10 @@
+frc_hello run 0 'hello\n' ''
+frc_hello run-mir 0 'hello\n' ''
+print-empty run 0 '\n' ''
+print-empty run-mir 0 '\n' ''
+print-list run 1 '' 'case.aipp:10..20: SEM003: unsupported builtin value type\n'
+print-list run-mir 1 '' 'case.aipp:10..20: SEM003: unsupported builtin value type\n'
+print-arity run 1 '' 'case.aipp:10..17: SEM007: builtin argument count mismatch\n'
+print-arity run-mir 1 '' 'case.aipp:10..17: SEM007: builtin argument count mismatch\n'
+8/8 candidate oracle comparisons and 852 protected source bindings verified
+LIB001_VERIFICATION_EXIT_CODE=0

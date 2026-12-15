@@ -1,0 +1,27 @@
+{
+  "full_gate_exit_code": 0,
+  "atomic_gate_exit_code": 2,
+  "atomic_gate": "APPROVAL BLOCKED",
+  "binding": "01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691",
+  "binary_sha256": "5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2",
+  "archive_sha256": "eae82076a342587e0adf2b4ae1eca7905fb335b9609693a99005167c6994d212",
+  "manifest_entries": 303,
+  "source_hashes": 852,
+  "functional_checks": 298,
+  "source_fixtures": 15,
+  "rust_test_counts": {
+    "default": 780,
+    "arena": 780,
+    "reserve": 780,
+    "all_dead": 780,
+    "combined": 780
+  },
+  "public_axioms": 148,
+  "extended_axioms": 169,
+  "phase_a_bindings": 15,
+  "production_replay": 4202,
+  "historical_replay": 4458,
+  "open_blockers": 10,
+  "evidence_ready_count": 11,
+  "signed_criteria": 0
+}

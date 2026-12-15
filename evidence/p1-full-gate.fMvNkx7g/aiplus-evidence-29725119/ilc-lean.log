@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.ILC.initialInv' does not depend on any axioms
+'AIpp.ILC.preserve' does not depend on any axioms
+'AIpp.ILC.historyPreserve' does not depend on any axioms
+'AIpp.ILC.terminalConservation' does not depend on any axioms
+'AIpp.ILC.freshRegistration' does not depend on any axioms
+'AIpp.ILC.dispatchLifo' does not depend on any axioms
+'AIpp.ILC.flpBridge' does not depend on any axioms
+'AIpp.ILC.elcBridge' does not depend on any axioms
+'AIpp.ILC.witness' does not depend on any axioms
+ILC strict audit: 9 exact theorem names and axiom sets PASS

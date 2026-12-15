@@ -1,0 +1,222 @@
+{
+  "replay_decision": "APPROVAL BLOCKED",
+  "replay_exit_code": 2,
+  "replay_packet_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "historical_packet_binding": "751d9060e5bff727942d3839eab997ca3d552fa035e19a9454f3160a61547cd1",
+  "differing_provenance_fields": [
+    "binary_sha256",
+    "msrv_and_freeze_sha256",
+    "report_sha256",
+    "source_results_sha256"
+  ],
+  "evidence_ready": [
+    {
+      "id": "FR-001-B",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "source:missing_brace": "PASS",
+        "source:field_separator": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:FR-001-B",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "FR-002-B",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "source:type_bad": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:FR-002-B",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "FR-003-B",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "source:infer_none": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:FR-003-B",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "FR-004-B",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "source:let_reassign": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:FR-004-B",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "FR-005-B",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "differential:frc_wrong_arg:run": "PASS",
+        "differential:frc_wrong_arg:run-mir": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:FR-005-B",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "FR-012-B",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "source:infer_none": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:FR-012-B",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "FR-015-A",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "runtime:heap_cycle_roots": "PASS",
+        "runtime:fac_precise_gc_call_live": "PASS",
+        "runtime:fac_precise_gc_cleanup_live": "PASS",
+        "runtime:fac_mir_cleanup_mir_gc_pressure": "PASS"
+      },
+      "required_groups": [
+        "positive",
+        "boundary"
+      ],
+      "review_target": "criterion:FR-015-A",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "FR-018-B",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "source:frc_invalid_utf8": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:FR-018-B",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "FR-007-4",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "source:enum_bad": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:FR-007-4",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": false
+    },
+    {
+      "id": "NFR-018-R1-A",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "differential:frc_worker:run": "PASS",
+        "differential:frc_worker:run-mir": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:NFR-018-R1-A",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": true
+    },
+    {
+      "id": "NFR-018-R1-B",
+      "recorded_gate_state": "PARTIAL",
+      "observed_references": {
+        "differential:frc_message:run": "PASS",
+        "differential:frc_message:run-mir": "PASS"
+      },
+      "required_groups": [
+        "negative"
+      ],
+      "review_target": "criterion:NFR-018-R1-B",
+      "review_roles": [
+        "TECHNICAL",
+        "QA",
+        "SECURITY"
+      ],
+      "approval_state": "PENDING",
+      "scope_review_coupled": true
+    }
+  ],
+  "all_criteria_count": 56,
+  "active_approval_count": 0
+}

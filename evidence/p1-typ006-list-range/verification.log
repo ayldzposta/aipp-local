@@ -1,0 +1,29 @@
+317c2366bd57e45bf6450fa6c6c77f38aea1c578
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+homogeneous run exit=0 stdout=b'5\n' stderr=b''
+homogeneous run-mir exit=0 stdout=b'5\n' stderr=b''
+heterogeneous run exit=1 stdout=b'' stderr=b'<source>:19..23: SEM003: type mismatch\n'
+heterogeneous run-mir exit=1 stdout=b'' stderr=b'<source>:19..23: SEM003: type mismatch\n'
+empty run exit=1 stdout=b'' stderr=b'<source>:16..18: SEM005: empty list requires type context\n'
+empty run-mir exit=1 stdout=b'' stderr=b'<source>:16..18: SEM005: empty list requires type context\n'
+typed-empty run exit=0 stdout=b'0\n' stderr=b''
+typed-empty run-mir exit=0 stdout=b'0\n' stderr=b''
+below run exit=1 stdout=b'' stderr=b'<source>:28..34: RUN002: index out of bounds\n'
+below run-mir exit=1 stdout=b'' stderr=b'<source>:28..34: RUN002: index out of bounds\n'
+above run exit=1 stdout=b'' stderr=b'<source>:28..32: RUN002: index out of bounds\n'
+above run-mir exit=1 stdout=b'' stderr=b'<source>:28..32: RUN002: index out of bounds\n'
+bool-index run exit=1 stdout=b'' stderr=b'<source>:30..34: SEM003: type mismatch\n'
+bool-index run-mir exit=1 stdout=b'' stderr=b'<source>:30..34: SEM003: type mismatch\n'
+exclusive run exit=0 stdout=b'1\n2\n' stderr=b''
+exclusive run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+inclusive run exit=0 stdout=b'1\n2\n3\n' stderr=b''
+inclusive run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+reverse run exit=0 stdout=b'' stderr=b''
+reverse run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+list run exit=0 stdout=b'4\n5\n' stderr=b''
+list run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+int-max run exit=0 stdout=b'9223372036854775807\n' stderr=b''
+int-max run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+TYP-006 replay exit code 0

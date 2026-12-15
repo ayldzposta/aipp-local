@@ -1,0 +1,29 @@
+rustc 1.75.0 (82e1608df 2023-12-21)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PRC2 Phase B baseline PASS
+PRP Phase B baseline PASS
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+GC freeze and feature isolation: PASS
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.658s
+
+OK
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+AssertionError: List[T]
+
+Initial reference check exited 1 because it interpreted a code span as a Markdown link. Retry excludes inline code spans.
+P1 entry references and recorded criteria: PASS
+P1_ENTRY_VERIFICATION_EXIT_CODE=0

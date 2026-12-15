@@ -1,0 +1,46 @@
+ee785cbb71338e486fb710d4949052991cb128d2
+rustc 1.75.0 (82e1608df 2023-12-21)
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+live-read run exit=0 stdout=b'fixture\ndone\n' stderr=b''
+live-read run-mir exit=0 stdout=b'fixture\ndone\n' stderr=b''
+repeat-close run exit=0 stdout=b'false\ntrue\ndone\n' stderr=b''
+repeat-close run-mir exit=0 stdout=b'false\ntrue\ndone\n' stderr=b''
+closed-read run exit=0 stdout=b'done\n' stderr=b''
+closed-read run-mir exit=0 stdout=b'done\n' stderr=b''
+defer-return run exit=0 stdout=b'true\ndone\n' stderr=b''
+defer-return run-mir exit=0 stdout=b'true\ndone\n' stderr=b''
+defer-error run exit=0 stdout=b'true\ndone\n' stderr=b''
+defer-error run-mir exit=0 stdout=b'true\ndone\n' stderr=b''
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.79s
+     Running tests/mir_resources.rs (target/debug/deps/mir_resources-6bf7ca1fd68f801d)
+
+running 9 tests
+test invalid_file_close ... ok
+test file_defer ... ok
+test file_missing ... ok
+test file_alias ... ok
+test file_closed_read ... ok
+test linked_mir ... ok
+test file_panic ... ok
+test text_utf8 ... ok
+test file_gc ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/resource_language.rs (target/debug/deps/resource_language-9116d8b5041b9cf6)
+
+running 8 tests
+test missing_file ... ok
+test wrong_handle ... ok
+test closed_error ... ok
+test defer_alias ... ok
+test panic_cleanup ... ok
+test read_and_alias ... ok
+test result_cleanup ... ok
+test gc_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+CLI_REPLAY_EXIT=0
+TARGETED_RUST_TEST_EXIT=0

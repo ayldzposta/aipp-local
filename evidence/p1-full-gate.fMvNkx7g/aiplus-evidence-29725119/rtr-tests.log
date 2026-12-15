@@ -1,0 +1,25 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/rtr2972581.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/rtr2972581-2737a6a11c5eebef)
+
+running 18 tests
+test byte_limit ... ok
+test object_limit_identity ... ok
+test overflow_rejection ... ok
+test fuel_empty_loop ... ok
+test fuel_terminator_boundary ... ok
+test rejected_edge_update ... ok
+test rejection_then_recovery ... ok
+test duplicate_failure ... ok
+test unsupported ... ok
+test pending_mutation ... ok
+test zero_objects ... ok
+test false_success ... ok
+test missing_failure ... ok
+test fuel_instruction_boundary ... ok
+test coordinated_position ... ok
+test premature_failure ... ok
+test trailing_row ... ok
+test wrong_code ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.11s
+

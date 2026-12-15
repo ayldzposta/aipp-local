@@ -1,0 +1,182 @@
+{
+  "status": "ASSESSMENT_CANDIDATE",
+  "production_approval": "APPROVAL BLOCKED",
+  "legacy_producer_exit_code": 1,
+  "binary_sha256": "5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2",
+  "legacy_functional_checks": 298,
+  "source_check_count": 15,
+  "additional_api_checks": 24,
+  "observed_distinct_functional_ids": 322,
+  "legacy_report_sha256": "2a6b72525cdc8fe5a0d245900676fcb335e85eb8833f5adc08f2c6ebfcd892f6",
+  "source_report_sha256": "2a4c14f3cd60790549d8703265906af9e88826c6062ed20d003f32c895810c40",
+  "observations": [
+    {
+      "id": "p1_print_empty:run",
+      "exit": 0,
+      "stdout": "\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_print_empty:run-mir",
+      "exit": 0,
+      "stdout": "\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_print_list:run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..20: SEM003: unsupported builtin value type\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_print_list:run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..20: SEM003: unsupported builtin value type\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_print_arity:run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..17: SEM007: builtin argument count mismatch\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_print_arity:run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..17: SEM007: builtin argument count mismatch\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_length_nonempty:run",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_length_nonempty:run-mir",
+      "exit": 0,
+      "stdout": "2\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_length_string:run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:16..28: SEM003: expected list or supported string\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_length_string:run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:16..28: SEM003: expected list or supported string\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_byte_length_empty:run",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_byte_length_empty:run-mir",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_byte_length_mixed:run",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_byte_length_mixed:run-mir",
+      "exit": 0,
+      "stdout": "7\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_byte_length_int:run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:28..29: SEM003: type mismatch\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_byte_length_int:run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:28..29: SEM003: type mismatch\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_abs_negative_three:run",
+      "exit": 0,
+      "stdout": "3\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_abs_negative_three:run-mir",
+      "exit": 0,
+      "stdout": "3\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_abs_zero:run",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_abs_zero:run-mir",
+      "exit": 0,
+      "stdout": "0\n",
+      "stderr": "",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_abs_int_min:run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:53..59: RUN002: integer overflow\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_abs_int_min:run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:53..59: RUN002: integer overflow\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_abs_string:run",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:20..23: SEM003: type mismatch\n",
+      "status": "PASS"
+    },
+    {
+      "id": "p1_abs_string:run-mir",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "case.aipp:20..23: SEM003: type mismatch\n",
+      "status": "PASS"
+    }
+  ]
+}

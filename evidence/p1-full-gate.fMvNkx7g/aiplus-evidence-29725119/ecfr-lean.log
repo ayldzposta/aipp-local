@@ -1,0 +1,16 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.ECFR.conservation' does not depend on any axioms
+'AIpp.ECFR.history' does not depend on any axioms
+'AIpp.ECFR.finishedNoStep' does not depend on any axioms
+'AIpp.ECFR.unhandledNoStep' does not depend on any axioms
+'AIpp.ECFR.abortedNoStep' does not depend on any axioms
+'AIpp.ECFR.normalDrain' does not depend on any axioms
+'AIpp.ECFR.unwindDrain' does not depend on any axioms
+'AIpp.ECFR.lifo' does not depend on any axioms
+'AIpp.ECFR.consumes' does not depend on any axioms
+'AIpp.ECFR.unique' does not depend on any axioms
+'AIpp.ECFR.noRepeat' does not depend on any axioms
+'AIpp.ECFR.noEmpty' does not depend on any axioms
+'AIpp.ECFR.panicWitness' does not depend on any axioms
+'AIpp.ECFR.abortWitness' does not depend on any axioms
+ECFR strict audit: 14 exact theorem names and axiom sets PASS

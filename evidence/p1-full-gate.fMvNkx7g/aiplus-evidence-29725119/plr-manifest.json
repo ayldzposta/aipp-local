@@ -1,0 +1,20 @@
+{
+  "files": {
+    "PLR.lean": "f6679f5bd73b9e3638f246231909fc82b5952f8d5bf7ea0aeff765116116cd08",
+    "TCR.lean": "0cb613fe11fe97c4405e1f1ef64d64340a821c7e6c51287b3e8cdc92a3279a25",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "tcr-manifest.json": "0732803bbdbea23d03800d1463322b832e5ca54306f447027e348be0e6f8e2fb"
+  },
+  "theorems": {
+    "AIpp.PLR.decreases": [],
+    "AIpp.PLR.deterministic": [],
+    "AIpp.PLR.exactDrain": [],
+    "AIpp.PLR.historyRank": [],
+    "AIpp.PLR.noStutter": [],
+    "AIpp.PLR.progress": [],
+    "AIpp.PLR.terminalExact": [],
+    "AIpp.PLR.terminalNoStep": [],
+    "AIpp.PLR.witness": [],
+    "AIpp.PLR.zeroRank": []
+  }
+}

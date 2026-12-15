@@ -1,0 +1,16 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/ira2972566.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/ira2972566-02d56cd88f99dd49)
+
+running 9 tests
+test exceptional_cleanup ... ok
+test frame_and_payload ... ok
+test mode_mutation ... ok
+test spurious_root ... ok
+test file_fallback_no_periodic ... ok
+test unreachable_handle_substitution ... ok
+test missing_root ... ok
+test coordinated_edge_omission ... ok
+test exact_roots_and_transitive ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+

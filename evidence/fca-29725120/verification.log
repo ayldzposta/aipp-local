@@ -1,0 +1,142 @@
+$ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+EXIT_CODE=0
+$ cargo --version
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+EXIT_CODE=0
+$ lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+EXIT_CODE=0
+$ python3 --version
+Python 3.12.3
+EXIT_CODE=0
+$ bash -n verify-local29725119.sh
+EXIT_CODE=0
+$ python3 formal/prp_extended_audit.py baseline
+PRC2 Phase B baseline PASS
+PRP Phase B baseline PASS
+EXIT_CODE=0
+$ python3 -m unittest discover -s formal -p 'prp*_test.py'
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.510s
+
+OK
+PRC2 Phase B baseline PASS
+PRP Phase B baseline PASS
+EXIT_CODE=0
+$ python3 conformance/validate_suite.py
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+EXIT_CODE=0
+$ python3 -m unittest discover -s conformance -p atomic_gate_test.py
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.645s
+
+OK
+EXIT_CODE=0
+$ python3 conformance/stb_check.py
+GC freeze and feature isolation: PASS
+EXIT_CODE=0
+$ cargo check --locked --offline
+    Checking aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-fca-29725120.vHyCs3SN)
+    Finished dev [unoptimized + debuginfo] target(s) in 2.94s
+EXIT_CODE=0
+$ cargo test --locked --offline --test prp29725119 --test ctr2972565 --test cpr2972571 --test uro2972572 --test ilc2972573 --test plr2972576
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-fca-29725120.vHyCs3SN)
+    Finished test [unoptimized + debuginfo] target(s) in 13.43s
+     Running tests/cpr2972571.rs (target/debug/deps/cpr2972571-a07d76b2acdb3a0e)
+
+running 8 tests
+test coordinated_frame_mutation ... ok
+test missing_terminal ... ok
+test panic_edge ... ok
+test transfer_mutation ... ok
+test abort ... ok
+test normal ... ok
+test wrong_terminal ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test scalar_mutation ... ok
+test initial_projection ... ok
+test exceptional_witness ... ok
+test scalar_output_witness ... ok
+test stutter_observation_only ... ok
+test identity_mutation ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ilc2972573.rs (target/debug/deps/ilc2972573-8c31159b5978472c)
+
+running 10 tests
+test double_dispatch ... ok
+test duplicate_registration ... ok
+test double_panic ... ok
+test coordinated_mutation ... ok
+test normal ... ok
+test missing_terminal ... ok
+test interrupted_return ... ok
+test nested_unwind ... ok
+test non_lifo ... ok
+test finite_histories ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/plr2972576.rs (target/debug/deps/plr2972576-966fbd39c142ef53)
+
+running 10 tests
+test budget_rejection ... ok
+test stutter_rejection ... ok
+test unsupported_rejection ... ok
+test premature_terminal ... ok
+test double_panic_terminal ... ok
+test cleanup_progress ... ok
+test bounded_recursion ... ok
+test interrupted_return_terminal ... ok
+test countdown_progress ... ok
+test resource_exhaustion ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.39s
+
+     Running tests/prp29725119.rs (target/debug/deps/prp29725119-993ca489208e564f)
+
+running 1 test
+test production_paths ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.54s
+
+     Running tests/uro2972572.rs (target/debug/deps/uro2972572-cddd796e68ad8bbe)
+
+running 10 tests
+test dangling_and_stale ... ok
+test cyclic_heap_matrix ... ok
+test coordinated_payload_substitution ... ok
+test same_length_frame_substitution ... ok
+test suspended_payload_cleanup ... ok
+test temporary_contract ... ok
+test duplicate_graph ... ok
+test edge_omission ... ok
+test coordinated_root_graph ... ok
+test exact_periodic ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+EXIT_CODE=0
+FCA_TARGETED_EXIT_CODE=0

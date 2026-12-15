@@ -1,0 +1,15 @@
+{
+  "files": {
+    "HAC.lean": "1b753800222f03896f49c0a60da95890d22454c6deffb3420753969de705c7a1",
+    "ifa-manifest.json": "b1b10c39b0a817d50ae7d2500bf3676dce8e815d67fa0393c5b102315efc9031",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "theorems": {
+    "AIpp.HAC.allocationPreservation": [],
+    "AIpp.HAC.nonemptyWitness": [],
+    "AIpp.HAC.reclamationPreservation": [
+      "propext"
+    ],
+    "AIpp.HAC.rollbackConservation": []
+  }
+}

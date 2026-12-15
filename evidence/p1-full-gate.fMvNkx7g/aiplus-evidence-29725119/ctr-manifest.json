@@ -1,0 +1,27 @@
+{
+  "lean_version": "4.19.0",
+  "lean_commit": "6caaee842e94",
+  "sha256": "42280d36786424ffebc3dffce317ff727ee5d5652a58790117f14baa65c9a2ea",
+  "theorems": [
+    "AIpp.CTR.projection",
+    "AIpp.CTR.forwardRun",
+    "AIpp.CTR.observe",
+    "AIpp.CTR.stutter",
+    "AIpp.CTR.initialWitness"
+  ],
+  "exact_axioms": {
+    "AIpp.CTR.projection": [],
+    "AIpp.CTR.forwardRun": [
+      "propext"
+    ],
+    "AIpp.CTR.observe": [],
+    "AIpp.CTR.stutter": [],
+    "AIpp.CTR.initialWitness": []
+  },
+  "dependencies": {
+    "FSS.lean": "0dab5670011483efaaadd4b9a89022e023231fb4c3d51c960a1888fa932d17bc",
+    "CRP.lean": "07255f26e0b68f264cc0aadc559032945ad8a57147f10cbd6797d635c84061fa",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "ifa-manifest.json": "b1b10c39b0a817d50ae7d2500bf3676dce8e815d67fa0393c5b102315efc9031"
+  }
+}

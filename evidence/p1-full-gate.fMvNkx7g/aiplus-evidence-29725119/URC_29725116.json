@@ -1,0 +1,128 @@
+{
+  "stage": "URC",
+  "version": "0.1.29-rc.7.2.5.116",
+  "requirements": [
+    {
+      "id": "URC-R01",
+      "target": "digitRender",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R02",
+      "target": "renderFuelSound",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R03",
+      "target": "rendererSound",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R04",
+      "target": "rendererComplete",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R05",
+      "target": "rendererCanonical",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R06",
+      "target": "parserRenderer",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R07",
+      "target": "rendererParser",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R08",
+      "target": "rendererInjective",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R09",
+      "target": "rendererNonempty",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R10",
+      "target": "rendererZero",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R11",
+      "target": "rendererUnique",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R12",
+      "target": "nativeRendererBridge",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R13",
+      "target": "Split10",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R14",
+      "target": "carryStep",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R15",
+      "target": "nextBound",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R16",
+      "target": "splitStep",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R17",
+      "target": "splitFallback",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R18",
+      "target": "split10",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R19",
+      "target": "singleDigit",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R20",
+      "target": "renderFuel",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R21",
+      "target": "render",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R22",
+      "target": "4101 replay cases",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R23",
+      "target": "historical source binding",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "URC-R24",
+      "target": "freeze and production gate",
+      "status": "PHASE_B_PENDING"
+    }
+  ],
+  "production_approval": "BLOCKED",
+  "normative_promotion": 0
+}

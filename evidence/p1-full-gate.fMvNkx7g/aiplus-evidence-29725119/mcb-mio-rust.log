@@ -1,0 +1,17 @@
+warning: unused import: `Heap`
+ --> tests/mcb_mio2972590.rs:2:81
+  |
+2 | use aiplus::{mir::{self,Mir,Block,Inst,Term,Value},semantic::Type,heap::{Handle,Heap},exceptional_machine::{TraceStep,PanicState}};
+  |                                                                                 ^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: `aiplus` (test "mcb_mio2972590") generated 1 warning (run `cargo fix --test "mcb_mio2972590"` to apply 1 suggestion)
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/mcb_mio2972590.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/mcb_mio2972590-84c0e51680d805f7)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

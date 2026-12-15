@@ -1,0 +1,30 @@
+{
+  "source_sha256": {
+    "formal/mlr/MLR.lean": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8",
+    "formal/gld/GLD.lean": "70dbda66088926fd2594fcc079a180f887fc0d0ad0005d127832807e92c29c51",
+    "formal/dcp/DCP.lean": "a08e5859d59b64dffa4dcb05c8e08c7d7ef55a84cd313b0655efb25cd1d501c1",
+    "formal/idg/IDG.lean": "86f908f5b9b7049f660c030adc03df02f280aab325205ac95bc07675523b58c5",
+    "formal/dge/DGE.lean": "fdc14ba2885429d13c324c6036324ba75b582815b262d75f164f458715600609"
+  },
+  "theorems": [
+    "digitSound",
+    "digitEquivalence",
+    "digitUnique",
+    "invalidReject",
+    "decimalSound",
+    "decimalEquivalence",
+    "decimalDeterministic",
+    "canonicalUnique",
+    "canonicalEquivalence",
+    "decimalReject",
+    "digitBound",
+    "nonemptySound"
+  ],
+  "axiom_records": 50,
+  "numeric_cases": 4097,
+  "numeric_negative": 17,
+  "ascii_cases": 128,
+  "unicode_negative": 4,
+  "scope": "digit and accumulator bidirectional equivalence; bounded canonical uniqueness; independent leading-zero proof OPEN; production BLOCKED",
+  "production_approval": "BLOCKED"
+}

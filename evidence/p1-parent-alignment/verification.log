@@ -1,0 +1,15 @@
+Parent alignment replay exit code 0
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+Conformance suite inventory validation exit code 0
+Accepted archive SHA-256 and 852 protected source hashes match

@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.CTR.projection' does not depend on any axioms
+'AIpp.CTR.forwardRun' depends on axioms: [propext]
+'AIpp.CTR.observe' does not depend on any axioms
+'AIpp.CTR.stutter' does not depend on any axioms
+'AIpp.CTR.initialWitness' does not depend on any axioms
+CTR audit: 5 exact theorem names, pinned source and Lean, exact axiom sets PASS

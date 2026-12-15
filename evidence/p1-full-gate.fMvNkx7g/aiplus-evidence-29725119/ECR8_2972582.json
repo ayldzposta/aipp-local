@@ -1,0 +1,574 @@
+{
+  "axiom_free": 148,
+  "blockers": [
+    {
+      "detail": "API contracts and fixtures approval",
+      "evaluated_status": "OPEN",
+      "id": "QG-10",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Independent approval and ADR decisions",
+      "evaluated_status": "OPEN",
+      "id": "QG-11",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Atomicity and oracle review; normative clauses beyond RTM",
+      "evaluated_status": "OPEN",
+      "id": "QG-15",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Decimal R1/R8 conflict",
+      "evaluated_status": "OPEN",
+      "id": "RC-01",
+      "status": "OWNER_APPROVED_TECHNICAL_PENDING"
+    },
+    {
+      "detail": "NFR-018 worker scenario vs single-thread MVP",
+      "evaluated_status": "OPEN",
+      "id": "SCOPE-CON",
+      "status": "OWNER_APPROVED_TECHNICAL_PENDING"
+    },
+    {
+      "detail": "Production isolation not established",
+      "evaluated_status": "OPEN",
+      "id": "VAL-05",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Static analysis resource limits",
+      "evaluated_status": "OPEN",
+      "id": "RSS-13",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Exceptional CFG and exactly-once proof",
+      "evaluated_status": "OPEN",
+      "id": "ECF",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Full performance gate not run",
+      "evaluated_status": "OPEN",
+      "id": "PERF",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Reconcile normative clauses, proposed release allocations and API scope",
+      "evaluated_status": "OPEN",
+      "id": "R1-SCOPE",
+      "status": "OPEN"
+    }
+  ],
+  "complete": false,
+  "counts": {
+    "BLOCKED": 22,
+    "NOT RUN": 5,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380
+  },
+  "formal": 187,
+  "fr035": {
+    "FR-035-A": {
+      "applicability_review_pending": true,
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "review_approved": false,
+      "test_results": {
+        "differential:defer_lifo:run": "PASS",
+        "differential:defer_lifo:run-mir": "PASS",
+        "differential:defer_return:run": "PASS",
+        "differential:defer_return:run-mir": "PASS",
+        "runtime:fac_mir_cleanup_defer_return": "PASS"
+      }
+    },
+    "FR-035-B": {
+      "applicability_review_pending": true,
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "review_approved": false,
+      "test_results": {
+        "differential:panic_defer:run": "PASS",
+        "differential:panic_defer:run-mir": "PASS",
+        "differential:panic_frames:run": "PASS",
+        "differential:panic_frames:run-mir": "PASS",
+        "runtime:fac_ecf284_nested_cleanup": "PASS",
+        "runtime:fac_ecf284_recursive_unwind": "PASS"
+      }
+    }
+  },
+  "gaps": [
+    {
+      "ecr5_gain": "Recursive same-content distinct handles and scalar mutation rejection",
+      "ecr5_remaining": "All failure-path scalar/object substitutions",
+      "ecr5_stage": "TRC",
+      "ecr6_gain": "CTR identity/scalar witnesses; ELC coordinated mutation",
+      "ecr7_gain": "TCR scalar oracle; managed identity remains open",
+      "evidence": "TAC integrates payload checks",
+      "formal_gain": "payloadExact, aliasReject",
+      "id": "GAP-01",
+      "limitation": "Expected authenticity and scalar substitution across failure paths unproved",
+      "model": "ATP",
+      "remaining": "Same-type scalar/object substitution across success/failure paths",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Interrupted transfer and forged commit rejection",
+      "ecr5_remaining": "Exact panic/failure alias snapshots",
+      "ecr5_stage": "TRC",
+      "ecr6_gain": "ELC interrupted return fixture",
+      "ecr7_gain": "TCR interrupted fixture; exact panic identity open",
+      "evidence": "TAC differential old destination rejection",
+      "formal_gain": "beforeExact, otherSlot",
+      "id": "GAP-02",
+      "limitation": "No production panic/failure/alias transition correspondence",
+      "model": "ATP",
+      "remaining": "Exact before/after on panic, failure and aliases",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Result propagation mutation fixture",
+      "ecr5_remaining": "Capacity failure and general interruption",
+      "ecr5_stage": "TRC",
+      "ecr6_gain": "ELC interrupted return fixture",
+      "ecr7_gain": "TCR interrupted return; AFR rejection fixtures",
+      "evidence": "DLC and TAC interrupted managed return",
+      "formal_gain": "interruptedReject, simulation",
+      "id": "GAP-03",
+      "limitation": "No managed return or capacity-failure transition model",
+      "model": "ATP / CRP",
+      "remaining": "Interrupted result propagation and capacity failure",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Bounded lifecycle fold; abstract ledger preservation",
+      "ecr5_remaining": "Inductive nested unwind/abort and eventual disposition",
+      "ecr5_stage": "LCC/CFA",
+      "ecr6_gain": "ELC nested unwind and abort; FLP closed drain",
+      "ecr7_gain": "ILC finite ledger conservation; nested refinement open",
+      "evidence": "DLC bounded double panic",
+      "formal_gain": "historyBound, conservation",
+      "id": "GAP-04",
+      "limitation": "No composed nested unwind/abort semantics",
+      "model": "LCP",
+      "remaining": "Inductive nested unwind and abort conservation",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Per-frame LIFO trace fold",
+      "ecr5_remaining": "All runtime transitions and ledger/stack coupling",
+      "ecr5_stage": "LCC",
+      "ecr6_gain": "ELC LIFO fixture; FLP local head removal",
+      "ecr7_gain": "ILC bounded lifecycle fixtures; universal LIFO open",
+      "evidence": "ITS/DLC bounded LIFO",
+      "formal_gain": "dispatchTop",
+      "id": "GAP-05",
+      "limitation": "Local stack rule not linked to ledger or all runtime transitions",
+      "model": "LCP",
+      "remaining": "Inductive LIFO across all transitions",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Five-mode regression; bounded accounting and abstract product steps",
+      "ecr5_remaining": "All combined failure histories",
+      "ecr5_stage": "LCC/ARC/CFA",
+      "ecr6_gain": "Five-mode replay and ELC combined fixtures",
+      "ecr7_gain": "Five-mode regression; combined universal histories open",
+      "evidence": "RRF/FRC/PRC independent bounded history",
+      "formal_gain": "conservation, runBalanced",
+      "id": "GAP-06",
+      "limitation": "No mode-complete combined histories",
+      "model": "LCP / RAP",
+      "remaining": "All supported modes and failure histories",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Explicit collection and rollback matrices; pressure flag mutation",
+      "ecr5_remaining": "Automatic pressure rollback with aliases",
+      "ecr5_stage": "ARC",
+      "ecr6_gain": "HAC direct rejection and rollback fixtures",
+      "ecr7_gain": "AFR explicit collection and rejection; automatic pressure oracle open",
+      "evidence": "PRC zero commit; prior ICH rollback",
+      "formal_gain": "insufficientBudget, pressureReject",
+      "id": "GAP-07",
+      "limitation": "Aggregate accounting does not prove alias rollback",
+      "model": "RAP",
+      "remaining": "Periodic/pressure rollback alias matrix",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Periodic transitive fixture and conditional root bridge",
+      "ecr5_remaining": "Independent mode authentication, file fallback, isolated retention",
+      "ecr5_stage": "PRC/CFA",
+      "ecr6_gain": "IRA fixture graph closure and file fallback witness",
+      "ecr7_gain": "URO fixture root closure; universal production roots open",
+      "evidence": "FRC natural eligibility and pressure",
+      "formal_gain": "collectionSafe, runBudget",
+      "id": "GAP-08",
+      "limitation": "Marker soundness assumed; actual mode and fallback authentication absent",
+      "model": "RSP / RAP",
+      "remaining": "Independent mode authentication, file fallback, isolated transitive retention",
+      "status": "OPEN"
+    },
+    {
+      "ecr5_gain": "Coordinated payload/return and frame mutations rejected",
+      "ecr5_remaining": "Independent expected identity for all paths",
+      "ecr5_stage": "TRC",
+      "ecr6_gain": "CTR identity and ELC coordinated mutation",
+      "ecr7_gain": "TCR independent scalar replay; managed oracle open",
+      "evidence": "PAC/TAC/IPV differential mutations",
+      "formal_gain": "noReplay, exact audit",
+      "id": "GAP-09",
+      "limitation": "Coordinated expected/event mutation remains possible",
+      "model": "ATP / IFA",
+      "remaining": "Coordinated same-type identity and lifecycle mutations",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Recursive alias success and interrupted return fixtures",
+      "ecr5_remaining": "Recursive interruption with capacity/collection failure",
+      "ecr5_stage": "TRC",
+      "ecr6_gain": "ELC interrupted return; CTR managed witness",
+      "ecr7_gain": "TCR recursive fixture; universal alias correspondence open",
+      "evidence": "Prior ACA and DLC recursive traces",
+      "formal_gain": "simulation, payloadExact",
+      "id": "GAP-10",
+      "limitation": "Single frame; recursive aliases and interruption absent",
+      "model": "CRP / ATP",
+      "remaining": "Recursive aliases and exact transfer under interruption",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Bounded scalar oracle and abstract invariant preservation",
+      "ecr5_remaining": "Concrete interprocedural simulation, exceptional/resource edges",
+      "ecr5_stage": "PCR/PRC/CFA",
+      "ecr6_gain": "CTR abstract projection; IRA conditional roots; ELC abstract composition",
+      "ecr7_gain": "CPR bounded scalar correspondence; production simulation open",
+      "evidence": "ITS/IPV abstract graph and least liveness",
+      "formal_gain": "fallbackIncludes, simulation, reachAfter",
+      "id": "GAP-11",
+      "limitation": "No interprocedural concrete refinement or actual marker proof",
+      "model": "FSS / CRP / RSP",
+      "remaining": "Concrete refinement, interprocedural and resource edges, root reachability",
+      "status": "OPEN"
+    },
+    {
+      "ecr5_gain": "Portable arithmetic matrix and conditional account balance",
+      "ecr5_remaining": "ABI contract, file fallback, cross-ABI execution and heap/account equality",
+      "ecr5_stage": "ARC/CFA",
+      "ecr6_gain": "HAC calibrated logical charge and head reclamation",
+      "ecr7_gain": "AFR portable arithmetic; cross ABI open",
+      "evidence": "PAC portable units; PRC conservation",
+      "formal_gain": "positiveCost, runBalanced",
+      "id": "GAP-12",
+      "limitation": "Natural-number units not host ABI contract",
+      "model": "RAP",
+      "remaining": "Portable contract scope, fallback/failure coverage, cross-ABI execution",
+      "status": "OPEN"
+    }
+  ],
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "proof_obligations": [
+    {
+      "description": "Concrete transition refinement",
+      "ecr5_gain": "Bounded scalar oracle; abstract product preservation",
+      "ecr5_remaining": "Concrete Rust simulation",
+      "ecr5_stage": "PCR/CFA",
+      "ecr6_gain": "CTR abstract projection and finite simulation",
+      "ecr7_gain": "CPR bounded scalar replay",
+      "formal_scope": "Restricted forward simulation, not Rust",
+      "id": "PO-01",
+      "model": "CRP",
+      "production_closed": false,
+      "status": "OPEN"
+    },
+    {
+      "description": "Exceptional edge completeness: ITS whitelist only",
+      "ecr5_gain": "Bounded panic and interrupted return traces",
+      "ecr5_remaining": "Complete exceptional edges",
+      "ecr5_stage": "PCR/LCC/TRC",
+      "ecr6_gain": "CTR panic and ELC nested/abort fixtures",
+      "ecr7_gain": "CPR exceptional fixtures",
+      "formal_scope": "Single-frame panic, no cleanup edges",
+      "id": "PO-02",
+      "model": "CRP",
+      "production_closed": false,
+      "status": "BOUNDED ABSTRACT"
+    },
+    {
+      "description": "Managed root summary; concrete inclusion open",
+      "ecr5_gain": "Periodic root fixture",
+      "ecr5_remaining": "All concrete root classes",
+      "ecr5_stage": "PRC",
+      "ecr6_gain": "IRA fixture root oracle",
+      "ecr7_gain": "URO root fixtures",
+      "formal_scope": "Fallback inclusion, not production roots",
+      "id": "PO-03",
+      "model": "FSS / RSP",
+      "production_closed": false,
+      "status": "ABSTRACT TEST"
+    },
+    {
+      "description": "Transitive reachability; isolated retention open",
+      "ecr5_gain": "Graph matrix and conditional sound-mark bridge",
+      "ecr5_remaining": "Independent marker and isolated retention",
+      "ecr5_stage": "PRC/CFA",
+      "ecr6_gain": "IRA fixture fixed-point closure",
+      "ecr7_gain": "URO graph closure",
+      "formal_scope": "Conditional marker soundness",
+      "id": "PO-04",
+      "model": "RSP",
+      "production_closed": false,
+      "status": "PARTIAL"
+    },
+    {
+      "description": "Registration uniqueness",
+      "ecr5_gain": "Registration fold and CFA registration witness",
+      "ecr5_remaining": "All production histories",
+      "ecr5_stage": "LCC",
+      "ecr6_gain": "ELC bounded unique IDs",
+      "ecr7_gain": "ILC count conservation, not uniqueness",
+      "formal_scope": "Positional fresh ID",
+      "id": "PO-05",
+      "model": "LCP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "At-most-once dispatch",
+      "ecr5_gain": "Bounded dispatch fold",
+      "ecr5_remaining": "Universal at-most-once",
+      "ecr5_stage": "LCC",
+      "ecr6_gain": "ELC bounded dispatch and FLP pop",
+      "ecr7_gain": "ILC finite ledger, not universal dispatch",
+      "formal_scope": "Rank/history bound",
+      "id": "PO-06",
+      "model": "LCP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Terminal disposition conservation",
+      "ecr5_gain": "Ledger count preservation",
+      "ecr5_remaining": "Terminal disposition and eventual termination",
+      "ecr5_stage": "LCC/CFA",
+      "ecr6_gain": "ELC terminal audit; FLP drain existence",
+      "ecr7_gain": "ILC count conservation, not disposition identity",
+      "formal_scope": "Ledger length conservation, not eventual termination",
+      "id": "PO-07",
+      "model": "LCP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "LIFO",
+      "ecr5_gain": "Per-frame LIFO fold",
+      "ecr5_remaining": "Inductive runtime LIFO",
+      "ecr5_stage": "LCC",
+      "ecr6_gain": "ELC LIFO fixture; FLP local head removal",
+      "ecr7_gain": "ILC bounded LIFO fixtures",
+      "formal_scope": "Local dispatchTop",
+      "id": "PO-08",
+      "model": "LCP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Exact transfer, restricted scope",
+      "ecr5_gain": "Exact recursive transfer fixture and abstract bridge",
+      "ecr5_remaining": "All interrupted transfers and expected authenticity",
+      "ecr5_stage": "TRC/CFA",
+      "ecr6_gain": "CTR managed witness; ELC interrupted return",
+      "ecr7_gain": "TCR scalar oracle, not universal transfer",
+      "formal_scope": "Expected record trusted",
+      "id": "PO-09",
+      "model": "ATP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Portable conservation",
+      "ecr5_gain": "Arithmetic matrix and abstract balance",
+      "ecr5_remaining": "Concrete portable ABI and heap/account coupling",
+      "ecr5_stage": "ARC/CFA",
+      "ecr6_gain": "HAC logical accounting model",
+      "ecr7_gain": "AFR logical accounting, not ABI",
+      "formal_scope": "Aggregate Nat accounting",
+      "id": "PO-10",
+      "model": "RAP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Failed allocation zero commit",
+      "ecr5_gain": "Explicit rollback matrix and abstract reject bridge",
+      "ecr5_remaining": "Automatic pressure and all failed allocations",
+      "ecr5_stage": "ARC/CFA",
+      "ecr6_gain": "HAC direct rejection; ELC rejection identity",
+      "ecr7_gain": "AFR abstract reject and explicit fixtures",
+      "formal_scope": "Model rejection, not allocator rollback",
+      "id": "PO-11",
+      "model": "RAP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Finite monotone liveness convergence; not runtime refinement",
+      "ecr5_gain": "Finite-run invariant preservation only",
+      "ecr5_remaining": "Finite monotone liveness convergence",
+      "ecr5_stage": "CFA",
+      "ecr6_gain": "FLP strict rank decrease and finite drain existence",
+      "ecr7_gain": "PLR closed workload exact drain; no production refinement",
+      "formal_scope": "No new liveness proof",
+      "id": "PO-12",
+      "model": "IPV",
+      "production_closed": false,
+      "status": "SCOPED ARGUMENT"
+    }
+  ],
+  "remediation": [
+    "Concrete Rust transition refinement and exceptional edge completeness",
+    "Independent root/identity oracle and heap/account coupling",
+    "Inductive lifecycle uniqueness, dispatch, disposition and LIFO",
+    "Failure rollback and interrupted transfer across modes and ABI",
+    "Closed drain refinement and scheduler/progress assumptions",
+    "Independent review and remaining non-ECF blockers"
+  ],
+  "requirements": [
+    {
+      "id": "ECR8-01",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "RTR Fix1 acceptance binding"
+    },
+    {
+      "id": "ECR8-02",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Final source reconciliation binding"
+    },
+    {
+      "id": "ECR8-03",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Historical evidence replay"
+    },
+    {
+      "id": "ECR8-04",
+      "status": "PARTIAL",
+      "title": "Complete source provenance"
+    },
+    {
+      "id": "ECR8-05",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Formal theorem inventory"
+    },
+    {
+      "id": "ECR8-06",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Exact axiom dependency inventory"
+    },
+    {
+      "id": "ECR8-07",
+      "status": "PARTIAL",
+      "title": "Kernel dependency graph review"
+    },
+    {
+      "id": "ECR8-08",
+      "status": "PARTIAL",
+      "title": "Formal non-vacuity review"
+    },
+    {
+      "id": "ECR8-09",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "PRB refinement scope review"
+    },
+    {
+      "id": "ECR8-10",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "MIO identity scope review"
+    },
+    {
+      "id": "ECR8-11",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "ECFR exceptional scope review"
+    },
+    {
+      "id": "ECR8-12",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "RTR resource scope review"
+    },
+    {
+      "id": "ECR8-13",
+      "status": "PARTIAL",
+      "title": "Cross-layer consistency"
+    },
+    {
+      "id": "ECR8-14",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Residual GAP review"
+    },
+    {
+      "id": "ECR8-15",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Production PO review"
+    },
+    {
+      "id": "ECR8-16",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Production blocker review"
+    },
+    {
+      "id": "ECR8-17",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Normative promotion prevention"
+    },
+    {
+      "id": "ECR8-18",
+      "status": "PARTIAL",
+      "title": "Independent approval review"
+    },
+    {
+      "id": "ECR8-19",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "GC Freeze preservation"
+    },
+    {
+      "id": "ECR8-20",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Feature Freeze preservation"
+    },
+    {
+      "id": "ECR8-21",
+      "status": "PARTIAL",
+      "title": "Atomic evidence consistency"
+    },
+    {
+      "id": "ECR8-22",
+      "status": "PARTIAL",
+      "title": "Full regression consolidation"
+    },
+    {
+      "id": "ECR8-23",
+      "status": "PARTIAL",
+      "title": "Fix1 reconciliation provenance"
+    },
+    {
+      "id": "ECR8-24",
+      "status": "REVIEW_IMPLEMENTED",
+      "title": "Release readiness assessment"
+    }
+  ],
+  "review_only": true,
+  "scope_notes": [
+    "PRB: bounded scalar control projection, not full runtime refinement.",
+    "MIO: symbolic ordinals bound to observed handles, not independent numeric identity or universal GC.",
+    "ECFR: bounded DLC/TAC replay; separate Dispatch and Step; no universal exactly-once.",
+    "RTR: scalar loop fuel oracle and direct heap rejection; runtime rollback and allocation oracle OPEN.",
+    "No kernel dependency graph extraction, universal non-vacuity, independent approval, cross-layer composition proof or atomic binding recomputation. Historical source archive identity is recorded; three version/inventory files change. Reconciliation hashes bind corrected source but do not authenticate authorship. Supplemental logs are checked individually."
+  ],
+  "version": "0.1.29-rc.7.2.5.82"
+}

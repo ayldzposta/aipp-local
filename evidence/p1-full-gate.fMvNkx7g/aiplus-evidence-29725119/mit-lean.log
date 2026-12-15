@@ -1,0 +1,5 @@
+'AIpp.MIT.initialInvariant' does not depend on any axioms
+'AIpp.MIT.stepPreserve' does not depend on any axioms
+'AIpp.MIT.runPreserve' does not depend on any axioms
+'AIpp.MIT.allocationFresh' does not depend on any axioms
+MIT connected snapshot replay PASS

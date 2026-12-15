@@ -1,0 +1,7 @@
+{'BLOCKED': 22, 'PARTIAL': 43, 'SCOPE REVIEW': 380, 'NOT RUN': 5}
+APPROVAL BLOCKED
+ATOMIC_REPLAY_EXIT_CODE=2 (expected current production block)
+Structured gate result exactly matches the fresh migration evidence report
+Archived source and migration binding comparison: ['binary_sha256', 'msrv_and_freeze_sha256', 'report_sha256', 'source_results_sha256']
+852 protected sources, 15 source fixtures and 11 evidence-ready criterion records verified
+P1_REVIEW_HANDOFF_EXIT_CODE=0

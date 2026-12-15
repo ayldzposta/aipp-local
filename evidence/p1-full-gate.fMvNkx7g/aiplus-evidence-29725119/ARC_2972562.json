@@ -1,0 +1,14 @@
+{
+  "version": "0.1.29-rc.7.2.5.62",
+  "scope": "bounded heap rollback and logical accounting fixtures; existing runtime audit",
+  "rust_execution": "PENDING",
+  "new_tests": 10,
+  "formal_theorems_retained": 54,
+  "gap_status": {
+    "GAP-07": "PARTIAL",
+    "GAP-12": "OPEN"
+  },
+  "production_correspondence": "OPEN",
+  "ecf_complete": false,
+  "normative_promotion": false
+}

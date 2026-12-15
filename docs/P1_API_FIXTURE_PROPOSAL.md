@@ -1,0 +1,18 @@
+# P1 R1 library fixture mapping proposal
+
+This review proposal provides exact candidate differential cases and the corresponding criterion links and coverage groups for LIB-001, LIB-006, LIB-007 and LIB-008. The replay validated the proposed groups in memory with the existing gate coverage predicate and ran the actual interpreter and MIR CLI. The proposal is separate from the protected gate files. Owner approval covers the LIB-001 minimum signature. The other draft signatures and the fixture mappings are pending review. [Proposed cases and mappings](../evidence/p1-api-fixture-proposal/fixture-proposal.json) · [Owner decision](../evidence/p1-lib001/OWNER_DECISION.md) · [Predicate](../conformance/atomic_gate.py#L22)
+
+| Criterion | Proposed binding changes | Why |
+|---|---|---|
+| LIB-001 | Keep the registered hello case. Add list-type rejection, arity rejection and empty-string output. | The owner-approved minimum String signature now has separate positive, negative and boundary checks in the proposal. The separately recorded output-sink refusal is available for the relevant I/O review. |
+| LIB-006 | Use a nonempty List for positive coverage, String rejection for negative coverage and the registered empty List for boundary coverage. | The current positive and boundary groups reuse the same empty-list fixture. The proposed observations distinguish ordinary element count from the empty boundary. The current literal criterion text only says `0`, so technical review must approve an element-count contract that covers both outcomes. |
+| LIB-007 | Keep the registered two-byte UTF-8 case. Add Int rejection, empty-string output and mixed-width UTF-8 byte length. | The proposal tests zero and multiple byte widths independently of type rejection and exact diagnostic comparison. |
+| LIB-008 | Bind positive evidence to `abs(0-3)` yielding `3\n`. Add String rejection, zero and checked minimum-Int overflow constructed by binary subtraction. | The current criterion says `3` and the case it links prints `42\n`. The proposed positive oracle matches the criterion. The overflow input reaches the intrinsic in both execution paths. |
+
+[Original criteria](../conformance/ACCEPTANCE_CRITERIA.json) · [Current fixture links](../conformance/CRITERION_LINKS.json) · [Current source fixtures](../conformance/differential.json) · [Output-sink refusal](../evidence/p1-api-scope-controls/observations.json)
+
+## Measured checks and review boundary
+
+The pinned binary passed all 15 proposed or reused cases in both modes. For every rejected case, stderr matched across interpreter and MIR, including diagnostic code, span and message. The four current groups are incomplete under the recorded gate evidence; the four proposed groups satisfy `coverage_complete`. Removing each boundary group separately made the corresponding candidate incomplete. The existing criterion evaluator returned PARTIAL for all four unsigned candidate batches.
+
+The proposed additions use the current differential case shape and preserve the existing records. The JSON carries the migration packet binding as provenance only. A future implementation of approved mappings changes the evidence binding and requires a fresh gate run and matching attestations. The 12 proposed differential entries add 24 observations to a future runner invocation, and the historical CTR Fix1 validator requires exactly 298 functional IDs matching its pinned inventory. A future gate version must register and verify the expanded inventory under its own approved baseline. [CTR Fix1 validator](../conformance/ctr_fix1.py#L8) Production approval remains BLOCKED. [Replay harness](../evidence/p1-api-fixture-proposal/replay.py) · [Independent review handoff](P1_INDEPENDENT_REVIEW_HANDOFF.md)

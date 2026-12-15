@@ -1,0 +1,20 @@
+# P1 locked-project and coverage review evidence
+
+The existing pinned .119 binary was used for six release CRS cases and three additional snapshot controls. All nine matched the expected functional results. The host-traced rerun matched the same functional outcomes. Its startup-only Python control reproduced the same class of local name-service socket probes. The traces provide bounded observations for this host, binary and process tree. [Untraced results](../evidence/p1-offline-coverage/observations.json) · [Host process and network traces](../evidence/p1-offline-coverage/host-traced.json) · [Replay harness](../evidence/p1-offline-coverage/replay.py)
+
+| Control | Measured result | Scope interpretation |
+|---|---|---|
+| Existing CRS suite | Grammar valid/invalid, omitted locked import, correct snapshot, tamper refusal and direct locked check all met their registered harness expectations. | `missing` leaves the imported file physically present and omits it from the snapshot inventory. The criterion binding is AIR-005-B negative. |
+| Physically absent locked dependency | Exit 1 with `TBC001` and `ENOENT` for the missing `util.aipp`. No compiler process was started. | Candidate negative control complements the existing snapshot omission case. |
+| Adjacent snapshot inventory sizes | 256 entries passed and invoked the pinned compiler. 257 entries were refused with `TBC001: lock inventory` before the compiler started. | Evidence for the current wrapper limit. The threshold needs profile review before becoming a normative fixture. |
+| Host network observation | Four compiler launches made zero traced network syscalls. Python interpreter processes made local AF_UNIX attempts to `/var/run/nscd/socket`, each returning ENOENT. The Python startup control made the same probes. No other network calls were observed. | Distinguish compiler behavior from its Python launcher. Provider invocation was outside the measurement. The initial strict zero-syscall trace failed for the composite launcher, and the original result is retained. |
+
+[AIR-005 and CRS bindings](../conformance/CRS_CASES.json) · [Pinned snapshot wrapper](../conformance/tbc2971.py) · [Initial strict trace](../evidence/p1-offline-coverage/host-traced-initial.json)
+
+## Criterion binding decisions
+
+- **AIR-005-A.** Keep the existing gate state NOT RUN. Prior direct compiler traces and the successful locked snapshot establish scope-bounded observations. A reviewed AI-disabled product configuration and provider-call oracle are still required. The trace includes no evidence of an in-process provider observer. [Previous CLI trace](../evidence/p1-oracle-controls/observations.json) · [Coverage policy](../conformance/COVERAGE_POLICY.json)
+- **AIR-005-B.** Retain the existing omitted-import refusal and submit the absent-file case as a separate candidate. The complementary success case is already bound to NFR-020-A. The gate requires a CRS case's criterion ID to match its consumer, so reusing that fixture label for AIR-005-B needs a reviewed mapping with its own criterion binding. Confirm an applicable boundary group for missing dependencies instead of treating the 256-entry implementation limit as sufficient. [CRS case map](../conformance/CRS_CASES.json) · [Identity check](../conformance/atomic_gate.py#L100)
+- **QG-15 review queue.** The protected gate records have 90 unfilled required groups across 56 criteria. The breakdown is 18 positive, 32 negative and 40 boundary. Eleven criteria are evidence-ready in the accepted binding. The remaining 45 require evidence or an explicit reviewed applicability disposition. The queue adds links to scoped P1 candidates where available. Candidate links carry no gate state. [Required-group queue](../evidence/p1-offline-coverage/review-queue.json) · [Bound traceability matrix](../requirements/NORMATIVE_TRACEABILITY.csv)
+
+The owner and independent reviewers still need to approve applicability and exact oracles. The protected criterion inventory and release evidence binding are preserved.

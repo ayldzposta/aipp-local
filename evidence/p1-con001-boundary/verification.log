@@ -1,0 +1,44 @@
+ba5661c691fe7dbfe0e3dd3967bb015e3aeea8ce
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+aiplus 0.1.29-rc.7.2.5.119
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+worker-relay check exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+worker-relay run exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+worker-relay run-mir exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+message-relay check exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+message-relay run exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+message-relay run-mir exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+worker-user-function check exit=0 stdout=b'semantic OK\n' stderr=b''
+worker-user-function run exit=0 stdout=b'started\n1\n' stderr=b''
+worker-user-function run-mir exit=0 stdout=b'started\n1\n' stderr=b''
+message-user-function check exit=0 stdout=b'semantic OK\n' stderr=b''
+message-user-function run exit=0 stdout=b'started\n1\n' stderr=b''
+message-user-function run-mir exit=0 stdout=b'started\n1\n' stderr=b''
+Boundary replay exit code 0
+{
+  "parent_count": true,
+  "parent_coverage": true,
+  "unique_requirements": true,
+  "unique_fixtures": true,
+  "linked_product_cases": true,
+  "nonempty_fields": true,
+  "no_false_pass": true,
+  "library_coverage": true,
+  "security_coverage": true,
+  "principles_separate": true
+}
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}

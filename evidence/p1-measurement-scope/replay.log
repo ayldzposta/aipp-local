@@ -1,0 +1,13 @@
+Two clean locked/offline builds: [{'label': 'clean-a', 'sha256': '5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2', 'size_bytes': 5476808, 'exit_code': 0}, {'label': 'clean-b', 'sha256': '5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2', 'size_bytes': 5476808, 'exit_code': 0}]
+Exact binary hash equality: True
+Six synthetic protocol controls: Counter({'FAIL': 3, 'INCONCLUSIVE': 2, 'PASS': 1})
+Empty PERF requirement registry rejected even with completion proposed.
+P1_MEASUREMENT_SCOPE_EXIT_CODE=0
+Two clean builds match unified replay executable, six protocol controls and 852 source bindings verified
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.650s
+
+OK
+P1_MEASUREMENT_PACKAGE_EXIT_CODE=0
+Protocol controls reproduced against the saved measurement packet.

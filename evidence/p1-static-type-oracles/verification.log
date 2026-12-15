@@ -1,0 +1,47 @@
+c3f937db2182731da49213ad5d7ff2a3ad20efdd
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+nominal-match run exit=0 stdout=b'1\n' stderr=b''
+nominal-match run-mir exit=0 stdout=b'1\n' stderr=b''
+nominal-mismatch run exit=1 stdout=b'' stderr=b'<source>:50..56: SEM003: type mismatch\n'
+nominal-mismatch run-mir exit=1 stdout=b'' stderr=b'<source>:50..56: SEM003: type mismatch\n'
+bool-condition run exit=0 stdout=b'1\n' stderr=b''
+bool-condition run-mir exit=0 stdout=b'1\n' stderr=b''
+int-condition run exit=1 stdout=b'' stderr=b'<source>:13..14: SEM003: type mismatch\n'
+int-condition run-mir exit=1 stdout=b'' stderr=b'<source>:13..14: SEM003: type mismatch\n'
+mutable run exit=0 stdout=b'2\n' stderr=b''
+mutable run-mir exit=0 stdout=b'2\n' stderr=b''
+immutable run exit=1 stdout=b'' stderr=b'<source>:18..21: SEM004: immutable binding\n'
+immutable run-mir exit=1 stdout=b'' stderr=b'<source>:18..21: SEM004: immutable binding\n'
+default-unit run exit=0 stdout=b'7\n' stderr=b''
+default-unit run-mir exit=0 stdout=b'7\n' stderr=b''
+unit-return-mismatch run exit=1 stdout=b'' stderr=b'<source>:14..15: SEM003: type mismatch\n'
+unit-return-mismatch run-mir exit=1 stdout=b'' stderr=b'<source>:14..15: SEM003: type mismatch\n'
+contextual-none run exit=0 stdout=b'7\n' stderr=b''
+contextual-none run-mir exit=0 stdout=b'7\n' stderr=b''
+untyped-none run exit=1 stdout=b'' stderr=b'<source>:16..20: SEM005: none requires optional context\n'
+untyped-none run-mir exit=1 stdout=b'' stderr=b'<source>:16..20: SEM005: none requires optional context\n'
+CLI_REPLAY_EXIT=0
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.59s
+     Running tests/mir_nominal.rs (target/debug/deps/mir_nominal-f4f494de245d6826)
+
+running 5 tests
+test record_field ... ok
+test generic_enum ... ok
+test result_try_err ... ok
+test generic_record ... ok
+test result_try_ok ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/semantic.rs (target/debug/deps/semantic-e6e212d5ec80bf71)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TARGETED_RUST_TEST_EXIT=0

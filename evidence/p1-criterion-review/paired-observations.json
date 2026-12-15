@@ -1,0 +1,197 @@
+{
+  "kind": "REVIEW_CANDIDATE",
+  "binary_sha256": "5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2",
+  "execution_pair_count": 9,
+  "registered_links_changed": 0,
+  "comparisons": [
+    {
+      "case": "missing_brace",
+      "criterion": "FR-001-B",
+      "mode": "check",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:25..25: PAR001: expected statement separator\n",
+        "diagnostic": [
+          "PAR001"
+        ],
+        "source_hex": "666e206d61696e2829207b0a207072696e7428226f6b22290a"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "666e206d61696e2829207b0a207072696e7428226f6b22290a7d0a"
+      }
+    },
+    {
+      "case": "field_separator",
+      "criterion": "FR-001-B",
+      "mode": "check",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:18..19: PAR001: expected member separator\n",
+        "diagnostic": [
+          "PAR001"
+        ],
+        "source_hex": "7374727563742050207b20783a20496e7420793a20496e74207d0a666e206d61696e2829207b7d0a"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "7374727563742050207b20783a20496e742c20793a20496e74207d0a666e206d61696e2829207b7d0a"
+      }
+    },
+    {
+      "case": "type_bad",
+      "criterion": "FR-002-B",
+      "mode": "check",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:26..29: SEM003: type mismatch\n",
+        "diagnostic": [
+          "SEM003"
+        ],
+        "source_hex": "666e206d61696e2829207b0a206c657420783a20496e74203d202261220a7d0a"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "666e206d61696e2829207b0a206c657420783a20496e74203d20310a7d0a"
+      }
+    },
+    {
+      "case": "infer_none",
+      "criterion": "FR-003-B",
+      "mode": "check",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:21..25: SEM005: none requires optional context\n",
+        "diagnostic": [
+          "SEM005"
+        ],
+        "source_hex": "666e206d61696e2829207b0a206c65742078203d206e6f6e650a7d0a"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "666e206d61696e2829207b0a206c657420783a20496e743f203d206e6f6e650a7d0a"
+      }
+    },
+    {
+      "case": "let_reassign",
+      "criterion": "FR-004-B",
+      "mode": "check",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:24..29: SEM004: immutable binding\n",
+        "diagnostic": [
+          "SEM004"
+        ],
+        "source_hex": "666e206d61696e2829207b0a206c65742078203d20310a2078203d20320a7d0a"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "666e206d61696e2829207b0a207661722078203d20310a2078203d20320a7d0a"
+      }
+    },
+    {
+      "case": "frc_invalid_utf8",
+      "criterion": "FR-018-B",
+      "mode": "check",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:17..18: LEX001: invalid UTF-8\n",
+        "diagnostic": [
+          "LEX001"
+        ],
+        "source_hex": "666e206d61696e28297b7072696e742822ff22297d"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "666e206d61696e28297b7072696e742822c3a922297d"
+      }
+    },
+    {
+      "case": "enum_bad",
+      "criterion": "FR-007-4",
+      "mode": "check",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:46..49: SEM003: type mismatch\n",
+        "diagnostic": [
+          "SEM003"
+        ],
+        "source_hex": "656e756d2045207b20412c204228496e7429207d0a666e206d61696e2829207b0a206c65742065203d20452e4228227822290a7d0a"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "semantic OK\n",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "656e756d2045207b20412c204228496e7429207d0a666e206d61696e2829207b0a206c65742065203d20452e422831290a7d0a"
+      }
+    },
+    {
+      "case": "frc_wrong_arg",
+      "criterion": "FR-005-B",
+      "mode": "run",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:26..29: SEM003: type mismatch\n",
+        "diagnostic": [
+          "SEM003"
+        ],
+        "source_hex": "666e206628783a496e74297b7d0a666e206d61696e28297b6628227822297d"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "666e206628783a496e74297b7d0a666e206d61696e28297b662831297d"
+      }
+    },
+    {
+      "case": "frc_wrong_arg",
+      "criterion": "FR-005-B",
+      "mode": "run-mir",
+      "rejection": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "case.aipp:26..29: SEM003: type mismatch\n",
+        "diagnostic": [
+          "SEM003"
+        ],
+        "source_hex": "666e206628783a496e74297b7d0a666e206d61696e28297b6628227822297d"
+      },
+      "positive_control": {
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "diagnostic": [],
+        "source_hex": "666e206628783a496e74297b7d0a666e206d61696e28297b662831297d"
+      }
+    }
+  ]
+}

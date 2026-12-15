@@ -1,0 +1,12 @@
+{
+  "stage": "KDG2",
+  "baseline": "ECR10 ACCEPTED_SCOPED",
+  "evidence_sha256": "60ea8642b25aeaa8f196104c7b7442aa0cf1a35f4f9f5887f41a7f03a2cb12ce",
+  "roots_target": 202,
+  "axiom_free_target": 163,
+  "production_approval": "BLOCKED",
+  "independent_approval": false,
+  "gaps_closed": 0,
+  "production_po_closed": 0,
+  "normative_promotion": 0
+}

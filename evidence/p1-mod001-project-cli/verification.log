@@ -1,0 +1,35 @@
+ca1b5bc1cc905742bff9368ab279628241bc14b0
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 dotted-import run-project exit=0 stdout=b'42\n' stderr=b''
+echo2 dotted-import run-project-mir exit=0 stdout=b'42\n' stderr=b''
+echo3 missing-module run-project exit=1 stdout=b'' stderr=b'0..0: MOD001: module not found\n'
+echo4 missing-module run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD001: module not found\n'
+echo5 import-cycle run-project exit=1 stdout=b'' stderr=b'0..0: MOD003: circular import\n'
+echo6 import-cycle run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD003: circular import\n'
+echo7 alias-collision run-project exit=1 stdout=b'' stderr=b'0..0: MOD004: import alias collision\n'
+echo8 alias-collision run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD004: import alias collision\n'
+echo9 missing-export run-project exit=1 stdout=b'' stderr=b'0..0: MOD006: unknown module export\n'
+echo10 missing-export run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD006: unknown module export\n'
+MODULE_CLI_REPLAY_EXIT=0
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.17s
+     Running tests/modules.rs (target/debug/deps/modules-9fabbae1e3e346bf)
+
+running 11 tests
+test cycle ... ok
+test escape ... ok
+test graph ... ok
+test entry_type_not_visible ... ok
+test entry_enum_not_visible ... ok
+test missing_export ... ok
+test linked_execution ... ok
+test exported_factory_type ... ok
+test unknown_qualified_type ... ok
+test qualified_generic_record ... ok
+test qualified_enum ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+MODULE_TEST_EXIT=0

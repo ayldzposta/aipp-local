@@ -1,0 +1,14 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/ctr2972565.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test scalar_mutation ... ok
+test initial_projection ... ok
+test stutter_observation_only ... ok
+test exceptional_witness ... ok
+test scalar_output_witness ... ok
+test identity_mutation ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

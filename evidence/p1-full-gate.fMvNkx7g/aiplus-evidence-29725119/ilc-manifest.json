@@ -1,0 +1,26 @@
+{
+  "files": {
+    "ELC.lean": "57959f3fc5e4fe9e49ef071b3fdcf2255be6eb0bb008bf8d90b6ab1b0f649701",
+    "FLP.lean": "2afd0ae100c77a54f43bcef36024b1178f1e3339aefaea5d5527cf3f221ef718",
+    "FSS.lean": "0dab5670011483efaaadd4b9a89022e023231fb4c3d51c960a1888fa932d17bc",
+    "HAC.lean": "1b753800222f03896f49c0a60da95890d22454c6deffb3420753969de705c7a1",
+    "ILC.lean": "affb6d45d408f7387f5a77c17c6d97f206db6b1a7cc963cd98804f07860ba719",
+    "IRA.lean": "477ecc5f8694c84e921193c2e3b6bc70b02ed12fbb962fca4c92fc1f90ab03ee",
+    "RSP.lean": "cce6c5c9bd78d54448e3a4d06428c96245ab91e9805d8edd249bf942e2d30128",
+    "elc-manifest.json": "5616e9bafbeee984e6096438ed7a95f4dd3ea930ac4d8f24f17b25d2b38a0377",
+    "flp-manifest.json": "bb7dc5b5b5f360c5d102fb51760182f35ddfc3c8c4086ab217a16bc145bfc8a8",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "uro-manifest.json": "a69e7ffe2c873eca6f393fb02d56f865b192f82480b32a9debb031be4ff8dad6"
+  },
+  "theorems": {
+    "AIpp.ILC.dispatchLifo": [],
+    "AIpp.ILC.elcBridge": [],
+    "AIpp.ILC.flpBridge": [],
+    "AIpp.ILC.freshRegistration": [],
+    "AIpp.ILC.historyPreserve": [],
+    "AIpp.ILC.initialInv": [],
+    "AIpp.ILC.preserve": [],
+    "AIpp.ILC.terminalConservation": [],
+    "AIpp.ILC.witness": []
+  }
+}

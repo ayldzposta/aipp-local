@@ -1,0 +1,3496 @@
+{
+  "graph_sha256": "56b775a2c8a01d3b75bf3fca8fa7738f460089c9a7f40736efb17eef1cef9647",
+  "historical_classified": 30,
+  "inventory": 227,
+  "new_classified": 25,
+  "production_approval": "BLOCKED",
+  "rows": [
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "afr",
+        "theorem": "AIpp.AFR.failurePreserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.failurePreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "afr",
+        "theorem": "AIpp.AFR.failureZeroCommit",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.failureZeroCommit",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "afr",
+        "theorem": "AIpp.AFR.historyPreserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.historyPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "afr",
+        "theorem": "AIpp.AFR.initialInv",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.initialInv",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "afr",
+        "theorem": "AIpp.AFR.reclaimPreserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.reclaimPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "afr",
+        "theorem": "AIpp.AFR.rootPreserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.rootPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "afr",
+        "theorem": "AIpp.AFR.successAccounting",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.successAccounting",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "afr",
+        "theorem": "AIpp.AFR.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cfa",
+        "theorem": "AIpp.CFA.initialInvariant",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.initialInvariant",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cfa",
+        "theorem": "AIpp.CFA.nonemptyRun",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.nonemptyRun",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cfa",
+        "theorem": "AIpp.CFA.preserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.preserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cfa",
+        "theorem": "AIpp.CFA.pressureRejectBridge",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.pressureRejectBridge",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cfa",
+        "theorem": "AIpp.CFA.rootBridge",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.rootBridge",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cfa",
+        "theorem": "AIpp.CFA.runPreserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.runPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cfa",
+        "theorem": "AIpp.CFA.transferBridge",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.transferBridge",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cfa",
+        "theorem": "AIpp.CFA.transferSafe",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.transferSafe",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cpr",
+        "theorem": "AIpp.CPR.simulation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.simulation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cpr",
+        "theorem": "AIpp.CPR.terminalAborted",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalAborted",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cpr",
+        "theorem": "AIpp.CPR.terminalFinished",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalFinished",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cpr",
+        "theorem": "AIpp.CPR.terminalUnhandled",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalUnhandled",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "cpr",
+        "theorem": "AIpp.CPR.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ctr",
+        "theorem": "AIpp.CTR.forwardRun",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.forwardRun",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ctr",
+        "theorem": "AIpp.CTR.initialWitness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.initialWitness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ctr",
+        "theorem": "AIpp.CTR.observe",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.observe",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ctr",
+        "theorem": "AIpp.CTR.projection",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.projection",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ctr",
+        "theorem": "AIpp.CTR.stutter",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.stutter",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.abortWitness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.abortWitness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.abortedNoStep",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.abortedNoStep",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.conservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.conservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.consumes",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.consumes",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.finishedNoStep",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.finishedNoStep",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.history",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.history",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.lifo",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.lifo",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.noEmpty",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.noEmpty",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.noRepeat",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.noRepeat",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.normalDrain",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.normalDrain",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.panicWitness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.panicWitness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.unhandledNoStep",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unhandledNoStep",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.unique",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unique",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ecfr",
+        "theorem": "AIpp.ECFR.unwindDrain",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unwindDrain",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "elc",
+        "theorem": "AIpp.ELC.allocationCoupling",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.allocationCoupling",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "elc",
+        "theorem": "AIpp.ELC.authenticatedReach",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.authenticatedReach",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "elc",
+        "theorem": "AIpp.ELC.dispatchAccount",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchAccount",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "elc",
+        "theorem": "AIpp.ELC.dispatchPayload",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchPayload",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "elc",
+        "theorem": "AIpp.ELC.dispatchTop",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchTop",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "elc",
+        "theorem": "AIpp.ELC.rejectConservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.rejectConservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "elc",
+        "theorem": "AIpp.ELC.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONSTRUCTOR_INVERSION",
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.dispatchLifo",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "INITIAL_STATE",
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.initialInvariant",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONSTRUCTOR_PREMISE",
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.registrationFresh",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": null,
+      "review": "CONDITIONAL_RUN",
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.runPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": null,
+      "review": "CONDITIONAL_INVARIANT",
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.stepPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": null,
+      "review": "CONDITIONAL_TERMINAL",
+      "stage": "ewr",
+      "theorem": "AIpp.EWR.terminalAccounting",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "flp",
+        "theorem": "AIpp.FLP.decreases",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.decreases",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "flp",
+        "theorem": "AIpp.FLP.drain",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.drain",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "flp",
+        "theorem": "AIpp.FLP.lifo",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.lifo",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "flp",
+        "theorem": "AIpp.FLP.progress",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.progress",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "flp",
+        "theorem": "AIpp.FLP.terminalNoStep",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.terminalNoStep",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "flp",
+        "theorem": "AIpp.FLP.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONSTRUCTIVE_TRANSITION",
+        "stage": "ftc",
+        "theorem": "AIpp.FTC.rejectSound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ftc",
+      "theorem": "AIpp.FTC.rejectSound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONDITIONAL_CHECKER",
+        "stage": "ftc",
+        "theorem": "AIpp.FTC.rowSound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ftc",
+      "theorem": "AIpp.FTC.rowSound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONSTRUCTIVE_TRANSITION",
+        "stage": "ftc",
+        "theorem": "AIpp.FTC.tickSound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ftc",
+      "theorem": "AIpp.FTC.tickSound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "UNIVERSAL_LENGTH",
+        "stage": "fts",
+        "theorem": "AIpp.FTS.canonicalLength",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "fts",
+      "theorem": "AIpp.FTS.canonicalLength",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CANONICAL_COMPLETENESS",
+        "stage": "fts",
+        "theorem": "AIpp.FTS.complete",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "fts",
+      "theorem": "AIpp.FTS.complete",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONDITIONAL_LENGTH",
+        "stage": "fts",
+        "theorem": "AIpp.FTS.lengthSound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "fts",
+      "theorem": "AIpp.FTS.lengthSound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONDITIONAL_ABSTRACT_DRAIN",
+        "stage": "fts",
+        "theorem": "AIpp.FTS.runSound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "fts",
+      "theorem": "AIpp.FTS.runSound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONDITIONAL_CHECKER",
+        "stage": "fts",
+        "theorem": "AIpp.FTS.sound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "fts",
+      "theorem": "AIpp.FTS.sound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "hac",
+        "theorem": "AIpp.HAC.allocationPreservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "hac",
+      "theorem": "AIpp.HAC.allocationPreservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "hac",
+        "theorem": "AIpp.HAC.nonemptyWitness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "hac",
+      "theorem": "AIpp.HAC.nonemptyWitness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "hac",
+        "theorem": "AIpp.HAC.reclamationPreservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "hac",
+      "theorem": "AIpp.HAC.reclamationPreservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "hac",
+        "theorem": "AIpp.HAC.rollbackConservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "hac",
+      "theorem": "AIpp.HAC.rollbackConservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.aliasReject",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.aliasReject",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.beforeExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.beforeExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.duplicateReject",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.duplicateReject",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.interruptedReject",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.interruptedReject",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.noReplay",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.noReplay",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.otherSlot",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.otherSlot",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.payloadExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.payloadExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.slotExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.slotExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.sourceExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.sourceExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.targetExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.targetExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.usedMono",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.usedMono",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.ATP.writeExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.writeExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.CRP.forward",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.forward",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.CRP.initial",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.initial",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.CRP.nonempty",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.nonempty",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.CRP.observation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.observation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.CRP.simulation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.simulation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.CRP.writeRefines",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.writeRefines",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.FSS.fallbackIncludes",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.FSS.fallbackIncludes",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.FSS.noRedispatch",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.FSS.noRedispatch",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.conservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.conservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.dispatchTop",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.dispatchTop",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.fresh",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.fresh",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.historyBound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.historyBound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.noReturnToRegistered",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.noReturnToRegistered",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.rankIncreases",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.rankIncreases",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.registerCount",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.registerCount",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.registrationBound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.registrationBound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.terminalHistory",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.terminalHistory",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.terminalNoStep",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.terminalNoStep",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.LCP.updateCount",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.updateCount",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.attemptBalanced",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.attemptBalanced",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.commitBalanced",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.commitBalanced",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.exactBudget",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.exactBudget",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.insufficientBudget",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.insufficientBudget",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.positiveCost",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.positiveCost",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.pressureCommit",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.pressureCommit",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.pressureReject",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.pressureReject",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.reclaimBalanced",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.reclaimBalanced",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.runBalanced",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.runBalanced",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.runBudget",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.runBudget",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.stepBalanced",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.stepBalanced",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RAP.stepBudget",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.stepBudget",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.collectionSafe",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.collectionSafe",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.fallbackReach",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.fallbackReach",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.liveRoot",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.liveRoot",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.payloadRoot",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.payloadRoot",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.pendingRoot",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.pendingRoot",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.reachAfter",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.reachAfter",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.reachMono",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.reachMono",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.sweepDrops",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepDrops",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.sweepIdempotent",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepIdempotent",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "historical": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.sweepKeeps",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepKeeps",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ifa",
+        "theorem": "AIpp.RSP.temporaryRoot",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.temporaryRoot",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.dispatchLifo",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.dispatchLifo",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.elcBridge",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.elcBridge",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.flpBridge",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.flpBridge",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.freshRegistration",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.freshRegistration",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.historyPreserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.historyPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.initialInv",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.initialInv",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.preserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.preserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.terminalConservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.terminalConservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ilc",
+        "theorem": "AIpp.ILC.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ira",
+        "theorem": "AIpp.IRA.noSpurious",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ira",
+      "theorem": "AIpp.IRA.noSpurious",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ira",
+        "theorem": "AIpp.IRA.payloadWitness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ira",
+      "theorem": "AIpp.IRA.payloadWitness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ira",
+        "theorem": "AIpp.IRA.reachPreservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ira",
+      "theorem": "AIpp.IRA.reachPreservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "ira",
+        "theorem": "AIpp.IRA.rootCompleteness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ira",
+      "theorem": "AIpp.IRA.rootCompleteness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "RUN_CONSTRUCTOR",
+      "stage": "lcp98",
+      "theorem": "AIpp.LCP98.prepend",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "RUN_CONSTRUCTOR",
+      "stage": "lcp98",
+      "theorem": "AIpp.LCP98.two",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "STRUCTURAL_ACCOUNTING",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.conservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_MEMBERSHIP",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.deadAppend",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_BOUND",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.deadBound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "INCOMPATIBLE_PREMISES",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.disjoint",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONSTRUCTIVE_MEMBERSHIP",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.freshLive",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "INCOMPATIBLE_PREMISES",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.freshNotDead",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "INCOMPATIBLE_PREMISES",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.noResurrection",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_RETIRE",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.retirePermanent",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_RUN",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.runPermanent",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_STEP",
+      "stage": "lip99",
+      "theorem": "AIpp.LIP99.stepPermanent",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONDITIONAL_TRANSITION",
+        "stage": "mcb_ecfr",
+        "theorem": "AIpp.MCBECFR.completePop",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mcb_ecfr",
+      "theorem": "AIpp.MCBECFR.completePop",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONDITIONAL_TRANSITION",
+        "stage": "mcb_ecfr",
+        "theorem": "AIpp.MCBECFR.dispatchLifo",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mcb_ecfr",
+      "theorem": "AIpp.MCBECFR.dispatchLifo",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONDITIONAL_TRANSITION",
+        "stage": "mcb_ecfr",
+        "theorem": "AIpp.MCBECFR.dispatchPush",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mcb_ecfr",
+      "theorem": "AIpp.MCBECFR.dispatchPush",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "CONDITIONAL_TRANSITION",
+        "stage": "mcb_ecfr",
+        "theorem": "AIpp.MCBECFR.registerFresh",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mcb_ecfr",
+      "theorem": "AIpp.MCBECFR.registerFresh",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "FIXED_WITNESS_ACCEPTANCE",
+        "stage": "mcb_mio",
+        "theorem": "AIpp.MCBMIO.complete",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mcb_mio",
+      "theorem": "AIpp.MCBMIO.complete",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "FIXED_WITNESS_LENGTH",
+        "stage": "mcb_mio",
+        "theorem": "AIpp.MCBMIO.lengthSound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mcb_mio",
+      "theorem": "AIpp.MCBMIO.lengthSound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NOT_IN_HISTORICAL_FNR",
+        "new_review": "FIXED_WITNESS_EQUALITY",
+        "stage": "mcb_mio",
+        "theorem": "AIpp.MCBMIO.sound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mcb_mio",
+      "theorem": "AIpp.MCBMIO.sound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.aliasBackward",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.aliasBackward",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.aliasForward",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.aliasForward",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "REFLEXIVE",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.copyIdentity",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.copyIdentity",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.distinct",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.distinct",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "SELECTED_PREMISE_WITNESS",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.freshness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.freshness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.history",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.history",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.injectivity",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.injectivity",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.multiplicity",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.multiplicity",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.newValid",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.newValid",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "SELECTED_PREMISE_WITNESS",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.oldValid",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.oldValid",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "DEFINITIONAL_EQUALITY",
+        "new_review": "UNREVIEWED",
+        "stage": "mio",
+        "theorem": "AIpp.MIO.zeroFresh",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.zeroFresh",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_ORDINAL_BOUND",
+      "stage": "mit",
+      "theorem": "AIpp.MIT.allocationFresh",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "EMPTY_INITIAL",
+      "stage": "mit",
+      "theorem": "AIpp.MIT.initialInvariant",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_RUN",
+      "stage": "mit",
+      "theorem": "AIpp.MIT.runPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONSTRUCTOR_BOUND",
+      "stage": "mit",
+      "theorem": "AIpp.MIT.stepPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_RETIRE",
+      "stage": "mlr",
+      "theorem": "AIpp.MLR.retirementLength",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_RUN",
+      "stage": "mlr",
+      "theorem": "AIpp.MLR.runMonotone",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": null,
+      "review": "CONDITIONAL_STEP",
+      "stage": "mlr",
+      "theorem": "AIpp.MLR.stepMonotone",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "SELECTED_PREMISE_WITNESS",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.decreases",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.decreases",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.deterministic",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.deterministic",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.exactDrain",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.exactDrain",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "SELECTED_PREMISE_WITNESS",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.historyRank",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.historyRank",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NEGATIVE_PROPERTY",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.noStutter",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.noStutter",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.progress",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.progress",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.terminalExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.terminalExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NEGATIVE_PROPERTY",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.terminalNoStep",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.terminalNoStep",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "plr",
+        "theorem": "AIpp.PLR.zeroRank",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.zeroRank",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.accounting",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.accounting",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.decrease",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.decrease",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.history",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.history",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.noStutter",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.noStutter",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.progress",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.progress",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.simulation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.simulation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.tagErasure",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.tagErasure",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.terminal",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.terminal",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.terminalExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.terminalExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "prb",
+        "theorem": "AIpp.PRB.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "SELECTED_PREMISE_WITNESS",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.commitCharge",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.commitCharge",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "SELECTED_PREMISE_WITNESS",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.conservation",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.conservation",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.drain",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.drain",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NEGATIVE_PROPERTY",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.failedNoStep",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.failedNoStep",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.history",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.history",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.historyBudget",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.historyBudget",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "SELECTED_PREMISE_WITNESS",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.monotone",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.monotone",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NEGATIVE_PROPERTY",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.positiveNoReject",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.positiveNoReject",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.rejectBudget",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectBudget",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.rejectCount",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectCount",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.rejectedSequence",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectedSequence",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "SELECTED_PREMISE_WITNESS",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.rollback",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rollback",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.tickBudget",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.tickBudget",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.tickCount",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.tickCount",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "NEGATIVE_PROPERTY",
+        "new_review": "UNREVIEWED",
+        "stage": "rtr",
+        "theorem": "AIpp.RTR.zeroNoTick",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.zeroNoTick",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.aliasPreserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.aliasPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.coordinatedReject",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.coordinatedReject",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.historyPreserve",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.historyPreserve",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.interruptedNoCommit",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.interruptedNoCommit",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.payloadExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.payloadExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.slotExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.slotExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.sourceExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.sourceExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.targetExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.targetExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "tcr",
+        "theorem": "AIpp.TCR.witness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.witness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "uro",
+        "theorem": "AIpp.URO.closedSound",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.closedSound",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "uro",
+        "theorem": "AIpp.URO.cycleWitness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.cycleWitness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "uro",
+        "theorem": "AIpp.URO.reachExact",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.reachExact",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "uro",
+        "theorem": "AIpp.URO.reachMono",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.reachMono",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "uro",
+        "theorem": "AIpp.URO.rootCompleteness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.rootCompleteness",
+      "universal_non_vacuity": "OPEN"
+    },
+    {
+      "axioms": [],
+      "historical": {
+        "axioms": [],
+        "historical_review": "UNREVIEWED",
+        "new_review": "UNREVIEWED",
+        "stage": "uro",
+        "theorem": "AIpp.URO.rootSoundness",
+        "universal_non_vacuity": "OPEN"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.rootSoundness",
+      "universal_non_vacuity": "OPEN"
+    }
+  ],
+  "universal_non_vacuity": "OPEN",
+  "unreviewed": 172,
+  "witnesses": {
+    "ewr": {
+      "examples": 4,
+      "sha256": "e7ba59d067db28d56ef0a5445f529fb2ba59e9a4d4f92b121d5778b18715c610"
+    },
+    "lcp98": {
+      "examples": 2,
+      "sha256": "51983b6a07e927106ddc4c9e451784bb165164f085f746b667f82ed24205f646"
+    },
+    "lip99": {
+      "examples": 8,
+      "sha256": "e9f96c872da4b7d4d808d16b2ad295567c69a0d1642caa046383e78231cc2d74"
+    },
+    "mit": {
+      "examples": 4,
+      "sha256": "f2fb68b59ba43249fae5bc84839757dc469ccb87469a5698601c2f6b459d249c"
+    },
+    "mlr": {
+      "examples": 3,
+      "sha256": "5feb8ad7c6b09984747881d9523394f87f562ec37a9cc59b7a2eb5a3901e427b"
+    }
+  }
+}

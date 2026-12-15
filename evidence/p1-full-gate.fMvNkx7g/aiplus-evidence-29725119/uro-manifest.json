@@ -1,0 +1,16 @@
+{
+  "files": {
+    "CPR.lean": "9287fa74b1dc3304a901bd3ed47cf4efe1e4df28e06749fd99db8f51ab88a85b",
+    "URO.lean": "8063bea4b2b63f96c3a4163c92cd3cd6c3d783ec6d2ad2b59abbf31e902a5287",
+    "cpr-manifest.json": "1d3f4828b5ad4aa37bd30018b6308df2fa413b99709977f0831c1efad179dcbb",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "theorems": {
+    "AIpp.URO.closedSound": [],
+    "AIpp.URO.cycleWitness": [],
+    "AIpp.URO.reachExact": [],
+    "AIpp.URO.reachMono": [],
+    "AIpp.URO.rootCompleteness": [],
+    "AIpp.URO.rootSoundness": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "stage": "FNR2",
+  "baseline": "2972593",
+  "inventory": 202,
+  "classification_target": 30,
+  "witness_target": 12,
+  "universal_non_vacuity": "OPEN",
+  "production_approval": "BLOCKED"
+}

@@ -1,0 +1,21 @@
+9ac5a7055c43cd0da07703c1061ae0c36abe7388
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c
+min-div run exit=1 stdout=b'' stderr=b'<source>:46..53: RUN002: integer overflow or division by zero\n'
+min-div run-mir exit=1 stdout=b'' stderr=b'<source>:46..53: RUN002: integer overflow or division by zero\n'
+max-add run exit=1 stdout=b'' stderr=b'<source>:42..45: RUN002: integer overflow or division by zero\n'
+max-add run-mir exit=1 stdout=b'' stderr=b'<source>:42..45: RUN002: integer overflow or division by zero\n'
+min-sub run exit=1 stdout=b'' stderr=b'<source>:46..49: RUN002: integer overflow or division by zero\n'
+min-sub run-mir exit=1 stdout=b'' stderr=b'<source>:46..49: RUN002: integer overflow or division by zero\n'
+round-neg run exit=0 stdout=b'-2\n-2\n' stderr=b''
+round-neg run-mir exit=0 stdout=b'-2\n-2\n' stderr=b''
+zero-divisor run exit=1 stdout=b'' stderr=b'<source>:16..19: RUN002: integer overflow or division by zero\n'
+zero-divisor run-mir exit=1 stdout=b'' stderr=b'<source>:16..19: RUN002: integer overflow or division by zero\n'
+byte-context run exit=0 stdout=b'255\n' stderr=b''
+byte-context run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+byte-overflow run exit=1 stdout=b'' stderr=b'<source>:21..24: SEM010: byte literal out of range\n'
+byte-overflow run-mir exit=1 stdout=b'' stderr=b'<source>:21..24: SEM010: byte literal out of range\n'
+int-to-float run exit=1 stdout=b'' stderr=b'<source>:32..33: SEM003: type mismatch\n'
+int-to-float run-mir exit=1 stdout=b'' stderr=b'<source>:32..33: SEM003: type mismatch\n'
+TYP-005 replay exit code 0

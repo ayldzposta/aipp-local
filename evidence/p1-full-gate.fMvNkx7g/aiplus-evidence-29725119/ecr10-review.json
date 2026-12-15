@@ -1,0 +1,20 @@
+{
+  "atomic_binding": "c23a7a63a5375cf041d30f882ed7a5983673692a31e79d1cc3a8480157c6680f",
+  "atomic_binding_recomputed": true,
+  "axiom_dependent": 39,
+  "axiom_free": 163,
+  "fcr_partial": 12,
+  "fnr_classified": 15,
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "kdg_covered": 187,
+  "kdg_missing": 15,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_po_closed": 0,
+  "rust_executions": 4038,
+  "source_inventory": 651,
+  "theorems": 202,
+  "universal_correspondence": "OPEN",
+  "whole_run_soundness": "OPEN"
+}

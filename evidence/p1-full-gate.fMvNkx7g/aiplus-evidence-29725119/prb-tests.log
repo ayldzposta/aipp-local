@@ -1,0 +1,19 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/prb2972578.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/prb2972578-018d42d6eec65bb0)
+
+running 12 tests
+test state_mutation ... ok
+test coordinated_mutation ... ok
+test budget ... ok
+test stutter ... ok
+test unsupported ... ok
+test branch_paths ... ok
+test terminal ... ok
+test transition_mutation ... ok
+test transfer_mutation ... ok
+test return_transfer ... ok
+test frame_creation ... ok
+test initial_and_scalar ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

@@ -1,0 +1,9 @@
+{
+  "scope": "three closed scalar loops; full trace validation; sampled Lean steps and compressed run",
+  "production_approval": "BLOCKED",
+  "universal_correspondence": "OPEN",
+  "gaps_closed": 0,
+  "production_po_closed": 0,
+  "normative_promotion": 0,
+  "independent_approval": false
+}

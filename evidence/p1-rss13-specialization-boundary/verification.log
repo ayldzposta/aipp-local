@@ -1,0 +1,24 @@
+fd4e73999ae68004435f45b68758f2c5eb51edfc
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+list-depth-31 check exit=0 stdout_lines=1 stderr=b''
+list-depth-31 run-mir exit=0 stdout_lines=0 stderr=b''
+list-depth-32 check exit=1 stdout_lines=0 stderr=b'<source>:0..0: GEN001: specialization budget exceeded\n'
+list-depth-32 run-mir exit=1 stdout_lines=0 stderr=b'<source>:0..0: GEN001: specialization budget exceeded\n'
+instances-256 check exit=0 stdout_lines=1 stderr=b''
+instances-256 specializations exit=0 stdout_lines=256 stderr=b''
+instances-257 check exit=1 stdout_lines=0 stderr=b'<source>:0..0: GEN001: specialization budget exceeded\n'
+instances-257 specializations exit=1 stdout_lines=0 stderr=b'GEN001: specialization budget exceeded\n'
+CLI_REPLAY_EXIT=0
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/specialize.rs (target/debug/deps/specialize-4e30db604bb085bd)
+
+running 3 tests
+test dedup ... ok
+test nested ... ok
+test growth ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TARGETED_RUST_TEST_EXIT=0

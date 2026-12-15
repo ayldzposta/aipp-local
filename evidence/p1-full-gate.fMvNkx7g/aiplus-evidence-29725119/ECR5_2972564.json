@@ -1,0 +1,808 @@
+{
+  "archives": [
+    {
+      "path": "evidence-v0.1.29.7.2.5-uploaded/evidence.zip",
+      "sha256": "6d1daba1ec8db5bddee7517cf7d80972e296b17bf080fab40d356865b2534d65"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.1-uploaded/evidence.zip",
+      "sha256": "a03257733a7d853aa259723197432aae4e83d66505206c62d889a5f0099fb2fe"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.10-uploaded/evidence.zip",
+      "sha256": "8d51127bc9e66dfcf030e9c21292c3257be59f5f6a9663eec98da8484f67cfdc"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.11-uploaded/evidence.zip",
+      "sha256": "29e689a2213b763f998c6f706048bfde8eaf8860d1213d7645919c349a1baeed"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.12-uploaded/evidence.zip",
+      "sha256": "5ce5718038719c076d19251ea5cdc128155fa206aa659f16b950316a3233fb06"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.13-uploaded/evidence.zip",
+      "sha256": "62925a6d9745072b2fef53d8a300e0a5af6c677f24ef67e5245904f646b88f6d"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.14-uploaded/evidence.zip",
+      "sha256": "c9523dfa503fff700ca4a0f64fcb51f1809f126ffe4c9024e2640952c0c69111"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.2-uploaded/evidence.zip",
+      "sha256": "560a27ce8ab73fdd7f5910b039933b4957b422afb20429523e66fe80e06088bd"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.20-uploaded/evidence.zip",
+      "sha256": "56343f8c4d7454330365e81162f0768a9ae5891795050a9f74d129e10ec028f1"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.22-uploaded/evidence.zip",
+      "sha256": "e2310f6439af04b905bc562af001f6d16fec82fb363db660f0e96890ece98a66"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.23-uploaded/evidence.zip",
+      "sha256": "fbb86e66e8518c545230961f5580e2effdde52badf848135b0043de077ea8663"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.25-uploaded/evidence.zip",
+      "sha256": "e00ab3ae3686f695b0471f52d46abdaf74cbcc70ab1e448d85b42725b114ea4b"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.26-uploaded/evidence.zip",
+      "sha256": "2401770c4c1b38fda2a2a46ee0e7708517d478d70ac80d4c425d836cfde39012"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.27-uploaded/evidence.zip",
+      "sha256": "bf4ac2f4a6f2e5be993f7fae70981057efb68f94b4291636df3a2ffcc72e1e48"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.28-uploaded/evidence.zip",
+      "sha256": "7034259aabe21876114c3f14b7bc6df2796ae3685ea37d50c64f65a6b2179475"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.29-uploaded/evidence.zip",
+      "sha256": "b32d73f04e40e616de0d08db253ae07f002a98f881c8478d6947440c518144fc"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.3-uploaded/evidence.zip",
+      "sha256": "5811c946137dbf3f457f0857605b6cd9499d08e2439e7abbffeff2fb1b7ae0b9"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.30-uploaded/evidence.zip",
+      "sha256": "b060e1cd0dcaf4359fa4315d938a363c5ee64f8406d07398b10a51f902fea3bb"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.31-uploaded/evidence.zip",
+      "sha256": "f082003a4b00512d96e6af937593bbbe614027c94a41b961f8debfac2d326e79"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.32-uploaded/evidence.zip",
+      "sha256": "e9c50200c2cbdcd1636b310788c3385fc975784af21f87de23cf5559cb94bdfb"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.33-uploaded/evidence.zip",
+      "sha256": "24755ed8151982aba378e7ba9463142bcabd184f362eb3744ef06c23580fa86e"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.34-uploaded/evidence.zip",
+      "sha256": "2d9e24c3c4920e4fa713550227df10e5ad9758a9e1522dd37f0c55883c78ceb6"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.35-uploaded/evidence.zip",
+      "sha256": "e9fdabef997cd609db7e79e23d2c25fbe18ff7cd705eca7801a9a783d40a9920"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.36-uploaded/evidence.zip",
+      "sha256": "ac77de034092ce6a11abd6117c763b6c0a3590414bbdb3911aa717f20b990e6e"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.37-uploaded/evidence.zip",
+      "sha256": "b54e04ab553ac42f77495b125dbfe2dc5d0e62e3c2d834c1c8da48f02ed86feb"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.37.1-uploaded/evidence.zip",
+      "sha256": "c97b1fe8c7130a7ae5d4cb8dbf78e03992c18f347a83669e2d6b3fe7e89273db"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.38-uploaded/evidence.zip",
+      "sha256": "ec21f54fe1067d8a90a55fb1c62146c73ad65bc9cd16948f6afee88738349c12"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.39-uploaded/evidence.zip",
+      "sha256": "d2ce898dbf7b4c89011b95f42b9adb5324d66c58bf3079cb306facdf5aabe555"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.39.1-uploaded/evidence.zip",
+      "sha256": "b57c12114ed0067577c6c93eae07fe36bbd58cd7170a087123777859b635a17f"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.4-uploaded/evidence.zip",
+      "sha256": "5172e010d119b3ad0a66aa1165245ccf21ad91509e418df6d50360fc43a5236d"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.40-uploaded/evidence.zip",
+      "sha256": "69342c64abb63318019923ac5d98ef0cca07786228008493209995017ab667da"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.41-uploaded/evidence.zip",
+      "sha256": "403e660056d68af5b9659313bb8a35c02d3268e6979da7c7f14871473532f1aa"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.42-uploaded/evidence.zip",
+      "sha256": "3fa5c26f915ad9a00d5d6037c1b04da6032eaff2c9942b85318ae34ed167593f"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.43-uploaded/evidence.zip",
+      "sha256": "8e1933b1491cd30858eebac8e45fb132747b33b342c2392bf6095f40ddde8249"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.44-uploaded/evidence.zip",
+      "sha256": "96401a324cf361f16becacc5eebc87188772f1041ba868ae9c98f14b00db6dfd"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.45-uploaded/evidence.zip",
+      "sha256": "437016529428acb9aa80266fb240403a5ef43e53a496bdf741be49ad1a9671bf"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.45.1-uploaded/evidence.zip",
+      "sha256": "e3e60208a20992f2b33210d0983a0a9e229841f115fc0ea795df435f1f2ddea3"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.46-uploaded/evidence.zip",
+      "sha256": "1594c46e1b853c8e7e4156b47749f8bcde3489403e6a0226b16e07f8909e3a86"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.46.1-uploaded/evidence.zip",
+      "sha256": "b14b21b59090514ce1075add7a142ae97f6b41a06df7ddd43478335da9c8265b"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.47-uploaded/evidence.zip",
+      "sha256": "e7dda408a013c4403e7953beb2a6921a9672d9522165830e7bd26a67badc5c9c"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.48-uploaded/evidence.zip",
+      "sha256": "b0c7541a7a694cd8f950408ce108c2337a1a97e7f3ca3e80cad7fb507840d873"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.49-uploaded/evidence.zip",
+      "sha256": "2588f677d61e39faa646592ba70498b24c0de5d0dbef0349d9314c80e553f287"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.5-uploaded/evidence.zip",
+      "sha256": "0e77aaa01b15b77e520462f30bd2c7fa57eddf3417cc3c6d22c049a8b2898f62"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.5.1-uploaded/evidence.zip",
+      "sha256": "67d3ed145be528978b5cc9d88a3284d7de2aae18940daaa8256f4f027d585062"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.50-uploaded/evidence.zip",
+      "sha256": "59266748fdb30637adbb98e5d6839f5cbbc7e4463f9db186f4ade9ddc5a9d014"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.51-uploaded/evidence.zip",
+      "sha256": "333c08bf2913368f5dc645238e9f1dd78022b5208b3f5d011a07359b1a907135"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.52-uploaded/evidence.zip",
+      "sha256": "4cb36f032d65c2daefef902cf5a80c1a4077381294bf1b88cf72e9a2dd9da425"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.53-uploaded/evidence.zip",
+      "sha256": "725d9b0817807c776dc1b0a08c86b66b569d779c3ca0df571f0c283feb6b6bdd"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.54-uploaded/evidence.zip",
+      "sha256": "82788456d46e98a8d835b8c31dec4322ecb0807eda5801fe166d7700c113d500"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.55-uploaded/evidence.zip",
+      "sha256": "3187e226b7159ce6d37a8d56bd815b166eceeb342ca035442ab295af38d8dda5"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.56-uploaded/evidence.zip",
+      "sha256": "b5c1f87d4bfd2bb6f2337828f2c50ac0e609da08a614235597da30092454e1c4"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.57-uploaded/evidence.zip",
+      "sha256": "8e2231ee4ec48f0fd0e98d6133622e30c214fbf52bfad53c5ffc2a7a6dc69a58"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.58-uploaded/evidence.zip",
+      "sha256": "025c2a186139b2758d357a5d26016f6caf147eef630ace95178e535a6644b2f3"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.59-uploaded/evidence.zip",
+      "sha256": "7aa49c0554ddcfc8ec91358b588816d256adc7372d7785967eab706b5c89e74b"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.6-uploaded/evidence.zip",
+      "sha256": "eb2c033f910d6cdba1d9982424c472de04fde2e6cfa513311721b8af4d3075ca"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.60-uploaded/evidence.zip",
+      "sha256": "2d4c0c454b16bf45d5ec62f125886ba73ac9ae9c139cf2eb689e39250751a82d"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.61-uploaded/evidence.zip",
+      "sha256": "22f4b56c9d1d9a26224fa499372af992a93a326e97e12aba8ce56c764e18c3ab"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.62-uploaded/evidence.zip",
+      "sha256": "6b702c56b3d47f681da96a5e3a4586d9e6a080efe8f6d2f120d68a34462aaf36"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.63-uploaded/evidence.zip",
+      "sha256": "2483403bdd84200cd34fc337d14fdc599fa58c3c10458822b9bab312868af8ff"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.7-uploaded/evidence.zip",
+      "sha256": "77f0350c14be5bda10c5cfd091d1d4b4aedc8bdbed01bc770ccc7e5535969b4d"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.8-uploaded/evidence.zip",
+      "sha256": "bbec0a402a84d007361e2844e6c9863c0791aa322941571194069760e2adfabf"
+    },
+    {
+      "path": "evidence-v0.1.29.7.2.5.9-uploaded/evidence.zip",
+      "sha256": "ccce0a7a54688ac4d4f2a8bb0d42e76d059c1ccd5778a732727e25a6e1267e75"
+    }
+  ],
+  "assumptions": [
+    "Sound mark assumed",
+    "Payload existence assumed",
+    "Reclaim bound assumed",
+    "Registration witness only",
+    "No successful allocation product transition",
+    "No CRP simulation or heap/account equality"
+  ],
+  "blockers": [
+    {
+      "detail": "API contracts and fixtures approval",
+      "evaluated_status": "OPEN",
+      "id": "QG-10",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Independent approval and ADR decisions",
+      "evaluated_status": "OPEN",
+      "id": "QG-11",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Atomicity and oracle review; normative clauses beyond RTM",
+      "evaluated_status": "OPEN",
+      "id": "QG-15",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Decimal R1/R8 conflict",
+      "evaluated_status": "OPEN",
+      "id": "RC-01",
+      "status": "OWNER_APPROVED_TECHNICAL_PENDING"
+    },
+    {
+      "detail": "NFR-018 worker scenario vs single-thread MVP",
+      "evaluated_status": "OPEN",
+      "id": "SCOPE-CON",
+      "status": "OWNER_APPROVED_TECHNICAL_PENDING"
+    },
+    {
+      "detail": "Production isolation not established",
+      "evaluated_status": "OPEN",
+      "id": "VAL-05",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Static analysis resource limits",
+      "evaluated_status": "OPEN",
+      "id": "RSS-13",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Exceptional CFG and exactly-once proof",
+      "evaluated_status": "OPEN",
+      "id": "ECF",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Full performance gate not run",
+      "evaluated_status": "OPEN",
+      "id": "PERF",
+      "status": "OPEN"
+    },
+    {
+      "detail": "Reconcile normative clauses, proposed release allocations and API scope",
+      "evaluated_status": "OPEN",
+      "id": "R1-SCOPE",
+      "status": "OPEN"
+    }
+  ],
+  "closure_plan": [
+    "Concrete transition simulation including exceptional/resource edges",
+    "Independent root/mode authentication and file fallback",
+    "Pressure rollback and cross-ABI tests",
+    "Full transition non-vacuity and lifecycle coupling",
+    "Independent approval and atomic evidence review"
+  ],
+  "complete": false,
+  "counts": {
+    "BLOCKED": 22,
+    "NOT RUN": 5,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380
+  },
+  "cross_model_composition": "ABSTRACT_PROVEN_SCOPED",
+  "decision": "ECF OPEN \u2014 REMEDIATION REQUIRED",
+  "ecr5_requirements": [
+    {
+      "description": "Historical archive inventory",
+      "id": "ECR5-01",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "CFA acceptance manifest",
+      "id": "ECR5-02",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "Reconstructed source binding",
+      "id": "ECR5-03",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "62 theorem exact axiom audit",
+      "id": "ECR5-04",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "PCR reassessment",
+      "id": "ECR5-05",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "LCC reassessment",
+      "id": "ECR5-06",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "PRC reassessment",
+      "id": "ECR5-07",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "TRC reassessment",
+      "id": "ECR5-08",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "ARC reassessment",
+      "id": "ECR5-09",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "CFA reassessment",
+      "id": "ECR5-10",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "12 gap reassessment",
+      "id": "ECR5-11",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "12 PO reassessment",
+      "id": "ECR5-12",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "FR-035-A/B analysis",
+      "id": "ECR5-13",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "Counterexample and assumption audit",
+      "id": "ECR5-14",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "Production closure plan",
+      "id": "ECR5-15",
+      "status": "REVIEW_IMPLEMENTED"
+    },
+    {
+      "description": "Independent approval readiness",
+      "id": "ECR5-16",
+      "status": "OPEN"
+    },
+    {
+      "description": "Full gate replay",
+      "id": "ECR5-17",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "description": "Final ECF decision",
+      "id": "ECR5-18",
+      "status": "REVIEW_IMPLEMENTED"
+    }
+  ],
+  "gaps": [
+    {
+      "ecr5_gain": "Recursive same-content distinct handles and scalar mutation rejection",
+      "ecr5_remaining": "All failure-path scalar/object substitutions",
+      "ecr5_stage": "TRC",
+      "evidence": "TAC integrates payload checks",
+      "formal_gain": "payloadExact, aliasReject",
+      "id": "GAP-01",
+      "limitation": "Expected authenticity and scalar substitution across failure paths unproved",
+      "model": "ATP",
+      "remaining": "Same-type scalar/object substitution across success/failure paths",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Interrupted transfer and forged commit rejection",
+      "ecr5_remaining": "Exact panic/failure alias snapshots",
+      "ecr5_stage": "TRC",
+      "evidence": "TAC differential old destination rejection",
+      "formal_gain": "beforeExact, otherSlot",
+      "id": "GAP-02",
+      "limitation": "No production panic/failure/alias transition correspondence",
+      "model": "ATP",
+      "remaining": "Exact before/after on panic, failure and aliases",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Result propagation mutation fixture",
+      "ecr5_remaining": "Capacity failure and general interruption",
+      "ecr5_stage": "TRC",
+      "evidence": "DLC and TAC interrupted managed return",
+      "formal_gain": "interruptedReject, simulation",
+      "id": "GAP-03",
+      "limitation": "No managed return or capacity-failure transition model",
+      "model": "ATP / CRP",
+      "remaining": "Interrupted result propagation and capacity failure",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Bounded lifecycle fold; abstract ledger preservation",
+      "ecr5_remaining": "Inductive nested unwind/abort and eventual disposition",
+      "ecr5_stage": "LCC/CFA",
+      "evidence": "DLC bounded double panic",
+      "formal_gain": "historyBound, conservation",
+      "id": "GAP-04",
+      "limitation": "No composed nested unwind/abort semantics",
+      "model": "LCP",
+      "remaining": "Inductive nested unwind and abort conservation",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Per-frame LIFO trace fold",
+      "ecr5_remaining": "All runtime transitions and ledger/stack coupling",
+      "ecr5_stage": "LCC",
+      "evidence": "ITS/DLC bounded LIFO",
+      "formal_gain": "dispatchTop",
+      "id": "GAP-05",
+      "limitation": "Local stack rule not linked to ledger or all runtime transitions",
+      "model": "LCP",
+      "remaining": "Inductive LIFO across all transitions",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Five-mode regression; bounded accounting and abstract product steps",
+      "ecr5_remaining": "All combined failure histories",
+      "ecr5_stage": "LCC/ARC/CFA",
+      "evidence": "RRF/FRC/PRC independent bounded history",
+      "formal_gain": "conservation, runBalanced",
+      "id": "GAP-06",
+      "limitation": "No mode-complete combined histories",
+      "model": "LCP / RAP",
+      "remaining": "All supported modes and failure histories",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Explicit collection and rollback matrices; pressure flag mutation",
+      "ecr5_remaining": "Automatic pressure rollback with aliases",
+      "ecr5_stage": "ARC",
+      "evidence": "PRC zero commit; prior ICH rollback",
+      "formal_gain": "insufficientBudget, pressureReject",
+      "id": "GAP-07",
+      "limitation": "Aggregate accounting does not prove alias rollback",
+      "model": "RAP",
+      "remaining": "Periodic/pressure rollback alias matrix",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Periodic transitive fixture and conditional root bridge",
+      "ecr5_remaining": "Independent mode authentication, file fallback, isolated retention",
+      "ecr5_stage": "PRC/CFA",
+      "evidence": "FRC natural eligibility and pressure",
+      "formal_gain": "collectionSafe, runBudget",
+      "id": "GAP-08",
+      "limitation": "Marker soundness assumed; actual mode and fallback authentication absent",
+      "model": "RSP / RAP",
+      "remaining": "Independent mode authentication, file fallback, isolated transitive retention",
+      "status": "OPEN"
+    },
+    {
+      "ecr5_gain": "Coordinated payload/return and frame mutations rejected",
+      "ecr5_remaining": "Independent expected identity for all paths",
+      "ecr5_stage": "TRC",
+      "evidence": "PAC/TAC/IPV differential mutations",
+      "formal_gain": "noReplay, exact audit",
+      "id": "GAP-09",
+      "limitation": "Coordinated expected/event mutation remains possible",
+      "model": "ATP / IFA",
+      "remaining": "Coordinated same-type identity and lifecycle mutations",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Recursive alias success and interrupted return fixtures",
+      "ecr5_remaining": "Recursive interruption with capacity/collection failure",
+      "ecr5_stage": "TRC",
+      "evidence": "Prior ACA and DLC recursive traces",
+      "formal_gain": "simulation, payloadExact",
+      "id": "GAP-10",
+      "limitation": "Single frame; recursive aliases and interruption absent",
+      "model": "CRP / ATP",
+      "remaining": "Recursive aliases and exact transfer under interruption",
+      "status": "PARTIAL"
+    },
+    {
+      "ecr5_gain": "Bounded scalar oracle and abstract invariant preservation",
+      "ecr5_remaining": "Concrete interprocedural simulation, exceptional/resource edges",
+      "ecr5_stage": "PCR/PRC/CFA",
+      "evidence": "ITS/IPV abstract graph and least liveness",
+      "formal_gain": "fallbackIncludes, simulation, reachAfter",
+      "id": "GAP-11",
+      "limitation": "No interprocedural concrete refinement or actual marker proof",
+      "model": "FSS / CRP / RSP",
+      "remaining": "Concrete refinement, interprocedural and resource edges, root reachability",
+      "status": "OPEN"
+    },
+    {
+      "ecr5_gain": "Portable arithmetic matrix and conditional account balance",
+      "ecr5_remaining": "ABI contract, file fallback, cross-ABI execution and heap/account equality",
+      "ecr5_stage": "ARC/CFA",
+      "evidence": "PAC portable units; PRC conservation",
+      "formal_gain": "positiveCost, runBalanced",
+      "id": "GAP-12",
+      "limitation": "Natural-number units not host ABI contract",
+      "model": "RAP",
+      "remaining": "Portable contract scope, fallback/failure coverage, cross-ABI execution",
+      "status": "OPEN"
+    }
+  ],
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "production_correspondence": "OPEN",
+  "proof_obligations": [
+    {
+      "description": "Concrete transition refinement",
+      "ecr5_gain": "Bounded scalar oracle; abstract product preservation",
+      "ecr5_remaining": "Concrete Rust simulation",
+      "ecr5_stage": "PCR/CFA",
+      "formal_scope": "Restricted forward simulation, not Rust",
+      "id": "PO-01",
+      "model": "CRP",
+      "production_closed": false,
+      "status": "OPEN"
+    },
+    {
+      "description": "Exceptional edge completeness: ITS whitelist only",
+      "ecr5_gain": "Bounded panic and interrupted return traces",
+      "ecr5_remaining": "Complete exceptional edges",
+      "ecr5_stage": "PCR/LCC/TRC",
+      "formal_scope": "Single-frame panic, no cleanup edges",
+      "id": "PO-02",
+      "model": "CRP",
+      "production_closed": false,
+      "status": "BOUNDED ABSTRACT"
+    },
+    {
+      "description": "Managed root summary; concrete inclusion open",
+      "ecr5_gain": "Periodic root fixture",
+      "ecr5_remaining": "All concrete root classes",
+      "ecr5_stage": "PRC",
+      "formal_scope": "Fallback inclusion, not production roots",
+      "id": "PO-03",
+      "model": "FSS / RSP",
+      "production_closed": false,
+      "status": "ABSTRACT TEST"
+    },
+    {
+      "description": "Transitive reachability; isolated retention open",
+      "ecr5_gain": "Graph matrix and conditional sound-mark bridge",
+      "ecr5_remaining": "Independent marker and isolated retention",
+      "ecr5_stage": "PRC/CFA",
+      "formal_scope": "Conditional marker soundness",
+      "id": "PO-04",
+      "model": "RSP",
+      "production_closed": false,
+      "status": "PARTIAL"
+    },
+    {
+      "description": "Registration uniqueness",
+      "ecr5_gain": "Registration fold and CFA registration witness",
+      "ecr5_remaining": "All production histories",
+      "ecr5_stage": "LCC",
+      "formal_scope": "Positional fresh ID",
+      "id": "PO-05",
+      "model": "LCP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "At-most-once dispatch",
+      "ecr5_gain": "Bounded dispatch fold",
+      "ecr5_remaining": "Universal at-most-once",
+      "ecr5_stage": "LCC",
+      "formal_scope": "Rank/history bound",
+      "id": "PO-06",
+      "model": "LCP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Terminal disposition conservation",
+      "ecr5_gain": "Ledger count preservation",
+      "ecr5_remaining": "Terminal disposition and eventual termination",
+      "ecr5_stage": "LCC/CFA",
+      "formal_scope": "Ledger length conservation, not eventual termination",
+      "id": "PO-07",
+      "model": "LCP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "LIFO",
+      "ecr5_gain": "Per-frame LIFO fold",
+      "ecr5_remaining": "Inductive runtime LIFO",
+      "ecr5_stage": "LCC",
+      "formal_scope": "Local dispatchTop",
+      "id": "PO-08",
+      "model": "LCP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Exact transfer, restricted scope",
+      "ecr5_gain": "Exact recursive transfer fixture and abstract bridge",
+      "ecr5_remaining": "All interrupted transfers and expected authenticity",
+      "ecr5_stage": "TRC/CFA",
+      "formal_scope": "Expected record trusted",
+      "id": "PO-09",
+      "model": "ATP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Portable conservation",
+      "ecr5_gain": "Arithmetic matrix and abstract balance",
+      "ecr5_remaining": "Concrete portable ABI and heap/account coupling",
+      "ecr5_stage": "ARC/CFA",
+      "formal_scope": "Aggregate Nat accounting",
+      "id": "PO-10",
+      "model": "RAP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Failed allocation zero commit",
+      "ecr5_gain": "Explicit rollback matrix and abstract reject bridge",
+      "ecr5_remaining": "Automatic pressure and all failed allocations",
+      "ecr5_stage": "ARC/CFA",
+      "formal_scope": "Model rejection, not allocator rollback",
+      "id": "PO-11",
+      "model": "RAP",
+      "production_closed": false,
+      "status": "TEST PASS"
+    },
+    {
+      "description": "Finite monotone liveness convergence; not runtime refinement",
+      "ecr5_gain": "Finite-run invariant preservation only",
+      "ecr5_remaining": "Finite monotone liveness convergence",
+      "ecr5_stage": "CFA",
+      "formal_scope": "No new liveness proof",
+      "id": "PO-12",
+      "model": "IPV",
+      "production_closed": false,
+      "status": "SCOPED ARGUMENT"
+    }
+  ],
+  "requirements": {
+    "FR-035-A": {
+      "applicability_review_pending": true,
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "review_approved": false,
+      "test_results": {
+        "differential:defer_lifo:run": "PASS",
+        "differential:defer_lifo:run-mir": "PASS",
+        "differential:defer_return:run": "PASS",
+        "differential:defer_return:run-mir": "PASS",
+        "runtime:fac_mir_cleanup_defer_return": "PASS"
+      }
+    },
+    "FR-035-B": {
+      "applicability_review_pending": true,
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "review_approved": false,
+      "test_results": {
+        "differential:panic_defer:run": "PASS",
+        "differential:panic_defer:run-mir": "PASS",
+        "differential:panic_frames:run": "PASS",
+        "differential:panic_frames:run-mir": "PASS",
+        "runtime:fac_ecf284_nested_cleanup": "PASS",
+        "runtime:fac_ecf284_recursive_unwind": "PASS"
+      }
+    }
+  },
+  "review_only": true,
+  "theorems": [
+    "AIpp.FSS.fallbackIncludes",
+    "AIpp.FSS.noRedispatch",
+    "AIpp.CRP.initial",
+    "AIpp.CRP.writeRefines",
+    "AIpp.CRP.nonempty",
+    "AIpp.CRP.forward",
+    "AIpp.CRP.simulation",
+    "AIpp.CRP.observation",
+    "AIpp.LCP.rankIncreases",
+    "AIpp.LCP.terminalNoStep",
+    "AIpp.LCP.historyBound",
+    "AIpp.LCP.registrationBound",
+    "AIpp.LCP.noReturnToRegistered",
+    "AIpp.LCP.terminalHistory",
+    "AIpp.LCP.fresh",
+    "AIpp.LCP.registerCount",
+    "AIpp.LCP.updateCount",
+    "AIpp.LCP.conservation",
+    "AIpp.LCP.dispatchTop",
+    "AIpp.RSP.reachMono",
+    "AIpp.RSP.fallbackReach",
+    "AIpp.RSP.temporaryRoot",
+    "AIpp.RSP.liveRoot",
+    "AIpp.RSP.payloadRoot",
+    "AIpp.RSP.pendingRoot",
+    "AIpp.RSP.sweepKeeps",
+    "AIpp.RSP.sweepDrops",
+    "AIpp.RSP.collectionSafe",
+    "AIpp.RSP.reachAfter",
+    "AIpp.RSP.sweepIdempotent",
+    "AIpp.RAP.positiveCost",
+    "AIpp.RAP.commitBalanced",
+    "AIpp.RAP.reclaimBalanced",
+    "AIpp.RAP.stepBalanced",
+    "AIpp.RAP.runBalanced",
+    "AIpp.RAP.stepBudget",
+    "AIpp.RAP.runBudget",
+    "AIpp.RAP.exactBudget",
+    "AIpp.RAP.insufficientBudget",
+    "AIpp.RAP.pressureReject",
+    "AIpp.RAP.pressureCommit",
+    "AIpp.RAP.attemptBalanced",
+    "AIpp.ATP.sourceExact",
+    "AIpp.ATP.targetExact",
+    "AIpp.ATP.slotExact",
+    "AIpp.ATP.payloadExact",
+    "AIpp.ATP.beforeExact",
+    "AIpp.ATP.aliasReject",
+    "AIpp.ATP.writeExact",
+    "AIpp.ATP.otherSlot",
+    "AIpp.ATP.interruptedReject",
+    "AIpp.ATP.duplicateReject",
+    "AIpp.ATP.usedMono",
+    "AIpp.ATP.noReplay",
+    "AIpp.CFA.transferSafe",
+    "AIpp.CFA.transferBridge",
+    "AIpp.CFA.rootBridge",
+    "AIpp.CFA.preserve",
+    "AIpp.CFA.runPreserve",
+    "AIpp.CFA.pressureRejectBridge",
+    "AIpp.CFA.initialInvariant",
+    "AIpp.CFA.nonemptyRun"
+  ],
+  "version": "0.1.29-rc.7.2.5.64"
+}

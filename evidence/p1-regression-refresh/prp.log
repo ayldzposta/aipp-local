@@ -1,0 +1,12 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+PRC2 Phase B baseline PASS
+PRP Phase B baseline PASS
+PRP_BASELINE_EXIT=0
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.538s
+
+OK
+PRC2 Phase B baseline PASS
+PRP Phase B baseline PASS
+PRP_TEST_EXIT=0

@@ -1,0 +1,69 @@
+{
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "observations": [
+    {
+      "case": "frc_hello",
+      "mode": "run",
+      "source": "fn main(){print(\"hello\")}",
+      "exit_code": 0,
+      "stdout": "hello\n",
+      "stderr": ""
+    },
+    {
+      "case": "frc_hello",
+      "mode": "run-mir",
+      "source": "fn main(){print(\"hello\")}",
+      "exit_code": 0,
+      "stdout": "hello\n",
+      "stderr": ""
+    },
+    {
+      "case": "print-empty",
+      "mode": "run",
+      "source": "fn main(){print(\"\")}",
+      "exit_code": 0,
+      "stdout": "\n",
+      "stderr": ""
+    },
+    {
+      "case": "print-empty",
+      "mode": "run-mir",
+      "source": "fn main(){print(\"\")}",
+      "exit_code": 0,
+      "stdout": "\n",
+      "stderr": ""
+    },
+    {
+      "case": "print-list",
+      "mode": "run",
+      "source": "fn main(){print([1])}",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..20: SEM003: unsupported builtin value type\n"
+    },
+    {
+      "case": "print-list",
+      "mode": "run-mir",
+      "source": "fn main(){print([1])}",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..20: SEM003: unsupported builtin value type\n"
+    },
+    {
+      "case": "print-arity",
+      "mode": "run",
+      "source": "fn main(){print()}",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..17: SEM007: builtin argument count mismatch\n"
+    },
+    {
+      "case": "print-arity",
+      "mode": "run-mir",
+      "source": "fn main(){print()}",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "case.aipp:10..17: SEM007: builtin argument count mismatch\n"
+    }
+  ]
+}

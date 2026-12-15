@@ -1,0 +1,16 @@
+{
+  "files": {
+    "ELC.lean": "57959f3fc5e4fe9e49ef071b3fdcf2255be6eb0bb008bf8d90b6ab1b0f649701",
+    "FLP.lean": "2afd0ae100c77a54f43bcef36024b1178f1e3339aefaea5d5527cf3f221ef718",
+    "elc-manifest.json": "5616e9bafbeee984e6096438ed7a95f4dd3ea930ac4d8f24f17b25d2b38a0377",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "theorems": {
+    "AIpp.FLP.decreases": [],
+    "AIpp.FLP.drain": [],
+    "AIpp.FLP.lifo": [],
+    "AIpp.FLP.progress": [],
+    "AIpp.FLP.terminalNoStep": [],
+    "AIpp.FLP.witness": []
+  }
+}

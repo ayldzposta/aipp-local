@@ -1,0 +1,15 @@
+636124a43a7c307887d6e450c65c0fc01622a8c9
+rustc 1.75.0 (82e1608df 2023-12-21)
+Linux x86_64
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+echo1: no fixture descriptor before open
+echo2: open creates one fixture descriptor
+echo3: alias shares the state without another descriptor
+echo4: live read returns the fixture contents
+echo5: second open refuses the one-file quota
+echo6: closing the alias releases the kernel descriptor
+echo7: text read on closed handle returns BrokenPipe
+echo8: byte read on closed handle returns BrokenPipe
+echo9: repeated close leaves descriptor and quota counts at zero
+echo10: fresh open reuses quota and releases on drop
+FILE_DESCRIPTOR_REPLAY_EXIT=0

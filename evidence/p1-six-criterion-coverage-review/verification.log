@@ -1,0 +1,31 @@
+76a466e6a885f44c172b698453de9a2bb711cdb5
+echo1 FR-035-A 2 empty groups: negative, boundary
+echo2 FR-035-B 1 empty groups: boundary
+echo3 FR-040-A 2 empty groups: negative, boundary
+echo4 FR-040-B 2 empty groups: negative, boundary
+echo5 NFR-019-A 2 empty groups: negative, boundary
+echo6 NFR-019-B 3 empty groups: positive, negative, boundary
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/rsc281.rs (target/debug/deps/rsc281-44c26100f2f412bd)
+
+running 1 test
+test shared_quota_and_accounting ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+RESOURCE_ACCOUNTING_TEST_EXIT=0
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
+ATOMIC_PREFLIGHT_EXIT=2

@@ -1,0 +1,50 @@
+frc_wrong_arg run exit 1 'case.aipp:26..29: SEM003: type mismatch\n'
+frc_wrong_arg run-mir exit 1 'case.aipp:26..29: SEM003: type mismatch\n'
+frc_worker run exit 1 'case.aipp:10..18: SEM001: unknown function\n'
+frc_worker run-mir exit 1 'case.aipp:10..18: SEM001: unknown function\n'
+frc_message run exit 1 'case.aipp:10..17: SEM001: unknown function\n'
+frc_message run-mir exit 1 'case.aipp:10..17: SEM001: unknown function\n'
+$ cargo test --locked --offline --test rsc294 heap_cycle_roots -- --exact
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+    Finished test [unoptimized + debuginfo] target(s) in 0.91s
+     Running tests/rsc294.rs (target/debug/deps/rsc294-e83e5528bac37516)
+
+running 1 test
+test heap_cycle_roots ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+
+$ cargo test --locked --offline --test precise_gc call_live -- --exact
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+    Finished test [unoptimized + debuginfo] target(s) in 1.79s
+     Running tests/precise_gc.rs (target/debug/deps/precise_gc-1ffdd29cb96c1a90)
+
+running 1 test
+test call_live ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.15s
+
+
+$ cargo test --locked --offline --test precise_gc cleanup_live -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/precise_gc.rs (target/debug/deps/precise_gc-1ffdd29cb96c1a90)
+
+running 1 test
+test cleanup_live ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.14s
+
+
+$ cargo test --locked --offline --test mir_cleanup mir_gc_pressure -- --exact
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+    Finished test [unoptimized + debuginfo] target(s) in 1.80s
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 1 test
+test mir_gc_pressure ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.15s
+
+
+P1_READY_REPLAY_EXIT_CODE=0

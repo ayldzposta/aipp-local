@@ -1,0 +1,84 @@
+641e71095929af5bdc1b31b96c65bd5c871b0d6d
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+live-read run exit=0 stdout=b'fixture\ndone\n' stderr=b''
+live-read run-mir exit=0 stdout=b'fixture\ndone\n' stderr=b''
+repeat-close run exit=0 stdout=b'false\ntrue\ndone\n' stderr=b''
+repeat-close run-mir exit=0 stdout=b'false\ntrue\ndone\n' stderr=b''
+closed-read run exit=0 stdout=b'done\n' stderr=b''
+closed-read run-mir exit=0 stdout=b'done\n' stderr=b''
+defer-return run exit=0 stdout=b'true\ndone\n' stderr=b''
+defer-return run-mir exit=0 stdout=b'true\ndone\n' stderr=b''
+defer-error run exit=0 stdout=b'true\ndone\n' stderr=b''
+defer-error run-mir exit=0 stdout=b'true\ndone\n' stderr=b''
+echo1 p1-mem003-resource-oracles REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+fallthrough run exit=0 stdout=b'3\n2\n1\n' stderr=b''
+fallthrough run-mir exit=0 stdout=b'3\n2\n1\n' stderr=b''
+return run exit=0 stdout=b'2\n1\n7\n' stderr=b''
+return run-mir exit=0 stdout=b'2\n1\n7\n' stderr=b''
+err run exit=0 stdout=b'2\n1\n3\n' stderr=b''
+err run-mir exit=0 stdout=b'2\n1\n3\n' stderr=b''
+panic run exit=1 stdout=b'2\n1\n' stderr=b'<source>:42..56: RUN006: explicit panic\n'
+panic run-mir exit=1 stdout=b'2\n1\n' stderr=b'<source>:42..56: RUN006: explicit panic\n'
+double-panic run exit=1 stdout=b'2\n' stderr=b'<source>:41..56: RUN006: explicit panic\n'
+double-panic run-mir exit=1 stdout=b'2\n' stderr=b'<source>:41..56: RUN006: explicit panic\n'
+echo2 p1-err003-cleanup-oracles REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+scalar-copy run exit=0 stdout=b'1\n2\n' stderr=b''
+scalar-copy run-mir exit=0 stdout=b'1\n2\n' stderr=b''
+list-rebinding run exit=0 stdout=b'1\n3\n' stderr=b''
+list-rebinding run-mir exit=0 stdout=b'1\n3\n' stderr=b''
+persistent-list run exit=0 stdout=b'1\n1\n2\n' stderr=b''
+persistent-list run-mir exit=0 stdout=b'1\n1\n2\n' stderr=b''
+record-field run exit=0 stdout=b'1\n1\n2\n' stderr=b''
+record-field run-mir exit=0 stdout=b'1\n1\n2\n' stderr=b''
+echo3 p1-mem002-copy-semantics REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+nominal-match run exit=0 stdout=b'1\n' stderr=b''
+nominal-match run-mir exit=0 stdout=b'1\n' stderr=b''
+nominal-mismatch run exit=1 stdout=b'' stderr=b'<source>:50..56: SEM003: type mismatch\n'
+nominal-mismatch run-mir exit=1 stdout=b'' stderr=b'<source>:50..56: SEM003: type mismatch\n'
+bool-condition run exit=0 stdout=b'1\n' stderr=b''
+bool-condition run-mir exit=0 stdout=b'1\n' stderr=b''
+int-condition run exit=1 stdout=b'' stderr=b'<source>:13..14: SEM003: type mismatch\n'
+int-condition run-mir exit=1 stdout=b'' stderr=b'<source>:13..14: SEM003: type mismatch\n'
+mutable run exit=0 stdout=b'2\n' stderr=b''
+mutable run-mir exit=0 stdout=b'2\n' stderr=b''
+immutable run exit=1 stdout=b'' stderr=b'<source>:18..21: SEM004: immutable binding\n'
+immutable run-mir exit=1 stdout=b'' stderr=b'<source>:18..21: SEM004: immutable binding\n'
+default-unit run exit=0 stdout=b'7\n' stderr=b''
+default-unit run-mir exit=0 stdout=b'7\n' stderr=b''
+unit-return-mismatch run exit=1 stdout=b'' stderr=b'<source>:14..15: SEM003: type mismatch\n'
+unit-return-mismatch run-mir exit=1 stdout=b'' stderr=b'<source>:14..15: SEM003: type mismatch\n'
+contextual-none run exit=0 stdout=b'7\n' stderr=b''
+contextual-none run-mir exit=0 stdout=b'7\n' stderr=b''
+untyped-none run exit=1 stdout=b'' stderr=b'<source>:16..20: SEM005: none requires optional context\n'
+untyped-none run-mir exit=1 stdout=b'' stderr=b'<source>:16..20: SEM005: none requires optional context\n'
+echo4 p1-static-type-oracles REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+depth=61 mode=check exit=0 peak_rss_kib=5220 stdout=b'semantic OK\n' stderr=b''
+depth=61 mode=run exit=0 peak_rss_kib=5272 stdout=b'1\n' stderr=b''
+depth=61 mode=run-mir exit=0 peak_rss_kib=5448 stdout=b'1\n' stderr=b''
+depth=62 mode=check exit=1 peak_rss_kib=4460 stdout=b'' stderr=b'<source>:78..79: PAR001: expression nesting limit exceeded\n'
+depth=62 mode=run exit=1 peak_rss_kib=4236 stdout=b'' stderr=b'<source>:78..79: PAR001: expression nesting limit exceeded\n'
+depth=62 mode=run-mir exit=1 peak_rss_kib=4588 stdout=b'' stderr=b'<source>:78..79: PAR001: expression nesting limit exceeded\n'
+echo5 p1-rss13-parser-boundary REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+list-depth-31 check exit=0 stdout_lines=1 stderr=b''
+list-depth-31 run-mir exit=0 stdout_lines=0 stderr=b''
+list-depth-32 check exit=1 stdout_lines=0 stderr=b'<source>:0..0: GEN001: specialization budget exceeded\n'
+list-depth-32 run-mir exit=1 stdout_lines=0 stderr=b'<source>:0..0: GEN001: specialization budget exceeded\n'
+instances-256 check exit=0 stdout_lines=1 stderr=b''
+instances-256 specializations exit=0 stdout_lines=256 stderr=b''
+instances-257 check exit=1 stdout_lines=0 stderr=b'<source>:0..0: GEN001: specialization budget exceeded\n'
+instances-257 specializations exit=1 stdout_lines=0 stderr=b'GEN001: specialization budget exceeded\n'
+echo6 p1-rss13-specialization-boundary REPLAY_EXIT=0
+FR-035-A empty required groups: negative, boundary
+FR-035-B empty required groups: boundary
+FR-040-A empty required groups: negative, boundary
+FR-040-B empty required groups: negative, boundary
+NFR-019-A empty required groups: negative, boundary
+NFR-019-B empty required groups: positive, negative, boundary
+62 observations, six passing replays, one binary identity

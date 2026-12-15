@@ -1,0 +1,68 @@
+# AI++ project status
+
+| Field | Status |
+|---|---|
+| Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
+| Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
+| Active branch | `assessment/29725120-p1` |
+| Approved objective | P1 assessment of R1 applicability, API contracts, ADRs and proof, safety and performance scope |
+| Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
+| P1 technical dossier | Independently ACCEPTED_SCOPED for dossier commit `ab38ae1`, recorded at `9323bec` |
+| P1 closure | BLOCKED pending signed reviews and the scope decisions below |
+| Migration Full Gate | Recorded exit 0, with 852 source hashes, 15 Phase A bindings and 303 manifest entries verified |
+| Fresh P1 Full Gate replay | PASS, exit 0, against protected source at `ea50ca4`. Verified 303 manifest entries, 852 source hashes, 298 functional checks, and 780 tests per Rust configuration. The fresh atomic gate remains BLOCKED at exit 2. See the [fresh Full Gate report](evidence/p1-full-gate.fMvNkx7g/README.md). |
+| Historical PRP audits and replays | 148 public and 169 extended axiom-free records, 4,202 production and 4,458 historical cases |
+| Fresh P1 regression | 780 Rust tests, 3 PRP Python tests, 169 extended Lean axiom records, and source, evidence, and freeze integrity checks passed. See the [regression package](evidence/p1-regression-refresh/README.md). |
+| Current bound R1 gate | Exit 2, APPROVAL BLOCKED. 450 requirement rows, 56 criteria, 11 evidence-ready, zero signed approvals. |
+| P1 candidate observations | 322 same-binary functional outcomes in the technical dossier. The coverage trial reached 15 evidence-ready criteria of 56. Later scope evidence is listed in the addendum. |
+| Closure and promotion | 0/12 GAPs, 0/12 production POs, 0/10 blockers and zero normative promotions |
+| GC Freeze and Feature Freeze | ACTIVE |
+| Universal Rust proof | OPEN |
+| Production approval | BLOCKED |
+
+## Pending dependencies
+
+| Work | Verified evidence | Dependency |
+|---|---|---|
+| Signed review of already-bound criteria | The first batch consists of 11 targets and 33 role statements. Unsigned preflight verifies the exact migration binding. | Authorized independent Ed25519 registry with a verified pin and matching technical, QA and security statements. |
+| RC-01 and SCOPE-CON | Owner scope allocations are recorded. The [RC-01 crosswalk](evidence/p1-rc01-crosswalk/README.md) records the six criteria, eleven empty bound coverage groups and candidate review actions. The [divisor boundary](evidence/p1-decimal-divisor-boundary/README.md) compares zero with the least positive subnormal for FR-032-B. The [Decimal matrix](evidence/p1-decimal-rounding-matrix/README.md) matched the numeric reference in 28 bounded observations. The [Decimal type boundary](evidence/p1-decimal-type-boundary/README.md) adds 20 NUM-001-04 candidate observations. The [finite representation assessment](evidence/p1-decimal-representation/README.md) exercises the public Rust constructor boundary. NFR-018 R1 rows are evidence-ready at criterion level. CON-001-01 lacks bound positive and boundary groups. CON-001-02 has no bound evidence. The [default-profile applicability assessment](evidence/p1-provider-applicability/README.md) records nine project CLI observations. A bounded [thread observation](evidence/p1-con001-thread-observation/README.md) and [rejection boundary probes](evidence/p1-con001-boundary/README.md) are available for CON-001-01 review. The [candidate coverage trial](evidence/p1-con001-coverage-trial/README.md) validated the proposed three-group structure. | Technical dispositions, CON-001-02 applicability decision and reviewed support fixtures. |
+| QG-10 API scope | LIB-001 has owner approval for the minimum signature. LIB-006/007/008 have proposed contracts and oracles. The LIB-008 literal sample fails MIR lowering. | Approve the remaining contracts and required call forms before gate mapping or an authorized compiler correction. |
+| QG-11, QG-15 and R1-SCOPE | P1 dossier records the [twelve ADR decision inputs](evidence/p1-adr-decision-inputs/README.md), the [QG-11 binding assessment](evidence/p1-qg11-adr-binding/README.md), a [PERF threshold reproduction](evidence/p1-perf-threshold-exactness/README.md), and bounded language, proof, safety and performance assessments. The [QG-15 oracle probes](evidence/p1-qg15-atomic-oracles/README.md) separate LF/CRLF AST equivalence, rejection, cycle retention and reclaim. The [SYN-003 replay](evidence/p1-syn003-evaluation-order/README.md) records twelve evaluation-order observations. The [Optional and Result replay](evidence/p1-option-result-oracles/README.md) supplies twelve TYP-004 and ERR-001 observations. The [TYP-006 replay](evidence/p1-typ006-list-range/README.md) records matching index behavior and a separate MIR iteration boundary. The [TYP-005 replay](evidence/p1-typ005-integer-boundaries/README.md) records checked integer agreement and a contextual Byte MIR discrepancy. | Review the applicable ADRs, clause allocations and prospective PERF criteria. |
+| P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
+
+## Recovery actions
+The [BEN-002 cross-root build replay](evidence/p1-ben002-cross-root-build/README.md) records the default path difference and matching normalized release outputs.
+The [PERF bootstrap engine matrix](evidence/p1-perf-boundary-engine-matrix/README.md) checks the threshold arithmetic candidate on 108 synthetic paired cases.
+The [MIR failure boundary probe](evidence/p1-mir-failure-trace-scope/README.md) distinguishes terminal language panic traces from writer, fuel and call-depth failure prefixes.
+The [prepared MIR trace scope probe](evidence/p1-prepared-mir-trace-scope/README.md) compares three execution paths on five fixtures and documents the limits of P2 input evidence.
+The [EXE-001 backend boundary replay](evidence/p1-exe001-backend-boundary/README.md) separates current MIR scope decisions from native AOT equivalence.
+The [TYP-002 contextual inference replay](evidence/p1-typ002-contextual-inference/README.md) checks expected types for generic enum, record, and empty list expressions.
+The [TYP-002 recursive signature replay](evidence/p1-typ002-recursive-signatures/README.md) records the observed default Unit behavior and the remaining scope decision.
+The [TYP-001 generic compatibility replay](evidence/p1-typ001-generic-invariance/README.md) checks three paired generic binding and argument cases.
+The [SYN-001 source bytes replay](evidence/p1-syn001-source-bytes/README.md) checks line endings, UTF-8 and identifier diagnostics in both CLI modes.
+The [project import budget replay](evidence/p1-mod001-project-budgets/README.md) records three adjacent boundaries for MOD-001 and RSS-13.
+The [MOD-001 canonical identity replay](evidence/p1-mod001-module-identity/README.md) verifies one shared discovery entry across three local import graphs.
+The [MOD-001 replay](evidence/p1-mod001-project-cli/README.md) checks local import success and exact linker refusals in both project CLI modes.
+The [FR-035 nested cleanup replay](evidence/p1-fr035-nested-cleanup/README.md) checks five control flow outcomes across two call frames.
+The [FR-040 descriptor probe](evidence/p1-fr040-file-descriptor/README.md) confirms Linux descriptor release and checks exact resource-library read errors.
+The [RSS-13 crash classification trial](evidence/p1-rss13-crash-oracles/README.md) separates exact compiler diagnostics from abnormal subprocess outcomes.
+The [six-criterion coverage review](evidence/p1-six-criterion-coverage-review/README.md) maps available evidence and remaining fixture decisions for FR-035, FR-040 and NFR-019.
+The [RSS-13 parser replay](evidence/p1-rss13-parser-boundary/README.md) records exact nesting-limit diagnostics and per-process memory observations. The [specialization replay](evidence/p1-rss13-specialization-boundary/README.md) verifies adjacent depth and instance-count limits.
+The [static type replay](evidence/p1-static-type-oracles/README.md) checks TYP-001 and TYP-002 in both execution modes.
+The [MEM-002 replay](evidence/p1-mem002-copy-semantics/README.md) records scalar copy, list rebinding and persistent operations. PO-09 correspondence remains open.
+The [ERR-003 replay](evidence/p1-err003-cleanup-oracles/README.md) records five cleanup and exit paths through the interpreter and MIR.
+Reviewer recruitment is deferred by the project owner. Local P1 evidence work continues without changing the independent acceptance requirement. The [MEM-003 replay](evidence/p1-mem003-resource-oracles/README.md) checks resource lifetime in both CLI modes.
+Use the [first review batch](evidence/p1-first-review-batch/README.md) to assign the three roles and identify exactly which evidence to review.
+
+Run the following from the P1 worktree after receiving independently provided review material. Current preflight is `PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-approval-intake/check.py --preflight`.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-approval-intake/check.py \
+  --registry /path/to/reviewers.json \
+  --registry-pin VERIFIED_SHA256 \
+  --approvals /path/to/signed-approvals.json
+```
+
+Verify the FCA acceptance manifest against its historical snapshot at `263a0a024aa83b32ed0849a144cf1df0a14c1a9c`. That snapshot contains the original state document bound by the manifest. The active branch carries this later checkpoint.
+
+[Independent FCA review](evidence/p1-start/INDEPENDENT_FCA_REVIEW.md) · [P1 technical decision](evidence/p1-independent-review/DECISION.md) · [P1 review addendum](evidence/p1-review-addendum/README.md) · [Attestation matrix](evidence/p1-attestation-matrix/README.md) · [Roadmap](FINAL_ROADMAP.md)

@@ -1,0 +1,16 @@
+{
+  "mutations": 4,
+  "production_approval": "BLOCKED",
+  "rows": 31,
+  "sources": {
+    "formal/mcb_ecfr/MCBECFR.lean": "df320ebbc41d27307e296dfbbdc4096cab4b85e5654bb98aa20eb7c6afa240a5",
+    "formal/mcb_ecfr_audit.py": "ace401214a1c9f200ea134914ed78eb49a6c5ce04a61fe6eca49b81199f8b39c",
+    "src/cleanup_audit.rs": "dab072b741dcd0c5ad0e87896ef8544b35b152672b475a1bcf5b965e453862e0",
+    "src/exceptional_machine.rs": "ae2df5c6afe7a48421ddb070ba04d939428498b08af0817638e83a553d1e7584",
+    "src/mir.rs": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196",
+    "src/semantic_correspondence.rs": "7103bcb41d528b01ab7449d79286d3123b2ca089123f2229afe0fd29c2ef04a0",
+    "tests/mcb_ecfr2972591.rs": "ea21cbd9a20bcd24eb774356acf1a09d2e3cfdd18475244361345b8eaacf9187"
+  },
+  "universal_correspondence": "OPEN",
+  "witness_sha256": "6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98"
+}

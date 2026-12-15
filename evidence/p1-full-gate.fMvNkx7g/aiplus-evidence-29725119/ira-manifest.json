@@ -1,0 +1,15 @@
+{
+  "files": {
+    "FSS.lean": "0dab5670011483efaaadd4b9a89022e023231fb4c3d51c960a1888fa932d17bc",
+    "RSP.lean": "cce6c5c9bd78d54448e3a4d06428c96245ab91e9805d8edd249bf942e2d30128",
+    "IRA.lean": "477ecc5f8694c84e921193c2e3b6bc70b02ed12fbb962fca4c92fc1f90ab03ee",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+    "ifa-manifest.json": "b1b10c39b0a817d50ae7d2500bf3676dce8e815d67fa0393c5b102315efc9031"
+  },
+  "theorems": {
+    "AIpp.IRA.rootCompleteness": [],
+    "AIpp.IRA.noSpurious": [],
+    "AIpp.IRA.reachPreservation": [],
+    "AIpp.IRA.payloadWitness": []
+  }
+}

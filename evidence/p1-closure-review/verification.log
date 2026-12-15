@@ -1,0 +1,26 @@
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+scalar scalar=true stdout="42\n" code=None terminal=Some(Finished) PASS
+call_return scalar=false stdout="42\n" code=None terminal=Some(Finished) PASS
+normal_cleanup scalar=false stdout="3\n2\n1\n" code=None terminal=Some(Finished) PASS
+nested_panic scalar=false stdout="2\n1\n" code=Some("RUN006") terminal=Some(Unhandled) PASS
+double_panic scalar=false stdout="" code=Some("RUN006") terminal=Some(Aborted) PASS
+result_cleanup scalar=false stdout="2\n3\n" code=None terminal=Some(Finished) PASS
+P1_PATH_CONTROLS_EXIT_CODE=0
+6 Lean audits, 43 theorem records, 53 Rust tests, 6 four-path controls and 852 protected source bindings verified
+Verified evidence/p1-api-fixture-proposal/SHA256SUMS
+Verified evidence/p1-api-observations/SHA256SUMS
+Verified evidence/p1-api-scope-controls/SHA256SUMS
+Verified evidence/p1-bound-coverage-trial/SHA256SUMS
+Verified evidence/p1-clause-audit/SHA256SUMS
+Verified evidence/p1-gate-inventory/SHA256SUMS
+Verified evidence/p1-lib001/SHA256SUMS
+Verified evidence/p1-measurement-scope/SHA256SUMS
+Verified evidence/p1-offline-coverage/SHA256SUMS
+Verified evidence/p1-oracle-controls/SHA256SUMS
+Verified evidence/p1-owner-approval/SHA256SUMS
+Verified evidence/p1-proof-slice/SHA256SUMS
+Verified evidence/p1-review-handoff/SHA256SUMS
+Verified evidence/p1-safety-scope/SHA256SUMS
+Verified evidence/p1-start/SHA256SUMS
+Verified evidence/p1-unified-functional-replay/SHA256SUMS
+P1_CLOSURE_DOSSIER_EXIT_CODE=0

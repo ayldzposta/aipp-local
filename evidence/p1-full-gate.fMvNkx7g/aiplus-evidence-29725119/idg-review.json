@@ -1,0 +1,25 @@
+{
+  "source_sha256": {
+    "formal/mlr/MLR.lean": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8",
+    "formal/gld/GLD.lean": "70dbda66088926fd2594fcc079a180f887fc0d0ad0005d127832807e92c29c51",
+    "formal/dcp/DCP.lean": "a08e5859d59b64dffa4dcb05c8e08c7d7ef55a84cd313b0655efb25cd1d501c1",
+    "formal/idg/IDG.lean": "86f908f5b9b7049f660c030adc03df02f280aab325205ac95bc07675523b58c5"
+  },
+  "theorems": [
+    "digitComplete",
+    "accumulatorComplete",
+    "emptyReject",
+    "canonicalSound",
+    "boundPreserved",
+    "rangeSound",
+    "blocksSound",
+    "boundedCertificate",
+    "boundedNumericRoundtrip",
+    "canonicalComplete"
+  ],
+  "axiom_records": 38,
+  "numeric_cases": 4097,
+  "numeric_negative": 17,
+  "scope": "bounded kernel reflection; independent relational grammar completeness direction; reverse grammar correspondence OPEN; production BLOCKED",
+  "production_approval": "BLOCKED"
+}

@@ -1,0 +1,137 @@
+$ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+$ rustc --edition=2021 --extern aiplus=target/debug/libaiplus.rlib evidence/p1-safety-scope/static_budget.rs
+mir::verify blocks=513 slots=4088 cells=2097144 PASS; slots=4089 cells=2097657 SRA001 initialization matrix limit exceeded
+independent_liveness exact=387 PASS; insufficient=386 SRA001 independent liveness budget exceeded
+STATIC_BUDGET_EXIT_CODE=0
+$ cargo test --locked --offline --test resource_security --test rss285 --test sra282 --test rsc294 --test esl2972511
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+    Finished test [unoptimized + debuginfo] target(s) in 2.53s
+     Running tests/esl2972511.rs (target/debug/deps/esl2972511-7534f09867712453)
+
+running 6 tests
+test budget ... ok
+test temporary_protocol ... ok
+test normal ... ok
+test unwind ... ok
+test managed ... ok
+test recursive ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource_security.rs (target/debug/deps/resource_security-15e1615cdbc73dcc)
+
+running 8 tests
+test absolute ... ok
+test default_deny ... ok
+test directory ... ok
+test grant_restored ... ok
+test traversal ... ok
+test symlink ... ok
+test both_default_deny ... ok
+test quota_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rsc294.rs (target/debug/deps/rsc294-e83e5528bac37516)
+
+running 3 tests
+test byte_budget ... ok
+test heap_cycle_roots ... ok
+test invalid_root_atomic ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rss285.rs (target/debug/deps/rss285-2488bf94a72bfd73)
+
+running 8 tests
+test nested_budget_escape ... ok
+test double_panic_language ... ok
+test cleanup_cycles ... ok
+test heap_cycles ... ok
+test execution_limits ... ok
+test resource_cycles ... ok
+test malformed_mir ... ok
+test filesystem_stress ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+     Running tests/sra282.rs (target/debug/deps/sra282-9e9503db45e48ed5)
+
+running 5 tests
+test invalid_mir ... ok
+test shared_lifetime ... ok
+test call_and_aggregate ... ok
+test branch_union ... ok
+test recursive_summary ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+P1_DEFAULT_SECURITY_TEST_EXIT_CODE=0
+$ cargo test --locked --offline --features arena-backend --test resource_security --test rss285 --test sra282 --test rsc294 --test esl2972511
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+    Finished test [unoptimized + debuginfo] target(s) in 11.44s
+     Running tests/esl2972511.rs (target/debug/deps/esl2972511-77cae164079188ca)
+
+running 6 tests
+test budget ... ok
+test temporary_protocol ... ok
+test normal ... ok
+test managed ... ok
+test unwind ... ok
+test recursive ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource_security.rs (target/debug/deps/resource_security-457810fc0ba64209)
+
+running 8 tests
+test default_deny ... ok
+test absolute ... ok
+test directory ... ok
+test grant_restored ... ok
+test traversal ... ok
+test symlink ... ok
+test both_default_deny ... ok
+test quota_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rsc294.rs (target/debug/deps/rsc294-d26d75e0f0727a7d)
+
+running 3 tests
+test byte_budget ... ok
+test heap_cycle_roots ... ok
+test invalid_root_atomic ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rss285.rs (target/debug/deps/rss285-eb0369f89ee8d7cb)
+
+running 8 tests
+test double_panic_language ... ok
+test nested_budget_escape ... ok
+test cleanup_cycles ... ok
+test heap_cycles ... ok
+test resource_cycles ... ok
+test execution_limits ... ok
+test malformed_mir ... ok
+test filesystem_stress ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.25s
+
+     Running tests/sra282.rs (target/debug/deps/sra282-81c2736cdbad029f)
+
+running 5 tests
+test invalid_mir ... ok
+test shared_lifetime ... ok
+test call_and_aggregate ... ok
+test branch_union ... ok
+test recursive_summary ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+P1_ARENA_SECURITY_TEST_EXIT_CODE=0
+60 Rust test executions, both boundary pairs and 852 protected source bindings verified
+GC freeze and feature isolation: PASS
+P1_SAFETY_SCOPE_VERIFICATION_EXIT_CODE=0

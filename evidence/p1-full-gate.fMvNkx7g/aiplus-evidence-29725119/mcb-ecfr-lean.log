@@ -1,0 +1,5 @@
+'AIpp.MCBECFR.dispatchLifo' does not depend on any axioms
+'AIpp.MCBECFR.dispatchPush' does not depend on any axioms
+'AIpp.MCBECFR.completePop' does not depend on any axioms
+'AIpp.MCBECFR.registerFresh' does not depend on any axioms
+MCB-ECFR lifecycle replay PASS

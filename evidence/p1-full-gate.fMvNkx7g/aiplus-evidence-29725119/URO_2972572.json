@@ -1,0 +1,163 @@
+{
+  "axiom_free_target": 60,
+  "formal_baseline": 93,
+  "formal_target": 99,
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "open_targets": [
+    "GAP-08",
+    "PO-03",
+    "PO-04",
+    "GAP-11",
+    "PO-01",
+    "PO-02"
+  ],
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "URO-01",
+      "name": "CPR acceptance binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "URO-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "URO-03",
+      "name": "Historical status overlay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "URO-04",
+      "name": "Exact periodic root set",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-05",
+      "name": "Independent ordinal binding",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-06",
+      "name": "Independent fixed point",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-07",
+      "name": "Exact survivor set",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-08",
+      "name": "Exact graph edges",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-09",
+      "name": "Duplicate graph rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-10",
+      "name": "Coordinated root graph rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-11",
+      "name": "Edge omission rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-12",
+      "name": "Temporary identity synthetic contract",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-13",
+      "name": "Suspended frame identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-14",
+      "name": "Pending return payload identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-15",
+      "name": "Cleanup continuation association",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-16",
+      "name": "Same length substitution rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-17",
+      "name": "Coordinated payload rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-18",
+      "name": "Cyclic heap root matrix",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-19",
+      "name": "Stale and dangling rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-20",
+      "name": "Lean root completeness and soundness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-21",
+      "name": "Lean reachability equivalence",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-22",
+      "name": "Lean closed mark soundness and witness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-23",
+      "name": "Full regression and freeze",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "URO-24",
+      "name": "Universal root authentication",
+      "status": "OPEN"
+    },
+    {
+      "id": "URO-25",
+      "name": "Actual temporary pressure and all cleanup modes",
+      "status": "OPEN"
+    },
+    {
+      "id": "URO-26",
+      "name": "Production closure decision",
+      "status": "OPEN"
+    }
+  ],
+  "scope": "Fixture ordinal binding, synthetic temporary event, actual cyclic heap API; no universal runtime extraction.",
+  "version": "0.1.29-rc.7.2.5.72",
+  "fix1": {
+    "status": "LOCAL_PENDING",
+    "original_test_sha256": "926573a9a1b1f85f2166c2c4e38f68c8ffff4ad17364261b9cbc7b8e1c32d3e8",
+    "fixed_test_sha256": "173112efd3508254db4556b2d126a00f55886045378cd157456f8b6571fbb0f7",
+    "findings": [
+      "caller root expectation",
+      "negative baseline authentication",
+      "distinct effective mutation"
+    ],
+    "scope": "Observed fixture correction; universal root authentication remains open"
+  }
+}

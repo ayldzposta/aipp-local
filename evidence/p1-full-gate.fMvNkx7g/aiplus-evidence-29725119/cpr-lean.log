@@ -1,0 +1,7 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.CPR.simulation' does not depend on any axioms
+'AIpp.CPR.terminalFinished' does not depend on any axioms
+'AIpp.CPR.terminalUnhandled' does not depend on any axioms
+'AIpp.CPR.terminalAborted' does not depend on any axioms
+'AIpp.CPR.witness' does not depend on any axioms
+CPR strict audit: 5 exact theorem names and axiom sets PASS

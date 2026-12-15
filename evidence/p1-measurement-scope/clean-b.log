@@ -1,0 +1,4 @@
+$ cargo build --release --locked --offline --bin aiplus --target-dir /tmp/aipp-p1-build-repeat-d59nr3gr/clean-b
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-29725120.ewkarmFG)
+    Finished release [optimized] target(s) in 16.76s
+EXIT_CODE=0

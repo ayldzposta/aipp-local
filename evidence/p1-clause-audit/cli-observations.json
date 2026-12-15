@@ -1,0 +1,63 @@
+{
+  "binary_sha256": "8ca110df1c1c7a08feda367abcd20a86b894a96b489831a9888e9a27eb5a3e5c",
+  "environment": {
+    "LC_ALL": "C"
+  },
+  "network_and_provider_call_observation": "NOT RUN",
+  "observations": [
+    {
+      "case": "r1-basic-check",
+      "mode": "check",
+      "source": "fn main(){print(\"hello\")}",
+      "exit_code": 0,
+      "stdout": "semantic OK\n",
+      "stderr": "",
+      "matched_observation_check": true
+    },
+    {
+      "case": "r1-basic-run",
+      "mode": "run",
+      "source": "fn main(){print(\"hello\")}",
+      "exit_code": 0,
+      "stdout": "hello\n",
+      "stderr": "",
+      "matched_observation_check": true
+    },
+    {
+      "case": "r1-basic-mir",
+      "mode": "run-mir",
+      "source": "fn main(){print(\"hello\")}",
+      "exit_code": 0,
+      "stdout": "hello\n",
+      "stderr": "",
+      "matched_observation_check": true
+    },
+    {
+      "case": "unary-min-typecheck",
+      "mode": "check",
+      "source": "fn main(){let x = -9223372036854775807 - 1; print(x)}",
+      "exit_code": 0,
+      "stdout": "semantic OK\n",
+      "stderr": "",
+      "matched_observation_check": true
+    },
+    {
+      "case": "unary-min-lower",
+      "mode": "mir",
+      "source": "fn main(){let x = -9223372036854775807 - 1; print(x)}",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "case.aipp:0..0: MIR001: unsupported MIR construct\n",
+      "matched_observation_check": true
+    },
+    {
+      "case": "binary-min-mir",
+      "mode": "run-mir",
+      "source": "fn main(){let x = 0 - 9223372036854775807 - 1; print(x)}",
+      "exit_code": 0,
+      "stdout": "-9223372036854775808\n",
+      "stderr": "",
+      "matched_observation_check": true
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "fix1": {
+    "candidate_sha256": "affb6d45d408f7387f5a77c17c6d97f206db6b1a7cc963cd98804f07860ba719",
+    "diagnostic": "USER_REPORTED_PASS",
+    "expected_axiom_free": 9,
+    "public_theorems": 9,
+    "root_cause": "List.length_append propext; original proof also Quot.sound",
+    "status": "LOCAL_PENDING"
+  },
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "open_targets": [
+    "GAP-04",
+    "GAP-05",
+    "PO-05",
+    "PO-06",
+    "PO-07",
+    "PO-08"
+  ],
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "ILC-01",
+      "name": "URO Fix1 acceptance",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "ILC-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "ILC-03",
+      "name": "Historical overlay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "ILC-04",
+      "name": "Independent lifecycle state machine",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-05",
+      "name": "Unique registration ID",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-06",
+      "name": "At-most-once dispatch",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-07",
+      "name": "Per-frame pending LIFO",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-08",
+      "name": "Completion LIFO",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-09",
+      "name": "Terminal conservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-10",
+      "name": "Normal fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-11",
+      "name": "Nested unwind fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-12",
+      "name": "Double panic abort fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-13",
+      "name": "Interrupted return fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-14",
+      "name": "Finite history matrix",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-15",
+      "name": "Duplicate registration rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-16",
+      "name": "Repeated dispatch rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-17",
+      "name": "Non-LIFO rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-18",
+      "name": "Coordinated mutation rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-19",
+      "name": "Missing terminal rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-20",
+      "name": "Lean initial invariant",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-21",
+      "name": "Lean transition preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-22",
+      "name": "Lean arbitrary finite run preservation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-23",
+      "name": "Lean terminal conservation and freshness premise",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-24",
+      "name": "ELC and FLP scoped bridges and witness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-25",
+      "name": "Full regression and freeze",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ILC-26",
+      "name": "Universal production identity and dispatch refinement",
+      "status": "OPEN"
+    },
+    {
+      "id": "ILC-27",
+      "name": "Universal nested abort and LIFO refinement",
+      "status": "OPEN"
+    },
+    {
+      "id": "ILC-28",
+      "name": "Production closure decision",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.73"
+}

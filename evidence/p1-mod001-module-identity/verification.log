@@ -1,0 +1,17 @@
+e336d1467d76f3b6d0c045b49b896457a42ba5d0
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+diamond modules exit=0 stdout=b'<root>/shared.aipp\n<root>/left.aipp\n<root>/right.aipp\n<root>/main.aipp\n' stderr=b''
+diamond check-project exit=0 stdout=b'project semantic OK\n' stderr=b''
+diamond run-project exit=0 stdout=b'21\n22\n' stderr=b''
+diamond run-project-mir exit=0 stdout=b'21\n22\n' stderr=b''
+duplicate-import modules exit=0 stdout=b'<root>/shared.aipp\n<root>/left.aipp\n<root>/right.aipp\n<root>/main.aipp\n' stderr=b''
+duplicate-import check-project exit=0 stdout=b'project semantic OK\n' stderr=b''
+duplicate-import run-project exit=0 stdout=b'21\n22\n' stderr=b''
+duplicate-import run-project-mir exit=0 stdout=b'21\n22\n' stderr=b''
+canonical-alias modules exit=0 stdout=b'<root>/shared.aipp\n<root>/main.aipp\n' stderr=b''
+canonical-alias check-project exit=0 stdout=b'project semantic OK\n' stderr=b''
+canonical-alias run-project exit=0 stdout=b'20\n20\n' stderr=b''
+canonical-alias run-project-mir exit=0 stdout=b'20\n20\n' stderr=b''
+MODULE_IDENTITY_REPLAY_EXIT=0
