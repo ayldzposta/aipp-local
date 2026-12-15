@@ -1,0 +1,46 @@
+676fb22bc91c182db12fec409f408e9dfd26e9c5
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 granted run exit=0 stdout=b'4\ndone\n' stderr=b''
+echo2 granted run-mir exit=0 stdout=b'4\ndone\n' stderr=b''
+echo3 without-grant run exit=0 stdout=b'done\n' stderr=b''
+echo4 without-grant run-mir exit=0 stdout=b'done\n' stderr=b''
+echo5 missing run exit=0 stdout=b'done\n' stderr=b''
+echo6 missing run-mir exit=0 stdout=b'done\n' stderr=b''
+echo7 read-limit run exit=0 stdout=b'1048576\ndone\n' stderr=b''
+echo8 read-limit run-mir exit=0 stdout=b'1048576\ndone\n' stderr=b''
+echo9 over-read-limit run exit=0 stdout=b'done\n' stderr=b''
+echo10 over-read-limit run-mir exit=0 stdout=b'done\n' stderr=b''
+CLI_GRANT_REPLAY_EXIT=0
+    Finished test [unoptimized + debuginfo] target(s) in 0.02s
+     Running tests/mir_resources.rs (target/debug/deps/mir_resources-6bf7ca1fd68f801d)
+
+running 9 tests
+test linked_mir ... ok
+test file_closed_read ... ok
+test file_panic ... ok
+test invalid_file_close ... ok
+test text_utf8 ... ok
+test file_alias ... ok
+test file_missing ... ok
+test file_defer ... ok
+test file_gc ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.31s
+
+     Running tests/resource_language.rs (target/debug/deps/resource_language-9116d8b5041b9cf6)
+
+running 8 tests
+test result_cleanup ... ok
+test closed_error ... ok
+test read_and_alias ... ok
+test panic_cleanup ... ok
+test missing_file ... ok
+test defer_alias ... ok
+test wrong_handle ... ok
+test gc_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+TARGETED_RUST_TEST_EXIT=0

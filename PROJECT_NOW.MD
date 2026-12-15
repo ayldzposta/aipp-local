@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [VAL-05 CLI grant replay](evidence/p1-val05-cli-grant-boundary/README.md) records paired grant and per-read byte limit checks on ordinary files.
 The [PERF runner preflight](evidence/p1-perf-runner-functional-preflight/README.md) verifies all eight workload outputs and single and batch runner replies.
 The [PERF host preflight](evidence/p1-perf-host-prerequisites/README.md) records selected CPU telemetry and the current thermal admission checks without a timed workload.
 The [PERF point-estimate trial](evidence/p1-perf-point-estimate-policy/README.md) isolates a prospective observed-limit decision independently of confidence interval arithmetic.
