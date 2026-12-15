@@ -1,0 +1,13 @@
+812380bb21ca9aed429db6c518aa4b24371faebc
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.04s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+rune-literal run exit=1 stdout=b'' stderr=b'<source>:22..23: LEX004: unexpected character\n'
+rune-literal run-mir exit=1 stdout=b'' stderr=b'<source>:22..23: LEX004: unexpected character\n'
+rune-type run exit=1 stdout=b'' stderr=b'<source>:17..21: SEM008: unknown or unsupported type\n'
+rune-type run-mir exit=1 stdout=b'' stderr=b'<source>:17..21: SEM008: unknown or unsupported type\n'
+unicode-string run exit=0 stdout=b'\xc3\xa9\n' stderr=b''
+unicode-string run-mir exit=0 stdout=b'\xc3\xa9\n' stderr=b''
+unicode-count run exit=0 stdout=b'2\n1\n' stderr=b''
+unicode-count run-mir exit=0 stdout=b'2\n1\n' stderr=b''
+RUNE_STRING_REPLAY_EXIT=0
