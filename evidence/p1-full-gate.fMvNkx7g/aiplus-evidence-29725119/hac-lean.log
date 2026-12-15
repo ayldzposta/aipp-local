@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.HAC.allocationPreservation' does not depend on any axioms
+'AIpp.HAC.reclamationPreservation' depends on axioms: [propext]
+'AIpp.HAC.rollbackConservation' does not depend on any axioms
+'AIpp.HAC.nonemptyWitness' does not depend on any axioms
+HAC strict audit: 4 exact theorem names and axiom sets PASS

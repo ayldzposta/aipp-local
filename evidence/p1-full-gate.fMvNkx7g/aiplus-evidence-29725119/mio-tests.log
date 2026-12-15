@@ -1,0 +1,21 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/mio2972579.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/mio2972579-096688b4352b27d3)
+
+running 14 tests
+test fresh_equal_payload ... ok
+test argument_identity ... ok
+test edge_multiplicity ... ok
+test multiplicity ... ok
+test alias_copy ... ok
+test collision ... ok
+test coordinated_mutation ... ok
+test alias_mutation ... ok
+test no_handle_reuse ... ok
+test stale_heap_handle ... ok
+test unsupported ... ok
+test overwrite ... ok
+test return_identity ... ok
+test root_slots ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

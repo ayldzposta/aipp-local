@@ -1,0 +1,153 @@
+{
+  "version": "4.19.0",
+  "commit": "6caaee842e94",
+  "files": {
+    "FSS.lean": "0dab5670011483efaaadd4b9a89022e023231fb4c3d51c960a1888fa932d17bc",
+    "CRP.lean": "07255f26e0b68f264cc0aadc559032945ad8a57147f10cbd6797d635c84061fa",
+    "LCP.lean": "6aa4775c40b24f4569c6073e179c2e7ca16ddb0b7d1c6c16108403ace19270ff",
+    "RSP.lean": "cce6c5c9bd78d54448e3a4d06428c96245ab91e9805d8edd249bf942e2d30128",
+    "RAP.lean": "fdc060ae240cc632c41094624a843dc6698430d23c0f716c872cc4732cac3dc6",
+    "ATP.lean": "727efd4af4d416196d2cfc139d5228710473e1ae6a5ed038c2674500cb13f7f7"
+  },
+  "theorems": {
+    "AIpp.FSS.fallbackIncludes": [],
+    "AIpp.FSS.noRedispatch": [],
+    "AIpp.CRP.initial": [],
+    "AIpp.CRP.writeRefines": [
+      "propext"
+    ],
+    "AIpp.CRP.nonempty": [
+      "propext"
+    ],
+    "AIpp.CRP.forward": [
+      "propext"
+    ],
+    "AIpp.CRP.simulation": [
+      "propext"
+    ],
+    "AIpp.CRP.observation": [],
+    "AIpp.LCP.rankIncreases": [],
+    "AIpp.LCP.terminalNoStep": [],
+    "AIpp.LCP.historyBound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.LCP.registrationBound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.LCP.noReturnToRegistered": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.LCP.terminalHistory": [],
+    "AIpp.LCP.fresh": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.LCP.registerCount": [
+      "propext"
+    ],
+    "AIpp.LCP.updateCount": [
+      "propext"
+    ],
+    "AIpp.LCP.conservation": [
+      "propext"
+    ],
+    "AIpp.LCP.dispatchTop": [],
+    "AIpp.RSP.reachMono": [],
+    "AIpp.RSP.fallbackReach": [],
+    "AIpp.RSP.temporaryRoot": [],
+    "AIpp.RSP.liveRoot": [],
+    "AIpp.RSP.payloadRoot": [],
+    "AIpp.RSP.pendingRoot": [],
+    "AIpp.RSP.sweepKeeps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RSP.sweepDrops": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RSP.collectionSafe": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RSP.reachAfter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RSP.sweepIdempotent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.positiveCost": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.commitBalanced": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.reclaimBalanced": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.stepBalanced": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.runBalanced": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.stepBudget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.runBudget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.exactBudget": [
+      "propext"
+    ],
+    "AIpp.RAP.insufficientBudget": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.pressureReject": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.pressureCommit": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.RAP.attemptBalanced": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AIpp.ATP.sourceExact": [],
+    "AIpp.ATP.targetExact": [],
+    "AIpp.ATP.slotExact": [],
+    "AIpp.ATP.payloadExact": [],
+    "AIpp.ATP.beforeExact": [],
+    "AIpp.ATP.aliasReject": [],
+    "AIpp.ATP.writeExact": [
+      "propext"
+    ],
+    "AIpp.ATP.otherSlot": [
+      "propext"
+    ],
+    "AIpp.ATP.interruptedReject": [],
+    "AIpp.ATP.duplicateReject": [],
+    "AIpp.ATP.usedMono": [],
+    "AIpp.ATP.noReplay": []
+  }
+}

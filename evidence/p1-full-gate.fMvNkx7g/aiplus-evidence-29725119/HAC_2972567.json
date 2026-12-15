@@ -1,0 +1,133 @@
+{
+  "fix1": {
+    "axiom_free_target": 36,
+    "expected_axioms": {
+      "reclamationPreservation": [
+        "propext"
+      ]
+    },
+    "finding": "HAC-AUDIT-001",
+    "formal_target": 75,
+    "production_promotion": false,
+    "rust_local_report": "7/7 PASS before Fix1",
+    "status": "FIX_IMPLEMENTED_LOCAL_PENDING"
+  },
+  "formal_baseline": 71,
+  "gaps_closed": 0,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "HAC-01",
+      "name": "IRA acceptance",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "HAC-02",
+      "name": "Concrete schema",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "HAC-03",
+      "name": "Independent cost oracle",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "HAC-04",
+      "name": "Coupling invariant",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-05",
+      "name": "Allocation authentication",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-06",
+      "name": "Reclamation authentication",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-07",
+      "name": "Transitive survivor accounting",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-08",
+      "name": "Failure zero commit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-09",
+      "name": "Pressure rejection",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "HAC-10",
+      "name": "Partial allocation rollback",
+      "status": "OPEN"
+    },
+    {
+      "id": "HAC-11",
+      "name": "Budget boundary",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-12",
+      "name": "Overflow rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-13",
+      "name": "Portable contract",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "HAC-14",
+      "name": "Duplicate charge",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-15",
+      "name": "Missing charge",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-16",
+      "name": "Incorrect reclamation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-17",
+      "name": "Coordinated mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-18",
+      "name": "Allocation theorem",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "HAC-19",
+      "name": "Reclamation theorem",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "HAC-20",
+      "name": "Rollback theorem",
+      "status": "KERNEL_PENDING"
+    },
+    {
+      "id": "HAC-21",
+      "name": "Nonvacuity and full gate",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "HAC-22",
+      "name": "Residual assessment",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.67"
+}

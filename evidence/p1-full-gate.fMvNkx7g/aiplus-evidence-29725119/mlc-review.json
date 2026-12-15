@@ -1,0 +1,23 @@
+{
+  "witness_sha256": "08a0029a5b9b1b08183acd8370bc73742526857dffb5654c427e0517ae99a5d5",
+  "sources": {
+    "formal/mlr/MLR.lean": "831246b91348aa960135db14d8408e90af8db1d0753d800334fadf9fb2c2e1a8",
+    "formal/lip99/LIP.lean": "280a0cd4f2a748191f424b8278a6b60f22095287017a55b54a6d8e98e2055593",
+    "formal/mlc/MLC.lean": "17333d65e5f13799b4c5db65ad0c3683ee293e901bcdb70d344d106d45767681"
+  },
+  "theorems": [
+    "sound",
+    "complete",
+    "bridge",
+    "runSound",
+    "runComplete",
+    "connected",
+    "permanent",
+    "fresh",
+    "idempotent",
+    "rejectionPreservation"
+  ],
+  "mutations": 8,
+  "scope": "finite LRC protocol; inferred retirement; universal correspondence OPEN",
+  "production_approval": "BLOCKED"
+}

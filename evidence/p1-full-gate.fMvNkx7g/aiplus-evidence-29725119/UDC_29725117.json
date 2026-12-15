@@ -1,0 +1,129 @@
+{
+  "stage": "UDC",
+  "version": "0.1.29-rc.7.2.5.117",
+  "requirements": [
+    {
+      "id": "UDC-R01",
+      "target": "nativeDecomposition",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R02",
+      "target": "nativeDigitCorrespondence",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R03",
+      "target": "nativeSpellingSound",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R04",
+      "target": "nativeRendererUniversal",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R05",
+      "target": "nativeRendererComplete",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R06",
+      "target": "nativeRendererCanonical",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R07",
+      "target": "nativeParserRoundtrip",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R08",
+      "target": "nativeCanonicalRoundtrip",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R09",
+      "target": "nativeRendererInjective",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R10",
+      "target": "nativeRendererNonempty",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R11",
+      "target": "nativeRendererZero",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R12",
+      "target": "nativeLeadingZeroReject",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R13",
+      "target": "udcBoundedInduction",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R14",
+      "target": "subAddConstructive",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R15",
+      "target": "subAdd10",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R16",
+      "target": "appendAssocConstructive",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R17",
+      "target": "goArithmetic",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R18",
+      "target": "nativeArithmetic",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R19",
+      "target": "remainderBound",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R20",
+      "target": "single",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R21",
+      "target": "coreSound",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R22",
+      "target": "accumulatorCorrespondence",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R23",
+      "target": "appendNilConstructive",
+      "status": "PHASE_B_PENDING"
+    },
+    {
+      "id": "UDC-R24",
+      "target": "historical evidence, replay, freeze and blocked production gate",
+      "status": "PHASE_B_PENDING"
+    }
+  ],
+  "production_approval": "BLOCKED",
+  "normative_promotion": 0,
+  "previous_URC": "ACCEPTED_SCOPED"
+}

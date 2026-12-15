@@ -1,0 +1,8 @@
+......CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS
+..
+----------------------------------------------------------------------
+Ran 8 tests in 0.342s
+
+OK
+ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN
+ECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN

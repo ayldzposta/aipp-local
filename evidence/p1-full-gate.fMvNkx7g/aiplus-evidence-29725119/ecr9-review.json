@@ -1,0 +1,23 @@
+{
+  "atomic_binding_recomputed": false,
+  "axiom_free": 148,
+  "baseline": "ACCEPTED_SCOPED",
+  "fcr": {
+    "PARTIAL_MAPPING": 12,
+    "UNREVIEWED": 175
+  },
+  "fnr": {
+    "DEFINITIONAL_EQUALITY": 1,
+    "NEGATIVE_PROPERTY": 5,
+    "REFLEXIVE": 1,
+    "SELECTED_PREMISE_WITNESS": 8,
+    "UNREVIEWED": 172
+  },
+  "independent_approval": false,
+  "mechanized_linkage": "OPEN",
+  "overlap": 5,
+  "production_approval": "BLOCKED",
+  "roots": 187,
+  "source_inventory": 606,
+  "universal_non_vacuity": "OPEN"
+}

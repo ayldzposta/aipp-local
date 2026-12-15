@@ -1,0 +1,18 @@
+{
+  "files": {
+    "AFR.lean": "c0a902e3fcfffdd50eb6b6ec8577b95814addb995fbb82e4fd949bbfeb80d2e4",
+    "ILC.lean": "affb6d45d408f7387f5a77c17c6d97f206db6b1a7cc963cd98804f07860ba719",
+    "ilc-manifest.json": "8d5a319a214cf3f887aaea14480ed7480032770799fc827b8d720fbb6507a3fe",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "theorems": {
+    "AIpp.AFR.failurePreserve": [],
+    "AIpp.AFR.failureZeroCommit": [],
+    "AIpp.AFR.historyPreserve": [],
+    "AIpp.AFR.initialInv": [],
+    "AIpp.AFR.reclaimPreserve": [],
+    "AIpp.AFR.rootPreserve": [],
+    "AIpp.AFR.successAccounting": [],
+    "AIpp.AFR.witness": []
+  }
+}

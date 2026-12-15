@@ -1,0 +1,138 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "open_targets": [
+    "GAP-01",
+    "GAP-02",
+    "GAP-03",
+    "GAP-09",
+    "GAP-10",
+    "PO-09"
+  ],
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "TCR-01",
+      "name": "AFR acceptance binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "TCR-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "TCR-03",
+      "name": "Independent bounded MIR fixture oracle",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-04",
+      "name": "Scalar identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-05",
+      "name": "Managed identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-06",
+      "name": "Frame authentication",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-07",
+      "name": "Destination slot and MIR source slot",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-08",
+      "name": "Alias multiplicity fixture",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-09",
+      "name": "Recursive alias regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-10",
+      "name": "Nested return",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-11",
+      "name": "Interrupted return",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-12",
+      "name": "Panic interruption (no payload value claim)",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-13",
+      "name": "Cleanup isolation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-14",
+      "name": "Allocation failure historical regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-15",
+      "name": "Same-type substitution",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-16",
+      "name": "Coordinated mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-17",
+      "name": "Formal exact transfer",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-18",
+      "name": "Formal interruption",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-19",
+      "name": "Formal finite history",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-20",
+      "name": "Strict audit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-21",
+      "name": "Full regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "TCR-22",
+      "name": "Universal production refinement",
+      "status": "OPEN"
+    },
+    {
+      "id": "TCR-23",
+      "name": "Universal recursive alias correspondence",
+      "status": "OPEN"
+    },
+    {
+      "id": "TCR-24",
+      "name": "Cross-backend formal equivalence",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.75"
+}

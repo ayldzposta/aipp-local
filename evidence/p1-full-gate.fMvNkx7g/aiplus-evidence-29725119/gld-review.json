@@ -1,0 +1,16 @@
+{
+  "witness_sha256": "08a0029a5b9b1b08183acd8370bc73742526857dffb5654c427e0517ae99a5d5",
+  "theorems": [
+    "AIpp.GLD.retireLength",
+    "AIpp.GLD.appendRun",
+    "AIpp.GLD.liftStep",
+    "AIpp.GLD.liftRun",
+    "AIpp.GLD.sweepBridge",
+    "AIpp.GLD.bridge",
+    "AIpp.GLD.connected"
+  ],
+  "positive": 3,
+  "negative": 8,
+  "scope": "structural survivors; single root wire format; decoder proofs OPEN; universal correspondence OPEN",
+  "production_approval": "BLOCKED"
+}

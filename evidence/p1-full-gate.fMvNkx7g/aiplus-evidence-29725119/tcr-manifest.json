@@ -1,0 +1,19 @@
+{
+  "files": {
+    "AFR.lean": "c0a902e3fcfffdd50eb6b6ec8577b95814addb995fbb82e4fd949bbfeb80d2e4",
+    "TCR.lean": "0cb613fe11fe97c4405e1f1ef64d64340a821c7e6c51287b3e8cdc92a3279a25",
+    "afr-manifest.json": "0fc160303630f16a6b5eb304af3e4afe5ea212cf1f0b9d4c4708dca532a6dffa",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "theorems": {
+    "AIpp.TCR.aliasPreserve": [],
+    "AIpp.TCR.coordinatedReject": [],
+    "AIpp.TCR.historyPreserve": [],
+    "AIpp.TCR.interruptedNoCommit": [],
+    "AIpp.TCR.payloadExact": [],
+    "AIpp.TCR.slotExact": [],
+    "AIpp.TCR.sourceExact": [],
+    "AIpp.TCR.targetExact": [],
+    "AIpp.TCR.witness": []
+  }
+}

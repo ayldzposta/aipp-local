@@ -1,0 +1,13 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/elc2972568.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/elc2972568-9defd6cd705116e4)
+
+running 6 tests
+test double_panic ... ok
+test interrupted_return ... ok
+test nested_unwind ... ok
+test lifo ... ok
+test composed_return ... ok
+test coordinated_mutation ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

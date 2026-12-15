@@ -1,0 +1,3664 @@
+{
+  "gate": "APPROVAL BLOCKED",
+  "exit_code": 2,
+  "binding": "01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691",
+  "evidence_integrity_checked": true,
+  "provenance": {
+    "report_sha256": "5f88a3c17940d02042bf43e093c1032d6136f73681f4d3de6e560001776d29bd",
+    "source_results_sha256": "2a4c14f3cd60790549d8703265906af9e88826c6062ed20d003f32c895810c40",
+    "binary_sha256": "5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2",
+    "platform": "Linux-6.11.11-061111-generic-x86_64-with-glibc2.39",
+    "version": "0.1.29-rc.7.2.5.119",
+    "msrv_and_freeze_sha256": {
+      "msrv-default.txt": "4cc0d18fdae65034a42c05d1ca02766eccc8108a4663ff41947c04b72a45e434",
+      "msrv-arena.txt": "951d03c402a0bfa7dd134db5372184be13e80e32a5fc085dce84cc2d5f9a9e09",
+      "msrv-reserve.txt": "4af3ce517bd6ee4914745e8a0453f2331fbee3e868f63f52664f7a99fd15b9dc",
+      "msrv-all_dead.txt": "25ea0ad9ffeb07cc9f0533c79823a5e384de38964146026bf318b543ddbedb18",
+      "msrv-combined.txt": "ecffa3a26c3bb647f1977a507a94b63d51bb6ed29782cfb710612cc61deb739d",
+      "freeze.txt": "f27378232113beeeddbf7c0a8ac66c139f61fb795c2adf113d4a5aebec1432e4"
+    },
+    "trust": "local unsigned report; binary not independently replayed",
+    "historical_performance": {
+      "sha256": {
+        "docs/historical-2951/REQUIREMENT_STATUS.json": "90ce381f02ca78d12c158de9d625fbd98c732c10836357c6365ec8f0834adcfb",
+        "docs/historical-2951/mic2951.json": "125abad407858e18b2b429aa48ea634b379d3a63debb1615ebe14e0a9331fb0a",
+        "docs/historical-2951/sec2952-replay.json": "6879d2a3c4165e08885c71dd39547733122e7574adec5e9f45aec61875a7e222"
+      },
+      "observations": 18000,
+      "candidate_pass": 5,
+      "normative_pass": false,
+      "blocker": "OPEN",
+      "trust": "historical retrospective, not current execution"
+    }
+  },
+  "evidence_ready_count": 11,
+  "criteria_status": {
+    "FR-001-A": "PARTIAL",
+    "FR-001-B": "PARTIAL",
+    "FR-002-A": "PARTIAL",
+    "FR-002-B": "PARTIAL",
+    "FR-003-A": "PARTIAL",
+    "FR-003-B": "PARTIAL",
+    "FR-004-A": "PARTIAL",
+    "FR-004-B": "PARTIAL",
+    "FR-005-A": "PARTIAL",
+    "FR-005-B": "PARTIAL",
+    "FR-007-A": "PARTIAL",
+    "FR-007-B": "PARTIAL",
+    "FR-012-A": "PARTIAL",
+    "FR-012-B": "PARTIAL",
+    "FR-013-A": "PARTIAL",
+    "FR-013-B": "PARTIAL",
+    "FR-014-A": "PARTIAL",
+    "FR-014-B": "PARTIAL",
+    "FR-015-A": "PARTIAL",
+    "FR-015-B": "PARTIAL",
+    "FR-016-A": "PARTIAL",
+    "FR-016-B": "PARTIAL",
+    "FR-018-A": "PARTIAL",
+    "FR-018-B": "PARTIAL",
+    "FR-032-A": "PARTIAL",
+    "FR-032-B": "PARTIAL",
+    "FR-035-A": "PARTIAL",
+    "FR-035-B": "PARTIAL",
+    "FR-040-A": "PARTIAL",
+    "FR-040-B": "PARTIAL",
+    "AIR-005-A": "NOT RUN",
+    "AIR-005-B": "PARTIAL",
+    "AIR-006-A": "NOT RUN",
+    "AIR-006-B": "NOT RUN",
+    "AIF-005-A": "PARTIAL",
+    "AIF-005-B": "PARTIAL",
+    "NFR-017-A": "PARTIAL",
+    "NFR-017-B": "NOT RUN",
+    "NFR-019-A": "PARTIAL",
+    "NFR-019-B": "NOT RUN",
+    "NFR-020-A": "PARTIAL",
+    "NFR-020-B": "PARTIAL",
+    "FR-007-3": "PARTIAL",
+    "FR-007-4": "PARTIAL",
+    "LIB-001": "PARTIAL",
+    "LIB-006": "PARTIAL",
+    "LIB-007": "PARTIAL",
+    "LIB-008": "PARTIAL",
+    "NFR-018-R1-A": "PARTIAL",
+    "NFR-018-R1-B": "PARTIAL",
+    "NUM-001-01": "PARTIAL",
+    "NUM-001-02": "PARTIAL",
+    "NUM-001-03": "PARTIAL",
+    "NUM-001-04": "PARTIAL",
+    "CON-001-01": "PARTIAL",
+    "CON-001-02": "NOT RUN"
+  },
+  "criteria_details": {
+    "FR-001-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:syntax_lf": "PASS",
+        "source:syntax_crlf": "PASS",
+        "source:if_block": "PASS"
+      }
+    },
+    "FR-001-B": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:missing_brace": "PASS",
+        "source:field_separator": "PASS"
+      }
+    },
+    "FR-002-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:type_ok": "PASS"
+      }
+    },
+    "FR-002-B": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:type_bad": "PASS"
+      }
+    },
+    "FR-003-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_infer:run": "PASS",
+        "differential:frc_infer:run-mir": "PASS"
+      }
+    },
+    "FR-003-B": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:infer_none": "PASS"
+      }
+    },
+    "FR-004-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_mutable:run": "PASS",
+        "differential:frc_mutable:run-mir": "PASS"
+      }
+    },
+    "FR-004-B": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:let_reassign": "PASS"
+      }
+    },
+    "FR-005-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:scalar_call:run": "PASS",
+        "differential:scalar_call:run-mir": "PASS",
+        "differential:frc_add:run": "PASS",
+        "differential:frc_add:run-mir": "PASS"
+      }
+    },
+    "FR-005-B": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_wrong_arg:run": "PASS",
+        "differential:frc_wrong_arg:run-mir": "PASS"
+      }
+    },
+    "FR-007-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:record_ok": "PASS"
+      }
+    },
+    "FR-007-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:record_missing": "PASS",
+        "source:record_duplicate": "PASS"
+      }
+    },
+    "FR-012-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:optional_lazy:run": "PASS",
+        "differential:optional_lazy:run-mir": "PASS"
+      }
+    },
+    "FR-012-B": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:infer_none": "PASS"
+      }
+    },
+    "FR-013-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:result_try_ok:run": "PASS",
+        "differential:result_try_ok:run-mir": "PASS"
+      }
+    },
+    "FR-013-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:result_try_err:run": "PASS",
+        "differential:result_try_err:run-mir": "PASS"
+      }
+    },
+    "FR-014-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "runtime:fac_modules_linked_execution": "PASS"
+      }
+    },
+    "FR-014-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "runtime:fac_modules_escape": "PASS"
+      }
+    },
+    "FR-015-A": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "runtime:heap_cycle_roots": "PASS",
+        "runtime:fac_precise_gc_call_live": "PASS",
+        "runtime:fac_precise_gc_cleanup_live": "PASS",
+        "runtime:fac_mir_cleanup_mir_gc_pressure": "PASS"
+      }
+    },
+    "FR-015-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "runtime:rcs_stale_and_foreign_handles": "PASS",
+        "runtime:rcs_forged_mir_handle": "PASS"
+      }
+    },
+    "FR-016-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:list_index:run": "PASS",
+        "differential:list_index:run-mir": "PASS"
+      }
+    },
+    "FR-016-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:list_bounds:run": "PASS",
+        "differential:list_bounds:run-mir": "PASS"
+      }
+    },
+    "FR-018-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_utf8:run": "PASS",
+        "differential:frc_utf8:run-mir": "PASS"
+      }
+    },
+    "FR-018-B": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:frc_invalid_utf8": "PASS"
+      }
+    },
+    "FR-032-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:decimal_round:run": "PASS",
+        "differential:decimal_round:run-mir": "PASS",
+        "differential:frc_decimal_add:run": "PASS",
+        "differential:frc_decimal_add:run-mir": "PASS"
+      }
+    },
+    "FR-032-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:decimal_zero:run": "PASS",
+        "differential:decimal_zero:run-mir": "PASS"
+      }
+    },
+    "FR-035-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:defer_lifo:run": "PASS",
+        "differential:defer_lifo:run-mir": "PASS",
+        "differential:defer_return:run": "PASS",
+        "differential:defer_return:run-mir": "PASS",
+        "runtime:fac_mir_cleanup_defer_return": "PASS"
+      }
+    },
+    "FR-035-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:panic_defer:run": "PASS",
+        "differential:panic_defer:run-mir": "PASS",
+        "differential:panic_frames:run": "PASS",
+        "differential:panic_frames:run-mir": "PASS",
+        "runtime:fac_ecf284_recursive_unwind": "PASS",
+        "runtime:fac_ecf284_nested_cleanup": "PASS"
+      }
+    },
+    "FR-040-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:file_alias:run": "PASS",
+        "differential:file_alias:run-mir": "PASS"
+      }
+    },
+    "FR-040-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:file_closed_read:run": "PASS",
+        "differential:file_closed_read:run-mir": "PASS"
+      }
+    },
+    "AIR-005-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {}
+    },
+    "AIR-005-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "crs:missing": "PASS"
+      }
+    },
+    "AIR-006-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {}
+    },
+    "AIR-006-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {}
+    },
+    "AIF-005-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "crs:grammar_valid": "PASS"
+      }
+    },
+    "AIF-005-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "crs:grammar_invalid": "PASS"
+      }
+    },
+    "NFR-017-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:list_bounds:run": "PASS",
+        "differential:list_bounds:run-mir": "PASS"
+      }
+    },
+    "NFR-017-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {}
+    },
+    "NFR-019-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "runtime:fac_parser_invalid": "PASS",
+        "runtime:fac_parser_nesting_limit": "PASS"
+      }
+    },
+    "NFR-019-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {}
+    },
+    "NFR-020-A": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "crs:correct": "PASS"
+      }
+    },
+    "NFR-020-B": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "crs:tamper": "PASS"
+      }
+    },
+    "FR-007-3": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:enum_ok": "PASS"
+      }
+    },
+    "FR-007-4": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "source:enum_bad": "PASS"
+      }
+    },
+    "LIB-001": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_hello:run": "PASS",
+        "differential:frc_hello:run-mir": "PASS"
+      }
+    },
+    "LIB-006": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_empty:run": "PASS",
+        "differential:frc_empty:run-mir": "PASS"
+      }
+    },
+    "LIB-007": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_utf8:run": "PASS",
+        "differential:frc_utf8:run-mir": "PASS"
+      }
+    },
+    "LIB-008": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:v22_math_abs:run": "PASS",
+        "differential:v22_math_abs:run-mir": "PASS"
+      }
+    },
+    "NFR-018-R1-A": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_worker:run": "PASS",
+        "differential:frc_worker:run-mir": "PASS"
+      }
+    },
+    "NFR-018-R1-B": {
+      "evidence_ready": true,
+      "readiness_status": "EVIDENCE READY",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_message:run": "PASS",
+        "differential:frc_message:run-mir": "PASS"
+      }
+    },
+    "NUM-001-01": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_decimal_sub:run": "PASS",
+        "differential:frc_decimal_sub:run-mir": "PASS",
+        "runtime:fac_decimal_ties_even": "PASS"
+      }
+    },
+    "NUM-001-02": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "runtime:fac_decimal_exponent_bounds": "PASS",
+        "runtime:fac_decimal_subnormal": "PASS"
+      }
+    },
+    "NUM-001-03": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_decimal_overflow:run": "PASS",
+        "differential:frc_decimal_overflow:run-mir": "PASS",
+        "runtime:fac_decimal_zero_rejected": "PASS"
+      }
+    },
+    "NUM-001-04": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_decimal_float:run": "PASS",
+        "differential:frc_decimal_float:run-mir": "PASS"
+      }
+    },
+    "CON-001-01": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {
+        "differential:frc_worker:run": "PASS",
+        "differential:frc_worker:run-mir": "PASS",
+        "differential:frc_message:run": "PASS",
+        "differential:frc_message:run-mir": "PASS"
+      }
+    },
+    "CON-001-02": {
+      "evidence_ready": false,
+      "readiness_status": "INCOMPLETE",
+      "applicability_review_pending": true,
+      "review_approved": false,
+      "test_results": {}
+    }
+  },
+  "decimal_reference_corpus": "PASS",
+  "counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  },
+  "results": [
+    {
+      "id": "DC-001",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-002",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-003",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-004",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-005",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-006",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-007",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-008",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-009",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-010",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-011",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-012",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-013",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-014",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-015",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-016",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-017",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-018",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-019",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "DC-020",
+      "scope": "CROSS_PROFILE_REVIEW",
+      "status": "BLOCKED",
+      "evidence": []
+    },
+    {
+      "id": "FR-001-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "syntax_lf",
+          "status": "PASS"
+        },
+        {
+          "kind": "source",
+          "id": "syntax_crlf",
+          "status": "PASS"
+        },
+        {
+          "kind": "source",
+          "id": "if_block",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-001-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "missing_brace",
+          "status": "PASS"
+        },
+        {
+          "kind": "source",
+          "id": "field_separator",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-002-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "type_ok",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-002-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "type_bad",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-003-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-003-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "infer_none",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-004-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-004-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "let_reassign",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-005-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "scalar_call:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "scalar_call:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-005-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-006-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-006-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-007-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "record_ok",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-007-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "record_missing",
+          "status": "PASS"
+        },
+        {
+          "kind": "source",
+          "id": "record_duplicate",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-008-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-008-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-009-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-009-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-010-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-010-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-011-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-011-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-012-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "optional_lazy:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "optional_lazy:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-012-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-013-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "result_try_ok:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "result_try_ok:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-013-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "result_try_err:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "result_try_err:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-014-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-014-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-015-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-015-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-016-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "list_index:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "list_index:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-016-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "list_bounds:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "list_bounds:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-017-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-017-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-018-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-018-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "FR-019-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-019-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-020-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-020-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-021-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-021-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-022-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-022-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-023-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-023-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-024-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-024-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-025-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-025-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-026-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-026-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-027-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-027-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-028-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-028-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-029-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-029-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-030-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-030-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-031-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-031-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-032-A",
+      "scope": "R1_CANDIDATE",
+      "status": "BLOCKED",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "decimal_round:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "decimal_round:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-032-B",
+      "scope": "R1_CANDIDATE",
+      "status": "BLOCKED",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "decimal_zero:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "decimal_zero:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-033-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-033-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-034-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-034-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-035-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "defer_lifo:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "defer_lifo:run-mir",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "defer_return:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "defer_return:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-035-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "panic_defer:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "panic_defer:run-mir",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "panic_frames:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "panic_frames:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-036-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-036-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-037-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-037-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-038-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-038-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-039-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-039-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-040-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "file_alias:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "file_alias:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-040-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "file_closed_read:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "file_closed_read:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "AIR-001-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-001-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-002-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-002-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-003-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-003-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-004-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-004-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-005-A",
+      "scope": "R1_CANDIDATE",
+      "status": "NOT RUN",
+      "evidence": []
+    },
+    {
+      "id": "AIR-005-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "AIR-006-A",
+      "scope": "R1_CANDIDATE",
+      "status": "NOT RUN",
+      "evidence": []
+    },
+    {
+      "id": "AIR-006-B",
+      "scope": "R1_CANDIDATE",
+      "status": "NOT RUN",
+      "evidence": []
+    },
+    {
+      "id": "AIR-007-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-007-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-008-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-008-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-009-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-009-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-010-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-010-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-011-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-011-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-012-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-012-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-013-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-013-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-014-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-014-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-015-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-015-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-016-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-016-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-017-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-017-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-018-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-018-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-019-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-019-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-020-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-020-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-021-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-021-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-022-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-022-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-023-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-023-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-024-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-024-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-025-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-025-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-026-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-026-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-027-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-027-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-028-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-028-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-029-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-029-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-030-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-030-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-031-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-031-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-032-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-032-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-033-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-033-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-034-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-034-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-035-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-035-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-036-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-036-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-037-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-037-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-038-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-038-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-039-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-039-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-040-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-040-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-041-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-041-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-042-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-042-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-043-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-043-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-044-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-044-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-045-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-045-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-046-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-046-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-047-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-047-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-048-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-048-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-049-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-049-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-050-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-050-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-001-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-001-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-002-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-002-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-003-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-003-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-004-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-004-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-005-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-005-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-006-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-006-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-007-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-007-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-008-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-008-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-009-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-009-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-010-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-010-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-011-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-011-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-012-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-012-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-013-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-013-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-014-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-014-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-015-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-015-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-016-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-016-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-017-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-017-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-018-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-018-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-019-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-019-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-020-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AGT-020-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-001-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-001-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-002-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-002-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-003-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-003-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-004-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-004-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-005-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "AIF-005-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "AIF-006-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-006-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-007-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-007-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-008-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-008-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-009-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-009-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-010-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-010-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-011-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-011-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-012-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-012-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-013-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-013-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-014-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-014-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-015-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-015-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-016-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-016-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-017-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-017-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-018-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-018-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-019-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-019-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-020-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-020-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-021-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-021-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-022-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-022-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-023-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-023-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-024-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-024-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-025-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIF-025-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-001-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-001-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-002-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-002-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-003-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-003-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-004-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-004-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-005-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-005-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-006-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-006-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-007-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-007-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-008-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-008-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-009-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-009-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-010-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-010-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-011-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-011-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-012-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-012-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-013-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-013-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-014-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-014-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-015-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-015-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-016-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-016-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-017-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "list_bounds:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "list_bounds:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "NFR-017-B",
+      "scope": "R1_CANDIDATE",
+      "status": "NOT RUN",
+      "evidence": []
+    },
+    {
+      "id": "NFR-018-A",
+      "scope": "R8_CANDIDATE",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-018-B",
+      "scope": "R8_CANDIDATE",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-019-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "NFR-019-B",
+      "scope": "R1_CANDIDATE",
+      "status": "NOT RUN",
+      "evidence": []
+    },
+    {
+      "id": "NFR-020-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "NFR-020-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "NFR-021-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-021-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-022-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-022-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-023-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-023-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-024-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-024-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-025-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-025-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-026-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-026-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-027-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-027-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-028-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-028-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-029-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-029-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-030-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "NFR-030-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-001-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-001-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-002-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-002-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-003-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-003-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-004-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-004-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-005-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-005-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-006-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-006-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-007-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-007-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-008-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-008-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-009-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-009-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-010-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-010-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-011-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-011-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-012-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-012-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-013-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-013-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-014-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-014-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-015-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-015-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-016-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-016-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-017-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-017-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-018-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-018-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-019-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-019-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-020-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-020-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-021-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-021-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-022-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-022-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-023-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-023-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-024-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-024-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-025-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "SEC-025-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-001-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-001-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-002-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-002-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-003-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-003-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-004-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-004-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-005-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-005-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-006-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-006-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-007-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-007-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-008-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-008-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-009-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-009-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-010-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-010-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-011-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-011-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-012-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-012-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-013-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-013-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-014-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-014-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-015-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-015-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-016-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-016-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-017-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-017-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-018-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-018-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-019-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-019-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-020-A",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "UX-020-B",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "FR-007-3",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "enum_ok",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "FR-007-4",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "source",
+          "id": "enum_bad",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "AIR-042-3",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "AIR-042-4",
+      "scope": "FUTURE_PROPOSED",
+      "status": "SCOPE REVIEW",
+      "evidence": []
+    },
+    {
+      "id": "LIB-001",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "LIB-006",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "LIB-007",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "LIB-008",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": [
+        {
+          "kind": "differential",
+          "id": "v22_math_abs:run",
+          "status": "PASS"
+        },
+        {
+          "kind": "differential",
+          "id": "v22_math_abs:run-mir",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "NFR-018-R1-A",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    },
+    {
+      "id": "NFR-018-R1-B",
+      "scope": "R1_CANDIDATE",
+      "status": "PARTIAL",
+      "evidence": []
+    }
+  ],
+  "blockers": [
+    {
+      "id": "QG-10",
+      "status": "OPEN",
+      "detail": "API contracts and fixtures approval",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "QG-11",
+      "status": "OPEN",
+      "detail": "Independent approval and ADR decisions",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "QG-15",
+      "status": "OPEN",
+      "detail": "Atomicity and oracle review; normative clauses beyond RTM",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "RC-01",
+      "status": "OWNER_APPROVED_TECHNICAL_PENDING",
+      "detail": "Decimal R1/R8 conflict",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "SCOPE-CON",
+      "status": "OWNER_APPROVED_TECHNICAL_PENDING",
+      "detail": "NFR-018 worker scenario vs single-thread MVP",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "VAL-05",
+      "status": "OPEN",
+      "detail": "Production isolation not established",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "RSS-13",
+      "status": "OPEN",
+      "detail": "Static analysis resource limits",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "ECF",
+      "status": "OPEN",
+      "detail": "Exceptional CFG and exactly-once proof",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "PERF",
+      "status": "OPEN",
+      "detail": "Full performance gate not run",
+      "evaluated_status": "OPEN"
+    },
+    {
+      "id": "R1-SCOPE",
+      "status": "OPEN",
+      "detail": "Reconcile normative clauses, proposed release allocations and API scope",
+      "evaluated_status": "OPEN"
+    }
+  ]
+}

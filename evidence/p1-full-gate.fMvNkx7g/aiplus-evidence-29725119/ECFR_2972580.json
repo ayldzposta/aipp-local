@@ -1,0 +1,180 @@
+{
+  "gaps_closed": 0,
+  "independent_approval": false,
+  "normative_promotion": 0,
+  "production_approval": "BLOCKED",
+  "production_correspondence": "OPEN",
+  "requirements": [
+    {
+      "id": "ECFR-01",
+      "name": "MIO binding",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "ECFR-02",
+      "name": "Historical replay",
+      "status": "IMPLEMENTED"
+    },
+    {
+      "id": "ECFR-03",
+      "name": "Exceptional schema",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-04",
+      "name": "Independent replay",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-05",
+      "name": "Registration identity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-06",
+      "name": "Dynamic registration",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-07",
+      "name": "Normal cleanup",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-08",
+      "name": "Exceptional cleanup",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-09",
+      "name": "LIFO",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-10",
+      "name": "Exactly-once scoped",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-11",
+      "name": "Duplicate rejection",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-12",
+      "name": "Nested unwind",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-13",
+      "name": "Panic payload identity",
+      "status": "OPEN"
+    },
+    {
+      "id": "ECFR-14",
+      "name": "Panic propagation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-15",
+      "name": "Interrupted return",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-16",
+      "name": "Pending return invalidation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-17",
+      "name": "Double panic",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-18",
+      "name": "Abort",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-19",
+      "name": "Cancellation accounting",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-20",
+      "name": "Frame retirement",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-21",
+      "name": "Terminal exclusivity",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-22",
+      "name": "Missing dispatch mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-23",
+      "name": "Non-LIFO mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-24",
+      "name": "Coordinated mutation",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-25",
+      "name": "Unsupported fail closed",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-26",
+      "name": "Formal dispatch uniqueness",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-27",
+      "name": "Formal LIFO",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-28",
+      "name": "Formal terminal",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-29",
+      "name": "Formal history",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-30",
+      "name": "Strict audit",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-31",
+      "name": "Regression",
+      "status": "LOCAL_PENDING"
+    },
+    {
+      "id": "ECFR-32",
+      "name": "Universal CFG",
+      "status": "OPEN"
+    },
+    {
+      "id": "ECFR-33",
+      "name": "Universal exactly-once",
+      "status": "OPEN"
+    },
+    {
+      "id": "ECFR-34",
+      "name": "Mechanized linkage",
+      "status": "OPEN"
+    }
+  ],
+  "version": "0.1.29-rc.7.2.5.80"
+}

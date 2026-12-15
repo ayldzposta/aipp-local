@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.IRA.rootCompleteness' does not depend on any axioms
+'AIpp.IRA.noSpurious' does not depend on any axioms
+'AIpp.IRA.reachPreservation' does not depend on any axioms
+'AIpp.IRA.payloadWitness' does not depend on any axioms
+IRA strict audit: 4 exact theorem names and axiom sets PASS

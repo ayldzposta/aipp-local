@@ -1,0 +1,15 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/afr2972574.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/afr2972574-eba19fcc3965a736)
+
+running 8 tests
+test portable_units ... ok
+test coordinated_alias_mutation ... ok
+test zero_capacity ... ok
+test byte_limit_after_reclaim ... ok
+test stale_edge_rejection ... ok
+test pressure_object_limit ... ok
+test repeat_rejection_then_success ... ok
+test explicit_collection_matrix ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

@@ -1,0 +1,56 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.FSS.fallbackIncludes' does not depend on any axioms
+'AIpp.FSS.noRedispatch' does not depend on any axioms
+'AIpp.CRP.initial' does not depend on any axioms
+'AIpp.CRP.writeRefines' depends on axioms: [propext]
+'AIpp.CRP.nonempty' depends on axioms: [propext]
+'AIpp.CRP.forward' depends on axioms: [propext]
+'AIpp.CRP.simulation' depends on axioms: [propext]
+'AIpp.CRP.observation' does not depend on any axioms
+'AIpp.LCP.rankIncreases' does not depend on any axioms
+'AIpp.LCP.terminalNoStep' does not depend on any axioms
+'AIpp.LCP.historyBound' depends on axioms: [propext, Quot.sound]
+'AIpp.LCP.registrationBound' depends on axioms: [propext, Quot.sound]
+'AIpp.LCP.noReturnToRegistered' depends on axioms: [propext, Quot.sound]
+'AIpp.LCP.terminalHistory' does not depend on any axioms
+'AIpp.LCP.fresh' depends on axioms: [propext, Quot.sound]
+'AIpp.LCP.registerCount' depends on axioms: [propext]
+'AIpp.LCP.updateCount' depends on axioms: [propext]
+'AIpp.LCP.conservation' depends on axioms: [propext]
+'AIpp.LCP.dispatchTop' does not depend on any axioms
+'AIpp.RSP.reachMono' does not depend on any axioms
+'AIpp.RSP.fallbackReach' does not depend on any axioms
+'AIpp.RSP.temporaryRoot' does not depend on any axioms
+'AIpp.RSP.liveRoot' does not depend on any axioms
+'AIpp.RSP.payloadRoot' does not depend on any axioms
+'AIpp.RSP.pendingRoot' does not depend on any axioms
+'AIpp.RSP.sweepKeeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIpp.RSP.sweepDrops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIpp.RSP.collectionSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIpp.RSP.reachAfter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIpp.RSP.sweepIdempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIpp.RAP.positiveCost' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.commitBalanced' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.reclaimBalanced' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.stepBalanced' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.runBalanced' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.stepBudget' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.runBudget' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.exactBudget' depends on axioms: [propext]
+'AIpp.RAP.insufficientBudget' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.pressureReject' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.pressureCommit' depends on axioms: [propext, Quot.sound]
+'AIpp.RAP.attemptBalanced' depends on axioms: [propext, Quot.sound]
+'AIpp.ATP.sourceExact' does not depend on any axioms
+'AIpp.ATP.targetExact' does not depend on any axioms
+'AIpp.ATP.slotExact' does not depend on any axioms
+'AIpp.ATP.payloadExact' does not depend on any axioms
+'AIpp.ATP.beforeExact' does not depend on any axioms
+'AIpp.ATP.aliasReject' does not depend on any axioms
+'AIpp.ATP.writeExact' depends on axioms: [propext]
+'AIpp.ATP.otherSlot' depends on axioms: [propext]
+'AIpp.ATP.interruptedReject' does not depend on any axioms
+'AIpp.ATP.duplicateReject' does not depend on any axioms
+'AIpp.ATP.usedMono' does not depend on any axioms
+'AIpp.ATP.noReplay' does not depend on any axioms
+IFA audit: 54 exact theorem names, pinned Lean, exact axiom sets, source hashes PASS

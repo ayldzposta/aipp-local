@@ -1,0 +1,14 @@
+{
+  "compressed_run_examples": 1,
+  "production_approval": "BLOCKED",
+  "rows": 300003,
+  "sampled_steps": 12,
+  "sources": {
+    "formal/RTR.lean": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099",
+    "formal/mcb_audit.py": "c7100fd20732afa12a911847ba50e6d067cafcd9d99f815a5b5d670956ff4627",
+    "src/mir.rs": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196",
+    "tests/mcb2972587.rs": "0c12275fb4b19671c05b969a768e02203cdab6813ab7be3aa6b67e01f8f3c5d3"
+  },
+  "universal_correspondence": "OPEN",
+  "witness_sha256": "1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82"
+}

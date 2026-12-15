@@ -1,0 +1,8 @@
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/lrc29725104.rs (/tmp/aiplus-vih-dEgl4ZCe/default/debug/deps/lrc29725104-9032d0c5c15dd17f)
+
+running 1 test
+test runtime_lifetime_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+

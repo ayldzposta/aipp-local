@@ -1,0 +1,2053 @@
+{
+  "mechanized_linkage": "OPEN",
+  "production_approval": "BLOCKED",
+  "rows": [
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.aliasReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.beforeExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.duplicateReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.interruptedReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.noReplay"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.otherSlot"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.payloadExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.slotExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.sourceExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.targetExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.usedMono"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.ATP.writeExact"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.forward"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.initial"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.nonempty"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.observation"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.simulation"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.CRP.writeRefines"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.FSS.fallbackIncludes"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.FSS.noRedispatch"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.conservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.dispatchTop"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.fresh"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.historyBound"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.noReturnToRegistered"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.rankIncreases"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.registerCount"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.registrationBound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.terminalHistory"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.terminalNoStep"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.LCP.updateCount"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.attemptBalanced"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.commitBalanced"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.exactBudget"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.insufficientBudget"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.positiveCost"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.pressureCommit"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.pressureReject"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.reclaimBalanced"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.runBalanced"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.runBudget"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.stepBalanced"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RAP.stepBudget"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.collectionSafe"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.fallbackReach"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.liveRoot"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.payloadRoot"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.pendingRoot"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.reachAfter"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.reachMono"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepDrops"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepIdempotent"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.sweepKeeps"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ifa",
+      "theorem": "AIpp.RSP.temporaryRoot"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.initialInvariant"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.nonemptyRun"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.preserve"
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.pressureRejectBridge"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.rootBridge"
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.runPreserve"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.transferBridge"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cfa",
+      "theorem": "AIpp.CFA.transferSafe"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.forwardRun"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.initialWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.observe"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.projection"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ctr",
+      "theorem": "AIpp.CTR.stutter"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ira",
+      "theorem": "AIpp.IRA.noSpurious"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ira",
+      "theorem": "AIpp.IRA.payloadWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ira",
+      "theorem": "AIpp.IRA.reachPreservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ira",
+      "theorem": "AIpp.IRA.rootCompleteness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "hac",
+      "theorem": "AIpp.HAC.allocationPreservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "hac",
+      "theorem": "AIpp.HAC.nonemptyWitness"
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "hac",
+      "theorem": "AIpp.HAC.reclamationPreservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "hac",
+      "theorem": "AIpp.HAC.rollbackConservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.allocationCoupling"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.authenticatedReach"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchAccount"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchPayload"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.dispatchTop"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.rejectConservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "elc",
+      "theorem": "AIpp.ELC.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.decreases"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.drain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.lifo"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.progress"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.terminalNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "flp",
+      "theorem": "AIpp.FLP.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.simulation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalAborted"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalFinished"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.terminalUnhandled"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "cpr",
+      "theorem": "AIpp.CPR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.closedSound"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.cycleWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.reachExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.reachMono"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.rootCompleteness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "uro",
+      "theorem": "AIpp.URO.rootSoundness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.dispatchLifo"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.elcBridge"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.flpBridge"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.freshRegistration"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.historyPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.initialInv"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.preserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.terminalConservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ilc",
+      "theorem": "AIpp.ILC.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.failurePreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.failureZeroCommit"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "abstract count not heap identity or automatic collection",
+        "observation": "explicit graph collection fixtures",
+        "references": [
+          {
+            "anchor": "theorem historyPreserve ",
+            "path": "formal/AFR.lean",
+            "sha256": "c0a902e3fcfffdd50eb6b6ec8577b95814addb995fbb82e4fd949bbfeb80d2e4"
+          },
+          {
+            "anchor": "fn collect",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "fn explicit_collection_matrix(",
+            "path": "tests/afr2972574.rs",
+            "sha256": "972b5beb505b90be6669c59f9508c105a9b1e7d8345f58708fa831e4be139fe6"
+          }
+        ],
+        "state_or_property": "issued/live/reclaimed conservation",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.AFR.historyPreserve"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.historyPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.initialInv"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.reclaimPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.rootPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.successAccounting"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "afr",
+      "theorem": "AIpp.AFR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.aliasPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.coordinatedReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.historyPreserve"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "no universal exceptional CFG proof",
+        "observation": "fixture observes absent transfer and rejects injected transfer",
+        "references": [
+          {
+            "anchor": "theorem interruptedNoCommit ",
+            "path": "formal/TCR.lean",
+            "sha256": "0cb613fe11fe97c4405e1f1ef64d64340a821c7e6c51287b3e8cdc92a3279a25"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn interrupted_return_transfer(",
+            "path": "tests/tcr2972575.rs",
+            "sha256": "82bf837087c75e5489a5798d8f9f0acdef9843f72687414aa8a72d5c61205110"
+          }
+        ],
+        "state_or_property": "interrupted transfer cannot commit",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.TCR.interruptedNoCommit"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.interruptedNoCommit"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "formal record not linked to runtime slot semantics",
+        "observation": "independent scalar MIR oracle checks transfer tuple",
+        "references": [
+          {
+            "anchor": "theorem payloadExact ",
+            "path": "formal/TCR.lean",
+            "sha256": "0cb613fe11fe97c4405e1f1ef64d64340a821c7e6c51287b3e8cdc92a3279a25"
+          },
+          {
+            "anchor": "fn tac_check",
+            "path": "src/semantic_correspondence.rs",
+            "sha256": "7103bcb41d528b01ab7449d79286d3123b2ca089123f2229afe0fd29c2ef04a0"
+          },
+          {
+            "anchor": "fn exact_scalar_transfer(",
+            "path": "tests/tcr2972575.rs",
+            "sha256": "82bf837087c75e5489a5798d8f9f0acdef9843f72687414aa8a72d5c61205110"
+          }
+        ],
+        "state_or_property": "transfer record payload preservation",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.TCR.payloadExact"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.payloadExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.slotExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.sourceExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.targetExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "tcr",
+      "theorem": "AIpp.TCR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "SELECTED_PREMISE_WITNESS",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.decreases"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.deterministic"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.exactDrain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "no general mapping from workload list to MIR",
+        "observation": "bounded countdown fixture with independent scalar replay",
+        "references": [
+          {
+            "anchor": "theorem historyRank ",
+            "path": "formal/PLR.lean",
+            "sha256": "f6679f5bd73b9e3638f246231909fc82b5952f8d5bf7ea0aeff765116116cd08"
+          },
+          {
+            "anchor": "fn run_exceptional_trace",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn countdown_progress(",
+            "path": "tests/plr2972576.rs",
+            "sha256": "f4f93f61fc0ba6d422011e1c84f0d866ac3abb79cdf945335bc9a89fafa451b9"
+          }
+        ],
+        "state_or_property": "rank decreases along finite run",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.PLR.historyRank"
+      },
+      "review": "SELECTED_PREMISE_WITNESS",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.historyRank"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "NEGATIVE_PROPERTY",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.noStutter"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.progress"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.terminalExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "NEGATIVE_PROPERTY",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.terminalNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "plr",
+      "theorem": "AIpp.PLR.zeroRank"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.accounting"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.decrease"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.history"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.noStutter"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.progress"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "Lean tag model does not represent MIR frames",
+        "observation": "scalar replay compares block, instruction and frame IDs",
+        "references": [
+          {
+            "anchor": "theorem simulation ",
+            "path": "formal/PRB.lean",
+            "sha256": "718ecbee3d683a72d084041dc94aebc1eae18fda264f1a2585aae8d86b633c85"
+          },
+          {
+            "anchor": "fn run_exceptional_trace",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn initial_and_scalar(",
+            "path": "tests/prb2972578.rs",
+            "sha256": "f8ad7a31e77ba7c8d790287d8b85086d635e54f64509aeedbaefe32431b5a81d"
+          }
+        ],
+        "state_or_property": "concrete tag erased to remaining count",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.PRB.simulation"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.simulation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.tagErasure"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.terminal"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.terminalExact"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "prb",
+      "theorem": "AIpp.PRB.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.aliasBackward"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.aliasForward"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "reflexivity is not a copy transition proof",
+        "observation": "fixture checks copied handle equality",
+        "references": [
+          {
+            "anchor": "theorem copyIdentity ",
+            "path": "formal/MIO.lean",
+            "sha256": "2dee6f8beb5a85fa094a3b9d37f9a1e23e5650db4c6614cd737c0feecedc90e9"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn alias_copy(",
+            "path": "tests/mio2972579.rs",
+            "sha256": "50affc9832fae348a21433e8eaa8645fb3f1a4e66cdd62e4c880097892a98a5e"
+          }
+        ],
+        "state_or_property": "reflexive encoding equality",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MIO.copyIdentity"
+      },
+      "review": "REFLEXIVE",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.copyIdentity"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.distinct"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "ordinal to handle binding derived from trace",
+        "observation": "distinct handles for equal payloads",
+        "references": [
+          {
+            "anchor": "theorem freshness ",
+            "path": "formal/MIO.lean",
+            "sha256": "2dee6f8beb5a85fa094a3b9d37f9a1e23e5650db4c6614cd737c0feecedc90e9"
+          },
+          {
+            "anchor": "fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "fn fresh_equal_payload(",
+            "path": "tests/mio2972579.rs",
+            "sha256": "50affc9832fae348a21433e8eaa8645fb3f1a4e66cdd62e4c880097892a98a5e"
+          }
+        ],
+        "state_or_property": "fresh ordinal distinct from prior valid ordinal",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.MIO.freshness"
+      },
+      "review": "SELECTED_PREMISE_WITNESS",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.freshness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.history"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.injectivity"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.multiplicity"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.newValid"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "SELECTED_PREMISE_WITNESS",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.oldValid"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "DEFINITIONAL_EQUALITY",
+      "stage": "mio",
+      "theorem": "AIpp.MIO.zeroFresh"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "second panic and payload not represented",
+        "observation": "fixture checks aborted terminal and lifecycle events",
+        "references": [
+          {
+            "anchor": "theorem abortWitness ",
+            "path": "formal/ECFR.lean",
+            "sha256": "5db615900665cbb22a8361121d5a97e2e30732296240c377bd3ed088844ef88e"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn double_panic(",
+            "path": "tests/ecfr2972580.rs",
+            "sha256": "10a1c5db399d6fab469030131e2cd94761755e6a1c423865df6633a4ef404aed"
+          }
+        ],
+        "state_or_property": "abstract abort path",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.ECFR.abortWitness"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.abortWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.abortedNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.conservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.consumes"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.finishedNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.history"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "Dispatch relation separate from Step; dynamic registration not represented",
+        "observation": "fixture observes dispatch IDs 2,1,0",
+        "references": [
+          {
+            "anchor": "theorem lifo ",
+            "path": "formal/ECFR.lean",
+            "sha256": "5db615900665cbb22a8361121d5a97e2e30732296240c377bd3ed088844ef88e"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn nested_unwind(",
+            "path": "tests/ecfr2972580.rs",
+            "sha256": "10a1c5db399d6fab469030131e2cd94761755e6a1c423865df6633a4ef404aed"
+          }
+        ],
+        "state_or_property": "abstract top dispatch",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.ECFR.lifo"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.lifo"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.noEmpty"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.noRepeat"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.normalDrain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.panicWitness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unhandledNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unique"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "ecfr",
+      "theorem": "AIpp.ECFR.unwindDrain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "SELECTED_PREMISE_WITNESS",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.commitCharge"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "fuel not directly observed; no general runtime simulation",
+        "observation": "trace sequence projects consumed fuel for closed scalar loop",
+        "references": [
+          {
+            "anchor": "theorem conservation ",
+            "path": "formal/RTR.lean",
+            "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+          },
+          {
+            "anchor": "fn execute",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn fuel_instruction_boundary(",
+            "path": "tests/rtr2972581.rs",
+            "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+          }
+        ],
+        "state_or_property": "fuel remaining + consumed steps",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.RTR.conservation"
+      },
+      "review": "SELECTED_PREMISE_WITNESS",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.conservation"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.drain"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "NEGATIVE_PROPERTY",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.failedNoStep"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.history"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.historyBudget"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "SELECTED_PREMISE_WITNESS",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.monotone"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "NEGATIVE_PROPERTY",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.positiveNoReject"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "other RUN004 causes not modeled",
+        "observation": "100001 trace rows with RUN004 at final attempt",
+        "references": [
+          {
+            "anchor": "theorem rejectBudget ",
+            "path": "formal/RTR.lean",
+            "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+          },
+          {
+            "anchor": "fn run_exceptional_trace",
+            "path": "src/mir.rs",
+            "sha256": "4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196"
+          },
+          {
+            "anchor": "fn fuel_terminator_boundary(",
+            "path": "tests/rtr2972581.rs",
+            "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+          }
+        ],
+        "state_or_property": "zero fuel rejection",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.RTR.rejectBudget"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectBudget"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectCount"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rejectedSequence"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "limitation": "not runtime rollback after GC",
+        "observation": "live count, bytes and prior payload unchanged on direct heap rejection",
+        "references": [
+          {
+            "anchor": "theorem rollback ",
+            "path": "formal/RTR.lean",
+            "sha256": "7584cae52490ead9f708f8c4a676ebb70ac8261d731ad27bd9f8e17f71941099"
+          },
+          {
+            "anchor": "fn alloc_value",
+            "path": "src/heap.rs",
+            "sha256": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b"
+          },
+          {
+            "anchor": "fn object_limit_identity(",
+            "path": "tests/rtr2972581.rs",
+            "sha256": "71e30515ce451a48dbdff7d8884109e4680e42bc3d6852a92cf80638c8795d7f"
+          }
+        ],
+        "state_or_property": "rejected transaction leaves old count",
+        "status": "PARTIAL_MAPPING",
+        "theorem": "AIpp.RTR.rollback"
+      },
+      "review": "SELECTED_PREMISE_WITNESS",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.rollback"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.tickBudget"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.tickCount"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "UNREVIEWED",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.witness"
+    },
+    {
+      "axioms": [],
+      "correspondence": {
+        "status": "UNREVIEWED"
+      },
+      "review": "NEGATIVE_PROPERTY",
+      "stage": "rtr",
+      "theorem": "AIpp.RTR.zeroNoTick"
+    }
+  ]
+}
