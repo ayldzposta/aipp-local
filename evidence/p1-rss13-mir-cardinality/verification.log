@@ -1,0 +1,38 @@
+1f5800a4c848826230b7a927667383822bc196d8
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+slots=4096 verify=None prepare=None
+slots=4097 verify=Some("MIR002") prepare=Some("MIR002")
+blocks=1024 verify=None prepare=None
+blocks=1025 verify=Some("MIR002") prepare=Some("MIR002")
+instructions=65536 verify=None prepare=None
+instructions=65537 verify=Some("MIR002") prepare=Some("MIR002")
+MIR_CARDINALITY_REPLAY_EXIT=0
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 2.18s
+     Running tests/mir.rs (target/debug/deps/mir-a1e307087561033a)
+
+running 18 tests
+test bad_type ... ok
+test bad_target ... ok
+test invalid_call_target ... ok
+test missing_terminator ... ok
+test invalid_return_type ... ok
+test explicit_unit ... ok
+test overflow ... ok
+test recursive_depth_limit ... ok
+test factorial ... ok
+test uninitialized_join ... ok
+test scalar_generic ... ok
+test source_span ... ok
+test verifier_limit ... ok
+test unsupported ... ok
+test scalar_calls ... ok
+test mutual_recursion ... ok
+test equivalence ... ok
+test short_circuit ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+MIR_TEST_EXIT=0
+BOUND_FULL_GATE_EVIDENCE_CHECK_EXIT=0
