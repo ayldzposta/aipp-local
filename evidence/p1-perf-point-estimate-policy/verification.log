@@ -1,0 +1,13 @@
+3491a12cfd6b0cd25b8911ffcab1eea2aac7ea20
+Python 3.12.3
+echo1 ab-exact p99=5 interval=(4, 5) current=PASS candidate=PASS
+echo2 ab-point-over p99=6 interval=(4, 5) current=PASS candidate=INCONCLUSIVE
+echo3 ab-interval-crosses p99=4 interval=(4, 6) current=INCONCLUSIVE candidate=INCONCLUSIVE
+echo4 ab-interval-fails p99=7 interval=(6, 8) current=FAIL candidate=FAIL
+echo5 ab-improvement p99=-8 interval=(-9, -7) current=PASS candidate=PASS
+echo6 aa-exact-negative p99=-3 interval=(-3, -2) current=PASS candidate=PASS
+echo7 aa-exact-positive p99=3 interval=(2, 3) current=PASS candidate=PASS
+echo8 aa-point-below p99=-4 interval=(-3, -2) current=PASS candidate=INCONCLUSIVE
+echo9 aa-point-above p99=4 interval=(2, 3) current=PASS candidate=INCONCLUSIVE
+echo10 aa-interval-outside p99=-4 interval=(-5, -4) current=FAIL candidate=FAIL
+POINT_ESTIMATE_REPLAY_EXIT=0
