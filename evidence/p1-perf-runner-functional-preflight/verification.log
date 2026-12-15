@@ -1,0 +1,15 @@
+d9421c3dd14482f7f6317b10ec05b959761a4a83
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished release [optimized] target(s) in 0.00s
+aiplus_sha256=dead49ca96ba4de07175cf757a70363038150420ff5f41af2b7895aa4ee13cc7
+paired_runner_sha256=8bc517f7bc6d6647a317e4f283dcdb03b05c0f480ea1dfa4c84123ef43a1ac54
+scalar: CLI output matched; single and batch runner replies verified
+allocation: CLI output matched; single and batch runner replies verified
+cleanup: CLI output matched; single and batch runner replies verified
+nested: CLI output matched; single and batch runner replies verified
+calls: CLI output matched; single and batch runner replies verified
+strings: CLI output matched; single and batch runner replies verified
+long_lived: CLI output matched; single and batch runner replies verified
+mixed: CLI output matched; single and batch runner replies verified
+wrong-output control: runner refused with exit 101, no sample
+RUNNER_FUNCTIONAL_PREFLIGHT_EXIT=0
