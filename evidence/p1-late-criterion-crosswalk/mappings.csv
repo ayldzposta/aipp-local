@@ -1,0 +1,13 @@
+criterion,package,log_marker,review_use,remaining_decision
+FR-004-A,p1-static-type-oracles,mutable run ,DIRECT_CANDIDATE,Review replacement or supplementation of the existing mutable-binding oracle.
+FR-004-B,p1-static-type-oracles,immutable run ,DIRECT_CANDIDATE,Review exact diagnostic and byte span against the registered rejection.
+FR-013-A,p1-option-result-oracles,ok-continues run ,DIRECT_CANDIDATE,Review the observable value after successful propagation.
+FR-013-B,p1-option-result-oracles,err-returns run ,RELATED,Decide whether skipped continuation is sufficient or the error payload must also be observed.
+FR-014-A,p1-mod001-project-cli,echo1 dotted-import run-project ,DIRECT_CANDIDATE,Review dotted import resolution and inclusion of both project execution modes.
+FR-018-A,p1-rune-string-boundary,unicode-count run ,DIRECT_CANDIDATE,Keep UTF-8 byte count distinct from the Rune type and API scope.
+FR-018-B,p1-syn001-source-bytes,echo7 invalid-byte-in-string run ,DIRECT_CANDIDATE,Review invalid byte and truncated sequence as distinct source oracles.
+FR-035-A,p1-fr035-nested-cleanup,echo3 return run ,DIRECT_CANDIDATE,Review nested return order and missing negative applicability separately.
+FR-035-B,p1-fr035-nested-cleanup,echo7 panic run ,DIRECT_CANDIDATE,Review the single panic oracle and the separate double-panic boundary.
+FR-040-A,p1-fr040-file-descriptor,echo6:,DIRECT_CANDIDATE,Review Linux descriptor release evidence and its approved scope.
+FR-040-B,p1-fr040-file-descriptor,echo7:,RELATED,Rust error kind is measured but the AI++ Err payload remains unobserved.
+NFR-019-B,p1-rss13-gate-verdicts,echo9 source runner ice:,HARNESS_ONLY,Select approved crash evidence beyond the isolated process stand-in.

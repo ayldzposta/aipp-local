@@ -1,0 +1,49 @@
+b6cd359f86eb5f6c1976efd57309541352439471
+FR-004-A DIRECT_CANDIDATE bound_links=2 empty_required=['negative', 'boundary']
+  mutable run exit=0 stdout=b'2\n' stderr=b''
+FR-004-B DIRECT_CANDIDATE bound_links=1 empty_required=[]
+  immutable run exit=1 stdout=b'' stderr=b'<source>:18..21: SEM004: immutable binding\n'
+FR-013-A DIRECT_CANDIDATE bound_links=2 empty_required=['negative', 'boundary']
+  ok-continues run exit=0 stdout=b'7\n3\n' stderr=b''
+FR-013-B RELATED bound_links=2 empty_required=['negative', 'boundary']
+  err-returns run exit=0 stdout=b'3\n' stderr=b''
+FR-014-A DIRECT_CANDIDATE bound_links=1 empty_required=['negative', 'boundary']
+  echo1 dotted-import run-project exit=0 stdout=b'42\n' stderr=b''
+FR-018-A DIRECT_CANDIDATE bound_links=2 empty_required=['negative', 'boundary']
+  unicode-count run exit=0 stdout=b'2\n1\n' stderr=b''
+FR-018-B DIRECT_CANDIDATE bound_links=1 empty_required=[]
+  echo7 invalid-byte-in-string run exit=1 stdout=b'' stderr=b'<source>:17..18: LEX001: invalid UTF-8\n'
+FR-035-A DIRECT_CANDIDATE bound_links=5 empty_required=['negative', 'boundary']
+  echo3 return run exit=0 stdout=b'2\n1\n4\n3\n5\n' stderr=b''
+FR-035-B DIRECT_CANDIDATE bound_links=6 empty_required=['boundary']
+  echo7 panic run exit=1 stdout=b'2\n1\n4\n3\n' stderr=b'<source>:43..57: RUN006: explicit panic\n'
+FR-040-A DIRECT_CANDIDATE bound_links=2 empty_required=['negative', 'boundary']
+  echo6: closing the alias releases the kernel descriptor
+FR-040-B RELATED bound_links=2 empty_required=['negative', 'boundary']
+  echo7: text read on closed handle returns BrokenPipe
+NFR-019-B HARNESS_ONLY bound_links=0 empty_required=['positive', 'negative', 'boundary']
+  echo9 source runner ice: FAIL, exit=101
+{'DIRECT_CANDIDATE': 9, 'RELATED': 2, 'HARNESS_ONLY': 1}
+Verified manifest p1-fr035-nested-cleanup
+Verified manifest p1-fr040-file-descriptor
+Verified manifest p1-mod001-project-cli
+Verified manifest p1-option-result-oracles
+Verified manifest p1-rss13-gate-verdicts
+Verified manifest p1-rune-string-boundary
+Verified manifest p1-static-type-oracles
+Verified manifest p1-syn001-source-bytes
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
+ATOMIC_PREFLIGHT_EXIT=2

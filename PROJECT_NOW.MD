@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [late criterion crosswalk](evidence/p1-late-criterion-crosswalk/README.md) traces twelve criterion IDs to exact observations and remaining review decisions.
 The [Rune and String boundary replay](evidence/p1-rune-string-boundary/README.md) documents accepted Unicode text and the unresolved Rune type and API scope.
 The [VAL-05 CLI grant replay](evidence/p1-val05-cli-grant-boundary/README.md) records paired grant and per-read byte limit checks on ordinary files.
 The [PERF runner preflight](evidence/p1-perf-runner-functional-preflight/README.md) verifies all eight workload outputs and single and batch runner replies.
