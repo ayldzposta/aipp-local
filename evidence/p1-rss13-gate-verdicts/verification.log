@@ -1,0 +1,28 @@
+85e010cc4c5ed41931ef7c63dca1f1b093ddeddc
+Python 3.12.3
+echo1 release execute success: PASS, exit=0
+echo2 release execute diagnostic: FAIL, exit=1
+echo3 release execute ice: FAIL, exit=101
+echo4 release execute signal: FAIL, exit=-15
+echo5 release execute timeout: BLOCKED, exit=None
+echo6 source runner success: PASS, exit=0
+echo7 source runner diagnostic: PASS, exit=1
+echo8 source runner wrong-diagnostic: FAIL, exit=1
+echo9 source runner ice: FAIL, exit=101
+echo10 source runner signal: FAIL, exit=-15
+GATE_VERDICT_CONTROL_EXIT=0
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
+ATOMIC_PREFLIGHT_EXIT=2
