@@ -1,0 +1,289 @@
+9bfb63bef3cf9a80eca5284f46fb1aff9afd9a99
+rustc 1.75.0 (82e1608df 2023-12-21)
+FULL_GATE_EVIDENCE_CHECK_EXIT=0
+P1_MANIFESTS_VERIFIED=72
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 fallthrough run exit=0 stdout=b'5\n2\n1\n6\n4\n3\n' stderr=b''
+echo2 fallthrough run-mir exit=0 stdout=b'5\n2\n1\n6\n4\n3\n' stderr=b''
+echo3 return run exit=0 stdout=b'2\n1\n4\n3\n5\n' stderr=b''
+echo4 return run-mir exit=0 stdout=b'2\n1\n4\n3\n5\n' stderr=b''
+echo5 propagated-err run exit=0 stdout=b'2\n1\n4\n3\n6\n' stderr=b''
+echo6 propagated-err run-mir exit=0 stdout=b'2\n1\n4\n3\n6\n' stderr=b''
+echo7 panic run exit=1 stdout=b'2\n1\n4\n3\n' stderr=b'<source>:43..57: RUN006: explicit panic\n'
+echo8 panic run-mir exit=1 stdout=b'2\n1\n4\n3\n' stderr=b'<source>:43..57: RUN006: explicit panic\n'
+echo9 double-panic run exit=1 stdout=b'2\n' stderr=b'<source>:42..57: RUN006: explicit panic\n'
+echo10 double-panic run-mir exit=1 stdout=b'2\n' stderr=b'<source>:42..57: RUN006: explicit panic\n'
+echo1 p1-fr035-nested-cleanup REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 dotted-import run-project exit=0 stdout=b'42\n' stderr=b''
+echo2 dotted-import run-project-mir exit=0 stdout=b'42\n' stderr=b''
+echo3 missing-module run-project exit=1 stdout=b'' stderr=b'0..0: MOD001: module not found\n'
+echo4 missing-module run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD001: module not found\n'
+echo5 import-cycle run-project exit=1 stdout=b'' stderr=b'0..0: MOD003: circular import\n'
+echo6 import-cycle run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD003: circular import\n'
+echo7 alias-collision run-project exit=1 stdout=b'' stderr=b'0..0: MOD004: import alias collision\n'
+echo8 alias-collision run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD004: import alias collision\n'
+echo9 missing-export run-project exit=1 stdout=b'' stderr=b'0..0: MOD006: unknown module export\n'
+echo10 missing-export run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD006: unknown module export\n'
+echo2 p1-mod001-project-cli REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+diamond modules exit=0 stdout=b'<root>/shared.aipp\n<root>/left.aipp\n<root>/right.aipp\n<root>/main.aipp\n' stderr=b''
+diamond check-project exit=0 stdout=b'project semantic OK\n' stderr=b''
+diamond run-project exit=0 stdout=b'21\n22\n' stderr=b''
+diamond run-project-mir exit=0 stdout=b'21\n22\n' stderr=b''
+duplicate-import modules exit=0 stdout=b'<root>/shared.aipp\n<root>/left.aipp\n<root>/right.aipp\n<root>/main.aipp\n' stderr=b''
+duplicate-import check-project exit=0 stdout=b'project semantic OK\n' stderr=b''
+duplicate-import run-project exit=0 stdout=b'21\n22\n' stderr=b''
+duplicate-import run-project-mir exit=0 stdout=b'21\n22\n' stderr=b''
+canonical-alias modules exit=0 stdout=b'<root>/shared.aipp\n<root>/main.aipp\n' stderr=b''
+canonical-alias check-project exit=0 stdout=b'project semantic OK\n' stderr=b''
+canonical-alias run-project exit=0 stdout=b'20\n20\n' stderr=b''
+canonical-alias run-project-mir exit=0 stdout=b'20\n20\n' stderr=b''
+echo3 p1-mod001-module-identity REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+depth=64 modules exit=0 stdout_lines=65 stderr=b''
+depth=64 check-project exit=0 stdout_lines=1 stderr=b''
+depth=65 modules exit=1 stdout_lines=0 stderr=b'MOD005: module graph limit\n'
+depth=65 check-project exit=1 stdout_lines=0 stderr=b'0..0: MOD005: module graph limit\n'
+files=256 modules exit=0 stdout_lines=256 stderr=b''
+files=256 check-project exit=0 stdout_lines=1 stderr=b''
+files=257 modules exit=1 stdout_lines=0 stderr=b'MOD005: module graph limit\n'
+files=257 check-project exit=1 stdout_lines=0 stderr=b'0..0: MOD005: module graph limit\n'
+bytes=1048576 modules exit=0 stdout_lines=2 stderr=b''
+bytes=1048576 check-project exit=0 stdout_lines=1 stderr=b''
+bytes=1048577 modules exit=1 stdout_lines=0 stderr=b'MOD005: module size limit\n'
+bytes=1048577 check-project exit=1 stdout_lines=0 stderr=b'0..0: MOD005: module size limit\n'
+echo4 p1-mod001-project-budgets REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 lf run exit=0 stdout=b'\xc3\xa9\xf0\x9f\x99\x82\n' stderr=b''
+echo2 lf run-mir exit=0 stdout=b'\xc3\xa9\xf0\x9f\x99\x82\n' stderr=b''
+echo3 crlf run exit=0 stdout=b'\xc3\xa9\xf0\x9f\x99\x82\n' stderr=b''
+echo4 crlf run-mir exit=0 stdout=b'\xc3\xa9\xf0\x9f\x99\x82\n' stderr=b''
+echo5 unicode-identifier run exit=1 stdout=b'' stderr=b'<source>:17..19: LEX004: unexpected character\n'
+echo6 unicode-identifier run-mir exit=1 stdout=b'' stderr=b'<source>:17..19: LEX004: unexpected character\n'
+echo7 invalid-byte-in-string run exit=1 stdout=b'' stderr=b'<source>:17..18: LEX001: invalid UTF-8\n'
+echo8 invalid-byte-in-string run-mir exit=1 stdout=b'' stderr=b'<source>:17..18: LEX001: invalid UTF-8\n'
+echo9 truncated-character run exit=1 stdout=b'' stderr=b'<source>:12..14: LEX001: invalid UTF-8\n'
+echo10 truncated-character run-mir exit=1 stdout=b'' stderr=b'<source>:12..14: LEX001: invalid UTF-8\n'
+echo5 p1-syn001-source-bytes REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+same-list run exit=0 stdout=b'1\n' stderr=b''
+same-list run-mir exit=0 stdout=b'1\n' stderr=b''
+mismatched-list run exit=1 stdout=b'' stderr=b'<source>:47..48: SEM003: type mismatch\n'
+mismatched-list run-mir exit=1 stdout=b'' stderr=b'<source>:47..48: SEM003: type mismatch\n'
+same-record run exit=0 stdout=b'1\n' stderr=b''
+same-record run-mir exit=0 stdout=b'1\n' stderr=b''
+mismatched-record run exit=1 stdout=b'' stderr=b'<source>:77..78: SEM003: type mismatch\n'
+mismatched-record run-mir exit=1 stdout=b'' stderr=b'<source>:77..78: SEM003: type mismatch\n'
+same-argument run exit=0 stdout=b'1\n' stderr=b''
+same-argument run-mir exit=0 stdout=b'1\n' stderr=b''
+mismatched-argument run exit=1 stdout=b'' stderr=b'<source>:93..94: SEM003: type mismatch\n'
+mismatched-argument run-mir exit=1 stdout=b'' stderr=b'<source>:93..94: SEM003: type mismatch\n'
+echo6 p1-typ001-generic-invariance REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 explicit-int run exit=0 stdout=b'3\n' stderr=b''
+echo2 explicit-int run-mir exit=0 stdout=b'3\n' stderr=b''
+echo3 implicit-unit run exit=0 stdout=b'7\n' stderr=b''
+echo4 implicit-unit run-mir exit=0 stdout=b'7\n' stderr=b''
+echo5 explicit-unit run exit=0 stdout=b'7\n' stderr=b''
+echo6 explicit-unit run-mir exit=0 stdout=b'7\n' stderr=b''
+echo7 value-without-return-type run exit=1 stdout=b'' stderr=b'<source>:27..28: SEM003: type mismatch\n'
+echo8 value-without-return-type run-mir exit=1 stdout=b'' stderr=b'<source>:27..28: SEM003: type mismatch\n'
+echo9 untyped-parameter run exit=1 stdout=b'' stderr=b'<source>:6..7: PAR001: unexpected token\n'
+echo10 untyped-parameter run-mir exit=1 stdout=b'' stderr=b'<source>:6..7: PAR001: unexpected token\n'
+echo7 p1-typ002-recursive-signatures REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+contextual-variant run exit=0 stdout=b'7\n' stderr=b''
+contextual-variant run-mir exit=0 stdout=b'7\n' stderr=b''
+ambiguous-variant run exit=1 stdout=b'' stderr=b'<source>:42..51: SEM005: cannot infer aggregate parameter\n'
+ambiguous-variant run-mir exit=1 stdout=b'' stderr=b'<source>:42..51: SEM005: cannot infer aggregate parameter\n'
+compatible-record run exit=0 stdout=b'7\n' stderr=b''
+compatible-record run-mir exit=0 stdout=b'7\n' stderr=b''
+incompatible-record run exit=1 stdout=b'' stderr=b'<source>:59..60: SEM003: type mismatch\n'
+incompatible-record run-mir exit=1 stdout=b'' stderr=b'<source>:59..60: SEM003: type mismatch\n'
+contextual-list run exit=0 stdout=b'0\n' stderr=b''
+contextual-list run-mir exit=0 stdout=b'0\n' stderr=b''
+ambiguous-list run exit=1 stdout=b'' stderr=b'<source>:23..25: SEM005: empty list requires type context\n'
+ambiguous-list run-mir exit=1 stdout=b'' stderr=b'<source>:23..25: SEM005: empty list requires type context\n'
+echo8 p1-typ002-contextual-inference REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 while-loop run exit=0 stdout=b'1\n2\n' stderr=b''
+echo2 while-loop run-mir exit=0 stdout=b'1\n2\n' stderr=b''
+echo3 for-range run exit=0 stdout=b'1\n2\n' stderr=b''
+echo4 for-range run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+echo5 float32 run exit=0 stdout=b'1.5\n' stderr=b''
+echo6 float32 run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+echo7 float64 run exit=0 stdout=b'1.5\n' stderr=b''
+echo8 float64 run-mir exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+echo9 decimal run exit=0 stdout=b'1.5\n' stderr=b''
+echo10 decimal run-mir exit=0 stdout=b'1.5\n' stderr=b''
+echo9 p1-exe001-backend-boundary REPLAY_EXIT=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+echo1 optional-control run exit=0 stdout=b'7\n' stderr=b''
+echo2 optional-control run-mir exit=0 stdout=b'7\n' stderr=b''
+echo3 result-control run exit=0 stdout=b'1\n' stderr=b''
+echo4 result-control run-mir exit=0 stdout=b'1\n' stderr=b''
+echo5 result-to-optional run exit=1 stdout=b'' stderr=b'<source>:50..51: SEM003: type mismatch\n'
+echo6 result-to-optional run-mir exit=1 stdout=b'' stderr=b'<source>:50..51: SEM003: type mismatch\n'
+echo7 optional-to-result run exit=1 stdout=b'' stderr=b'<source>:52..53: SEM003: type mismatch\n'
+echo8 optional-to-result run-mir exit=1 stdout=b'' stderr=b'<source>:52..53: SEM003: type mismatch\n'
+echo9 coalesce-wrong-type run exit=1 stdout=b'' stderr=b'<source>:38..42: SEM003: type mismatch\n'
+echo10 coalesce-wrong-type run-mir exit=1 stdout=b'' stderr=b'<source>:38..42: SEM003: type mismatch\n'
+echo10 p1-typ004-option-result-types REPLAY_EXIT=0
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/aggregates.rs (target/debug/deps/aggregates-feec14016a9904e8)
+
+running 9 tests
+test enum_missing_context ... ok
+test enum_mismatch ... ok
+test mismatch ... ok
+test contextual_record ... ok
+test inferred_record ... ok
+test concrete_layouts ... ok
+test nested_generic_function ... ok
+test enum_context ... ok
+test repeated_parameter ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lexer.rs (target/debug/deps/lexer-d2a452aedaceda6a)
+
+running 15 tests
+test bad_escape ... ok
+test bad_string ... ok
+test block ... ok
+test comments ... ok
+test continuation ... ok
+test empty ... ok
+test crlf ... ok
+test explicit ... ok
+test invalid_utf8 ... ok
+test grouping ... ok
+test keywords ... ok
+test longest ... ok
+test numeric_kinds ... ok
+test unicode ... ok
+test unicode_id ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir.rs (target/debug/deps/mir-a1e307087561033a)
+
+running 18 tests
+test missing_terminator ... ok
+test bad_type ... ok
+test bad_target ... ok
+test invalid_call_target ... ok
+test invalid_return_type ... ok
+test explicit_unit ... ok
+test overflow ... ok
+test factorial ... ok
+test recursive_depth_limit ... ok
+test uninitialized_join ... ok
+test scalar_generic ... ok
+test unsupported ... ok
+test verifier_limit ... ok
+test source_span ... ok
+test scalar_calls ... ok
+test mutual_recursion ... ok
+test short_circuit ... ok
+test equivalence ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test invalid_enum_layout ... ok
+test invalid_field_layout ... ok
+test defer_capture ... ok
+test defer_lifo ... ok
+test defer_scope ... ok
+test defer_return ... ok
+test defer_loop ... ok
+test defer_result ... ok
+test invalid_record_layout ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/mir_managed.rs (target/debug/deps/mir_managed-e3a1cb3d65f0a344)
+
+running 8 tests
+test invalid_wrap ... ok
+test invalid_list ... ok
+test bounds ... ok
+test list ... ok
+test nested ... ok
+test generic_list ... ok
+test result_construction ... ok
+test optional ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_nominal.rs (target/debug/deps/mir_nominal-f4f494de245d6826)
+
+running 5 tests
+test record_field ... ok
+test generic_enum ... ok
+test result_try_ok ... ok
+test result_try_err ... ok
+test generic_record ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/modules.rs (target/debug/deps/modules-9fabbae1e3e346bf)
+
+running 11 tests
+test escape ... ok
+test missing_export ... ok
+test entry_enum_not_visible ... ok
+test cycle ... ok
+test graph ... ok
+test entry_type_not_visible ... ok
+test linked_execution ... ok
+test exported_factory_type ... ok
+test unknown_qualified_type ... ok
+test qualified_generic_record ... ok
+test qualified_enum ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/parser.rs (target/debug/deps/parser-bc83611cb019d259)
+
+running 6 tests
+test precedence ... ok
+test invalid ... ok
+test nesting_limit ... ok
+test syntax_not_types ... ok
+test right_assoc ... ok
+test valid ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/semantic.rs (target/debug/deps/semantic-e6e212d5ec80bf71)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TARGETED_RUST_TEST_EXIT=0
+{
+  "mode": "UNSIGNED_PREFLIGHT",
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": 11,
+  "review_approved_criteria": [],
+  "requirement_counts": {
+    "BLOCKED": 22,
+    "PARTIAL": 43,
+    "SCOPE REVIEW": 380,
+    "NOT RUN": 5
+  }
+}
+ATOMIC_PREFLIGHT_EXIT=2
+108 exact CLI observations on one binary and 84 passing targeted Rust tests
