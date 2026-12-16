@@ -1,0 +1,62 @@
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-archive-review-intake/check.py --archive 'renamed migration.zip' --preflight (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-signed-review-si7vfdu8/review inputs)
+{
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": [
+    "FR-001-B",
+    "FR-002-B",
+    "FR-003-B",
+    "FR-004-B",
+    "FR-005-B",
+    "FR-007-4",
+    "FR-012-B",
+    "FR-015-A",
+    "FR-018-B",
+    "NFR-018-R1-A",
+    "NFR-018-R1-B"
+  ],
+  "review_approved_criteria": []
+}
+exit=2
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-portable-review-intake/check.py --evidence /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate --preflight (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-signed-review-si7vfdu8/review inputs)
+{
+  "evidence_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit_code": 2,
+  "evidence_ready": [
+    "FR-001-B",
+    "FR-002-B",
+    "FR-003-B",
+    "FR-004-B",
+    "FR-005-B",
+    "FR-007-4",
+    "FR-012-B",
+    "FR-015-A",
+    "FR-018-B",
+    "NFR-018-R1-A",
+    "NFR-018-R1-B"
+  ],
+  "review_approved_criteria": []
+}
+exit=2
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-archive-review-intake/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip --preflight (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-signed-review-si7vfdu8/review inputs)
+{"intake": "INVALID", "reason": "migration archive SHA-256 mismatch"}
+exit=3
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-archive-review-intake/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/audit-history/aiplus-evidence-29725119.zip --preflight (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-signed-review-si7vfdu8/review inputs)
+{"intake": "INVALID", "reason": "migration archive SHA-256 mismatch"}
+exit=3
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-archive-review-intake/check.py --archive missing.zip --preflight (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-signed-review-si7vfdu8/review inputs)
+{"intake": "INVALID", "reason": "[Errno 2] No such file or directory: 'missing.zip'"}
+exit=3
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-archive-review-intake/check.py --archive 'renamed migration.zip' (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-signed-review-si7vfdu8/review inputs)
+{"intake": "INVALID", "reason": "signed intake requires registry, registry pin, and approvals"}
+exit=3
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-archive-review-intake/check.py --archive 'renamed migration.zip' --preflight --registry unread.json (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-signed-review-si7vfdu8/review inputs)
+{"intake": "INVALID", "reason": "unsigned preflight takes no signing inputs"}
+exit=3
+Archive and directory intake agree on all outputs. No files were expanded beside the supplied ZIP.
+control_harness_exit=0 tee_exit=0
++ PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-portable-review-intake/check.py --evidence ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --preflight
+{"intake": "INVALID", "reason": "[Errno 20] Not a directory: '/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip/report.json'"}
+original_intake_zip_exit=3

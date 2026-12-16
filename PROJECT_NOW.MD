@@ -71,6 +71,8 @@ The [portable signed intake](evidence/p1-portable-review-intake/README.md) accep
 
 Use the [portable Full Gate verifier](evidence/p1-portable-full-gate/README.md) to validate the fresh packet and its 852 protected source hashes from the original ZIPs on another checkout.
 
+The [archive review intake](evidence/p1-archive-review-intake/README.md) accepts the original migration ZIP for the first signed review batch. It checks the recorded archive hash and uses the same atomic gate and migration binding as the directory intake.
+
 Run from the P1 worktree after receiving independently provided review material.
 
 ```sh
