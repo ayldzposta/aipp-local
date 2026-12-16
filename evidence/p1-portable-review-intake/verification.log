@@ -1,0 +1,21 @@
+bff65cab41fcc422c92ef85684b7ce690c52d502
+Python 3.12.3
+PASS relocated migration packet from an unrelated working directory
+PASS fresh packet rejected with exit 3
+PASS missing packet rejected with exit 3
+PASS missing signing inputs rejected with exit 3
+PASS ambiguous preflight rejected with exit 3
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.070s
+
+OK
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.834s
+
+OK
+INTAKE_VERIFICATION_EXIT=0
+FULL_GATE_EVIDENCE_CHECK_EXIT=0
+Both packets agree on criterion details and ten open blockers
+Different provenance fields: binary_sha256, msrv_and_freeze_sha256, report_sha256, source_results_sha256

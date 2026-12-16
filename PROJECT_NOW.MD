@@ -66,10 +66,13 @@ The [ERR-003 replay](evidence/p1-err003-cleanup-oracles/README.md) records five 
 Reviewer recruitment is deferred by the project owner. Local P1 evidence work continues without changing the independent acceptance requirement. The [MEM-003 replay](evidence/p1-mem003-resource-oracles/README.md) checks resource lifetime in both CLI modes.
 Use the [first review batch](evidence/p1-first-review-batch/README.md) to assign the three roles and identify exactly which evidence to review.
 
-Run the following from the P1 worktree after receiving independently provided review material. Current preflight is `PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-approval-intake/check.py --preflight`.
+The [portable signed intake](evidence/p1-portable-review-intake/README.md) accepts a relocated copy of the migration packet. Its exact binding and eleven evidence-ready criteria were verified. The fresh Full Gate packet has a separate binding and matches the migration packet on criterion outcomes and open blockers.
+
+Run from the P1 worktree after receiving independently provided review material.
 
 ```sh
-PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-approval-intake/check.py \
+PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-portable-review-intake/check.py \
+  --evidence /path/to/migration-packet/gate \
   --registry /path/to/reviewers.json \
   --registry-pin VERIFIED_SHA256 \
   --approvals /path/to/signed-approvals.json
