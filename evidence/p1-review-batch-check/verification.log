@@ -1,0 +1,36 @@
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-review-batch-check/check.py --archive 'migration packet.zip' (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-batch-3h2gcjpk)
+{
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion_targets": 11,
+  "role_assignments": 33,
+  "archive_preflight_exit": 2,
+  "signature_count": 0,
+  "gate": "APPROVAL BLOCKED"
+}
+exit=0
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-review-batch-check/check.py --archive 'migration packet.zip' --targets reordered.csv (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-batch-3h2gcjpk)
+{
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion_targets": 11,
+  "role_assignments": 33,
+  "archive_preflight_exit": 2,
+  "signature_count": 0,
+  "gate": "APPROVAL BLOCKED"
+}
+exit=0
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-review-batch-check/check.py --archive 'migration packet.zip' --targets missing.csv (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-batch-3h2gcjpk)
+review batch mismatch: 1 missing, 0 unexpected or duplicate rows
+exit=1
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-review-batch-check/check.py --archive 'migration packet.zip' --targets duplicate.csv (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-batch-3h2gcjpk)
+review batch mismatch: 0 missing, 1 unexpected or duplicate rows
+exit=1
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-review-batch-check/check.py --archive 'migration packet.zip' --targets 'wrong binding.csv' (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-batch-3h2gcjpk)
+review batch mismatch: 1 missing, 1 unexpected or duplicate rows
+exit=1
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-review-batch-check/check.py --archive 'migration packet.zip' --targets 'wrong role.csv' (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-batch-3h2gcjpk)
+review batch mismatch: 1 missing, 1 unexpected or duplicate rows
+exit=1
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-review-batch-check/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-batch-3h2gcjpk)
+migration preflight exit 3: {"intake": "INVALID", "reason": "migration archive SHA-256 mismatch"}
+exit=1
+control_harness_exit=0 tee_exit=0
