@@ -32,6 +32,8 @@ The [critical path decision record](evidence/p1-critical-path-decisions/README.m
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [FR-001 CLI coverage replay](evidence/p1-fr001-cli-coverage/README.md) separates parse success at EOF, missing-brace rejection and a type error using the real CLI. The QG-15 decision still needs review of the proposed FR-001-A boundary and its separation from FR-001-B.
+
 The [Loop MIR workload replay](evidence/p1-perf-loop-mir-scope/README.md) verifies the historical 1,000-iteration and paired 4,000-iteration workloads through the current CLI, prepared executor and paired runner. PERF review must specify the workload and whether its timed path includes repeated MIR verification.
 
 The [SCOPE-CON applicability replay](evidence/p1-scope-con-applicability/README.md) puts all ten CON-001-01 candidate observations on one executable and verifies the gate's CON-001-02 limit. The current gate rejects exclusion of all coverage groups. Technical review must decide the authorized provider profile and how its applicability is established before SCOPE-CON can close.

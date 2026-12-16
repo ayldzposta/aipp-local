@@ -1,0 +1,93 @@
++ rustc --version
++ cargo --version
++ lean --version (elan)
+rustc 1.75.0 (82e1608df 2023-12-21)
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+build_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
++ python3 -u evidence/p1-fr001-cli-coverage/replay.py target/debug/aiplus evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-fr001-cli-44ausad5/no-final-newline-lf.aipp
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-fr001-cli-44ausad5/no-final-newline-lf.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-fr001-cli-44ausad5/no-final-newline-lf.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus ast /tmp/p1-fr001-cli-44ausad5/no-final-newline-lf.aipp
+exit=0 stdout=b'Node {\n    kind: "program",\n    text: "",\n    start: 0,\n    end: 21,\n    children: [\n        Node {\n            kind: "function",\n            text: "",\n            start: 0,\n            end: 21,\n            children: [\n                Node {\n                    kind: "identifier",\n                    text: "main",\n                    start: 3,\n                    end: 7,\n                    children: [],\n                },\n                Node {\n                    kind: "generics",\n                    text: "",\n                    start: 7,\n                    end: 7,\n                    children: [],\n                },\n                Node {\n                    kind: "parameters",\n                    text: "",\n                    start: 8,\n                    end: 9,\n                    children: [],\n                },\n                Node {\n                    kind: "block",\n                    text: "",\n                    start: 9,\n                    end: 21,\n                    children: [\n                        Node {\n                            kind: "call",\n                            text: "",\n                            start: 11,\n                            end: 19,\n                            children: [\n                                Node {\n                                    kind: "identifier",\n                                    text: "print",\n                                    start: 11,\n                                    end: 16,\n                                    children: [],\n                                },\n                                Node {\n                                    kind: "integer",\n                                    text: "3",\n                                    start: 17,\n                                    end: 18,\n                                    children: [],\n                                },\n                            ],\n                        },\n                    ],\n                },\n            ],\n        },\n    ],\n}\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-fr001-cli-44ausad5/missing-brace-lf.aipp
+exit=1 stdout=b'' stderr=b'<source>:20..20: PAR001: expected statement separator\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-fr001-cli-44ausad5/missing-brace-lf.aipp
+exit=1 stdout=b'' stderr=b'<source>:20..20: PAR001: expected statement separator\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-fr001-cli-44ausad5/missing-brace-lf.aipp
+exit=1 stdout=b'' stderr=b'<source>:20..20: PAR001: expected statement separator\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-fr001-cli-44ausad5/missing-brace-lf.aipp
+exit=1 stdout=b'' stderr=b'<source>:20..20: PAR001: expected statement separator\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-fr001-cli-44ausad5/no-final-newline-crlf.aipp
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-fr001-cli-44ausad5/no-final-newline-crlf.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-fr001-cli-44ausad5/no-final-newline-crlf.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus ast /tmp/p1-fr001-cli-44ausad5/no-final-newline-crlf.aipp
+exit=0 stdout=b'Node {\n    kind: "program",\n    text: "",\n    start: 0,\n    end: 23,\n    children: [\n        Node {\n            kind: "function",\n            text: "",\n            start: 0,\n            end: 23,\n            children: [\n                Node {\n                    kind: "identifier",\n                    text: "main",\n                    start: 3,\n                    end: 7,\n                    children: [],\n                },\n                Node {\n                    kind: "generics",\n                    text: "",\n                    start: 7,\n                    end: 7,\n                    children: [],\n                },\n                Node {\n                    kind: "parameters",\n                    text: "",\n                    start: 8,\n                    end: 9,\n                    children: [],\n                },\n                Node {\n                    kind: "block",\n                    text: "",\n                    start: 9,\n                    end: 23,\n                    children: [\n                        Node {\n                            kind: "call",\n                            text: "",\n                            start: 12,\n                            end: 20,\n                            children: [\n                                Node {\n                                    kind: "identifier",\n                                    text: "print",\n                                    start: 12,\n                                    end: 17,\n                                    children: [],\n                                },\n                                Node {\n                                    kind: "integer",\n                                    text: "3",\n                                    start: 18,\n                                    end: 19,\n                                    children: [],\n                                },\n                            ],\n                        },\n                    ],\n                },\n            ],\n        },\n    ],\n}\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-fr001-cli-44ausad5/missing-brace-crlf.aipp
+exit=1 stdout=b'' stderr=b'<source>:22..22: PAR001: expected statement separator\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-fr001-cli-44ausad5/missing-brace-crlf.aipp
+exit=1 stdout=b'' stderr=b'<source>:22..22: PAR001: expected statement separator\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-fr001-cli-44ausad5/missing-brace-crlf.aipp
+exit=1 stdout=b'' stderr=b'<source>:22..22: PAR001: expected statement separator\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-fr001-cli-44ausad5/missing-brace-crlf.aipp
+exit=1 stdout=b'' stderr=b'<source>:22..22: PAR001: expected statement separator\n'
+ast_normalized_equal=true original_end_positions=[21, 23]
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-fr001-cli-44ausad5/well-formed-type-error.aipp
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-fr001-cli-44ausad5/well-formed-type-error.aipp
+exit=1 stdout=b'' stderr=b'<source>:20..23: SEM003: type mismatch\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-fr001-cli-44ausad5/well-formed-type-error.aipp
+exit=1 stdout=b'' stderr=b'<source>:20..23: SEM003: type mismatch\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-fr001-cli-44ausad5/well-formed-type-error.aipp
+exit=1 stdout=b'' stderr=b'<source>:20..23: SEM003: type mismatch\n'
+FR-001-A bound_complete=false candidate_complete=true candidate_unsigned=PARTIAL
+candidate depends on approval of negative group exclusion and both boundary observations
+replay_exit=0
++ cargo test --locked --offline --test lexer --test parser
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/lexer.rs (target/debug/deps/lexer-d2a452aedaceda6a)
+
+running 15 tests
+test bad_escape ... ok
+test bad_string ... ok
+test comments ... ok
+test block ... ok
+test explicit ... ok
+test crlf ... ok
+test empty ... ok
+test continuation ... ok
+test numeric_kinds ... ok
+test unicode ... ok
+test unicode_id ... ok
+test invalid_utf8 ... ok
+test keywords ... ok
+test longest ... ok
+test grouping ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/parser.rs (target/debug/deps/parser-bc83611cb019d259)
+
+running 6 tests
+test precedence ... ok
+test syntax_not_types ... ok
+test nesting_limit ... ok
+test invalid ... ok
+test valid ... ok
+test right_assoc ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+parser_lexer_test_exit=0
