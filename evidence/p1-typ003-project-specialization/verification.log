@@ -1,0 +1,87 @@
++ rustc --version
++ cargo --version
++ lean --version (elan)
+rustc 1.75.0 (82e1608df 2023-12-21)
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
++ python3 -u evidence/p1-typ003-project-specialization/replay.py evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip
++ cargo build --locked --offline --lib --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-typ003-project-mrxtx1_m/main.aipp
+exit=0
+stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-typ003-project-mrxtx1_m/main.aipp
+exit=0
+stdout=b'1\n7\n2\n8\n1\ntrue\n1\n9\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-typ003-project-mrxtx1_m/main.aipp
+exit=0
+stdout=b'1\n7\n2\n8\n1\ntrue\n1\n9\n' stderr=b''
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-typ003-project-specialization/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-typ003-project-mrxtx1_m/probe
+exit=0
++ /tmp/p1-typ003-project-mrxtx1_m/probe /tmp/p1-typ003-project-mrxtx1_m
+__aipp_link_0_id [Bool]
+__aipp_link_0_id [Int]
+__aipp_link_1_id [Int]
+exit=0
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-typ003-project-mrxtx1_m/main.aipp
+exit=1
+stdout=b'' stderr=b'61..64: SEM003: invalid operator operands\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-typ003-project-mrxtx1_m/main.aipp
+exit=1
+stdout=b'' stderr=b'61..64: SEM003: invalid operator operands\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-typ003-project-mrxtx1_m/main.aipp
+exit=1
+stdout=b'' stderr=b'61..64: SEM003: invalid operator operands\n'
+FR-005-A/B=R1_CANDIDATE FR-008-A/B=R8_FUTURE_PROPOSED TYP-003_direct_criteria=0 R1-SCOPE=OPEN
+project_specialization_exit=0
++ cargo test --locked --offline --test generic --test specialize --test modules --test ir
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.20s
+     Running tests/generic.rs (target/debug/deps/generic-b3d14c362e7e27d2)
+
+running 4 tests
+test unsupported_operation ... ok
+test mismatch ... ok
+test list ... ok
+test identity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ir.rs (target/debug/deps/ir-bdb5aba4c391d4aa)
+
+running 1 test
+test concrete_body ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/modules.rs (target/debug/deps/modules-9fabbae1e3e346bf)
+
+running 11 tests
+test cycle ... ok
+test graph ... ok
+test escape ... ok
+test entry_type_not_visible ... ok
+test entry_enum_not_visible ... ok
+test missing_export ... ok
+test linked_execution ... ok
+test exported_factory_type ... ok
+test unknown_qualified_type ... ok
+test qualified_generic_record ... ok
+test qualified_enum ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/specialize.rs (target/debug/deps/specialize-4e30db604bb085bd)
+
+running 3 tests
+test dedup ... ok
+test nested ... ok
+test growth ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+targeted_rust_test_exit=0
