@@ -1,0 +1,67 @@
++ rustc --version
++ cargo --version
++ lean --version (elan)
+rustc 1.75.0 (82e1608df 2023-12-21)
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ cargo build --release --locked --offline --lib --bin aiplus --example paired_runner
+    Finished release [optimized] target(s) in 0.04s
+build_exit=0
++ python3 -u evidence/p1-perf-loop-mir-scope/replay.py target/release/aiplus target/release/examples/paired_runner
+aiplus_sha256=dead49ca96ba4de07175cf757a70363038150420ff5f41af2b7895aa4ee13cc7
+paired_runner_sha256=8bc517f7bc6d6647a317e4f283dcdb03b05c0f480ea1dfa4c84123ef43a1ac54
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-perf-loop-mir-scope/probe.rs --extern aiplus=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/libaiplus.rlib -L dependency=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/deps -o /tmp/p1-loop-mir-v61pp_u1/probe
+exit=0
+loop_mir source_sha256=eed9fcd66c635ea09ee5989b2d7fb6401f71305d1f4cf08612f2cd95d6120b69 expected=b'1000\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-loop-mir-v61pp_u1/loop_mir.aipp
+exit=0
+loop_mir run stdout=b'1000\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-loop-mir-v61pp_u1/loop_mir.aipp
+exit=0
+loop_mir run-mir stdout=b'1000\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/examples/paired_runner /tmp/p1-loop-mir-v61pp_u1/loop_mir.aipp /tmp/p1-loop-mir-v61pp_u1/loop_mir.stdout
+exit=0
+loop_mir: runner output oracle accepted single and batch requests
++ /tmp/p1-loop-mir-v61pp_u1/probe /tmp/p1-loop-mir-v61pp_u1/loop_mir.aipp /tmp/p1-loop-mir-v61pp_u1/loop_mir.stdout
+exit=0
+scalar_dispatch_eligible=true automatic_and_general_stdout_match=true
+scalar source_sha256=9f6859659ce091e9ed111814db6f3f85d96199174535410a73de97915f6229b6 expected=b'4000\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-loop-mir-v61pp_u1/scalar.aipp
+exit=0
+scalar run stdout=b'4000\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-loop-mir-v61pp_u1/scalar.aipp
+exit=0
+scalar run-mir stdout=b'4000\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/examples/paired_runner /tmp/p1-loop-mir-v61pp_u1/scalar.aipp /tmp/p1-loop-mir-v61pp_u1/scalar.stdout
+exit=0
+scalar: runner output oracle accepted single and batch requests
++ /tmp/p1-loop-mir-v61pp_u1/probe /tmp/p1-loop-mir-v61pp_u1/scalar.aipp /tmp/p1-loop-mir-v61pp_u1/scalar.stdout
+exit=0
+scalar_dispatch_eligible=true automatic_and_general_stdout_match=true
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/examples/paired_runner /tmp/p1-loop-mir-v61pp_u1/loop_mir.aipp /tmp/p1-loop-mir-v61pp_u1/scalar.stdout
+exit=101
+loop_mir: swapped workload oracle rejected before any runner reply
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/examples/paired_runner /tmp/p1-loop-mir-v61pp_u1/scalar.aipp /tmp/p1-loop-mir-v61pp_u1/loop_mir.stdout
+exit=101
+scalar: swapped workload oracle rejected before any runner reply
+historical_loop_mir=INCONCLUSIVE samples=1000 aa_p95_ci_upper=1.034529138304273
+current_perf_requirements=0 empty_mapping_recognized_as_incomplete=true
+replay_exit=0
++ cargo test --locked --offline --test ctr2972565
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test exceptional_witness ... ok
+test scalar_mutation ... ok
+test scalar_output_witness ... ok
+test stutter_observation_only ... ok
+test initial_projection ... ok
+test identity_mutation ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+ctr_test_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
