@@ -31,6 +31,7 @@
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [FR-035 coverage trial](evidence/p1-fr035-coverage-trial/README.md) verifies candidate cleanup mappings and records the pending negative-fixture applicability decision.
 The [error payload probe](evidence/p1-error-payload-observation/README.md) records the exact strings at verified MIR error edges for FR-013-B and FR-040-B.
 The [late criterion crosswalk](evidence/p1-late-criterion-crosswalk/README.md) traces twelve criterion IDs to exact observations and remaining review decisions.
 The [Rune and String boundary replay](evidence/p1-rune-string-boundary/README.md) documents accepted Unicode text and the unresolved Rune type and API scope.
