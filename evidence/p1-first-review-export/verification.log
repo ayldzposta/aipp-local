@@ -1,0 +1,58 @@
++ python3 evidence/p1-first-review-export/export.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --output /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/first.zip (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+{
+  "source_commit": "8242b7cfeba6206c3bee9095d672d70c7b709366",
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion_targets": 11,
+  "role_assignments": 33,
+  "archive_preflight_exit": 2,
+  "signature_count": 0,
+  "gate": "APPROVAL BLOCKED",
+  "files": 11,
+  "package_sha256": "4601033936f669b8bdb8c77b4c7b4f639b6364de6a6fe9ffac6dae5ea2164b64",
+  "output": "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/first.zip"
+}
+exit=0
++ python3 evidence/p1-first-review-export/export.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --output /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/second.zip (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+{
+  "source_commit": "8242b7cfeba6206c3bee9095d672d70c7b709366",
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion_targets": 11,
+  "role_assignments": 33,
+  "archive_preflight_exit": 2,
+  "signature_count": 0,
+  "gate": "APPROVAL BLOCKED",
+  "files": 11,
+  "package_sha256": "4601033936f669b8bdb8c77b4c7b4f639b6364de6a6fe9ffac6dae5ea2164b64",
+  "output": "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/second.zip"
+}
+exit=0
+same_snapshot_output_byte_identical=true
++ python3 evidence/p1-first-review-export/export.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --output /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/first.zip (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+[Errno 17] File exists: '/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/first.zip'
+exit=1
++ python3 evidence/p1-first-review-export/export.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip --output /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/wrong.zip (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+migration preflight exit 3: {"intake": "INVALID", "reason": "migration archive SHA-256 mismatch"}
+exit=1
++ sha256sum -c SHA256SUMS (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/review checkout inputs)
+README.md: OK
+conformance/approval.py: OK
+docs/P1_CRITERION_REVIEW_QUEUE.md: OK
+docs/P1_FIRST_REVIEWER_BRIEFS.md: OK
+evidence/p1-archive-review-intake/README.md: OK
+evidence/p1-first-review-batch/README.md: OK
+evidence/p1-first-review-batch/targets.csv: OK
+evidence/p1-review-batch-check/README.md: OK
+evidence/p1-review-handoff/review-ready-index.json: OK
+migration/aiplus-evidence-29725119.zip: OK
+exit=0
++ python3 evidence/p1-review-batch-check/check.py --archive '/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/review checkout inputs/migration/aiplus-evidence-29725119.zip' --targets '/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-review-export-mikwjg84/review checkout inputs/evidence/p1-first-review-batch/targets.csv' (cwd=/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+{
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion_targets": 11,
+  "role_assignments": 33,
+  "archive_preflight_exit": 2,
+  "signature_count": 0,
+  "gate": "APPROVAL BLOCKED"
+}
+exit=0
+export_controls_exit=0 tee_exit=0
