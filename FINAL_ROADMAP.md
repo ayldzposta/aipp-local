@@ -20,7 +20,7 @@ Effort is in engineer-weeks. Estimates cover the currently identified R1 closure
 | P3 Roots and reachability | Bind production mode selection, safepoint root classes and graph marking/sweep for both approved backends under GAP-08/11 and PO-03/04. Check both fallback triggers and reachability witnesses. | P2 simulation and edge model | 3–6 |
 | P4 Cleanup and progress | Prove fresh registrations, at-most-once dispatch, terminal identity, LIFO and conditional progress under GAP-04/05/11 and PO-05/06/07/08/12. Validate double panic, arbitrary supported nesting, and distinct terminal outcomes. | P2 edge model. P3 coupling reviewed for final ECF. | 5–9 |
 | P5 Resource conservation and rollback | Approve logical charge and ABI boundary and prove checked allocation conservation and failed-allocation atomicity under GAP-06/07/12 and PO-10/11. Supply cross-backend and selected cross-ABI controls. | P1 contract decision, P2 relation, P3 graph/collection effects | 4–8 |
-| P6 Exact transfers and independent adversarial coverage | Prove payload and previous/new destination authenticity under GAP-01/02/03/09/10 and PO-09. Integrate aliases, recursion, interrupted transfer and rejection cases. Require authentic and isolated negative controls. | P2 transition relation and P5 failure boundary. Fixture design can start with P2. | 3–6 |
+| P6 Exact transfers and independent adversarial coverage | Prove payload and previous/new destination authenticity under GAP-01/02/03/09/10 and PO-09. Integrate aliases, recursion, interrupted transfer and rejection cases. Require authentic and isolated negative controls. ECF technical readiness requires this evidence. | P2 transition relation and P5 failure boundary. Fixture design can start with P2. | 3–6 |
 | P7 Security and static analysis budgets | Establish R1 applicability and fail-closed controls for VAL-05 and bound memory/work for RSS-13. Produce pinned independent adversarial security evidence on actual paths. | P1 scope. Budget and threat review can run alongside P2. | 4–8 |
 | P8 Prospective performance | Ratify measurable gate and registry binding. Calibrate and reproduce approved candidate/reference benchmarks, including required Loop MIR and platform scope, and retain raw results. | P1 calibration scope. Final measurements follow P3/P4/P6/P5/P7 stabilization. | 2–5 |
 | P9 Integrated verification and acceptance | Complete FR-035-A/B and the rest of the approved profile requirements, run Full Gate and independently verify all proof manifests and source bindings. Obtain exact required technical, QA, security, owner and release signatures. | P1–P8 evidence complete | 2–4 |
@@ -47,7 +47,7 @@ flowchart TD
     P8 --> P9["P9 Full Gate and independent acceptance"]
 ```
 
-The preliminary critical chain is P1 → P2 → P3 → P5 → P6 → P8 → P9. ECF technical readiness requires the P2 through P5 results as a coherent proof chain. The final gate also depends on P7 and P8 acceptance. The graph represents proposed engineering sequencing.
+The preliminary critical chain is P1 → P2 → P3 → P5 → P6 → P8 → P9. ECF technical readiness requires the P2 through P6 results as a coherent proof chain, including exact transfers under PO-09. The final gate also depends on P7 and P8 acceptance. The graph represents proposed engineering sequencing. [Independent FCA clarification](evidence/p1-start/INDEPENDENT_FCA_REVIEW.md)
 
 ## Accelerated schedule and completion estimate
 
