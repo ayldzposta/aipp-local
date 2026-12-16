@@ -69,6 +69,8 @@ Use the [first review batch](evidence/p1-first-review-batch/README.md) to assign
 
 The [portable signed intake](evidence/p1-portable-review-intake/README.md) accepts a relocated copy of the migration packet. Its exact binding and eleven evidence-ready criteria were verified. The fresh Full Gate packet has a separate binding and matches the migration packet on criterion outcomes and open blockers.
 
+Use the [portable Full Gate verifier](evidence/p1-portable-full-gate/README.md) to validate the fresh packet and its 852 protected source hashes from the original ZIPs on another checkout.
+
 Run from the P1 worktree after receiving independently provided review material.
 
 ```sh
