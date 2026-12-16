@@ -1,0 +1,67 @@
++ RUSTUP_TOOLCHAIN=1.75.0 python3 evidence/p1-scalar-branch-observation/replay.py
++ cargo build --locked --offline --bin aiplus --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.04s
+exit=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-branch-observation/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-scalar-branch-jjbz18mu/probe
+exit=0
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-scalar-branch-jjbz18mu/branch-true.aipp
+exit=0
+stdout=b'11\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-scalar-branch-jjbz18mu/branch-true.aipp
+exit=0
+stdout=b'11\n' stderr=b''
++ /tmp/p1-scalar-branch-jjbz18mu/probe /tmp/p1-scalar-branch-jjbz18mu/branch-true.aipp true
+branch sequence=3 frame=[0, 1] predicate_slot=2 targets=(2,3) observed=2
+return sequence=6 from=1 to=0 slot=7 before=None after=Int(11) trace_rows=10 terminal=Finished
+exit=0
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-scalar-branch-jjbz18mu/branch-false.aipp
+exit=0
+stdout=b'22\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-scalar-branch-jjbz18mu/branch-false.aipp
+exit=0
+stdout=b'22\n' stderr=b''
++ /tmp/p1-scalar-branch-jjbz18mu/probe /tmp/p1-scalar-branch-jjbz18mu/branch-false.aipp false
+branch sequence=3 frame=[0, 1] predicate_slot=2 targets=(2,3) observed=3
+return sequence=6 from=1 to=0 slot=7 before=None after=Int(22) trace_rows=10 terminal=Finished
+exit=0
+replay_exit=0
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ cargo --version
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ lean --version (elan)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ cargo test --locked --offline --test ctr2972565 --test cpr2972571
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.99s
+     Running tests/cpr2972571.rs (target/debug/deps/cpr2972571-a07d76b2acdb3a0e)
+
+running 8 tests
+test coordinated_frame_mutation ... ok
+test transfer_mutation ... ok
+test missing_terminal ... ok
+test wrong_terminal ... ok
+test panic_edge ... ok
+test normal ... ok
+test abort ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test initial_projection ... ok
+test scalar_mutation ... ok
+test exceptional_witness ... ok
+test stutter_observation_only ... ok
+test identity_mutation ... ok
+test scalar_output_witness ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+targeted_rust_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
