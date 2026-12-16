@@ -1,0 +1,93 @@
++ rustc --version
++ cargo --version
++ lean --version (elan)
+rustc 1.75.0 (82e1608df 2023-12-21)
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+build_exit=0
++ python3 -u evidence/p1-scope-con-applicability/replay.py target/debug/aiplus evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/gate
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-direct-con001-xl294v5x/frc_worker.aipp
+exit=1 stdout=b'' stderr=b'<source>:10..18: SEM001: unknown function\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-direct-con001-xl294v5x/frc_worker.aipp
+exit=1 stdout=b'' stderr=b'<source>:10..18: SEM001: unknown function\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-direct-con001-xl294v5x/frc_message.aipp
+exit=1 stdout=b'' stderr=b'<source>:10..17: SEM001: unknown function\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-direct-con001-xl294v5x/frc_message.aipp
+exit=1 stdout=b'' stderr=b'<source>:10..17: SEM001: unknown function\n'
++ /usr/bin/python3 -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-con001-coverage-trial/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+thread-control exit=0 stdout=b'' stderr=b''
+thread-control task creation trace='243726 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x713d24dff990, parent_tid=0x713d24dff990, exit_signal=0, stack=0x713d245ff000, stack_size=0x7fff80, tls=0x713d24dff6c0} => {parent_tid=[243727]}, 88) = 243727\n'
+run exit=0 stdout=b'3\n' stderr=b''
+run task creation trace=''
+run-mir exit=0 stdout=b'3\n' stderr=b''
+run-mir task creation trace=''
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+worker-relay check exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+worker-relay run exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+worker-relay run-mir exit=1 stdout=b'' stderr=b'<source>:11..19: SEM001: unknown function\n'
+message-relay check exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+message-relay run exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+message-relay run-mir exit=1 stdout=b'' stderr=b'<source>:11..18: SEM001: unknown function\n'
+worker-user-function check exit=0 stdout=b'semantic OK\n' stderr=b''
+worker-user-function run exit=0 stdout=b'started\n1\n' stderr=b''
+worker-user-function run-mir exit=0 stdout=b'started\n1\n' stderr=b''
+message-user-function check exit=0 stdout=b'semantic OK\n' stderr=b''
+message-user-function run exit=0 stdout=b'started\n1\n' stderr=b''
+message-user-function run-mir exit=0 stdout=b'started\n1\n' stderr=b''
+{
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion": "CON-001-01",
+  "groups": {
+    "positive": [
+      "candidate:sequential-trace:run",
+      "candidate:sequential-trace:run-mir"
+    ],
+    "negative": [
+      "differential:frc_worker:run",
+      "differential:frc_worker:run-mir",
+      "differential:frc_message:run",
+      "differential:frc_message:run-mir"
+    ],
+    "boundary": [
+      "candidate:worker-relay:run",
+      "candidate:worker-relay:run-mir",
+      "candidate:message-relay:run",
+      "candidate:message-relay:run-mir"
+    ]
+  },
+  "candidate_grouping_complete": true,
+  "single_observation_removal_controls": 10,
+  "unsigned_state": "PARTIAL"
+}
+p1-con001-coverage-trial_exit=0
++ /usr/bin/python3 -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-provider-applicability/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+{"active_features": [], "declared_features": {"arena-backend": [], "control": [], "experimental-all-dead": ["arena-backend"], "experimental-reserve": ["arena-backend"]}, "dependencies": [], "version": "0.1.29-rc.7.2.5.119"}
+ai-module check-project exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n'
+ai-module run-project exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n'
+ai-module run-project-mir exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n'
+ai-call check-project exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n'
+ai-call run-project exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n'
+ai-call run-project-mir exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n'
+math-control check-project exit=0 stdout=b'project semantic OK\n' stderr=b''
+math-control run-project exit=0 stdout=b'3\n' stderr=b''
+math-control run-project-mir exit=0 stdout=b'3\n' stderr=b''
+p1-provider-applicability_exit=0
+binding=01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691 atomic_exit=2 ready=11 approved=0 SCOPE-CON=OPEN
+NFR-018-R1-A/B=PARTIAL; NFR-018-A/B=R8_CANDIDATE; CON-001-02 and AIR-005-A=NOT RUN
+whole_criterion_exclusion_control=coverage policy incomplete
+hypothetical controls: approval without observations=NOT RUN; parent with two other PASS states=PARTIAL; incomplete blocker policy rejects PASS inputs
+replay_exit=0
++ PYTHONPATH=conformance python3 -m unittest atomic_gate_test
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.704s
+
+OK
+atomic_gate_test_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
