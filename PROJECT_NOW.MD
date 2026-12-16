@@ -32,6 +32,8 @@ The [critical path decision record](evidence/p1-critical-path-decisions/README.m
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [QG-10 project library replay](evidence/p1-qg10-project-library/README.md) distinguishes bare intrinsic names, rejected qualified spellings and prefix-minus lowering through actual project CLI entry points.
+
 The [scalar oracle reuse replay](evidence/p1-scalar-oracle-reuse/README.md) verifies two branch choices, projected steps and exact returns with existing independent Rust checks. Full per-step production scalar slot evidence remains a decision input for P2.
 
 The [nested Unit return replay](evidence/p1-scalar-unit-return/README.md) checks four destination-free calls and caller resumptions through verified MIR. It supports review of the proposed normal-return P2 scope.

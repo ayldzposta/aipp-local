@@ -1,0 +1,94 @@
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ python3 -u evidence/p1-qg10-project-library/replay.py target/debug/aiplus
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/plain-abs.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/plain-abs.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/plain-abs.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/imported-abs.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/imported-abs.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/imported-abs.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/short-math.aipp
+exit=1 stdout=b'' stderr=b'32..45: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/short-math.aipp
+exit=1 stdout=b'' stderr=b'32..45: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/short-math.aipp
+exit=1 stdout=b'' stderr=b'32..45: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/full-math.aipp
+exit=1 stdout=b'' stderr=b'32..49: SEM009: call target not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/full-math.aipp
+exit=1 stdout=b'' stderr=b'32..49: SEM009: call target not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/full-math.aipp
+exit=1 stdout=b'' stderr=b'32..49: SEM009: call target not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/imported-unary.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/imported-unary.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/imported-unary.aipp
+exit=1 stdout=b'' stderr=b'0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/bare-length-and-bytes.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/bare-length-and-bytes.aipp
+exit=0 stdout=b'0\n2\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/bare-length-and-bytes.aipp
+exit=0 stdout=b'0\n2\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/qualified-length.aipp
+exit=1 stdout=b'' stderr=b'39..65: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/qualified-length.aipp
+exit=1 stdout=b'' stderr=b'39..65: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/qualified-length.aipp
+exit=1 stdout=b'' stderr=b'39..65: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/qualified-bytes.aipp
+exit=1 stdout=b'' stderr=b'34..58: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/qualified-bytes.aipp
+exit=1 stdout=b'' stderr=b'34..58: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/qualified-bytes.aipp
+exit=1 stdout=b'' stderr=b'34..58: SEM009: method calls not implemented\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-project-library-6v8afkqn/ordinary-module-control.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-project-library-6v8afkqn/ordinary-module-control.aipp
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-project-library-6v8afkqn/ordinary-module-control.aipp
+exit=0 stdout=b'3\n' stderr=b''
+project_library_replay_exit=0
++ cargo test --locked --offline --test stdlib --test modules
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/modules.rs (target/debug/deps/modules-9fabbae1e3e346bf)
+
+running 11 tests
+test cycle ... ok
+test escape ... ok
+test entry_enum_not_visible ... ok
+test missing_export ... ok
+test entry_type_not_visible ... ok
+test graph ... ok
+test exported_factory_type ... ok
+test qualified_enum ... ok
+test qualified_generic_record ... ok
+test linked_execution ... ok
+test unknown_qualified_type ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stdlib.rs (target/debug/deps/stdlib-d7ab222ccc5c3da7)
+
+running 7 tests
+test panic ... ok
+test assertion ... ok
+test math ... ok
+test strings ... ok
+test lists ... ok
+test example ... ok
+test bad_types ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+stdlib_modules_test_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
