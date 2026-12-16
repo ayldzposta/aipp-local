@@ -1,0 +1,22 @@
++ lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ bash formal/check-ctr.sh
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.CTR.projection' does not depend on any axioms
+'AIpp.CTR.forwardRun' depends on axioms: [propext]
+'AIpp.CTR.observe' does not depend on any axioms
+'AIpp.CTR.stutter' does not depend on any axioms
+'AIpp.CTR.initialWitness' does not depend on any axioms
+CTR audit: 5 exact theorem names, pinned source and Lean, exact axiom sets PASS
+ctr_lean_exit=0
++ bash formal/check-cpr.sh
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'AIpp.CPR.simulation' does not depend on any axioms
+'AIpp.CPR.terminalFinished' does not depend on any axioms
+'AIpp.CPR.terminalUnhandled' does not depend on any axioms
+'AIpp.CPR.terminalAborted' does not depend on any axioms
+'AIpp.CPR.witness' does not depend on any axioms
+CPR strict audit: 5 exact theorem names and axiom sets PASS
+cpr_lean_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0

@@ -1,0 +1,56 @@
++ rustc --version
++ cargo --version
++ python3 -u evidence/p1-scalar-call-depth-boundary/replay.py
+rustc 1.75.0 (82e1608df 2023-12-21)
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ cargo build --locked --offline --bin aiplus --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-call-depth-boundary/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-scalar-depth-yg2nk_ps/probe
+exit=0
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-scalar-depth-yg2nk_ps/depth-62.aipp
+exit=0 stdout=b'1\n7\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-scalar-depth-yg2nk_ps/depth-62.aipp
+exit=0 stdout=b'1\n7\n' stderr=b''
++ /tmp/p1-scalar-depth-yg2nk_ps/probe /tmp/p1-scalar-depth-yg2nk_ps/depth-62.aipp 62
+counter=62 max_depth=64 trace_rows=634 transfers=63 terminal=Some(Finished) failure=None diagnostic=None
+exit=0
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-scalar-depth-yg2nk_ps/depth-63.aipp
+exit=1 stdout=b'1\n' stderr=b'<source>:0..55: RUN004: call depth limit\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-scalar-depth-yg2nk_ps/depth-63.aipp
+exit=1 stdout=b'1\n' stderr=b'<source>:45..54: RUN004: call depth limit\n'
++ /tmp/p1-scalar-depth-yg2nk_ps/probe /tmp/p1-scalar-depth-yg2nk_ps/depth-63.aipp 63
+counter=63 max_depth=64 trace_rows=509 transfers=0 terminal=None failure=Some("RUN004") diagnostic=Some(Diagnostic { code: "RUN004", start: 45, end: 54, message: "call depth limit" })
+exit=0
+replay_exit=0
++ cargo test --locked --offline --test ctr2972565 --test cpr2972571
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cpr2972571.rs (target/debug/deps/cpr2972571-a07d76b2acdb3a0e)
+
+running 8 tests
+test wrong_terminal ... ok
+test transfer_mutation ... ok
+test coordinated_frame_mutation ... ok
+test missing_terminal ... ok
+test panic_edge ... ok
+test abort ... ok
+test normal ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test stutter_observation_only ... ok
+test initial_projection ... ok
+test scalar_mutation ... ok
+test exceptional_witness ... ok
+test identity_mutation ... ok
+test scalar_output_witness ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+rust_test_exit=0
