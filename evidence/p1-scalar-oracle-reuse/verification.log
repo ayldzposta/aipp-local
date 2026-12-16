@@ -1,0 +1,60 @@
++ python3 -u evidence/p1-scalar-oracle-reuse/replay.py
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-oracle-reuse/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-scalar-oracle-lg9o8kwg/probe
+exit=0
++ /tmp/p1-scalar-oracle-lg9o8kwg/probe
+predicate=true output="11\n9\n" projected_steps=19 authenticated_returns=2 swapped_output_rejected=true tac_remaining_budget=184842
+predicate=false output="22\n9\n" projected_steps=19 authenticated_returns=2 swapped_output_rejected=true tac_remaining_budget=184842
+exit=0
+probe_exit=0
++ cargo test --locked --offline --test ctr2972565 --test cpr2972571 --test tcr2972575
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.67s
+     Running tests/cpr2972571.rs (target/debug/deps/cpr2972571-a07d76b2acdb3a0e)
+
+running 8 tests
+test coordinated_frame_mutation ... ok
+test missing_terminal ... ok
+test transfer_mutation ... ok
+test wrong_terminal ... ok
+test abort ... ok
+test nested ... ok
+test normal ... ok
+test panic_edge ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test scalar_mutation ... ok
+test initial_projection ... ok
+test exceptional_witness ... ok
+test scalar_output_witness ... ok
+test identity_mutation ... ok
+test stutter_observation_only ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tcr2972575.rs (target/debug/deps/tcr2972575-ce8c36a965e912f7)
+
+running 10 tests
+test destination_slot_mutation ... ok
+test coordinated_transfer_mutation ... ok
+test nested_return_transfer ... ok
+test panic_payload_transfer ... ok
+test exact_scalar_transfer ... ok
+test interrupted_return_transfer ... ok
+test source_frame_mutation ... ok
+test cleanup_transfer_isolation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+targeted_tests_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
