@@ -1,0 +1,95 @@
++ python3 -u evidence/p1-scalar-unit-return/replay.py
++ cargo build --locked --offline --bin aiplus --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-unit-return-2hp7p73i/unit.aipp
+exit=0
+stdout=b'11\n33\n22\n33\n44\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-unit-return-2hp7p73i/unit.aipp
+exit=0
+stdout=b'11\n33\n22\n33\n44\n' stderr=b''
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-unit-return/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-unit-return-2hp7p73i/probe
+error[E0369]: binary operation `==` cannot be applied to type `Option<Term>`
+  --> /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-unit-return/probe.rs:35:78
+   |
+35 |         } else if step.instruction == block.instructions.len() && block.term == Some(Term::Return) {
+   |                                                                   ---------- ^^ ------------------ Option<Term>
+   |                                                                   |
+   |                                                                   Option<Term>
+
+error: aborting due to previous error
+
+For more information about this error, try `rustc --explain E0369`.
+exit=1
+Traceback (most recent call last):
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-unit-return/replay.py", line 45, in <module>
+    main()
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-unit-return/replay.py", line 36, in main
+    run([
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-unit-return/replay.py", line 14, in run
+    result.check_returncode()
+  File "/usr/lib/python3.12/subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '['rustc', '--edition=2021', '/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-unit-return/probe.rs', '--extern', 'aiplus=target/debug/libaiplus.rlib', '-L', 'dependency=target/debug/deps', '-o', PosixPath('/tmp/p1-unit-return-2hp7p73i/probe')]' returned non-zero exit status 1.
+unit_return_replay_exit=1
++ cargo test --locked --offline --test ctr2972565 --test cpr2972571
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/cpr2972571.rs (target/debug/deps/cpr2972571-a07d76b2acdb3a0e)
+
+running 8 tests
+test coordinated_frame_mutation ... ok
+test missing_terminal ... ok
+test transfer_mutation ... ok
+test panic_edge ... ok
+test wrong_terminal ... ok
+test normal ... ok
+test abort ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test initial_projection ... ok
+test stutter_observation_only ... ok
+test scalar_mutation ... ok
+test scalar_output_witness ... ok
+test exceptional_witness ... ok
+test identity_mutation ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+regression_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
+Corrected the probe to match the public Term variant without requiring PartialEq.
++ python3 -u evidence/p1-scalar-unit-return/replay.py
++ cargo build --locked --offline --bin aiplus --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-unit-return-nj27evwe/unit.aipp
+exit=0
+stdout=b'11\n33\n22\n33\n44\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-unit-return-nj27evwe/unit.aipp
+exit=0
+stdout=b'11\n33\n22\n33\n44\n' stderr=b''
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-unit-return/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-unit-return-nj27evwe/probe
+exit=0
++ /tmp/p1-unit-return-nj27evwe/probe /tmp/p1-unit-return-nj27evwe/unit.aipp
+unit_calls=4 caller_resumptions=4 value_transfers=0 terminal=Finished
+exit=0
+corrected_unit_return_replay_exit=0
++ python3 evidence/p1-review-batch-check/check.py --archive ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip
+{
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion_targets": 11,
+  "role_assignments": 33,
+  "archive_preflight_exit": 2,
+  "signature_count": 0,
+  "gate": "APPROVAL BLOCKED"
+}
+review_batch_exit=0

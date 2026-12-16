@@ -32,6 +32,8 @@ The [critical path decision record](evidence/p1-critical-path-decisions/README.m
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [nested Unit return replay](evidence/p1-scalar-unit-return/README.md) checks four destination-free calls and caller resumptions through verified MIR. It supports review of the proposed normal-return P2 scope.
+
 The [R1 clause crosswalk](evidence/p1-r1-clause-crosswalk/README.md) validates review links for 17 SRS clauses against the recorded gate. Seven distinct related criterion rows are evidence-ready. No direct clause parent exists for these IDs, and the proposed links need scope and oracle approval.
 
 The [TYP-003 project specialization replay](evidence/p1-typ003-project-specialization/README.md) verifies separate imported generic identities, deduplication and rejection of an unused invalid body. The R1-SCOPE decision still needs an approved direct TYP-003 criterion mapping.
