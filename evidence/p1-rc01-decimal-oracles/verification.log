@@ -1,0 +1,96 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ cargo --version
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ lean --version (elan)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ cargo build --release --locked --offline --bin aiplus
+    Finished release [optimized] target(s) in 0.01s
+build_exit=0
++ python3 evidence/p1-rc01-decimal-oracles/replay.py target/release/aiplus
+binary_sha256=dead49ca96ba4de07175cf757a70363038150420ff5f41af2b7895aa4ee13cc7
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/max-finite.aipp
+exit=0 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/max-finite.aipp
+exit=0 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/normal-minimum.aipp
+exit=0 stdout=b'1e-6143\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/normal-minimum.aipp
+exit=0 stdout=b'1e-6143\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/subnormal-minimum.aipp
+exit=0 stdout=b'1e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/subnormal-minimum.aipp
+exit=0 stdout=b'1e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/rounds-to-zero.aipp
+exit=0 stdout=b'0\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/rounds-to-zero.aipp
+exit=0 stdout=b'0\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/out-of-range.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..23: RUN002: decimal range exceeded\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/out-of-range.aipp
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/output-before-failure.aipp
+exit=1 stdout=b'7\n' stderr=b'<source>:25..32: RUN002: decimal range exceeded\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/output-before-failure.aipp
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/untaken-branch.aipp
+exit=0 stdout=b'7\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/untaken-branch.aipp
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/frc_decimal_add.aipp
+exit=0 stdout=b'3.5\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/frc_decimal_add.aipp
+exit=0 stdout=b'3.5\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/decimal_zero.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..21: RUN002: decimal overflow or division by zero\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/decimal_zero.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..21: RUN002: decimal overflow or division by zero\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/mixed-add.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/mixed-add.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/finite-addition-limit.aipp
+exit=0 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/finite-addition-limit.aipp
+exit=0 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/finite-division.aipp
+exit=0 stdout=b'1.5\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/finite-division.aipp
+exit=0 stdout=b'1.5\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/zero-at-subnormal.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..29: RUN002: decimal overflow or division by zero\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/zero-at-subnormal.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..29: RUN002: decimal overflow or division by zero\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run /tmp/p1-rc01-decimal-d498jmel/nonzero-at-subnormal.aipp
+exit=0 stdout=b'1\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/release/aiplus run-mir /tmp/p1-rc01-decimal-d498jmel/nonzero-at-subnormal.aipp
+exit=0 stdout=b'1\n' stderr=b''
+FR-032-A candidate_groups_complete=true unsigned=PARTIAL missing_observation_controls=6
+FR-032-B candidate_groups_complete=true unsigned=PARTIAL missing_observation_controls=8
+replay_exit=0
++ cargo test --locked --offline --test decimal
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.78s
+     Running tests/decimal.rs (target/debug/deps/decimal-88ed4c4c233417ba)
+
+running 14 tests
+test boundary_carry ... ok
+test exponent_bounds ... ok
+test negative_subnormal_tie ... ok
+test exponent_literal ... ok
+test exact_add ... ok
+test division ... ok
+test multiply ... ok
+test subnormal ... ok
+test ties_even ... ok
+test nonterminating_rounded ... ok
+test wide_intermediate ... ok
+test zero_rejected ... ok
+test wide_alignment ... ok
+test reference_corpus ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+test_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
