@@ -21,7 +21,7 @@
 | Production approval | BLOCKED |
 
 ## Pending dependencies
-The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links the remaining decisions to the P2 starting scope and downstream production obligations.
+The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for narrow P2 scope, QG-10 call spelling and the LIB-008 example. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links the remaining decisions to the P2 starting scope and downstream production obligations.
 
 | Work | Verified evidence | Dependency |
 |---|---|---|

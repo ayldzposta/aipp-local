@@ -1,0 +1,41 @@
+# P1 kapsam ve yetki kararları
+
+**Durum: Karar bekleniyor.** Bu form proje sahibinin kapsam kararını kaydetmek için hazırlanmıştır. P1’in bağımsız imzalı kabulü ve R1 üretim onayı mevcut kapıdan yürür.
+
+## 1. Dar P2 kapsamı
+
+**Öneri:** İlk fizibilite adımını, doğrulanmış MIR üzerinde `PreparedMir::run_general` ile çalışan normal skaler dallar, çağrılar ve dönüşlerle sınırla. Mevcut bağımsız Rust denetleyicisini yeniden kullan. Üretim yürütücüsünde her adım için başlatılmış skaler yuvalar ve değerlerini bağlayacak yöntemi teknik incelemecinin açıkça değerlendirmesini iste. [Dar P2 taslağı](P2_NARROW_SCOPE_DECISION.md) · [Denetleyici kanıtı](../evidence/p1-scalar-oracle-reuse/README.md)
+
+| Seçenek | Sonuç |
+|---|---|
+| Dar kapsamı onayla | Teknik görüşün ardından ayrı P2 başlangıç yetkisine hazır kapsam oluşur. |
+| Değiştir | Eklenmesi veya çıkarılması istenen yürütme yollarını yaz. Teknik değerlendirme bu sınırları da kapsar. |
+| Ertele | P2 kapsam kararı açık kalır. |
+
+- Proje sahibi kapsam kararı bekliyor.
+- Teknik görüş ve kayıt bekliyor.
+- Ayrı P2 başlatma yetkisi bekliyor.
+
+## 2. QG-10 standart kütüphane çağrı biçimi
+
+**Öneri:** R1 incelemesinde `length(...)`, `byte_length(...)` ve `abs(...)` nitelemesiz biçimlerini asgari çağrı sözleşmesi olarak değerlendir. Standart modül adını API sınıflandırması olarak kaydet. Nitelemeli çağrı gerekli görülürse istenen kısa veya tam yazımı tek tek belirt. [API tablosu](../conformance/STANDARD_LIBRARY.md) · [Proje CLI kanıtı](../evidence/p1-qg10-project-library/README.md)
+
+| Seçenek | Sonuç |
+|---|---|
+| Nitelemesiz çağrıyı asgari kabul et | Çalışan biçimler, teknik onayın ardından tam sonuç ölçütleriyle eşlenebilir. |
+| Nitelemeli çağrıyı da zorunlu tut | Belirtilen yazımlar şu anda `SEM009` veriyor. Kabul örnekleri ve derleyici düzeltmesi için ayrı yetki gerekiyor. |
+
+Proje sahibi kararı ve gerekli yazımlar bekliyor.
+
+## 3. LIB-008 örneği ve MIR eksi öneki
+
+**Öneri:** `abs(-3)` girdisini taslaktaki gerçek kaynak örneği olarak koru. `abs(0-3)` aynı sayısal sonucu veren bir karşılaştırma örneği olarak kalsın. MIR’ın `abs(-3)` desteği R1 için zorunlu tutulursa gereken davranış, iki yürütme yolunda da `3\n` ve çıkış kodu 0. [LIB-008 tablosu](../conformance/STANDARD_LIBRARY.md) · [Önekli ifade kanıtı](../evidence/p1-unary-lowering/README.md)
+
+| Seçenek | Sonuç |
+|---|---|
+| MIR’da tam örneği zorunlu tut | Mevcut `MIR001` kabulü engeller. Önekli ifadenin dönüşümü için yetkili düzeltme gerekir. |
+| Tam örneği yorumlayıcıya tahsis et | MIR için onaylanmış sınırlı profili ve kullanılacak sayısal kontrolü açıkça kaydet. |
+
+Proje sahibi kararı ve geçerli yürütme yolları bekliyor.
+
+Bu kararlar yayın onayı vermez. İlk 11 ölçütün imzaları, ayrı geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
