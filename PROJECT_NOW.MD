@@ -21,6 +21,7 @@
 | Production approval | BLOCKED |
 
 ## Pending dependencies
+The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links the remaining decisions to the P2 starting scope and downstream production obligations.
 
 | Work | Verified evidence | Dependency |
 |---|---|---|
