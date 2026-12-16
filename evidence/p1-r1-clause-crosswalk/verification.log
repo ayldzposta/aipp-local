@@ -1,0 +1,59 @@
++ rustc --version
++ cargo --version
++ lean --version (elan)
+rustc 1.75.0 (82e1608df 2023-12-21)
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ python3 evidence/p1-r1-clause-crosswalk/check.py --archive evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip
+expected SRS clause inventory
+exit=1
+Traceback (most recent call last):
+  File "<stdin>", line 22, in <module>
+  File "<stdin>", line 19, in run
+AssertionError
+crosswalk_controls_exit=1
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0
+Corrected the SRS parser to recognize both MUST and (MUST) definition headings.
++ python3 evidence/p1-r1-clause-crosswalk/check.py --archive evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip
+binding=01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691 gate_exit=2
+SYN-001: FR-001-A=PARTIAL, FR-001-B=PARTIAL
+SYN-002: FR-001-A=PARTIAL, FR-001-B=PARTIAL
+SYN-003: FR-001-A=PARTIAL, FR-012-A=PARTIAL
+TYP-001: FR-002-A=PARTIAL, FR-002-B=PARTIAL, FR-003-A=PARTIAL, FR-003-B=PARTIAL, FR-004-A=PARTIAL, FR-004-B=PARTIAL
+TYP-002: FR-002-A=PARTIAL, FR-002-B=PARTIAL, FR-003-A=PARTIAL, FR-003-B=PARTIAL
+TYP-003: FR-005-A=PARTIAL, FR-005-B=PARTIAL; future scope=FR-008-A,FR-008-B
+TYP-004: FR-012-A=PARTIAL, FR-012-B=PARTIAL, FR-013-A=PARTIAL, FR-013-B=PARTIAL
+TYP-005: FR-002-A=PARTIAL, FR-002-B=PARTIAL, FR-032-A=BLOCKED, FR-032-B=BLOCKED
+TYP-006: FR-002-A=PARTIAL, FR-016-A=PARTIAL, FR-016-B=PARTIAL, LIB-006=PARTIAL
+ERR-001: FR-013-A=PARTIAL, FR-013-B=PARTIAL, FR-035-A=PARTIAL, FR-035-B=PARTIAL
+ERR-002: FR-013-B=PARTIAL, FR-032-B=BLOCKED, FR-035-B=PARTIAL
+ERR-003: FR-035-A=PARTIAL, FR-035-B=PARTIAL
+MEM-001: FR-015-A=PARTIAL, FR-015-B=PARTIAL, FR-035-A=PARTIAL, FR-035-B=PARTIAL
+MEM-002: FR-015-A=PARTIAL, FR-035-A=PARTIAL, FR-035-B=PARTIAL
+MEM-003: FR-035-A=PARTIAL, FR-035-B=PARTIAL, FR-040-A=PARTIAL, FR-040-B=PARTIAL
+MEM-004: AIR-005-A=NOT RUN, AIR-005-B=PARTIAL
+EXE-001: FR-001-A=PARTIAL, FR-007-A=PARTIAL, FR-007-B=PARTIAL, FR-015-A=PARTIAL, FR-035-A=PARTIAL, FR-035-B=PARTIAL
+clauses=17 direct_gate_parents=0 linked_rows_evidence_ready=7 referenced_packages=27
+exit=0
++ python3 evidence/p1-r1-clause-crosswalk/check.py --archive ../../audit-history/aiplus-evidence-29725119.zip
+unexpected Full Gate archive hash
+exit=1
++ python3 evidence/p1-r1-clause-crosswalk/check.py --archive evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip --mappings /tmp/p1-r1-crosswalk-2r6uwzp3/duplicate.csv
+missing, duplicate or unknown clause
+exit=1
++ python3 evidence/p1-r1-clause-crosswalk/check.py --archive evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip --mappings /tmp/p1-r1-crosswalk-2r6uwzp3/missing.csv
+missing, duplicate or unknown clause
+exit=1
++ python3 evidence/p1-r1-clause-crosswalk/check.py --archive evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip --mappings /tmp/p1-r1-crosswalk-2r6uwzp3/wrong-profile.csv
+binding=01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691 gate_exit=2
+non-R1 review link: SYN-001 FR-008-A
+exit=1
++ python3 evidence/p1-r1-clause-crosswalk/check.py --archive evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip --mappings /tmp/p1-r1-crosswalk-2r6uwzp3/wrong-evidence.csv
+binding=01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691 gate_exit=2
+missing evidence package: p1-does-not-exist
+exit=1
++ python3 evidence/p1-parent-alignment/replay.py
+exit=0 exported_sha256=9afe30d3d9d88f7b93a5edff20a11266f2d97750d2f8d15dd503d74486cefa77
+parent_alignment_rows=450
+corrected_crosswalk_controls_exit=0 tee_exit=0

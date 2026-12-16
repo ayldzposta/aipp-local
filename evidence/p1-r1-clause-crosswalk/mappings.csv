@@ -1,0 +1,18 @@
+clause,related_r1_rows,profile_boundary_rows,evidence
+SYN-001,FR-001-A FR-001-B,,p1-syn001-source-bytes p1-fr001-cli-coverage
+SYN-002,FR-001-A FR-001-B,,p1-fr001-cli-coverage
+SYN-003,FR-001-A FR-012-A,,p1-syn003-evaluation-order p1-unary-lowering
+TYP-001,FR-002-A FR-002-B FR-003-A FR-003-B FR-004-A FR-004-B,,p1-typ001-generic-invariance
+TYP-002,FR-002-A FR-002-B FR-003-A FR-003-B,,p1-typ002-contextual-inference p1-typ002-recursive-signatures
+TYP-003,FR-005-A FR-005-B,FR-008-A FR-008-B,p1-typ003 p1-typ003-project-specialization p1-typ003-abi
+TYP-004,FR-012-A FR-012-B FR-013-A FR-013-B,,p1-typ004-option-result-types p1-option-result-oracles
+TYP-005,FR-002-A FR-002-B FR-032-A FR-032-B,,p1-typ005-integer-boundaries p1-rc01-decimal-oracles
+TYP-006,FR-002-A FR-016-A FR-016-B LIB-006,,p1-typ006-list-range p1-api-call-forms
+ERR-001,FR-013-A FR-013-B FR-035-A FR-035-B,,p1-option-result-oracles p1-error-payload-observation
+ERR-002,FR-013-B FR-032-B FR-035-B,,p1-typ005-integer-boundaries p1-mir-failure-trace-scope
+ERR-003,FR-035-A FR-035-B,,p1-err003-cleanup-oracles p1-fr035-nested-cleanup
+MEM-001,FR-015-A FR-015-B FR-035-A FR-035-B,,p1-fr015-collector-scope
+MEM-002,FR-015-A FR-035-A FR-035-B,,p1-mem002-copy-semantics
+MEM-003,FR-035-A FR-035-B FR-040-A FR-040-B,,p1-mem003-resource-oracles
+MEM-004,AIR-005-A AIR-005-B,,p1-provider-applicability p1-scope-con-applicability
+EXE-001,FR-001-A FR-007-A FR-007-B FR-015-A FR-035-A FR-035-B,,p1-exe001-backend-boundary p1-scalar-call-depth-boundary
