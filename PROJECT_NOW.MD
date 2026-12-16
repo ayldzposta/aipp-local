@@ -32,6 +32,8 @@ The [critical path decision record](evidence/p1-critical-path-decisions/README.m
 | P2 | The dossier records a proposed scalar MIR proof slice. | P1 scope ratification and separate P2 authorization. |
 
 ## Recovery actions
+The [LIB-001 output replay](evidence/p1-lib001-output-boundary/README.md) verifies UTF-8 output, short writes, exact partial prefixes and a closed CLI pipe. QG-10 review still needs the required output failure diagnostic and partial output policy.
+
 The [RC-01 Decimal oracle trial](evidence/p1-rc01-decimal-oracles/README.md) verifies candidate FR-032-A/B groups and reproduces a NUM-001-02 difference. An out-of-range literal is evaluated by the interpreter and rejected during MIR lowering. Technical review must approve the required rejection stage, diagnostic and candidate group applicability before gate registration.
 
 The [scalar branch and return observation](evidence/p1-scalar-branch-observation/README.md) checks both Bool outcomes and their caller-slot transfers through verified MIR. The P2 scope decision still needs a source for predicate values and per-step scalar initialization. The [roadmap](FINAL_ROADMAP.md) records the independent FCA dependency on P6 exact transfers for ECF technical readiness.
