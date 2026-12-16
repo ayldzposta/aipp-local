@@ -1,0 +1,40 @@
+7a9b9f2d01d81441ab6d17f5b7db1bc537d9151a
+rustc 1.75.0 (82e1608df 2023-12-21)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+unmodified interpreter and MIR: [100, 111, 110, 101, 10]
+verified instrumented MIR: "resource closed\ndone\n"
+unmodified interpreter and MIR: [100, 111, 110, 101, 10]
+verified instrumented MIR: "exact failure\ndone\n"
+    Finished test [unoptimized + debuginfo] target(s) in 0.02s
+     Running tests/mir_resources.rs (target/debug/deps/mir_resources-6bf7ca1fd68f801d)
+
+running 9 tests
+test invalid_file_close ... ok
+test linked_mir ... ok
+test file_defer ... ok
+test file_closed_read ... ok
+test file_panic ... ok
+test file_alias ... ok
+test file_missing ... ok
+test text_utf8 ... ok
+test file_gc ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running tests/trc2972561.rs (target/debug/deps/trc2972561-9a0072466ab54d5b)
+
+running 10 tests
+test interrupted_no_commit ... ok
+test interrupted_forged_commit ... ok
+test scalar_substitution ... ok
+test result_propagation ... ok
+test coordinated_payload_return ... ok
+test recursive_exact_identity ... ok
+test coordinated_frame_lifecycle ... ok
+test missing_transfer ... ok
+test same_type_return_substitution ... ok
+test exact_budget ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+PAYLOAD_PROBE_AND_TESTS_EXIT=0
