@@ -1,0 +1,53 @@
++ python3 evidence/p1-adr-review-packet/check.py > evidence/p1-adr-review-packet/review-input.json
+generation_exit=0
++ rustc --version
++ cargo --version
++ lean --version (elan)
+rustc 1.75.0 (82e1608df 2023-12-21)
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-adr-review-packet/check.py --verify /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-adr-review-packet/review-input.json
+{
+  "records": 12,
+  "filled_decision_records": 0,
+  "pending_records": 12,
+  "approval_authority": "NONE"
+}
+exit=0
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-adr-review-packet/check.py --verify /tmp/p1-adr-review-test-fylrzvor/missing.json
+missing, duplicate or unknown ADR
+exit=1
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-adr-review-packet/check.py --verify /tmp/p1-adr-review-test-fylrzvor/duplicate.json
+missing, duplicate or unknown ADR
+exit=1
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-adr-review-packet/check.py --verify /tmp/p1-adr-review-test-fylrzvor/wrong-source-pin.json
+packet provenance differs
+exit=1
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-adr-review-packet/check.py --verify /tmp/p1-adr-review-test-fylrzvor/wrong-evidence-pin.json
+proposal evidence differs: ADR-001
+exit=1
++ python3 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-adr-review-packet/check.py --verify /tmp/p1-adr-review-test-fylrzvor/incomplete-decision.json
+incomplete decision: ADR-001
+exit=1
+packet_controls_exit=0
++ python3 evidence/p1-qg11-adr-binding/replay.py
+ADR-001–012 require individual accept/reject/defer records with rationale, alternatives, evidence and risk owner. QG-11 remains open. No v1.0.0 approval without explicit decisions.
+ADR proposals in P1 packet: 12
+Cross-profile design review targets: 20
+Individual ADR targets in current attestation matrix: 0
+QG-11 prerequisites: FR-032-A, NFR-018-R1-A
+QG-11 with hypothetical requirement PASS and registered policy: not ready
+Isolated completeness-flag control: ready for subsequent signature check
+qg11_binding_exit=0
++ python3 evidence/p1-review-batch-check/check.py --archive ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip
+{
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion_targets": 11,
+  "role_assignments": 33,
+  "archive_preflight_exit": 2,
+  "signature_count": 0,
+  "gate": "APPROVAL BLOCKED"
+}
+batch_exit=0
++ python3 evidence/p1-portable-full-gate/check.py --accepted-archive ../../audit-history/aiplus-evidence-29725119.zip | diff - evidence/p1-full-gate.fMvNkx7g/postgate-verification.json
+full_gate_evidence_comparison_exit=0

@@ -32,6 +32,8 @@ The [critical path decision record](evidence/p1-critical-path-decisions/README.m
 | P2 | The dossier records a proposed scalar MIR proof slice. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) verifies the adjacent depth boundary and records the interpreter/MIR span difference. | P1 scope ratification, a decision on failure prefixes and diagnostic span equivalence, and separate P2 authorization. |
 
 ## Recovery actions
+The [individual ADR review input](evidence/p1-adr-review-packet/README.md) collects ADR-001 through ADR-012 from the existing P1 proposals and binds the cited files by SHA-256. All twelve individual decisions remain pending. QG-11 still needs named risk owners, independent review and an approved gate binding.
+
 The [FR-015-A collector replay](evidence/p1-fr015-collector-scope/README.md) checks bridge-rooted cycle retention and unrelated cycle reclamation in all five existing build configurations. FR-015-A is evidence-ready in the unsigned gate. QG-15 still needs approved runtime scope and the FR-001-A decision.
 
 The [FR-001 CLI coverage replay](evidence/p1-fr001-cli-coverage/README.md) separates parse success at EOF, missing-brace rejection and a type error using the real CLI. The QG-15 decision still needs review of the proposed FR-001-A boundary and its separation from FR-001-B.

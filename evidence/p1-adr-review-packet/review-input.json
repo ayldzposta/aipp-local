@@ -1,0 +1,336 @@
+{
+  "kind": "P1_ADR_REVIEW_INPUT",
+  "inputs": [
+    {
+      "path": "conformance/baseline/REQ_v1.0.0-rc.1.md",
+      "sha256": "e4c5216a154798d8f00a2711393092f5f41b8e2ac5d69169b5ccbcc5851d7e1e"
+    },
+    {
+      "path": "docs/P1_REVIEW_PACKET.md",
+      "sha256": "5dd80b9b134aa4575d0d2722cf5464e87a8f0e72f7de688a882ea28329201706"
+    },
+    {
+      "path": "evidence/p1-adr-decision-inputs/README.md",
+      "sha256": "1608370e245d85070c5a2c49896c64985fc1666b95e5c149dbf1879cc5fb79e5"
+    }
+  ],
+  "records": [
+    {
+      "id": "ADR-001",
+      "proposal": {
+        "rationale": "Retain the non-moving tracing GC candidate and freeze. The current root and lifetime design depends on it.",
+        "alternatives": "ARC or ownership are recorded alternatives. POC-GC-01 and production root/collection refinement are still required.",
+        "risk_role": "Runtime and formal verification",
+        "question": "Which collector model, approved backends and root classes are covered while the GC freeze is active?",
+        "evidence": [
+          {
+            "path": "evidence/p1-qg15-atomic-oracles/README.md",
+            "sha256": "c5eb7c9bcef4af3b82cc9998375f7e8b266127d26288f3cce18fe1e6db8069c0"
+          },
+          {
+            "path": "requirements/PRODUCTION_PO_CLOSURE.md",
+            "sha256": "bb5c09806639a554acbe38b48d9049ebd7279a24b6b3944a5fe4bb88a050854c"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-002",
+      "proposal": {
+        "rationale": "Retain nominal typing, local inference and monomorphization as candidate scope.",
+        "alternatives": "Compare type erasure and quantify code growth and compile cost with POC-TYP-01.",
+        "risk_role": "Type-system engineering",
+        "question": "Which core generic cases belong to R1, and what code-size and compile-cost limits must later checks use?",
+        "evidence": [
+          {
+            "path": "evidence/p1-typ003/README.md",
+            "sha256": "6677dc66e2f223ceb35553cfb419568107a0c927d588bd5f2405b0bbcc207c81"
+          },
+          {
+            "path": "evidence/p1-typ003-abi/README.md",
+            "sha256": "27b429482e7afb4621c19d0d2d08437d51f1cf00ea7de5b83afcbcda6f93d13a"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-003",
+      "proposal": {
+        "rationale": "Retain the Result, panic and defer design direction. Exact cleanup semantics are important to the R1 contract.",
+        "alternatives": "Exception alternatives remain documented. CT-ERR-01 and the concrete ECF chain through P6 need closure.",
+        "risk_role": "Runtime and formal verification",
+        "question": "Which observed cleanup and terminal edges may ground the proposed scalar MIR proof scope?",
+        "evidence": [
+          {
+            "path": "docs/P1_PROOF_SCOPE.md",
+            "sha256": "adbcce0c2b47dbd76656cef24c483c7eb6ef81c6c5861cab66ec42319e62054c"
+          },
+          {
+            "path": "requirements/PRODUCTION_PO_CLOSURE.md",
+            "sha256": "bb5c09806639a554acbe38b48d9049ebd7279a24b6b3944a5fe4bb88a050854c"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-004",
+      "proposal": {
+        "rationale": "Review the AI generation separation and deterministic locked build as an R1 applicability decision.",
+        "alternatives": "Product build with AI-disabled controls and evidence of call absence still need a reviewed AIR-005-A fixture.",
+        "risk_role": "Build and release",
+        "question": "What normalized build inputs and reviewed provider-disabled oracle are required?",
+        "evidence": [
+          {
+            "path": "docs/P1_MEASUREMENT_SCOPE.md",
+            "sha256": "1059295ad696598a2f3caf1d25fc3d37d03b8b29279f98a3d508071f654e065a",
+            "fragment": "adr-004-and-ben-002-build-reproducibility"
+          },
+          {
+            "path": "docs/P1_OFFLINE_COVERAGE.md",
+            "sha256": "42cdc063937f21efb895dd0fcc52c33de480790071ed012da8cf9e25ea5a879c"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-005",
+      "proposal": {
+        "rationale": "Defer FFI and unsafe boundary approval until the supported profile and CT-SAFE-01 are agreed.",
+        "alternatives": "Restricting the initial profile and enabling an explicit unsafe boundary have different evidence requirements.",
+        "risk_role": "Security",
+        "question": "Which safe R1 boundary is in scope, and how will R8 C ABI acceptance be reviewed?",
+        "evidence": [
+          {
+            "path": "docs/P1_SAFETY_SCOPE.md",
+            "sha256": "da4329a4a6a82dc3e13290d1960226dc303a67ce3a8c2a684f6f2a41b9242db5"
+          },
+          {
+            "path": "evidence/p1-typ003-abi/README.md",
+            "sha256": "27b429482e7afb4621c19d0d2d08437d51f1cf00ea7de5b83afcbcda6f93d13a"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-006",
+      "proposal": {
+        "rationale": "Retain a bounded static analysis and runtime assertion candidate subject to the approved profile.",
+        "alternatives": "Compare static rejection and runtime residual checks. Verify crash, work and memory limits and exact CT-CTR-01 outcomes.",
+        "risk_role": "Compiler verification",
+        "question": "Which bounded analysis and runtime assertion obligations apply at each profile?",
+        "evidence": [
+          {
+            "path": "docs/P1_SAFETY_SCOPE.md",
+            "sha256": "da4329a4a6a82dc3e13290d1960226dc303a67ce3a8c2a684f6f2a41b9242db5"
+          },
+          {
+            "path": "FINAL_ROADMAP.md",
+            "sha256": "895dab31214869060a7a699b51e36a3c6f2f370986beef1f74f4fbd7ea46d49d"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-007",
+      "proposal": {
+        "rationale": "Review offline and fallback rules with the R1 contract.",
+        "alternatives": "Specify offline success and deterministic refusal separately and identify whether any fallback is in scope.",
+        "risk_role": "Product and build",
+        "question": "Which operations must succeed offline and which must refuse deterministically? Is fallback applicable in R1?",
+        "evidence": [
+          {
+            "path": "docs/P1_OFFLINE_COVERAGE.md",
+            "sha256": "42cdc063937f21efb895dd0fcc52c33de480790071ed012da8cf9e25ea5a879c"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-008",
+      "proposal": {
+        "rationale": "Defer provider operation approval until profile and budget boundaries are audited.",
+        "alternatives": "Distinguish disabled provider access from governed optional access with budget and availability tests.",
+        "risk_role": "Security and AI integration",
+        "question": "Is the default profile provider-disabled, and what conditional capability and budget evidence is required for an enabled profile?",
+        "evidence": [
+          {
+            "path": "evidence/p1-provider-applicability/README.md",
+            "sha256": "acd5751e0e4cc4ab0f8cb0594fa8623ae61df4d02c0009c25c2939955f8b9db9"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-009",
+      "proposal": {
+        "rationale": "Prioritize review of R1 applicability and release allocation.",
+        "alternatives": "Resolve RC-01, SCOPE-CON and AIR-005-A details plus section-level coverage before binding a release profile.",
+        "risk_role": "Product and QA",
+        "question": "Which candidate clause, API and execution-path allocations belong to the reviewed R1 scope?",
+        "evidence": [
+          {
+            "path": "evidence/p1-parent-alignment/README.md",
+            "sha256": "edfafedc10fe764acbf59a08336108dbe297ea2810eb4c3291431e0defa38b3a"
+          },
+          {
+            "path": "evidence/p1-rc01-crosswalk/README.md",
+            "sha256": "5437f9b4045982045666284e4b036b7543f5cec133da22982632854fc452146d"
+          },
+          {
+            "path": "requirements/P1_SRS_CLAUSE_REVIEW.md",
+            "sha256": "1ccfbaf42d59c7e6f174622f3a56868f65f0a92f075e2c5ae72722d371a2fc98"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-010",
+      "proposal": {
+        "rationale": "Defer resolver and compatibility acceptance pending isolated reproducibility and version-policy evidence.",
+        "alternatives": "Review fixed local resolution and broader compatibility behavior against the approved profile.",
+        "risk_role": "Toolchain and release",
+        "question": "Which resolver, compatibility and reproducibility contract should apply to the approved package profile?",
+        "evidence": [
+          {
+            "path": "docs/P1_OFFLINE_COVERAGE.md",
+            "sha256": "42cdc063937f21efb895dd0fcc52c33de480790071ed012da8cf9e25ea5a879c"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-011",
+      "proposal": {
+        "rationale": "Defer performance acceptance until prospective gate and protocol agree.",
+        "alternatives": "Resolve descriptive versus gated P99 and the empty PERF requirement binding. Require calibrated results and approved Loop MIR scope.",
+        "risk_role": "Performance and QA",
+        "question": "Which prospective performance requirements, thresholds and host policies should enter the gate?",
+        "evidence": [
+          {
+            "path": "docs/P1_MEASUREMENT_SCOPE.md",
+            "sha256": "1059295ad696598a2f3caf1d25fc3d37d03b8b29279f98a3d508071f654e065a"
+          },
+          {
+            "path": "evidence/p1-perf-threshold-exactness/README.md",
+            "sha256": "5eefaf57061c903379740968e8228cde4085adb313eb82147cbec9fbe36dc710"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    },
+    {
+      "id": "ADR-012",
+      "proposal": {
+        "rationale": "Review the single-thread R1 versus R8 worker boundary under SCOPE-CON.",
+        "alternatives": "User API rejection is observed. Provider-worker isolation and managed-heap separation still need scoped evidence.",
+        "risk_role": "Security and runtime",
+        "question": "Which observations support the R1 single-thread boundary, and when does provider-worker isolation apply?",
+        "evidence": [
+          {
+            "path": "evidence/p1-con001-coverage-trial/README.md",
+            "sha256": "6886920f9c30be422743b37249b5d51db9634378f324e5597d2223b09e454927"
+          },
+          {
+            "path": "evidence/p1-provider-applicability/README.md",
+            "sha256": "acd5751e0e4cc4ab0f8cb0594fa8623ae61df4d02c0009c25c2939955f8b9db9"
+          }
+        ]
+      },
+      "decision": {
+        "disposition": null,
+        "profile_scope": null,
+        "rationale": null,
+        "alternatives": null,
+        "risk_owner": null,
+        "reviewer": null
+      }
+    }
+  ]
+}
