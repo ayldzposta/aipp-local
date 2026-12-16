@@ -1,0 +1,26 @@
++ python3 evidence/p1-review-return/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --preflight
+{"binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4", "gate": "APPROVAL BLOCKED", "expected_assignments": 33, "verified_statements": 0, "completed_criteria": []}
+missing_assignments= 33
+exit=0
++ python3 evidence/p1-review-return/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119.zip --preflight
+migration preflight exit 3: {"intake": "INVALID", "reason": "migration archive SHA-256 mismatch"}
+exit=1
++ python3 evidence/p1-review-return/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip
+usage: check.py [-h] --archive ARCHIVE [--preflight] [--registry REGISTRY]
+                [--registry-pin REGISTRY_PIN] [--approvals APPROVALS]
+check.py: error: use --preflight or provide --registry, --registry-pin and --approvals
+exit=2
++ python3 evidence/p1-review-return/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --registry /tmp/p1-review-return-controls-n69iytvb/invalid-registry.json --registry-pin 0000000000000000000000000000000000000000000000000000000000000000 --approvals /tmp/p1-review-return-controls-n69iytvb/control-records.json
+{"intake": "INVALID", "reason": "trust registry pin mismatch"}
+exit=1
++ python3 evidence/p1-review-return/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --registry /tmp/p1-review-return-controls-n69iytvb/invalid-registry.json --registry-pin 0000000000000000000000000000000000000000000000000000000000000000 --approvals /tmp/p1-review-return-controls-n69iytvb/control-records.json
+statement outside the first batch: ('release:R1', 'OWNER')
+exit=1
++ python3 evidence/p1-review-return/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --registry /tmp/p1-review-return-controls-n69iytvb/invalid-registry.json --registry-pin 0000000000000000000000000000000000000000000000000000000000000000 --approvals /tmp/p1-review-return-controls-n69iytvb/control-records.json
+duplicate statement: ('criterion:FR-001-B', 'QA')
+exit=1
++ python3 evidence/p1-review-return/check.py --archive /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip --registry /tmp/p1-review-return-controls-n69iytvb/invalid-registry.json --registry-pin 0000000000000000000000000000000000000000000000000000000000000000 --approvals /tmp/p1-review-return-controls-n69iytvb/control-records.json
+statement outside the first batch: ('criterion:FR-001-B', 'QA')
+exit=1
+No signature fixtures were generated.
+review_return_controls_exit=0 tee_exit=0
