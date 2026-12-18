@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [LIB-001 cleanup replay](evidence/p1-lib001-cleanup-output/README.md) observes different interpreter and MIR cleanup behavior after a one-shot writer failure. The owner form records both policy choices for `RUN005`, output bytes and deferred actions. Four sink cases and 17 existing tests passed.
+
 The [QG-10 scope coverage trial](evidence/p1-qg10-scope-coverage/README.md) verified 34 CLI outcomes and 30 missing-observation controls for the four candidate fixture sets. Substituting the literal `abs(-3)` or the registered `42` sample into the LIB-008 exact-result group leaves it incomplete. The owner scope decision and independent review remain pending.
 
 The [QG-10 intrinsic name replay](evidence/p1-qg10-name-binding/README.md) verifies 48 CLI outcomes for declaration rejection, legal local names and non-callable local bindings. The owner form records the standalone and linked diagnostic boundary for technical review.

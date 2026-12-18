@@ -71,4 +71,15 @@ R1 profil seçimi ve teknik görüş bekliyor.
 | En az bir varyant zorunlu | R1 grameri ve mevcut ret tanısı için açık kapsam kararı, normatif metin değişikliği yetkisi ve onaylı negatif örnek. |
 | Boş enum kabul edilir | Boş türün R1 anlamı, derleyici düzeltme yetkisi ve kabul örneği. |
 
-SYN-002 kapsam kararı ve teknik görüş bekliyor. İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
+SYN-002 kapsam kararı ve teknik görüş bekliyor.
+
+## 7. LIB-001 / ERR-003 çıktı hatası ve `defer`
+
+Tek bir yazma isteği reddedilip sonraki yazmalara izin verildiğinde yorumlayıcı iki bekleyen `defer` bloğunu çalıştırıyor. Genel ve izlenen MIR, iki kaydı iptal ederek duruyor. İki yol `RUN005` veriyor. Çıktı baytları, tanı metni ve kaynak konumu farklı. [Karşılaştırmalı yürütme kanıtı](../evidence/p1-lib001-cleanup-output/README.md)
+
+| Seçenek | Kabul ölçütü |
+|---|---|
+| `RUN005` sonrasında `defer` çalışır | Bekleyen blokların çalışma sırası, dış etkileri, ikinci hata ve önceden yazılmış baytların davranışı tanımlanır. |
+| `RUN005` sonrasında yürütme hemen durur | Bekleyen bloklar çalışmaz. Önceden yazılmış baytlar ve dönen tanı açıkça tanımlanır. |
+
+Teknik inceleme ret sonrasındaki davranışı, tam tanıyı ve uygulanacak yürütme yollarını belirlemeli. Sonraki davranış değişikliği açık yetki gerektirir. İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
