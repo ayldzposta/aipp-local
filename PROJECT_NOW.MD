@@ -33,6 +33,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topi
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [FR-007-A nominal coverage trial](evidence/p1-fr007-nominal-coverage/README.md) confirms field output and enum type directly in HIR and MIR, including a payloadless boundary and a wrong-nominal rejection. The local mapping is unsigned PARTIAL; four removal controls and 19 Rust tests passed.
+
 The [FR-003-A and FR-004-A binding replay](evidence/p1-fr003-fr004-binding-coverage/README.md) adds two complete local candidate mappings for inference and mutable assignment. Fourteen CLI outcomes, fourteen removal controls and twenty Rust tests passed. Both mappings require technical review and remain unsigned PARTIAL.
 
 The [FR-002-A typed binding replay](evidence/p1-fr002-typed-binding/README.md) observes Int directly in typed HIR and verified MIR for the registered initializer, and checks an adjacent upper literal pair. The local coverage trial is complete and unsigned PARTIAL. The three removal controls and 20 Rust tests passed.

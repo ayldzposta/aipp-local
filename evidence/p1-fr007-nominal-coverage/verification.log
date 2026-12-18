@@ -1,0 +1,52 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+ebeaaf15e461d2e01096bc2534b028854b99a440
+exit=0
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr007-nominal-coverage/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-fr007-nominal-avdn5w8t/probe
+exit=0
++ /tmp/p1-fr007-nominal-avdn5w8t/probe
+variant=E.B(1) hir_type=E mir_type=E payload_count=1 field_stdout=1\n
+variant=E.A hir_type=E mir_type=E payload_count=0 field_stdout=1\n
+distinct_nominal=F expected=E code=SEM003 span=52..58 stdout_empty=true
+exit=0
++ cargo test --locked --offline --test aggregates --test mir_cleanup
+    Finished test [unoptimized + debuginfo] target(s) in 0.02s
+     Running tests/aggregates.rs (target/debug/deps/aggregates-feec14016a9904e8)
+
+running 9 tests
+test mismatch ... ok
+test enum_context ... ok
+test nested_generic_function ... ok
+test contextual_record ... ok
+test enum_missing_context ... ok
+test enum_mismatch ... ok
+test inferred_record ... ok
+test concrete_layouts ... ok
+test repeated_parameter ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test invalid_field_layout ... ok
+test defer_result ... ok
+test defer_return ... ok
+test defer_scope ... ok
+test defer_lifo ... ok
+test defer_capture ... ok
+test invalid_enum_layout ... ok
+test defer_loop ... ok
+test invalid_record_layout ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+exit=0
+gate_binding=5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4 gate_exit=2
+FR-007-A candidate_complete=true unsigned=PARTIAL removal_controls=4
