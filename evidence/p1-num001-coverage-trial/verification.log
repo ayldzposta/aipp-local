@@ -1,0 +1,89 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ git rev-parse HEAD
+4bdae860c3a81c293b826babfff41f7c04d2d0fc
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ python3 -u evidence/p1-num001-coverage-trial/replay.py target/debug/aiplus ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+recorded_binding=5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4 gate=APPROVAL BLOCKED exit=2
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [+above-half: 1e-6176d / 0.6666666666666666666666666666666666d]
+exit=0 expected=2E-6176 twice=2E-6176 stdout=b'2e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [+above-half: 1e-6176d / 0.6666666666666666666666666666666666d]
+exit=0 expected=2E-6176 twice=2E-6176 stdout=b'2e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [+half: 3e-6176d / 2d]
+exit=0 expected=2E-6176 twice=2E-6176 stdout=b'2e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [+half: 3e-6176d / 2d]
+exit=0 expected=2E-6176 twice=2E-6176 stdout=b'2e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [+below-half: 1e-6176d / 0.6666666666666666666666666666666667d]
+exit=0 expected=1E-6176 twice=2E-6176 stdout=b'1e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [+below-half: 1e-6176d / 0.6666666666666666666666666666666667d]
+exit=0 expected=1E-6176 twice=2E-6176 stdout=b'1e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [-above-half: (0d - 1e-6176d) / 0.6666666666666666666666666666666666d]
+exit=0 expected=-2E-6176 twice=-2E-6176 stdout=b'-2e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [-above-half: (0d - 1e-6176d) / 0.6666666666666666666666666666666666d]
+exit=0 expected=-2E-6176 twice=-2E-6176 stdout=b'-2e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [-half: (0d - 3e-6176d) / 2d]
+exit=0 expected=-2E-6176 twice=-2E-6176 stdout=b'-2e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [-half: (0d - 3e-6176d) / 2d]
+exit=0 expected=-2E-6176 twice=-2E-6176 stdout=b'-2e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [-below-half: (0d - 1e-6176d) / 0.6666666666666666666666666666666667d]
+exit=0 expected=-1E-6176 twice=-2E-6176 stdout=b'-1e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-single-rounding-_lrhjeok/case.aipp [-below-half: (0d - 1e-6176d) / 0.6666666666666666666666666666666667d]
+exit=0 expected=-1E-6176 twice=-2E-6176 stdout=b'-1e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-num001-range-n2aif_14/max-finite.aipp
+exit=0 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-num001-range-n2aif_14/max-finite.aipp
+exit=0 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-num001-range-n2aif_14/normal-minimum.aipp
+exit=0 stdout=b'1e-6143\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-num001-range-n2aif_14/normal-minimum.aipp
+exit=0 stdout=b'1e-6143\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-num001-range-n2aif_14/subnormal-minimum.aipp
+exit=0 stdout=b'1e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-num001-range-n2aif_14/subnormal-minimum.aipp
+exit=0 stdout=b'1e-6176\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-num001-range-n2aif_14/rounds-to-zero.aipp
+exit=0 stdout=b'0\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-num001-range-n2aif_14/rounds-to-zero.aipp
+exit=0 stdout=b'0\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-num001-range-n2aif_14/out-of-range.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..23: RUN002: decimal range exceeded\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-num001-range-n2aif_14/out-of-range.aipp
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-num001-range-n2aif_14/output-before-failure.aipp
+exit=1 stdout=b'7\n' stderr=b'<source>:25..32: RUN002: decimal range exceeded\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-num001-range-n2aif_14/output-before-failure.aipp
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-num001-range-n2aif_14/untaken-branch.aipp
+exit=0 stdout=b'7\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-num001-range-n2aif_14/untaken-branch.aipp
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+nan-name run exit=1 stdout=b'' stderr=b'<source>:24..27: SEM001: undefined name\n'
+nan-name run-mir exit=1 stdout=b'' stderr=b'<source>:24..27: SEM001: undefined name\n'
+infinity-name run exit=1 stdout=b'' stderr=b'<source>:24..32: SEM001: undefined name\n'
+infinity-name run-mir exit=1 stdout=b'' stderr=b'<source>:24..32: SEM001: undefined name\n'
+decimal-plus-float run exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
+decimal-plus-float run-mir exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
+float-plus-decimal run exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
+float-plus-decimal run-mir exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
+decimal-times-float run exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
+decimal-times-float run-mir exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
+decimal-plus-int run exit=1 stdout=b'' stderr=b'<source>:16..22: SEM003: operand types differ\n'
+decimal-plus-int run-mir exit=1 stdout=b'' stderr=b'<source>:16..22: SEM003: operand types differ\n'
+int-max run exit=0 stdout=b'9223372036854775807\n' stderr=b''
+int-max run-mir exit=0 stdout=b'9223372036854775807\n' stderr=b''
+int-min run exit=0 stdout=b'-9223372036854775808\n' stderr=b''
+int-min run-mir exit=0 stdout=b'-9223372036854775808\n' stderr=b''
+int-first run exit=0 stdout=b'9223372036854775807\n' stderr=b''
+int-first run-mir exit=0 stdout=b'9223372036854775807\n' stderr=b''
+fractional-product run exit=0 stdout=b'23058430092136939517.5\n' stderr=b''
+fractional-product run-mir exit=0 stdout=b'23058430092136939517.5\n' stderr=b''
+NUM-001-01 candidate_complete=False missing=['negative'] unsigned=PARTIAL removal_controls=0
+NUM-001-02 candidate_complete=False missing=['negative'] unsigned=PARTIAL removal_controls=0
+NUM-001-03 candidate_complete=True missing=[] unsigned=PARTIAL removal_controls=4
+NUM-001-04 candidate_complete=True missing=[] unsigned=PARTIAL removal_controls=6
++ printf 'verification_exit=0\n'
+verification_exit=0
