@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [cleanup collection replay](evidence/p1-fr015-cleanup-safepoint/README.md) observed a real periodic MIR collection during a suspended return in all five Full Gate configurations. Caller and return roots survived and the missing-return-root control was rejected. This is bounded candidate evidence for FR-015-A and PO-03.
+
 The [SYN-002 list boundary replay](evidence/p1-syn002-list-boundaries/README.md) records 48 CLI outcomes and a grammar discrepancy for empty enums. The EBNF permits an omitted variant list and the parser requires a variant. The owner form records the two choices for resolving the clause and its fixture.
 
 The [SYN-003 coalescing replay](evidence/p1-syn003-coalesce-associativity/README.md) verifies right-associative parse structure, left-to-right short-circuit effects and exact rejection spans for explicit left grouping. Three executions, three semantic controls and 24 existing tests passed. The candidate clause mapping remains open under QG-15.

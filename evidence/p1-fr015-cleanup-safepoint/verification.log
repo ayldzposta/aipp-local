@@ -1,0 +1,97 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+a05fee0bc431623e352e464603e1fd6aca8bd9dd
+exit=0
+config=default
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-cleanup-safepoint/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+exit=0
++ /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+periodic_cleanup_sequence=255 frame_depth=2 total_events=1
+caller=Handle(1) cleanup_unused=Handle(2) return_payload=Handle(3) roots_and_survivors=3
+missing_payload_rejected=true general_output_matches=true terminal=Finished
+exit=0
+config=arena
++ cargo build --locked --offline --features arena-backend --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-cleanup-safepoint/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+exit=0
++ /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+periodic_cleanup_sequence=255 frame_depth=2 total_events=1
+caller=Handle(Key { owner: 1, index: 0, generation: 1 }) cleanup_unused=Handle(Key { owner: 1, index: 1, generation: 1 }) return_payload=Handle(Key { owner: 1, index: 2, generation: 1 }) roots_and_survivors=3
+missing_payload_rejected=true general_output_matches=true terminal=Finished
+exit=0
+config=reserve
++ cargo build --locked --offline --features experimental-reserve --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-cleanup-safepoint/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+exit=0
++ /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+periodic_cleanup_sequence=255 frame_depth=2 total_events=1
+caller=Handle(Key { owner: 1, index: 0, generation: 1 }) cleanup_unused=Handle(Key { owner: 1, index: 1, generation: 1 }) return_payload=Handle(Key { owner: 1, index: 2, generation: 1 }) roots_and_survivors=3
+missing_payload_rejected=true general_output_matches=true terminal=Finished
+exit=0
+config=all_dead
++ cargo build --locked --offline --features experimental-all-dead --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-cleanup-safepoint/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+exit=0
++ /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+periodic_cleanup_sequence=255 frame_depth=2 total_events=1
+caller=Handle(Key { owner: 1, index: 0, generation: 1 }) cleanup_unused=Handle(Key { owner: 1, index: 1, generation: 1 }) return_payload=Handle(Key { owner: 1, index: 2, generation: 1 }) roots_and_survivors=3
+missing_payload_rejected=true general_output_matches=true terminal=Finished
+exit=0
+config=combined
++ cargo build --locked --offline --features experimental-reserve,experimental-all-dead --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-cleanup-safepoint/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+exit=0
++ /tmp/p1-cleanup-safepoint-qam9g_sl/probe
+periodic_cleanup_sequence=255 frame_depth=2 total_events=1
+caller=Handle(Key { owner: 1, index: 0, generation: 1 }) cleanup_unused=Handle(Key { owner: 1, index: 1, generation: 1 }) return_payload=Handle(Key { owner: 1, index: 2, generation: 1 }) roots_and_survivors=3
+missing_payload_rejected=true general_output_matches=true terminal=Finished
+exit=0
++ cargo test --locked --offline --test uro2972572 --test mir_cleanup
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.77s
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test invalid_field_layout ... ok
+test invalid_enum_layout ... ok
+test defer_return ... ok
+test defer_lifo ... ok
+test defer_capture ... ok
+test defer_scope ... ok
+test defer_loop ... ok
+test defer_result ... ok
+test invalid_record_layout ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/uro2972572.rs (target/debug/deps/uro2972572-cddd796e68ad8bbe)
+
+running 10 tests
+test dangling_and_stale ... ok
+test cyclic_heap_matrix ... ok
+test coordinated_payload_substitution ... ok
+test suspended_payload_cleanup ... ok
+test same_length_frame_substitution ... ok
+test edge_omission ... ok
+test coordinated_root_graph ... ok
+test temporary_contract ... ok
+test duplicate_graph ... ok
+test exact_periodic ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+exit=0
