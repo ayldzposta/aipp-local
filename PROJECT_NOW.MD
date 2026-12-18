@@ -33,6 +33,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topi
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [FR-014 module boundary trial](evidence/p1-fr014-module-coverage/README.md) compares the same module bytes reached through in-root and out-of-root symlinks, and checks a missing export separately. Both candidate mappings are unsigned PARTIAL. Twelve CLI outcomes, seventeen removal controls and eleven Rust tests passed.
+
 The [FR-013 Result coverage trial](evidence/p1-fr013-result-coverage/README.md) verifies nested Ok continuation and Err propagation. Both candidate mappings are unsigned PARTIAL. FR-013-B still needs an approved oracle for the returned Err under the applicable profile. Twelve CLI outcomes, twelve removal controls and twenty Rust tests passed.
 
 The [FR-012-A exact fallback trial](evidence/p1-fr012-coalesce-coverage/README.md) verifies the required `3` result directly, plus type rejection and the evaluated versus skipped fallback. Its complete local mapping is unsigned PARTIAL. Ten CLI outcomes, eight removal controls and twenty Rust tests passed.
