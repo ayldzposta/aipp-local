@@ -1,0 +1,71 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ git rev-parse HEAD
+0172199825f0d10d5a54dbc862a6e4aa68f2e275
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.04s
++ python3 -u evidence/p1-fr013-result-coverage/replay.py target/debug/aiplus ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+gate_binding=5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4 gate_exit=2
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [result_try_ok]
+exit=0 stdout=b'7\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [result_try_ok]
+exit=0 stdout=b'7\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [result_try_err]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [result_try_err]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [nested-ok]
+exit=0 stdout=b'2\n1\n7\n8\n3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [nested-ok]
+exit=0 stdout=b'2\n1\n7\n8\n3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [nested-err]
+exit=0 stdout=b'2\n1\n3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [nested-err]
+exit=0 stdout=b'2\n1\n3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [non-result-context]
+exit=1 stdout=b'' stderr=b'<source>:55..59: SEM006: incompatible Result propagation\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [non-result-context]
+exit=1 stdout=b'' stderr=b'<source>:55..59: SEM006: incompatible Result propagation\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [incompatible-error]
+exit=1 stdout=b'' stderr=b'<source>:77..81: SEM006: incompatible Result propagation\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-jwf2tjmm/case.aipp [incompatible-error]
+exit=1 stdout=b'' stderr=b'<source>:77..81: SEM006: incompatible Result propagation\n'
+FR-013-A candidate_complete=true unsigned=PARTIAL removal_controls=6
+FR-013-B candidate_complete=true unsigned=PARTIAL removal_controls=6
++ cargo test --locked --offline --test mir_cleanup --test tcr2972575
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test invalid_enum_layout ... ok
+test defer_lifo ... ok
+test defer_result ... ok
+test defer_return ... ok
+test defer_capture ... ok
+test defer_loop ... ok
+test invalid_record_layout ... ok
+test invalid_field_layout ... ok
+test defer_scope ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running tests/tcr2972575.rs (target/debug/deps/tcr2972575-ce8c36a965e912f7)
+
+running 10 tests
+test nested_return_transfer ... ok
+test exact_scalar_transfer ... ok
+test destination_slot_mutation ... ok
+test panic_payload_transfer ... ok
+test interrupted_return_transfer ... ok
+test source_frame_mutation ... ok
+test coordinated_transfer_mutation ... ok
+test cleanup_transfer_isolation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
++ printf 'verification_exit=0\n'
+verification_exit=0
