@@ -1,0 +1,78 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+11a095be614a99ea49cc1229800aff2f1a48a8ea
+exit=0
+config=default
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-handle-coverage/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-fr015-handle-dbo3f3fq/probe
+exit=0
++ /tmp/p1-fr015-handle-dbo3f3fq/probe
+valid-source old-alias=41 current-binding=42 output_matches=true
+host-boundary removed=Handle(7) replacement=Handle(8) parent=Handle(9) prior_edge_preserved=true
+exit=0
++ cargo test --locked --offline --test rcs29722 --test rsc294
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 8.37s
+     Running tests/rcs29722.rs (target/debug/deps/rcs29722-3187e574def7684e)
+
+running 6 tests
+test forged_mir_handle ... ok
+test stale_and_foreign_handles ... ok
+test nested_double_panic ... ok
+test verifier_work_limit ... ok
+test managed_return_survives_cleanup_pressure ... ok
+test propagated_managed_error_survives_cleanup ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/rsc294.rs (target/debug/deps/rsc294-e83e5528bac37516)
+
+running 3 tests
+test byte_budget ... ok
+test heap_cycle_roots ... ok
+test invalid_root_atomic ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit=0
+config=arena
++ cargo build --locked --offline --features arena-backend --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.08s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-handle-coverage/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-fr015-handle-dbo3f3fq/probe
+exit=0
++ /tmp/p1-fr015-handle-dbo3f3fq/probe
+valid-source old-alias=41 current-binding=42 output_matches=true
+host-boundary removed=Handle(Key { owner: 3, index: 0, generation: 1 }) replacement=Handle(Key { owner: 3, index: 0, generation: 2 }) parent=Handle(Key { owner: 3, index: 1, generation: 1 }) prior_edge_preserved=true
+exit=0
++ cargo test --locked --offline --features arena-backend --test rcs29722 --test rsc294
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.98s
+     Running tests/rcs29722.rs (target/debug/deps/rcs29722-72c1a6ee5da1da30)
+
+running 6 tests
+test forged_mir_handle ... ok
+test stale_and_foreign_handles ... ok
+test nested_double_panic ... ok
+test verifier_work_limit ... ok
+test propagated_managed_error_survives_cleanup ... ok
+test managed_return_survives_cleanup_pressure ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running tests/rsc294.rs (target/debug/deps/rsc294-d26d75e0f0727a7d)
+
+running 3 tests
+test byte_budget ... ok
+test heap_cycle_roots ... ok
+test invalid_root_atomic ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit=0
+gate_binding=5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4 gate_exit=2
+FR-015-B candidate_complete=true unsigned=PARTIAL removal_controls=6
