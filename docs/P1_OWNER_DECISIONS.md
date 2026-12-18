@@ -58,4 +58,15 @@ NUM-001-02 negatif örneği için aşama, tanı ve uygulama yetkisi bekliyor. NU
 | Çevrimdışı derleyici profili | Hangi çıktının R1 adayı olduğunu seç. AIR-005-A için profil sınırını ve negatif örnekleri, CON-001-02 için sağlayıcı iş parçacığı yokluğu kanıtını karara bağla. |
 | Sağlayıcı etkin profil | Etkin sağlayıcıyı ve kullanıcıya açık giriş noktasını belirt. Çevrimdışı komutlarda sağlayıcı çağrısının yokluğunu ve etkin sağlayıcı iş parçacıklarının yalıtımını ayrı ayrı doğrula. |
 
-R1 profil seçimi ve teknik görüş bekliyor. İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
+R1 profil seçimi ve teknik görüş bekliyor.
+
+## 6. QG-15 / SYN-002 boş enum sınırı
+
+**Öneri:** R1 `enum` bildiriminde en az bir varyant iste ve yazılı EBNF’yi teknik inceleme sonrasında bu kuralla hizala. Mevcut EBNF varyant listesini isteğe bağlı gösteriyor. `enum E{}` dört CLI yolunda `PAR001` ile reddediliyor. `enum E{A}` ve boş `struct` örnekleri geçiyor. [48 CLI sonucu](../evidence/p1-syn002-list-boundaries/README.md)
+
+| Seçenek | Gerekli kayıt |
+|---|---|
+| En az bir varyant zorunlu | R1 grameri ve mevcut ret tanısı için açık kapsam kararı, normatif metin değişikliği yetkisi ve onaylı negatif örnek. |
+| Boş enum kabul edilir | Boş türün R1 anlamı, derleyici düzeltme yetkisi ve kabul örneği. |
+
+SYN-002 kapsam kararı ve teknik görüş bekliyor. İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)

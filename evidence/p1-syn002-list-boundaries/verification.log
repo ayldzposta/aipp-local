@@ -1,0 +1,159 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ git rev-parse HEAD
+9dede1ec1dc9cbbe3ddcbb972b29720cb4e92f6d
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ python3 -u evidence/p1-syn002-list-boundaries/replay.py target/debug/aiplus
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/member-trailing-commas.aipp [member-trailing-commas]
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/member-trailing-commas.aipp [member-trailing-commas]
+exit=0 stdout=b'semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/member-trailing-commas.aipp [member-trailing-commas]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/member-trailing-commas.aipp [member-trailing-commas]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/member-newlines.aipp [member-newlines]
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/member-newlines.aipp [member-newlines]
+exit=0 stdout=b'semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/member-newlines.aipp [member-newlines]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/member-newlines.aipp [member-newlines]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/call-trailing-comma.aipp [call-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:18..19: PAR001: expected expression\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/call-trailing-comma.aipp [call-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:18..19: PAR001: expected expression\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/call-trailing-comma.aipp [call-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:18..19: PAR001: expected expression\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/call-trailing-comma.aipp [call-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:18..19: PAR001: expected expression\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/parameter-trailing-comma.aipp [parameter-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:11..12: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/parameter-trailing-comma.aipp [parameter-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:11..12: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/parameter-trailing-comma.aipp [parameter-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:11..12: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/parameter-trailing-comma.aipp [parameter-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:11..12: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/generic-trailing-comma.aipp [generic-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:7..8: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/generic-trailing-comma.aipp [generic-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:7..8: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/generic-trailing-comma.aipp [generic-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:7..8: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/generic-trailing-comma.aipp [generic-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:7..8: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/list-trailing-comma.aipp [list-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:19..20: PAR001: expected expression\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/list-trailing-comma.aipp [list-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:19..20: PAR001: expected expression\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/list-trailing-comma.aipp [list-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:19..20: PAR001: expected expression\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/list-trailing-comma.aipp [list-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:19..20: PAR001: expected expression\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/type-trailing-comma.aipp [type-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:25..26: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/type-trailing-comma.aipp [type-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:25..26: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/type-trailing-comma.aipp [type-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:25..26: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/type-trailing-comma.aipp [type-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:25..26: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/enum-payload-trailing-comma.aipp [enum-payload-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:13..14: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/enum-payload-trailing-comma.aipp [enum-payload-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:13..14: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/enum-payload-trailing-comma.aipp [enum-payload-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:13..14: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/enum-payload-trailing-comma.aipp [enum-payload-trailing-comma]
+exit=1 stdout=b'' stderr=b'<source>:13..14: PAR001: expected identifier\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/enum-empty-payload.aipp [enum-empty-payload]
+exit=1 stdout=b'' stderr=b'<source>:9..10: PAR001: expected payload type\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/enum-empty-payload.aipp [enum-empty-payload]
+exit=1 stdout=b'' stderr=b'<source>:9..10: PAR001: expected payload type\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/enum-empty-payload.aipp [enum-empty-payload]
+exit=1 stdout=b'' stderr=b'<source>:9..10: PAR001: expected payload type\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/enum-empty-payload.aipp [enum-empty-payload]
+exit=1 stdout=b'' stderr=b'<source>:9..10: PAR001: expected payload type\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/enum-empty.aipp [enum-empty]
+exit=1 stdout=b'' stderr=b'<source>:8..9: PAR001: expected enum variant\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/enum-empty.aipp [enum-empty]
+exit=1 stdout=b'' stderr=b'<source>:8..9: PAR001: expected enum variant\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/enum-empty.aipp [enum-empty]
+exit=1 stdout=b'' stderr=b'<source>:8..9: PAR001: expected enum variant\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/enum-empty.aipp [enum-empty]
+exit=1 stdout=b'' stderr=b'<source>:8..9: PAR001: expected enum variant\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/enum-single-variant.aipp [enum-single-variant]
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/enum-single-variant.aipp [enum-single-variant]
+exit=0 stdout=b'semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/enum-single-variant.aipp [enum-single-variant]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/enum-single-variant.aipp [enum-single-variant]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-syn002-lists-35r0pb6j/struct-empty.aipp [struct-empty]
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-syn002-lists-35r0pb6j/struct-empty.aipp [struct-empty]
+exit=0 stdout=b'semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-syn002-lists-35r0pb6j/struct-empty.aipp [struct-empty]
+exit=0 stdout=b'3\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-syn002-lists-35r0pb6j/struct-empty.aipp [struct-empty]
+exit=0 stdout=b'3\n' stderr=b''
++ cargo test --locked --offline --test parser --test core_closure --test mir
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.73s
+     Running tests/core_closure.rs (target/debug/deps/core_closure-b94f76f11816f80c)
+
+running 8 tests
+test missing_rewrite ... ok
+test duplicate_signature ... ok
+test layout_closure ... ok
+test symbolic_body ... ok
+test recursive_layout ... ok
+test wrong_argument ... ok
+test wrong_return ... ok
+test nested_concrete ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir.rs (target/debug/deps/mir-a1e307087561033a)
+
+running 18 tests
+test bad_target ... ok
+test bad_type ... ok
+test invalid_call_target ... ok
+test invalid_return_type ... ok
+test explicit_unit ... ok
+test factorial ... ok
+test missing_terminator ... ok
+test overflow ... ok
+test recursive_depth_limit ... ok
+test uninitialized_join ... ok
+test unsupported ... ok
+test verifier_limit ... ok
+test short_circuit ... ok
+test scalar_calls ... ok
+test equivalence ... ok
+test mutual_recursion ... ok
+test source_span ... ok
+test scalar_generic ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/parser.rs (target/debug/deps/parser-bc83611cb019d259)
+
+running 6 tests
+test precedence ... ok
+test invalid ... ok
+test right_assoc ... ok
+test syntax_not_types ... ok
+test valid ... ok
+test nesting_limit ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ printf 'verification_exit=0\n'
+verification_exit=0
