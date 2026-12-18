@@ -33,6 +33,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topi
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [FR-018-A UTF-8 trial](evidence/p1-fr018-utf8-coverage/README.md) confirms the registered two-byte example, exact rejection after corrupting its continuation byte, and the one-to-four-byte width boundaries. Six CLI outcomes, six removal controls and 22 Rust tests passed. The local mapping remains unsigned PARTIAL.
+
 The [FR-016 index coverage trial](evidence/p1-fr016-index-coverage/README.md) verifies the exact singleton fixtures, adjacent and empty boundaries, and cleanup after index panic. Both local mappings remain unsigned PARTIAL. Eighteen CLI outcomes, sixteen removal controls and twenty-eight Rust tests passed.
 
 The [FR-015-B lifetime trial](evidence/p1-fr015-handle-coverage/README.md) verifies valid source alias behavior and refusal of an edge update using a retired handle on both collector backends. Four candidate observations, six removal controls and 18 Rust test executions passed. The local mapping remains unsigned PARTIAL.

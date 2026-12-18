@@ -1,0 +1,60 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ git rev-parse HEAD
+497f625e572302fde56a53ffa6304173e527520d
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
++ python3 -u evidence/p1-fr018-utf8-coverage/replay.py target/debug/aiplus ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+gate_binding=5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4 gate_exit=2
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-fr018-utf8-wyj9k4yy/case.aipp [registered-e-acute]
+exit=0 stdout=b'2\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-fr018-utf8-wyj9k4yy/case.aipp [registered-e-acute]
+exit=0 stdout=b'2\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-fr018-utf8-wyj9k4yy/case.aipp [same-literal-invalid-continuation]
+exit=1 stdout=b'' stderr=b'<source>:29..30: LEX001: invalid UTF-8\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-fr018-utf8-wyj9k4yy/case.aipp [same-literal-invalid-continuation]
+exit=1 stdout=b'' stderr=b'<source>:29..30: LEX001: invalid UTF-8\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-fr018-utf8-wyj9k4yy/case.aipp [width-transition]
+exit=0 stdout=b'1\n2\n2\n3\n3\n4\n4\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-fr018-utf8-wyj9k4yy/case.aipp [width-transition]
+exit=0 stdout=b'1\n2\n2\n3\n3\n4\n4\n' stderr=b''
+FR-018-A candidate_complete=true unsigned=PARTIAL removal_controls=6
++ cargo test --locked --offline --test lexer --test stdlib
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/lexer.rs (target/debug/deps/lexer-d2a452aedaceda6a)
+
+running 15 tests
+test bad_escape ... ok
+test bad_string ... ok
+test block ... ok
+test comments ... ok
+test crlf ... ok
+test continuation ... ok
+test empty ... ok
+test explicit ... ok
+test invalid_utf8 ... ok
+test grouping ... ok
+test keywords ... ok
+test longest ... ok
+test unicode ... ok
+test unicode_id ... ok
+test numeric_kinds ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stdlib.rs (target/debug/deps/stdlib-d7ab222ccc5c3da7)
+
+running 7 tests
+test assertion ... ok
+test strings ... ok
+test bad_types ... ok
+test example ... ok
+test lists ... ok
+test panic ... ok
+test math ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ printf 'verification_exit=0\n'
+verification_exit=0
