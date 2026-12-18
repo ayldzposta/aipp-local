@@ -21,7 +21,7 @@
 | Production approval | BLOCKED |
 
 ## Pending dependencies
-The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for narrow P2 scope, QG-10 call spelling and the LIB-008 example. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links the remaining decisions to the P2 starting scope and downstream production obligations.
+The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for narrow P2 scope, QG-10 call spelling, the LIB-008 example and RC-01 Decimal literal rejection. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links the remaining decisions to the P2 starting scope and downstream production obligations.
 
 | Work | Verified evidence | Dependency |
 |---|---|---|
@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [Decimal literal stage replay](evidence/p1-decimal-literal-stage/README.md) locates rejection after semantic checking in both direct and linked CLI paths. All 32 outcomes matched. The owner decision form records the proposed common pre-execution rule for the NUM-001-02 negative fixture.
+
 The [NUM-001 coverage trial](evidence/p1-num001-coverage-trial/README.md) replayed 46 CLI outcomes against the recorded migration binding. Candidate groups for NUM-001-03 and NUM-001-04 satisfy the local coverage predicate. NUM-001-01 and NUM-001-02 still need a negative fixture decision. All four trial results are unsigned PARTIAL.
 
 The [Decimal single-rounding replay](evidence/p1-decimal-single-rounding/README.md) supplies a candidate NUM-001-01 and FR-032-B boundary that distinguishes single from double rounding in both CLI modes. Twelve CLI outcomes and 14 existing Rust tests passed.

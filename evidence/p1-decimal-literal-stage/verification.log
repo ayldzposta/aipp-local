@@ -1,0 +1,74 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ git rev-parse HEAD
+4764242473ef5a13b51df8b006e9615be07c11c9
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ python3 -u evidence/p1-decimal-literal-stage/replay.py target/debug/aiplus
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-decimal-stage-lelrt4mc/main.aipp [finite]
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-decimal-stage-lelrt4mc/main.aipp [finite]
+exit=0 stdout=b'semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-decimal-stage-lelrt4mc/main.aipp [finite]
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus verify-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [finite]
+exit=0 stdout=b'MIR verified\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-stage-lelrt4mc/main.aipp [finite]
+exit=0 stdout=b'1e6144\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-decimal-stage-lelrt4mc/main.aipp [finite]
+exit=0 stdout=b'1e6144\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [finite]
+exit=0 stdout=b'1e6144\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [finite]
+exit=0 stdout=b'1e6144\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-decimal-stage-lelrt4mc/main.aipp [direct]
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-decimal-stage-lelrt4mc/main.aipp [direct]
+exit=0 stdout=b'semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-decimal-stage-lelrt4mc/main.aipp [direct]
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus verify-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [direct]
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-stage-lelrt4mc/main.aipp [direct]
+exit=1 stdout=b'' stderr=b'<source>:16..23: RUN002: decimal range exceeded\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-decimal-stage-lelrt4mc/main.aipp [direct]
+exit=1 stdout=b'' stderr=b'16..23: RUN002: decimal range exceeded\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [direct]
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [direct]
+exit=1 stdout=b'' stderr=b'0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-decimal-stage-lelrt4mc/main.aipp [after-output]
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-decimal-stage-lelrt4mc/main.aipp [after-output]
+exit=0 stdout=b'semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-decimal-stage-lelrt4mc/main.aipp [after-output]
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus verify-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [after-output]
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-stage-lelrt4mc/main.aipp [after-output]
+exit=1 stdout=b'7\n' stderr=b'<source>:25..32: RUN002: decimal range exceeded\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-decimal-stage-lelrt4mc/main.aipp [after-output]
+exit=1 stdout=b'7\n' stderr=b'25..32: RUN002: decimal range exceeded\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [after-output]
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [after-output]
+exit=1 stdout=b'' stderr=b'0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus syntax /tmp/p1-decimal-stage-lelrt4mc/main.aipp [untaken]
+exit=0 stdout=b'syntax OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check /tmp/p1-decimal-stage-lelrt4mc/main.aipp [untaken]
+exit=0 stdout=b'semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-decimal-stage-lelrt4mc/main.aipp [untaken]
+exit=0 stdout=b'project semantic OK\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus verify-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [untaken]
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-decimal-stage-lelrt4mc/main.aipp [untaken]
+exit=0 stdout=b'7\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-decimal-stage-lelrt4mc/main.aipp [untaken]
+exit=0 stdout=b'7\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [untaken]
+exit=1 stdout=b'' stderr=b'<source>:0..0: MIR001: unsupported MIR construct\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-decimal-stage-lelrt4mc/main.aipp [untaken]
+exit=1 stdout=b'' stderr=b'0..0: MIR001: unsupported MIR construct\n'
++ printf 'verification_exit=0\n'
+verification_exit=0

@@ -38,4 +38,15 @@ Proje sahibi kararı ve gerekli yazımlar bekliyor.
 
 Proje sahibi kararı ve geçerli yürütme yolları bekliyor.
 
-Bu kararlar yayın onayı vermez. İlk 11 ölçütün imzaları, ayrı geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
+## 4. RC-01 Decimal literal aralığı
+
+**Öneri:** Aralık dışı Decimal literalı, her iki yürütme yolu için ortak anlamsal denetimde ve literalın kaynak konumunda reddet. Bu kural, geçerli literallarla yapılan aritmetik işlemlerdeki çalışma zamanı taşmasından ayrı değerlendirilir. Mevcut `check` ve `check-project`, `1e6145d` girdisini kabul ediyor. MIR dönüşümü girdiyi erken reddederken yorumlayıcı ancak ifadeye ulaştığında reddediyor. [32 CLI sonucu](../evidence/p1-decimal-literal-stage/README.md)
+
+| Seçenek | Beklenen kabul sonucu |
+|---|---|
+| Yürütme öncesi ret | Doğrudan kullanım, önce çıktı veren program ve çalışmayan dal içindeki literal, ortak kaynak konumuyla reddedilir. Program çıktısı boş kalır. Teknik inceleme tanı kodunu ve metnini belirler. |
+| Değerlendirme sırasında ret | Doğrudan kullanım ve önce çıktı veren program literal değerlendirildiğinde reddedilir. Çalışmayan daldaki literal hata üretmez. MIR yolu için aynı çıktı, tanı ve çıkış kodu gerekir. |
+
+NUM-001-02 negatif örneği için aşama, tanı ve uygulama yetkisi bekliyor. NUM-001-01 için teknik incelemeci ayrıca yuvarlamaya özgü bir negatif örnek veya grubun uygulanabilirliği hakkında gerekçeli görüş vermeli. [NUM-001 kapsam denemesi](../evidence/p1-num001-coverage-trial/README.md)
+
+İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
