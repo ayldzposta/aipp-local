@@ -1,0 +1,43 @@
++ git rev-parse HEAD
+c44539bb12dad2959a10522c6df7f487f20fe0b9
++ python3 -u evidence/p1-ben002-offline-build/replay.py
++ unshare --user --map-root-user --net /usr/bin/python3 -I -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-ben002-offline-build/replay.py /home/kuvars/.rustup/toolchains/1.75.0-x86_64-unknown-linux-gnu/bin/cargo /home/kuvars/.rustup/toolchains/1.75.0-x86_64-unknown-linux-gnu/bin/rustc 'net:[4026531840]' /usr/bin/strace
+namespace=net:[4026532765] host_namespace=net:[4026531840] interfaces=['lo'] ipv4_routes=0
++ /home/kuvars/.rustup/toolchains/1.75.0-x86_64-unknown-linux-gnu/bin/cargo --version
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+exit=0
++ /home/kuvars/.rustup/toolchains/1.75.0-x86_64-unknown-linux-gnu/bin/rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
+build_inputs=31 input_sha256=d7f451dcc4a531fe1022c602ace96f12d938d85c1c351010c8e961ad37aabaaf
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-ben002-offline-w93sx5xg/socket-control.txt /usr/bin/python3 -I -c 'import socket; socket.socket().close()'
+exit=0
+socket_control_observed=true
+build=source-a clean_target=true fresh_cargo_home=true normalized_flags='--remap-path-prefix=/tmp/p1-ben002-offline-w93sx5xg=/aipp-ben002 --remap-path-prefix=/tmp/p1-ben002-offline-w93sx5xg/source-a=/aipp-source'
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-ben002-offline-w93sx5xg/network-source-a.txt /home/kuvars/.rustup/toolchains/1.75.0-x86_64-unknown-linux-gnu/bin/cargo build --locked --offline --release --bin aiplus
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/p1-ben002-offline-w93sx5xg/source-a)
+    Finished release [optimized] target(s) in 27.53s
+exit=0
+network_trace=['467793 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=467794, si_uid=0, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---', '467793 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=467795, si_uid=0, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---', '467793 socketpair(AF_UNIX, SOCK_STREAM, 0, [3, 4]) = 0', '467793 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=467797, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---', '467799 socketpair(AF_UNIX, SOCK_SEQPACKET|SOCK_CLOEXEC, 0, [14, 15]) = 0', '467799 recvfrom(14, "", 8, 0, NULL, NULL) = 0', '467836 --- SIGUSR1 {si_signo=SIGUSR1, si_code=SI_TKILL, si_pid=467800, si_uid=0} ---', '467799 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=467800, si_uid=0, si_status=0, si_utime=3839 /* 38.39 s */, si_stime=46 /* 0.46 s */} ---', '467901 socketpair(AF_UNIX, SOCK_SEQPACKET|SOCK_CLOEXEC, 0, [14, 15]) = 0', '467901 recvfrom(14, "", 8, 0, NULL, NULL) = 0', '467904 --- SIGUSR1 {si_signo=SIGUSR1, si_code=SI_TKILL, si_pid=467902, si_uid=0} ---', '467903 socketpair(AF_UNIX, SOCK_SEQPACKET|SOCK_CLOEXEC, 0, [11, 12]) = 0', '467903 recvfrom(11, "", 8, 0, NULL, NULL) = 0', '467964 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=467965, si_uid=0, si_status=0, si_utime=17 /* 0.17 s */, si_stime=26 /* 0.26 s */} ---', '467963 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=467964, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---', '467903 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=467963, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---', '467901 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=467902, si_uid=0, si_status=0, si_utime=775 /* 7.75 s */, si_stime=16 /* 0.16 s */} ---', '467798 --- SIGUSR1 {si_signo=SIGUSR1, si_code=SI_TKILL, si_pid=467793, si_uid=0} ---']
+Traceback (most recent call last):
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-ben002-offline-build/replay.py", line 86, in <module>
+    isolated(*sys.argv[1:])
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-ben002-offline-build/replay.py", line 71, in isolated
+    left, right = (build(parent, name, snapshot, cargo, rustc, strace)
+    ^^^^^^^^^^^
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-ben002-offline-build/replay.py", line 71, in <genexpr>
+    left, right = (build(parent, name, snapshot, cargo, rustc, strace)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-ben002-offline-build/replay.py", line 45, in build
+    assert not events
+           ^^^^^^^^^^
+AssertionError
+exit=1
+Traceback (most recent call last):
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-ben002-offline-build/replay.py", line 83, in <module>
+    execute(["unshare", "--user", "--map-root-user", "--net", sys.executable, "-I", "-u",
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-ben002-offline-build/replay.py", line 24, in execute
+    result.check_returncode()
+  File "/usr/lib/python3.12/subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '['unshare', '--user', '--map-root-user', '--net', '/usr/bin/python3', '-I', '-u', PosixPath('/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-ben002-offline-build/replay.py'), '/home/kuvars/.rustup/toolchains/1.75.0-x86_64-unknown-linux-gnu/bin/cargo', '/home/kuvars/.rustup/toolchains/1.75.0-x86_64-unknown-linux-gnu/bin/rustc', 'net:[4026531840]', '/usr/bin/strace']' returned non-zero exit status 1.
