@@ -33,6 +33,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topi
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [FR-002-A typed binding replay](evidence/p1-fr002-typed-binding/README.md) observes Int directly in typed HIR and verified MIR for the registered initializer, and checks an adjacent upper literal pair. The local coverage trial is complete and unsigned PARTIAL. The three removal controls and 20 Rust tests passed.
+
 The [NFR-020 candidate coverage trial](evidence/p1-nfr020-coverage-trial/README.md) verifies the four offline locked-dependency outcomes and completes both proposed group mappings in memory. Six missing-observation controls and 22 existing gate tests passed. Fixture registration and signed review remain open.
 
 The [locked dependency replay](evidence/p1-locked-dependency-offline/README.md) verifies correct, missing, modified and restored states under the same pinned lock and network isolation. The negative cases launch no compiler and the restored state passes. Four wrapper tests passed. AIR-005-B and NFR-020 fixture decisions remain pending.
