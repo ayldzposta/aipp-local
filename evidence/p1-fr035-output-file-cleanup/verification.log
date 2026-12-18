@@ -1,0 +1,60 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+9cdc84d6a29a25925ea658275542b6dc46854a4d
+exit=0
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr035-output-file-cleanup/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-fr035-output-file-ewngg8hr/probe
+exit=0
++ /tmp/p1-fr035-output-file-ewngg8hr/probe /tmp/p1-fr035-output-file-ewngg8hr/data.txt
+mode=interpreter fail_first=false output="body\nbefore\nafter\ndone\n" descriptor_counts=[("body\n", 1), ("before\n", 1), ("after\n", 0), ("done\n", 0)] error=None descriptors_after=0
+mode=mir fail_first=false output="body\nbefore\nafter\ndone\n" descriptor_counts=[("body\n", 1), ("before\n", 1), ("after\n", 0), ("done\n", 0)] error=None descriptors_after=0
+mode=interpreter fail_first=true output="before\nafter\n" descriptor_counts=[("before\n", 1), ("after\n", 0)] error=Some(Diagnostic { code: "RUN005", start: 134, end: 147, message: "output failed" }) descriptors_after=0
+mode=mir fail_first=true output="" descriptor_counts=[] error=Some(Diagnostic { code: "RUN005", start: 0, end: 0, message: "output failure" }) descriptors_after=0
+exit=0
++ cargo test --locked --offline --test fsa283 --test ecf284 --test mir_cleanup
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree)
+    Finished test [unoptimized + debuginfo] target(s) in 1.99s
+     Running tests/ecf284.rs (target/debug/deps/ecf284-81a26d485a1c148e)
+
+running 6 tests
+test graph_panic_edge ... ok
+test nested_cleanup ... ok
+test cleanup_calls ... ok
+test reject_outer_pop ... ok
+test budget_end_to_end ... ok
+test recursive_unwind ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/fsa283.rs (target/debug/deps/fsa283-0ef1ec3148ded4f9)
+
+running 5 tests
+test invalid ... ok
+test local_state ... ok
+test scoped_budget ... ok
+test overwrite ... ok
+test join ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test invalid_field_layout ... ok
+test defer_capture ... ok
+test defer_loop ... ok
+test defer_return ... ok
+test invalid_enum_layout ... ok
+test invalid_record_layout ... ok
+test defer_lifo ... ok
+test defer_scope ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+exit=0

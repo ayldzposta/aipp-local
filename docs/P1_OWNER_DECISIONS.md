@@ -77,6 +77,8 @@ SYN-002 kapsam kararı ve teknik görüş bekliyor.
 
 Tek bir yazma isteği reddedilip sonraki yazmalara izin verildiğinde yorumlayıcı iki bekleyen `defer` bloğunu çalıştırıyor. Genel ve izlenen MIR, iki kaydı iptal ederek duruyor. İki yol `RUN005` veriyor. Çıktı baytları, tanı metni ve kaynak konumu farklı. [Karşılaştırmalı yürütme kanıtı](../evidence/p1-lib001-cleanup-output/README.md)
 
+Dosya denemesinde iki yürütücü de dönüşte dosya tanıtıcısını serbest bıraktı. Yazma hatası sonrası açık `file_close` adımı, yalnızca yorumlayıcıda `defer` işaretleri arasında gözlendi. Kabul ölçütü, dil düzeyindeki temizleme ile dönüşteki işletim sistemi durumunu ayrı ayrı ölçmeli. [Dosya tanıtıcısı kanıtı](../evidence/p1-fr035-output-file-cleanup/README.md)
+
 | Seçenek | Kabul ölçütü |
 |---|---|
 | `RUN005` sonrasında `defer` çalışır | Bekleyen blokların çalışma sırası, dış etkileri, ikinci hata ve önceden yazılmış baytların davranışı tanımlanır. |
