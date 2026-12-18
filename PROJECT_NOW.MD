@@ -15,13 +15,14 @@
 | Fresh P1 regression | 780 Rust tests, 3 PRP Python tests, 169 extended Lean axiom records, and source, evidence, and freeze integrity checks passed. See the [regression package](evidence/p1-regression-refresh/README.md). |
 | Current bound R1 gate | Exit 2, APPROVAL BLOCKED. 450 requirement rows, 56 criteria, 11 evidence-ready, zero signed approvals. |
 | P1 candidate observations | 322 same-binary functional outcomes in the technical dossier. The coverage trial reached 15 evidence-ready criteria of 56. Later scope evidence is listed in the addendum. |
+| Selected later scope trials | 15 additional criteria had complete candidate group structures in separate local trials. The recorded gate still has 11 evidence-ready criteria and zero signed approvals. See the [coverage checkpoint](evidence/p1-coverage-checkpoint/README.md). |
 | Closure and promotion | 0/12 GAPs, 0/12 production POs, 0/10 blockers and zero normative promotions |
 | GC Freeze and Feature Freeze | ACTIVE |
 | Universal Rust proof | OPEN |
 | Production approval | BLOCKED |
 
 ## Pending dependencies
-The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for narrow P2 scope, QG-10 call spelling, the LIB-008 example and RC-01 Decimal literal rejection. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links the remaining decisions to the P2 starting scope and downstream production obligations.
+The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.
 
 | Work | Verified evidence | Dependency |
 |---|---|---|

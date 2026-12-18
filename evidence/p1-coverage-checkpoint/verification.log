@@ -1,0 +1,88 @@
++ git rev-parse HEAD
+1faaf283d00167fa54586cae0b8716a87b7c1562
++ python3 -u evidence/p1-coverage-checkpoint/check.py ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate
+{
+  "gate": "APPROVAL BLOCKED",
+  "gate_exit": 2,
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criteria": 56,
+  "bound_evidence_ready": [
+    "FR-001-B",
+    "FR-002-B",
+    "FR-003-B",
+    "FR-004-B",
+    "FR-005-B",
+    "FR-007-4",
+    "FR-012-B",
+    "FR-015-A",
+    "FR-018-B",
+    "NFR-018-R1-A",
+    "NFR-018-R1-B"
+  ],
+  "bound_review_approved": [],
+  "local_complete_group_trials": {
+    "AIR-005-B": "p1-air005-coverage-trial",
+    "CON-001-01": "p1-con001-coverage-trial",
+    "FR-001-A": "p1-fr001-cli-coverage",
+    "FR-032-A": "p1-rc01-decimal-oracles",
+    "FR-032-B": "p1-rc01-decimal-oracles",
+    "FR-035-A": "p1-fr035-coverage-trial",
+    "FR-035-B": "p1-fr035-coverage-trial",
+    "LIB-001": "p1-qg10-scope-coverage",
+    "LIB-006": "p1-qg10-scope-coverage",
+    "LIB-007": "p1-qg10-scope-coverage",
+    "LIB-008": "p1-qg10-scope-coverage",
+    "NFR-020-A": "p1-nfr020-coverage-trial",
+    "NFR-020-B": "p1-nfr020-coverage-trial",
+    "NUM-001-03": "p1-num001-coverage-trial",
+    "NUM-001-04": "p1-num001-coverage-trial"
+  },
+  "criteria_outside_these_ready_and_trial_sets": [
+    "AIF-005-A",
+    "AIF-005-B",
+    "AIR-005-A",
+    "AIR-006-A",
+    "AIR-006-B",
+    "CON-001-02",
+    "FR-002-A",
+    "FR-003-A",
+    "FR-004-A",
+    "FR-005-A",
+    "FR-007-3",
+    "FR-007-A",
+    "FR-007-B",
+    "FR-012-A",
+    "FR-013-A",
+    "FR-013-B",
+    "FR-014-A",
+    "FR-014-B",
+    "FR-015-B",
+    "FR-016-A",
+    "FR-016-B",
+    "FR-018-A",
+    "FR-040-A",
+    "FR-040-B",
+    "NFR-017-A",
+    "NFR-017-B",
+    "NFR-019-A",
+    "NFR-019-B",
+    "NUM-001-01",
+    "NUM-001-02"
+  ],
+  "counts": {
+    "bound": 11,
+    "local_trials": 15,
+    "outside": 30
+  }
+}
++ python3 evidence/p1-review-batch-check/check.py --archive ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119.zip
+{
+  "binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "criterion_targets": 11,
+  "role_assignments": 33,
+  "archive_preflight_exit": 2,
+  "signature_count": 0,
+  "gate": "APPROVAL BLOCKED"
+}
++ printf 'verification_exit=0\n'
+verification_exit=0
