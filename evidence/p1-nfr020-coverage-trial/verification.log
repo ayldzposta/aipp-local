@@ -1,0 +1,15 @@
++ git rev-parse HEAD
+78bad6cf7c9649a9bfbe52f608e0ed4c8c5fcf0f
++ python3 -u evidence/p1-nfr020-coverage-trial/replay.py ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate
+offline_cases_verified=4 manifest_entries_verified=3
+base_binding=5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4 gate=APPROVAL BLOCKED exit=2
+NFR-020-A local_groups_complete=true unsigned=PARTIAL removal_controls=3 groups={'positive': ['crs:correct'], 'negative': ['trial:NFR-020-A:modified'], 'boundary': ['trial:NFR-020-A:modified', 'trial:NFR-020-A:restored']}
+NFR-020-B local_groups_complete=true unsigned=PARTIAL removal_controls=3 groups={'positive': ['trial:NFR-020-B:restored'], 'negative': ['crs:tamper'], 'boundary': ['trial:NFR-020-B:modified', 'trial:NFR-020-B:restored']}
++ python3 -m unittest discover -s conformance -p atomic_gate_test.py
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.700s
+
+OK
++ printf 'verification_exit=0\n'
+verification_exit=0

@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [NFR-020 candidate coverage trial](evidence/p1-nfr020-coverage-trial/README.md) verifies the four offline locked-dependency outcomes and completes both proposed group mappings in memory. Six missing-observation controls and 22 existing gate tests passed. Fixture registration and signed review remain open.
+
 The [locked dependency replay](evidence/p1-locked-dependency-offline/README.md) verifies correct, missing, modified and restored states under the same pinned lock and network isolation. The negative cases launch no compiler and the restored state passes. Four wrapper tests passed. AIR-005-B and NFR-020 fixture decisions remain pending.
 
 The [BEN-002 isolated build replay](evidence/p1-ben002-offline-build/README.md) produced two byte-identical release binaries from separate source roots, empty Cargo homes and clean target directories. Both network traces showed only local Unix socket-pair activity. The candidate recipe and later-profile mapping remain pending review.
