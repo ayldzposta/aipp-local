@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [Decimal single-rounding replay](evidence/p1-decimal-single-rounding/README.md) supplies a candidate NUM-001-01 and FR-032-B boundary that distinguishes single from double rounding in both CLI modes. Twelve CLI outcomes and 14 existing Rust tests passed.
+
 The [QG-10 project library replay](evidence/p1-qg10-project-library/README.md) distinguishes bare intrinsic names, rejected qualified spellings and prefix-minus lowering through actual project CLI entry points.
 
 The [scalar oracle reuse replay](evidence/p1-scalar-oracle-reuse/README.md) verifies two branch choices, projected steps and exact returns with existing independent Rust checks. Full per-step production scalar slot evidence remains a decision input for P2.
