@@ -1,0 +1,75 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ git rev-parse HEAD
+745ec290c5fdfb323127d51b37793235b47ddd39
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.85s
++ python3 -u evidence/p1-fr003-fr004-binding-coverage/replay.py target/debug/aiplus ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
+gate_binding=5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4 gate_exit=2
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-7dbi31kj/case.aipp [frc_infer]
+exit=0 stdout=b'1\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-7dbi31kj/case.aipp [frc_infer]
+exit=0 stdout=b'1\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-7dbi31kj/case.aipp [frc_mutable]
+exit=0 stdout=b'2\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-7dbi31kj/case.aipp [frc_mutable]
+exit=0 stdout=b'2\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-7dbi31kj/case.aipp [inferred-max]
+exit=0 stdout=b'9223372036854775807\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-7dbi31kj/case.aipp [inferred-max]
+exit=0 stdout=b'9223372036854775807\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-7dbi31kj/case.aipp [wrong-inferred-use]
+exit=1 stdout=b'' stderr=b'<source>:29..30: SEM003: type mismatch\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-7dbi31kj/case.aipp [wrong-inferred-use]
+exit=1 stdout=b'' stderr=b'<source>:29..30: SEM003: type mismatch\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-7dbi31kj/case.aipp [local-shadow]
+exit=0 stdout=b'4\n1\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-7dbi31kj/case.aipp [local-shadow]
+exit=0 stdout=b'4\n1\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-7dbi31kj/case.aipp [outer-assignment]
+exit=0 stdout=b'2\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-7dbi31kj/case.aipp [outer-assignment]
+exit=0 stdout=b'2\n' stderr=b''
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run /tmp/p1-binding-coverage-7dbi31kj/case.aipp [wrong-assignment-type]
+exit=1 stdout=b'' stderr=b'<source>:20..25: SEM003: type mismatch\n'
++ /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-mir /tmp/p1-binding-coverage-7dbi31kj/case.aipp [wrong-assignment-type]
+exit=1 stdout=b'' stderr=b'<source>:20..25: SEM003: type mismatch\n'
+FR-003-A candidate_complete=true unsigned=PARTIAL removal_controls=6
+FR-004-A candidate_complete=true unsigned=PARTIAL removal_controls=8
++ cargo test --locked --offline --test semantic --test mir
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/mir.rs (target/debug/deps/mir-a1e307087561033a)
+
+running 18 tests
+test bad_type ... ok
+test bad_target ... ok
+test missing_terminator ... ok
+test invalid_call_target ... ok
+test invalid_return_type ... ok
+test overflow ... ok
+test recursive_depth_limit ... ok
+test factorial ... ok
+test explicit_unit ... ok
+test scalar_generic ... ok
+test unsupported ... ok
+test source_span ... ok
+test mutual_recursion ... ok
+test scalar_calls ... ok
+test verifier_limit ... ok
+test short_circuit ... ok
+test uninitialized_join ... ok
+test equivalence ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/semantic.rs (target/debug/deps/semantic-e6e212d5ec80bf71)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ printf 'verification_exit=0\n'
+verification_exit=0
