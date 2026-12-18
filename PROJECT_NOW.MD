@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [SYN-003 coalescing replay](evidence/p1-syn003-coalesce-associativity/README.md) verifies right-associative parse structure, left-to-right short-circuit effects and exact rejection spans for explicit left grouping. Three executions, three semantic controls and 24 existing tests passed. The candidate clause mapping remains open under QG-15.
+
 The [QG-11 candidate binding trial](evidence/p1-qg11-decision-binding/README.md) verified the twelve pending review records and bound newer evidence to seven ADRs in a local digest trial. The 23 input-change controls passed. Individual dispositions, named risk owners and approval of an eventual gate binding remain open.
 
 The [offline build profile replay](evidence/p1-offline-build-profile/README.md) verified the five Full Gate Cargo graphs and 45 linked CLI outcomes in isolated network namespaces. The owner form records the proposed executable and feature boundary for AIR-005-A and the separate technical disposition for CON-001-02.

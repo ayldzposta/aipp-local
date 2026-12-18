@@ -1,0 +1,58 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+334377b2546caf7d813d0d6e225f8f7979801ea9
+exit=0
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-syn003-coalesce-associativity/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-syn003-coalesce-lmveivnl/probe
+exit=0
++ /tmp/p1-syn003-coalesce-lmveivnl/probe
+first=Some(8) second=Some(7) ast=right-grouped output="1\n8\n"
+left-grouped control: syntax=accepted semantic=SEM003 span=145..153
+first=none second=Some(7) ast=right-grouped output="1\n2\n7\n"
+left-grouped control: syntax=accepted semantic=SEM003 span=142..150
+first=none second=none ast=right-grouped output="1\n2\n3\n4\n"
+left-grouped control: syntax=accepted semantic=SEM003 span=139..147
+exit=0
++ cargo test --locked --offline --test parser --test mir
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/mir.rs (target/debug/deps/mir-a1e307087561033a)
+
+running 18 tests
+test bad_target ... ok
+test bad_type ... ok
+test invalid_call_target ... ok
+test invalid_return_type ... ok
+test explicit_unit ... ok
+test overflow ... ok
+test missing_terminator ... ok
+test factorial ... ok
+test recursive_depth_limit ... ok
+test scalar_calls ... ok
+test mutual_recursion ... ok
+test equivalence ... ok
+test uninitialized_join ... ok
+test verifier_limit ... ok
+test source_span ... ok
+test scalar_generic ... ok
+test unsupported ... ok
+test short_circuit ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/parser.rs (target/debug/deps/parser-bc83611cb019d259)
+
+running 6 tests
+test precedence ... ok
+test right_assoc ... ok
+test invalid ... ok
+test syntax_not_types ... ok
+test valid ... ok
+test nesting_limit ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit=0
