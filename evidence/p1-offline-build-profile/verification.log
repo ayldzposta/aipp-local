@@ -1,0 +1,212 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
++ git rev-parse HEAD
+1eeb3e60d9950e43c2cbd4a78d199d7f8d047ef6
++ python3 -u evidence/p1-offline-build-profile/replay.py
++ cargo metadata --locked --offline --format-version 1
+exit=0
+mode=default version=0.1.29-rc.7.2.5.119 packages=1 dependencies=0 build_scripts=0 active_features=[]
++ cargo build --locked --offline --bin aiplus --message-format=json
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ /usr/bin/python3 -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus
++ unshare --user --map-root-user --net /usr/bin/python3 -I -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus 'net:[4026531840]' /usr/bin/strace
+host_namespace=net:[4026531840] replay_namespace=net:[4026532756] interfaces=['lo'] ipv4_routes=0
+binary_sha256=3ed93ec222f8fdfc2c889160aaabbd5a160327d218539b5abbda8861fbdb9cea
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /usr/bin/python3 -I -c 'import socket; socket.socket().close()'
+exit=0 stdout=b'' stderr=b'' network_trace=['458790 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '458790 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '458790 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '458790 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '458790 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = 3']
+case=linked mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b'' network_trace=[]
+case=linked mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=linked mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=ai-module mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-g6l1_82m/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-g6l1_82m/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-g6l1_82m/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-call mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-g6l1_82m/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-g6l1_82m/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-g6l1_82m/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-g6l1_82m/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+namespace_replay_exit=0
+exit=0
++ cargo metadata --locked --offline --format-version 1 --features arena-backend
+exit=0
+mode=arena version=0.1.29-rc.7.2.5.119 packages=1 dependencies=0 build_scripts=0 active_features=['arena-backend']
++ cargo build --locked --offline --bin aiplus --message-format=json --features arena-backend
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ /usr/bin/python3 -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus
++ unshare --user --map-root-user --net /usr/bin/python3 -I -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus 'net:[4026531840]' /usr/bin/strace
+host_namespace=net:[4026531840] replay_namespace=net:[4026532756] interfaces=['lo'] ipv4_routes=0
+binary_sha256=a70e9330b0bf0dc0421ccaa5d38675a11e4ced7bbbfd754147be6553778dbe26
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /usr/bin/python3 -I -c 'import socket; socket.socket().close()'
+exit=0 stdout=b'' stderr=b'' network_trace=['458851 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '458851 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '458851 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '458851 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '458851 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = 3']
+case=linked mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b'' network_trace=[]
+case=linked mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=linked mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=ai-module mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-pmcqq60w/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-pmcqq60w/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-pmcqq60w/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-call mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-pmcqq60w/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-pmcqq60w/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-pmcqq60w/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-pmcqq60w/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+namespace_replay_exit=0
+exit=0
++ cargo metadata --locked --offline --format-version 1 --features experimental-reserve
+exit=0
+mode=reserve version=0.1.29-rc.7.2.5.119 packages=1 dependencies=0 build_scripts=0 active_features=['arena-backend', 'experimental-reserve']
++ cargo build --locked --offline --bin aiplus --message-format=json --features experimental-reserve
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ /usr/bin/python3 -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus
++ unshare --user --map-root-user --net /usr/bin/python3 -I -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus 'net:[4026531840]' /usr/bin/strace
+host_namespace=net:[4026531840] replay_namespace=net:[4026532756] interfaces=['lo'] ipv4_routes=0
+binary_sha256=590c454212d6da964369f7bf958dc6b8d0b9ea10f8ad77f349c45d38d704162a
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /usr/bin/python3 -I -c 'import socket; socket.socket().close()'
+exit=0 stdout=b'' stderr=b'' network_trace=['458912 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '458912 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '458912 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '458912 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '458912 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = 3']
+case=linked mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b'' network_trace=[]
+case=linked mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=linked mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=ai-module mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-fwktkk92/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-fwktkk92/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-fwktkk92/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-call mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-fwktkk92/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-fwktkk92/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-fwktkk92/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-fwktkk92/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+namespace_replay_exit=0
+exit=0
++ cargo metadata --locked --offline --format-version 1 --features experimental-all-dead
+exit=0
+mode=all_dead version=0.1.29-rc.7.2.5.119 packages=1 dependencies=0 build_scripts=0 active_features=['arena-backend', 'experimental-all-dead']
++ cargo build --locked --offline --bin aiplus --message-format=json --features experimental-all-dead
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ /usr/bin/python3 -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus
++ unshare --user --map-root-user --net /usr/bin/python3 -I -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus 'net:[4026531840]' /usr/bin/strace
+host_namespace=net:[4026531840] replay_namespace=net:[4026532756] interfaces=['lo'] ipv4_routes=0
+binary_sha256=288780ad1fec631ea158c5c271924c86d04ff733e6e487e650334de7b18a61f0
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /usr/bin/python3 -I -c 'import socket; socket.socket().close()'
+exit=0 stdout=b'' stderr=b'' network_trace=['458973 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '458973 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '458973 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '458973 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '458973 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = 3']
+case=linked mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b'' network_trace=[]
+case=linked mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=linked mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=ai-module mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-uk4fme32/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-uk4fme32/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-uk4fme32/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-call mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-uk4fme32/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-uk4fme32/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-uk4fme32/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-uk4fme32/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+namespace_replay_exit=0
+exit=0
++ cargo metadata --locked --offline --format-version 1 --features experimental-reserve,experimental-all-dead
+exit=0
+mode=combined version=0.1.29-rc.7.2.5.119 packages=1 dependencies=0 build_scripts=0 active_features=['arena-backend', 'experimental-all-dead', 'experimental-reserve']
++ cargo build --locked --offline --bin aiplus --message-format=json --features experimental-reserve,experimental-all-dead
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ /usr/bin/python3 -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus
++ unshare --user --map-root-user --net /usr/bin/python3 -I -u /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-air005-network-namespace/replay.py /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus 'net:[4026531840]' /usr/bin/strace
+host_namespace=net:[4026531840] replay_namespace=net:[4026532756] interfaces=['lo'] ipv4_routes=0
+binary_sha256=246c46058a80e9bd1db88b6c49312c788efb21eb1a207ce21a0c0d31b459701b
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /usr/bin/python3 -I -c 'import socket; socket.socket().close()'
+exit=0 stdout=b'' stderr=b'' network_trace=['459034 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '459034 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '459034 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3', '459034 connect(3, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)', '459034 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = 3']
+case=linked mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'project semantic OK\n' stderr=b'' network_trace=[]
+case=linked mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=linked mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/examples/linked/main.aipp
+exit=0 stdout=b'42\n' stderr=b'' network_trace=[]
+case=ai-module mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-heyxdt47/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-heyxdt47/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-module mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-heyxdt47/ai-module.aipp
+exit=1 stdout=b'' stderr=b'0..0: MOD001: unknown standard module\n' network_trace=[]
+case=ai-call mode=check-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus check-project /tmp/p1-air005-netns-heyxdt47/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project /tmp/p1-air005-netns-heyxdt47/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+case=ai-call mode=run-project-mir
++ /usr/bin/strace -f -qq -e trace=%network -o /tmp/p1-air005-netns-heyxdt47/network.log /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/target/debug/aiplus run-project-mir /tmp/p1-air005-netns-heyxdt47/ai-call.aipp
+exit=1 stdout=b'' stderr=b'27..37: SEM001: unknown function\n' network_trace=[]
+namespace_replay_exit=0
+exit=0
++ printf 'verification_exit=0\n'
+verification_exit=0

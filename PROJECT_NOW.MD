@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [offline build profile replay](evidence/p1-offline-build-profile/README.md) verified the five Full Gate Cargo graphs and 45 linked CLI outcomes in isolated network namespaces. The owner form records the proposed executable and feature boundary for AIR-005-A and the separate technical disposition for CON-001-02.
+
 The [AIR-005 offline dependency trial](evidence/p1-air005-coverage-trial/README.md) verifies 15 CLI outcomes with zero observed network syscalls. The missing/restored dependency pair completes candidate AIR-005-B coverage and AIR-005-A retains an open boundary group. Both local trial results are unsigned PARTIAL.
 
 The [isolated network replay](evidence/p1-air005-network-namespace/README.md) supplies nine AIR-005-A and SCOPE-CON candidate observations from linked CLI entry points. The existing two-file project succeeded and the two sampled provider forms were rejected with zero network syscalls in every project run. The R1 profile and provider-call observation still need technical disposition.

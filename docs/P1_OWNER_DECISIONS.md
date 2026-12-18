@@ -49,4 +49,13 @@ Proje sahibi kararı ve geçerli yürütme yolları bekliyor.
 
 NUM-001-02 negatif örneği için aşama, tanı ve uygulama yetkisi bekliyor. NUM-001-01 için teknik incelemeci ayrıca yuvarlamaya özgü bir negatif örnek veya grubun uygulanabilirliği hakkında gerekçeli görüş vermeli. [NUM-001 kapsam denemesi](../evidence/p1-num001-coverage-trial/README.md)
 
-İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
+## 5. AIR-005-A ve SCOPE-CON çevrimdışı profil sınırı
+
+**Öneri:** R1’in çevrimdışı derleyici profilini tam ikili dosya kimliği, etkin Cargo özellikleri ve desteklenen proje komutlarıyla kaydet. AIR-005-A için dış ağ olmadan başarılı proje denetimi ve yürütmesini kullan. SCOPE-CON için sağlayıcı iş parçacıklarının bu profilde yer almadığı iddiasının hangi kanıtla kabul edileceğini teknik incelemeci belirlesin. [Beş yapılandırma ve 45 CLI sonucu](../evidence/p1-offline-build-profile/README.md)
+
+| Profil seçimi | Gerekli teknik kayıt |
+|---|---|
+| Çevrimdışı derleyici profili | Hangi çıktının R1 adayı olduğunu seç. AIR-005-A için profil sınırını ve negatif örnekleri, CON-001-02 için sağlayıcı iş parçacığı yokluğu kanıtını karara bağla. |
+| Sağlayıcı etkin profil | Etkin sağlayıcıyı ve kullanıcıya açık giriş noktasını belirt. Çevrimdışı komutlarda sağlayıcı çağrısının yokluğunu ve etkin sağlayıcı iş parçacıklarının yalıtımını ayrı ayrı doğrula. |
+
+R1 profil seçimi ve teknik görüş bekliyor. İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
