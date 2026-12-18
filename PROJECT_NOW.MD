@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [QG-10 intrinsic name replay](evidence/p1-qg10-name-binding/README.md) verifies 48 CLI outcomes for declaration rejection, legal local names and non-callable local bindings. The owner form records the standalone and linked diagnostic boundary for technical review.
+
 The [allocation pressure replay](evidence/p1-fr015-pressure-roots/README.md) checks adjacent production MIR byte budgets on the default and arena collectors. The prospective child survives the actual pressure collection, and removal of the temporary-root observation is rejected. Twenty existing tests passed. PO-03 and PO-04 remain open.
 
 The [cleanup collection replay](evidence/p1-fr015-cleanup-safepoint/README.md) observed a real periodic MIR collection during a suspended return in all five Full Gate configurations. Caller and return roots survived and the missing-return-root control was rejected. This is bounded candidate evidence for FR-015-A and PO-03.

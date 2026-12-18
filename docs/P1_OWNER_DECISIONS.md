@@ -27,6 +27,8 @@
 
 Proje sahibi kararı ve gerekli yazımlar bekliyor.
 
+Nitelemesiz biçim için gözlenen ad çözümleme sınırı da incelemeye açık. Dört yerleşik ad üst düzey fonksiyon adı olarak reddediliyor. Yerel değişken adı olarak kullanılabiliyor, ancak yerel değişken üzerinden çağrı reddediliyor. Tek dosya ve proje girişleri üst düzey bildirimde farklı aşamalarda farklı tanı veriyor. Teknik karar, kabul örneğinin hangi girişleri ve tanıları kapsadığını belirlemeli. [48 CLI sonucu](../evidence/p1-qg10-name-binding/README.md)
+
 ## 3. LIB-008 örneği ve MIR eksi öneki
 
 **Öneri:** `abs(-3)` girdisini taslaktaki gerçek kaynak örneği olarak koru. `abs(0-3)` aynı sayısal sonucu veren bir karşılaştırma örneği olarak kalsın. MIR’ın `abs(-3)` desteği R1 için zorunlu tutulursa gereken davranış, iki yürütme yolunda da `3\n` ve çıkış kodu 0. [LIB-008 tablosu](../conformance/STANDARD_LIBRARY.md) · [Önekli ifade kanıtı](../evidence/p1-unary-lowering/README.md)
