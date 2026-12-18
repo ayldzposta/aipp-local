@@ -1,0 +1,61 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+6ec4374b9c9285cf18f48b08b44a949b7839cc9f
+exit=0
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-scalar-argument-visibility/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-scalar-argument-go71qp1l/probe
+exit=0
++ /tmp/p1-scalar-argument-go71qp1l/probe
+unused argument: values=17,29 output=3\n identical_trace_rows=9 swapped_trace_accepted_by_both_audits=true
+returned argument: output=17\n,29\n only_return_transfer_differs=true control_audit_accepts_swap=true transfer_audit_rejects_swap=true
+exit=0
++ cargo test --locked --offline --test ctr2972565 --test cpr2972571 --test tcr2972575
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/cpr2972571.rs (target/debug/deps/cpr2972571-a07d76b2acdb3a0e)
+
+running 8 tests
+test coordinated_frame_mutation ... ok
+test missing_terminal ... ok
+test panic_edge ... ok
+test transfer_mutation ... ok
+test wrong_terminal ... ok
+test abort ... ok
+test normal ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test scalar_mutation ... ok
+test initial_projection ... ok
+test exceptional_witness ... ok
+test stutter_observation_only ... ok
+test identity_mutation ... ok
+test scalar_output_witness ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tcr2972575.rs (target/debug/deps/tcr2972575-ce8c36a965e912f7)
+
+running 10 tests
+test exact_scalar_transfer ... ok
+test destination_slot_mutation ... ok
+test coordinated_transfer_mutation ... ok
+test nested_return_transfer ... ok
+test interrupted_return_transfer ... ok
+test panic_payload_transfer ... ok
+test cleanup_transfer_isolation ... ok
+test source_frame_mutation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+exit=0

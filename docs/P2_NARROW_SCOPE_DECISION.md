@@ -17,6 +17,8 @@ The current trace exposes the selected successor and recorded return transfer. T
 
 Production MIR verification accepts both a terminating loop and a terminating recursive call. Define the draft acyclic control-flow and nonrecursive-call preconditions separately from ordinary MIR verification. Include both exclusions in the checkpoint's test controls. [P1 boundary observation](../evidence/p1-scalar-admission-observation/README.md)
 
+Two different unused scalar arguments can produce identical traces, return transfers and stdout. Bind caller argument values and callee parameter initialization at `Inst::Invoke`. Include the unused-argument pair as a control for that binding. [P1 call-argument observation](../evidence/p1-scalar-argument-visibility/README.md)
+
 ## Checkpoint acceptance
 
 1. State the admitted instruction set and preconditions in a reviewable form. Identify the exact Rust source and build, the Lean statement, and the source of each projected runtime field.
