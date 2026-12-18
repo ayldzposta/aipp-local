@@ -1,0 +1,89 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ cargo --version
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+exit=0
++ git rev-parse HEAD
+090ed4c99ee8e4cf08377558ca12d52b1d6a5ced
+exit=0
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ rustc --edition=2021 evidence/p1-scalar-admission-observation/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/aipp-scalar-admission.dIfxjyxq/probe
+exit=0
++ /tmp/aipp-scalar-admission.dIfxjyxq/probe
+acyclic: verify=OK interpreter=OK general=OK trace=Finished output="3\n" repeated_site=None nested_entry=None
+loop: verify=OK interpreter=OK general=OK trace=Finished output="3\n" repeated_site=Some((0, 1, 0)) nested_entry=None
+recursion: verify=OK interpreter=OK general=OK trace=Finished output="3\n" repeated_site=None nested_entry=Some((1, 2, (1, 0)))
+exit=0
++ cargo test --locked --offline --test mir --test ctr2972565 --test cpr2972571 --test tcr2972575
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/cpr2972571.rs (target/debug/deps/cpr2972571-a07d76b2acdb3a0e)
+
+running 8 tests
+test coordinated_frame_mutation ... ok
+test wrong_terminal ... ok
+test missing_terminal ... ok
+test transfer_mutation ... ok
+test panic_edge ... ok
+test normal ... ok
+test abort ... ok
+test nested ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-f51e0bb4ad35f3a9)
+
+running 7 tests
+test scalar_mutation ... ok
+test initial_projection ... ok
+test exceptional_witness ... ok
+test identity_mutation ... ok
+test stutter_observation_only ... ok
+test scalar_output_witness ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mir.rs (target/debug/deps/mir-a1e307087561033a)
+
+running 18 tests
+test bad_target ... ok
+test bad_type ... ok
+test invalid_call_target ... ok
+test invalid_return_type ... ok
+test explicit_unit ... ok
+test missing_terminator ... ok
+test overflow ... ok
+test factorial ... ok
+test source_span ... ok
+test recursive_depth_limit ... ok
+test uninitialized_join ... ok
+test mutual_recursion ... ok
+test unsupported ... ok
+test short_circuit ... ok
+test verifier_limit ... ok
+test scalar_generic ... ok
+test equivalence ... ok
+test scalar_calls ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tcr2972575.rs (target/debug/deps/tcr2972575-ce8c36a965e912f7)
+
+running 10 tests
+test exact_scalar_transfer ... ok
+test nested_return_transfer ... ok
+test coordinated_transfer_mutation ... ok
+test destination_slot_mutation ... ok
+test interrupted_return_transfer ... ok
+test panic_payload_transfer ... ok
+test source_frame_mutation ... ok
+test cleanup_transfer_isolation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+exit=0

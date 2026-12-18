@@ -15,6 +15,8 @@ Authorize a first P2 feasibility checkpoint for PO-01 and the normal-edge portio
 
 The current trace exposes the selected successor and recorded return transfer. The nested Unit witness also exposes caller resumption with no value transfer. The existing independent Rust oracle computes branch choices and checks projected steps, exact output and transfers in two candidate executions. Complete production scalar slot values and initialization state still require a justified source. Review that source before accepting a refinement claim. The current CTR/CPR models and their audits are inputs to the checkpoint. [Production entry](../src/mir.rs#L163) · [Oracle reuse](../evidence/p1-scalar-oracle-reuse/README.md) · [Unit return evidence](../evidence/p1-scalar-unit-return/README.md) · [Call-depth evidence](../evidence/p1-scalar-call-depth-boundary/README.md)
 
+Production MIR verification accepts both a terminating loop and a terminating recursive call. Define the draft acyclic control-flow and nonrecursive-call preconditions separately from ordinary MIR verification. Include both exclusions in the checkpoint's test controls. [P1 boundary observation](../evidence/p1-scalar-admission-observation/README.md)
+
 ## Checkpoint acceptance
 
 1. State the admitted instruction set and preconditions in a reviewable form. Identify the exact Rust source and build, the Lean statement, and the source of each projected runtime field.

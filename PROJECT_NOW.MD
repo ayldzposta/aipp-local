@@ -36,6 +36,8 @@ The [QG-10 project library replay](evidence/p1-qg10-project-library/README.md) d
 
 The [scalar oracle reuse replay](evidence/p1-scalar-oracle-reuse/README.md) verifies two branch choices, projected steps and exact returns with existing independent Rust checks. Full per-step production scalar slot evidence remains a decision input for P2.
 
+The [P2 program boundary replay](evidence/p1-scalar-admission-observation/README.md) confirms that ordinary MIR verification accepts both a terminating loop and terminating recursion. The draft records separate static preconditions for the proposed slice. The replay and 43 existing Rust tests passed.
+
 The [nested Unit return replay](evidence/p1-scalar-unit-return/README.md) checks four destination-free calls and caller resumptions through verified MIR. It supports review of the proposed normal-return P2 scope.
 
 The [R1 clause crosswalk](evidence/p1-r1-clause-crosswalk/README.md) validates review links for 17 SRS clauses against the recorded gate. Seven distinct related criterion rows are evidence-ready. No direct clause parent exists for these IDs, and the proposed links need scope and oracle approval.
