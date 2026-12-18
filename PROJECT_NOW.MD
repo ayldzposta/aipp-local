@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [isolated network replay](evidence/p1-air005-network-namespace/README.md) supplies nine AIR-005-A and SCOPE-CON candidate observations from linked CLI entry points. The existing two-file project succeeded and the two sampled provider forms were rejected with zero network syscalls in every project run. The R1 profile and provider-call observation still need technical disposition.
+
 The [Decimal literal stage replay](evidence/p1-decimal-literal-stage/README.md) locates rejection after semantic checking in both direct and linked CLI paths. All 32 outcomes matched. The owner decision form records the proposed common pre-execution rule for the NUM-001-02 negative fixture.
 
 The [NUM-001 coverage trial](evidence/p1-num001-coverage-trial/README.md) replayed 46 CLI outcomes against the recorded migration binding. Candidate groups for NUM-001-03 and NUM-001-04 satisfy the local coverage predicate. NUM-001-01 and NUM-001-02 still need a negative fixture decision. All four trial results are unsigned PARTIAL.
