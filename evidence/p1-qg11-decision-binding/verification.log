@@ -1,0 +1,91 @@
++ git rev-parse HEAD
+eb1cd0e4f2c68d1e494e05ee05fc1b190cf98d49
++ python3 evidence/p1-adr-review-packet/check.py --verify evidence/p1-adr-review-packet/review-input.json
+{
+  "records": 12,
+  "filled_decision_records": 0,
+  "pending_records": 12,
+  "approval_authority": "NONE"
+}
++ python3 evidence/p1-qg11-adr-binding/replay.py
+ADR-001–012 require individual accept/reject/defer records with rationale, alternatives, evidence and risk owner. QG-11 remains open. No v1.0.0 approval without explicit decisions.
+ADR proposals in P1 packet: 12
+Cross-profile design review targets: 20
+Individual ADR targets in current attestation matrix: 0
+QG-11 prerequisites: FR-032-A, NFR-018-R1-A
+QG-11 with hypothetical requirement PASS and registered policy: not ready
+Isolated completeness-flag control: ready for subsequent signature check
++ python3 evidence/p1-qg11-decision-binding/replay.py ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate
+{
+  "base_gate_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "base_gate_result": "APPROVAL BLOCKED",
+  "base_gate_exit": 2,
+  "adr_review_input": {
+    "records": 12,
+    "filled_decision_records": 0,
+    "pending_records": 12,
+    "approval_authority": "NONE"
+  },
+  "supplemental_evidence": {
+    "ADR-003": [
+      {
+        "path": "evidence/p1-scalar-admission-observation/SHA256SUMS",
+        "sha256": "ed24d453248fd6fecd1c76862ffd280e3e66b3e7714e3a410145049a2c48aa5d"
+      },
+      {
+        "path": "evidence/p1-scalar-argument-visibility/SHA256SUMS",
+        "sha256": "570b504a077486793adf9cf21fd9b556563edb0df3d125365330d217dd13d79d"
+      }
+    ],
+    "ADR-004": [
+      {
+        "path": "evidence/p1-air005-network-namespace/SHA256SUMS",
+        "sha256": "a66758f6e90d4e3846e8a6b97705110e6fd1ef25986b36a16ce6c0d98f022af2"
+      },
+      {
+        "path": "evidence/p1-offline-build-profile/SHA256SUMS",
+        "sha256": "b9f3fc5152601b23162bf2fa6e1b6587ba5ae922f9f3d2cdf5456cc670df31cd"
+      }
+    ],
+    "ADR-007": [
+      {
+        "path": "evidence/p1-air005-coverage-trial/SHA256SUMS",
+        "sha256": "2a7e1e600fb55fb67e7cc8aabc760d892e74f1436202a91fcb6bcfb4f78abdb6"
+      }
+    ],
+    "ADR-008": [
+      {
+        "path": "evidence/p1-offline-build-profile/SHA256SUMS",
+        "sha256": "b9f3fc5152601b23162bf2fa6e1b6587ba5ae922f9f3d2cdf5456cc670df31cd"
+      }
+    ],
+    "ADR-009": [
+      {
+        "path": "evidence/p1-num001-coverage-trial/SHA256SUMS",
+        "sha256": "0eba8e749bc7b05f46dee6f74664350cc0720f7a74b222c5443a182adb7cdd81"
+      },
+      {
+        "path": "evidence/p1-decimal-literal-stage/SHA256SUMS",
+        "sha256": "fa5ebe735e017154a14bc69a8a6093ec42b2d34cbef7fafd4214f62c587603c3"
+      }
+    ],
+    "ADR-010": [
+      {
+        "path": "evidence/p1-air005-coverage-trial/SHA256SUMS",
+        "sha256": "2a7e1e600fb55fb67e7cc8aabc760d892e74f1436202a91fcb6bcfb4f78abdb6"
+      }
+    ],
+    "ADR-012": [
+      {
+        "path": "evidence/p1-offline-build-profile/SHA256SUMS",
+        "sha256": "b9f3fc5152601b23162bf2fa6e1b6587ba5ae922f9f3d2cdf5456cc670df31cd"
+      }
+    ]
+  },
+  "candidate_digest": "8d9647a287b0699871d481a565c5b2f5ad38f855947e385b291a2c892021a393",
+  "supplement_hash_mutation_controls": 10,
+  "missing_adr_controls": 12,
+  "base_binding_mutation_controls": 1
+}
++ printf 'verification_exit=0\n'
+verification_exit=0
