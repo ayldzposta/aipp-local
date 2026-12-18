@@ -32,6 +32,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records the options for na
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [PERF requirement binding replay](evidence/p1-perf-requirement-binding/README.md) checks 16 BEN-001 and BEN-002 rows against the verified gate and finds no active R1 criterion among them. The PERF requirement list is empty; the owner form records the scope decision required before calibrated measurement and gate binding.
+
 The [FR-035 output failure and file cleanup replay](evidence/p1-fr035-output-file-cleanup/README.md) distinguishes explicit deferred close from descriptor release at executor return. Both execution paths release the descriptor in the fixture. Only the interpreter emits the cleanup markers after RUN005. Four execution cases and 21 existing tests passed.
 
 The [LIB-001 cleanup replay](evidence/p1-lib001-cleanup-output/README.md) observes different interpreter and MIR cleanup behavior after a one-shot writer failure. The owner form records both policy choices for `RUN005`, output bytes and deferred actions. Four sink cases and 17 existing tests passed.

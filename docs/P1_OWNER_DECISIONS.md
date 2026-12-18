@@ -84,4 +84,15 @@ Dosya denemesinde iki yürütücü de dönüşte dosya tanıtıcısını serbest
 | `RUN005` sonrasında `defer` çalışır | Bekleyen blokların çalışma sırası, dış etkileri, ikinci hata ve önceden yazılmış baytların davranışı tanımlanır. |
 | `RUN005` sonrasında yürütme hemen durur | Bekleyen bloklar çalışmaz. Önceden yazılmış baytlar ve dönen tanı açıkça tanımlanır. |
 
-Teknik inceleme ret sonrasındaki davranışı, tam tanıyı ve uygulanacak yürütme yollarını belirlemeli. Sonraki davranış değişikliği açık yetki gerektirir. İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)
+Teknik inceleme ret sonrasındaki davranışı, tam tanıyı ve uygulanacak yürütme yollarını belirlemeli. Sonraki davranış değişikliği açık yetki gerektirir.
+
+## 8. PERF / ADR-011 R1 kabul kapsamı
+
+BEN-001 ve BEN-002’ye bağlı 16 mevcut satır R2, R3 veya R8 kapsam incelemesinde. PERF kaydında R1’e bağlı ölçüt bulunmuyor. Kapı, ölçüt listesi boşken PERF’i tamamlanmış saymıyor. [Kapı ve SRS karşılaştırması](../evidence/p1-perf-requirement-binding/README.md)
+
+| Seçenek | Gerekli kabul kararı |
+|---|---|
+| R1’de eşleştirilmiş performans karşılaştırması zorunlu | Açık ölçüt kimlikleri, Loop MIR giriş noktası, referans ve aday ikilileri, A/A kalibrasyonu, A/B sınırları ve gözden geçirilmiş kanıt kaydı onaylanır. |
+| R1’de geliştirme ölçümü olarak kullan | PERF’in R1 uygulanabilirliği ve mevcut boş ölçüt kaydının nasıl çözüleceği teknik görüşle birlikte onaylanır. Sonraki sürüm hedeflerinin tahsisi ayrıca kaydedilir. |
+
+R1 kapsam kararı, ADR-011 teknik görüşü ve ölçüm yetkisi bekliyor. İlk 11 ölçütün bağımsız imzaları, geçiş arşivi bağlamı üzerinden alınır. [İncelemeci görevleri](P1_FIRST_REVIEWER_BRIEFS.md) · [İmza dönüş kontrolü](../evidence/p1-review-return/README.md)

@@ -1,0 +1,139 @@
++ git rev-parse HEAD
+401397f6776e3cfe5a34355817e42beb4da286a8
++ python3 -u evidence/p1-perf-requirement-binding/replay.py ../../evidence/local-migration-29725119.oK6z5EF6/aiplus-evidence-29725119/gate
+{
+  "gate_binding": "5772d97f2dfb54402611a5848c6685c63b0f884dd1c5c177714a03f1e53248a4",
+  "gate_exit": 2,
+  "ben001_srs_targets": {
+    "NFR-001": "R2",
+    "NFR-002": "R8",
+    "NFR-003": "R2 başlangıç / R3 tekrar",
+    "NFR-004": "R2",
+    "NFR-005": "R2",
+    "NFR-006": "R2"
+  },
+  "ben002_srs_parents": [
+    "NFR-009",
+    "AIR-035"
+  ],
+  "matched_rows": [
+    {
+      "id": "AIR-035-A",
+      "release": "R3",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "AIR-035-B",
+      "release": "R3",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-001-A",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-001-B",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-002-A",
+      "release": "R8",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-002-B",
+      "release": "R8",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-003-A",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-003-B",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-004-A",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-004-B",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-005-A",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-005-B",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-006-A",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-006-B",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-009-A",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    },
+    {
+      "id": "NFR-009-B",
+      "release": "R2",
+      "scope": "FUTURE_PROPOSED",
+      "gate_status": "SCOPE REVIEW"
+    }
+  ],
+  "active_r1_criteria_from_these_rows": 0,
+  "registered_perf_requirement_count": 0,
+  "empty_perf_policy_ready_when_marked_complete": false
+}
++ python3 -u evidence/p1-perf-point-estimate-policy/replay.py
+echo1 ab-exact p99=5 interval=(4, 5) current=PASS candidate=PASS
+echo2 ab-point-over p99=6 interval=(4, 5) current=PASS candidate=INCONCLUSIVE
+echo3 ab-interval-crosses p99=4 interval=(4, 6) current=INCONCLUSIVE candidate=INCONCLUSIVE
+echo4 ab-interval-fails p99=7 interval=(6, 8) current=FAIL candidate=FAIL
+echo5 ab-improvement p99=-8 interval=(-9, -7) current=PASS candidate=PASS
+echo6 aa-exact-negative p99=-3 interval=(-3, -2) current=PASS candidate=PASS
+echo7 aa-exact-positive p99=3 interval=(2, 3) current=PASS candidate=PASS
+echo8 aa-point-below p99=-4 interval=(-3, -2) current=PASS candidate=INCONCLUSIVE
+echo9 aa-point-above p99=4 interval=(2, 3) current=PASS candidate=INCONCLUSIVE
+echo10 aa-interval-outside p99=-4 interval=(-5, -4) current=FAIL candidate=FAIL
++ python3 -m unittest discover -s conformance -p mic2951_test.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.913s
+
+OK
++ printf 'verification_exit=0\n'
+verification_exit=0
