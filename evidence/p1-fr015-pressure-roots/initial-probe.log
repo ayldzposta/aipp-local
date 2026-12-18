@@ -1,0 +1,25 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+07f53e63eeff2f65f3ab7c22f6c3bd98403ab58a
+exit=0
+config=default
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-pressure-roots/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-pressure-roots-jzeuvisq/probe
+exit=0
++ /tmp/p1-pressure-roots-jzeuvisq/probe
+thread 'main' panicked at /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-pressure-roots/probe.rs:7:70:
+called `Result::unwrap()` on an `Err` value: Diagnostic { code: "MIR002", start: 0, end: 0, message: "invalid MIR" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+exit=101
+Traceback (most recent call last):
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-pressure-roots/replay.py", line 24, in <module>
+    run([binary])
+  File "/home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-collector-scope/replay.py", line 23, in run
+    result.check_returncode()
+  File "/usr/lib/python3.12/subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '[PosixPath('/tmp/p1-pressure-roots-jzeuvisq/probe')]' returned non-zero exit status 101.

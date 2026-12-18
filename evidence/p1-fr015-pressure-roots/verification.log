@@ -1,0 +1,61 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+07f53e63eeff2f65f3ab7c22f6c3bd98403ab58a
+exit=0
+config=default
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-pressure-roots/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-pressure-roots-6tmmi4bs/probe
+exit=0
++ /tmp/p1-pressure-roots-6tmmi4bs/probe
+fit_reserved_bytes=1042328 pressure_reserved_bytes=1042329 before=66066432 after_collection=96 child=Handle(194) parent=Handle(195)
+pressure_events=1 prospective_child_survived=true absent_temporary_rejected=true general_stdout=42\n
+exit=0
+config=arena
++ cargo build --locked --offline --features arena-backend --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /home/kuvars/Documents/Vipe_Coding_WS/aipp-local/target/p1-worktree/evidence/p1-fr015-pressure-roots/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-pressure-roots-6tmmi4bs/probe
+exit=0
++ /tmp/p1-pressure-roots-6tmmi4bs/probe
+fit_reserved_bytes=1042312 pressure_reserved_bytes=1042313 before=66066432 after_collection=96 child=Handle(Key { owner: 3, index: 63, generation: 1 }) parent=Handle(Key { owner: 3, index: 2, generation: 2 })
+pressure_events=1 prospective_child_survived=true absent_temporary_rejected=true general_stdout=42\n
+exit=0
++ cargo test --locked --offline --test uro2972572 --test mir_cleanup
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test defer_capture ... ok
+test invalid_enum_layout ... ok
+test defer_lifo ... ok
+test defer_scope ... ok
+test defer_loop ... ok
+test defer_return ... ok
+test invalid_field_layout ... ok
+test invalid_record_layout ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running tests/uro2972572.rs (target/debug/deps/uro2972572-cddd796e68ad8bbe)
+
+running 10 tests
+test dangling_and_stale ... ok
+test cyclic_heap_matrix ... ok
+test coordinated_payload_substitution ... ok
+test suspended_payload_cleanup ... ok
+test same_length_frame_substitution ... ok
+test edge_omission ... ok
+test coordinated_root_graph ... ok
+test temporary_contract ... ok
+test duplicate_graph ... ok
+test exact_periodic ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+exit=0
