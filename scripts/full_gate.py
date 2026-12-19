@@ -61,7 +61,32 @@ def delta(old, new):
     require({k for k in old if old[k] != new[k]} == {MIR}, "unexpected source delta")
 
 
-def test_ids(text):
+TAC_SOURCE = "src/semantic_correspondence.rs"
+TAC_TEST = "tests/tac_prior_transfer.rs"
+OLD_TAC = "7103bcb41d528b01ab7449d79286d3123b2ca089123f2229afe0fd29c2ef04a0"
+NEW_TAC = "11dc7fdf718ab4325e5431219dbe74e2546f8b4530f19e2eba85890d73cf09b7"
+TAC_CASES = {(TAC_TEST, name) for name in (
+    "inner_panic", "inner_late", "inner_double", "claimed_empty_cannot_hide_overwrite")}
+TEST_COUNT = 785 + len(TAC_CASES)
+
+
+def candidate_sources():
+    original = read(PROFILE / "gate/report.json")["source_sha256"]
+    delta(read(HISTORY / "gate/report.json")["source_sha256"], original)
+    require(original[TAC_SOURCE] == OLD_TAC and TAC_TEST not in original, "TAC baseline")
+    return {**original, TAC_SOURCE: NEW_TAC,
+            TAC_TEST: "eaf27e7b3abf4d27bd3008a93eca9895249b2a9cee78db63efbb44676c21816d"}
+
+
+def expected_review(filename):
+    review = read(E / "mir-gate-impact/fresh" / filename)
+    if filename == "mcb_ecfr-review.json":
+        require(review["sources"][TAC_SOURCE] == OLD_TAC, "ECFR baseline")
+        review["sources"][TAC_SOURCE] = NEW_TAC
+    return review
+
+
+def test_ids(text, count=785):
     suite = None
     results = []
     for line in text.splitlines():
@@ -75,7 +100,7 @@ def test_ids(text):
         if case:
             require(suite is not None, "test without suite")
             results.append((suite, case[1]))
-    require(len(results) == len(set(results)) == 785, "test identity count")
+    require(len(results) == len(set(results)) == count, "test identity count")
     return set(results)
 
 
@@ -91,13 +116,12 @@ def check_inputs():
     git("merge-base", "--is-ancestor", CANDIDATE, "HEAD")
     changes = git("diff", "--name-only", CANDIDATE, "HEAD").splitlines()
     require(all(p.startswith(("scripts/", "docs/", "evidence/full-gate-v2/"))
-                or p in ("PROJECT_NOW.MD", "FINAL_ROADMAP.md") for p in changes),
+                or p in (TAC_SOURCE, TAC_TEST, "PROJECT_NOW.MD", "FINAL_ROADMAP.md") for p in changes),
             "unprofiled candidate changes")
     for folder, pin in verify.PINS.items():
         verify.verify_packet(ROOT / folder, pin)
     current = source_hashes(ROOT)
-    require(current == read(PROFILE / "gate/report.json")["source_sha256"], "candidate drift")
-    delta(read(HISTORY / "gate/report.json")["source_sha256"], current)
+    require(current == candidate_sources(), "candidate drift")
     return current
 
 
@@ -135,7 +159,8 @@ class Gate:
         self.run("matrix", "bash", PROFILE / "matrix.sh", out)
         for mode in MODES:
             name = f"msrv-{mode}.txt"
-            require(test_ids((out / name).read_text()) == test_ids((PROFILE / name).read_text()),
+            require(test_ids((out / name).read_text(), TEST_COUNT) ==
+                    test_ids((PROFILE / name).read_text()) | TAC_CASES,
                     f"Rust test drift {mode}")
         self.run("build", "cargo", "build", "--locked", "--offline", "--bin", "aiplus")
         self.run("expressions", PY, E / "p1-mir-expression-statements/replay.py", "target/debug/aiplus")
@@ -143,7 +168,7 @@ class Gate:
         self.run("affected", "bash", E / "mir-gate-impact/replay.sh", out / "affected")
         for name in ("mcb", "ftc", "fts", "mcb_mio", "mcb_ecfr"):
             filename = name + "-review.json"
-            require(read(out / "affected" / filename) == read(E / "mir-gate-impact/fresh" / filename),
+            require(read(out / "affected" / filename) == expected_review(filename),
                     "affected evidence " + name)
         for key, test in (("MLR", "mlr2972597"), ("LRC", "lrc29725104")):
             filename = key.lower() + "-witness.tsv"
@@ -182,7 +207,7 @@ class Gate:
         require(sources == check_inputs() == read(out / "gate/report.json")["source_sha256"],
                 "source inventory changed during run")
         return dict(technical="PASS", binding=status["binding"], historical_checks=58,
-                    rust_tests_per_mode=785, modes=MODES, public=148, extended=169,
+                    rust_tests_per_mode=TEST_COUNT, modes=MODES, public=148, extended=169,
                     production_cases=4202, discarded=4202, historical=4458, functional=298)
 
 

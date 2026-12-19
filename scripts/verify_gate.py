@@ -18,7 +18,7 @@ def check_packet(out, digest):
             and summary["independent_acceptance"] == "PENDING"
             and summary["universal_rust_proof"] == "OPEN", "invalid technical decision")
     require(summary["historical_commit"] == gate.verify.PARENT, "wrong parent")
-    counts = dict(historical_checks=58, rust_tests_per_mode=785, modes=list(MODES),
+    counts = dict(historical_checks=58, rust_tests_per_mode=gate.TEST_COUNT, modes=list(MODES),
                   public=148, extended=169, production_cases=4202, discarded=4202,
                   historical=4458, functional=298)
     require(all(summary[k] == v for k, v in counts.items()), "coverage drift")
@@ -41,12 +41,12 @@ def check_packet(out, digest):
             and packet["full_gate_exit_code"] == 0 and packet["atomic_gate_exit_code"] == 2,
             "historical packet")
     require(gate.source_hashes(ROOT) == read(out / "sources.json") ==
-            read(PROFILE / "gate/report.json")["source_sha256"], "source inventory")
+            gate.candidate_sources(), "source inventory")
     for mode in MODES:
         name = f"msrv-{mode}.txt"
         result = (out / name).read_text()
-        require(result.endswith("exit=0\n") and gate.test_ids(result) ==
-                gate.test_ids((PROFILE / name).read_text()), mode)
+        require(result.endswith("exit=0\n") and gate.test_ids(result, gate.TEST_COUNT) ==
+                gate.test_ids((PROFILE / name).read_text()) | gate.TAC_CASES, mode)
     status = atomic_gate.evaluate(out / "gate")
     gate.check_status(status)
     require(status == read(out / "REQUIREMENT_STATUS.json") and
@@ -55,7 +55,7 @@ def check_packet(out, digest):
     gate.gate_lean.compare(out)
     for name in ("mcb", "ftc", "fts", "mcb_mio", "mcb_ecfr"):
         review = name + "-review.json"
-        require(read(out / "affected" / review) == read(E / "mir-gate-impact/fresh" / review),
+        require(read(out / "affected" / review) == gate.expected_review(review),
                 "affected review " + name)
     for name in ("mcb", "mcb-mio", "mcb-ecfr", "ewr", "mit", "mlr", "lrc"):
         rel = name + "-witness.tsv"

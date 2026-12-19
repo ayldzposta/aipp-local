@@ -10,6 +10,16 @@ import verify_gate
 
 
 class GateControls(unittest.TestCase):
+    def test_tac_profile(self):
+        self.assertEqual(gate.candidate_sources(), gate.source_hashes(gate.ROOT))
+        old = (gate.PROFILE / "msrv-default.txt").read_text()
+        extra = f"\nRunning {gate.TAC_TEST} (test)\n" + "".join(
+            f"test {name} ... ok\n" for _, name in sorted(gate.TAC_CASES))
+        self.assertEqual(gate.test_ids(old + extra, gate.TEST_COUNT),
+                         gate.test_ids(old) | gate.TAC_CASES)
+        with self.assertRaises(ValueError):
+            gate.test_ids(old + extra.replace("inner_late", "inner_double"), gate.TEST_COUNT)
+
     def test_source_delta(self):
         old = gate.read(gate.HISTORY / "gate/report.json")["source_sha256"]
         new = gate.read(gate.PROFILE / "gate/report.json")["source_sha256"]
