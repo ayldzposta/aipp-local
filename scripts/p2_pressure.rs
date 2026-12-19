@@ -171,14 +171,106 @@ fn observe(depth: usize, mode: usize) {
         Some(PressureCause::ByteLimit) => 2,
         Some(PressureCause::Both) => 3,
     };
-    println!("PRESSURE {depth} {mode} {objects} {bytes} {} {} {} {} {} {cause_id} {before} {after} | {costs:?} | {roots:?} | {temp:?} | {edges:?} | {live:?}",a.before,a.after_collection.unwrap(),a.after.unwrap(),a.handle.is_some(),s.rollback.is_some());
+    let requests: Vec<_> = t[..=i]
+        .iter()
+        .flat_map(|step| {
+            step.allocation_attempts
+                .iter()
+                .map(|attempt| (attempt.request.edge_capacity, attempt.request.payload_bytes))
+        })
+        .collect();
+    assert_eq!(requests.len(), costs.len());
+    println!(
+        "PRESSURE {depth} {mode} {objects} {bytes} {} {} {} {} {} {cause_id} {before} {after} {} {} | {costs:?} | {roots:?} | {temp:?} | {edges:?} | {live:?} | {requests:?}",
+        a.before,a.after_collection.unwrap(),a.after.unwrap(),a.handle.is_some(),s.rollback.is_some(),
+        layout.object_bytes,layout.handle_bytes
+    );
 }
 
 #[test]
 fn pressure_replay() {
     for depth in [1, 2, 4] {
+        for garbage in [false, true] {
+            temporary_only(depth, garbage);
+        }
         for mode in 0..8 {
             observe(depth, mode);
         }
     }
+}
+
+// At the allocator boundary the scan supplies no frame roots. Only the
+// pending payload protects the chain. A garbage object permits one retry.
+fn temporary_only(depth: usize, garbage: bool) {
+    let limit = depth + 1 + usize::from(garbage);
+    let _guard = FrsLimits::set(limit, None);
+    let mut heap = ManagedHeap::<false>::new();
+    let mut roots = vec![];
+    let mut nodes = vec![];
+    for level in 0..=depth {
+        let payload = if level == 0 {
+            Payload::Text("leaf".into())
+        } else {
+            Payload::List(vec![nodes[level - 1]; 2])
+        };
+        nodes.push(
+            heap.alloc(payload, &mut roots, |_| panic!("early pressure"), None)
+                .unwrap(),
+        );
+    }
+    let dead = garbage.then(|| {
+        heap.alloc(
+            Payload::Text("garbage".into()),
+            &mut roots,
+            |_| panic!("early pressure"),
+            None,
+        )
+        .unwrap()
+    });
+    let mut events = vec![];
+    let result = heap.alloc(
+        Payload::List(vec![nodes[depth]; 2]),
+        &mut roots,
+        |frame_roots| assert!(frame_roots.is_empty()),
+        Some(&mut events),
+    );
+    let [e] = events.as_slice() else {
+        panic!("expected one collection")
+    };
+    assert!(e.pressure);
+    assert_eq!(e.roots, e.temporary);
+    assert_eq!(e.temporary, vec![handle(&nodes[depth]).unwrap(); 2]);
+    for v in &nodes {
+        assert!(heap.get(*v).is_ok());
+    }
+    if let Some(v) = dead {
+        assert!(heap.get(v).is_err());
+    }
+    let attempt = heap.last_attempt.as_ref().unwrap();
+    assert_eq!(heap.heap.live(), limit);
+    assert_eq!(attempt.handle.is_some(), garbage);
+    if garbage {
+        let new = result.unwrap();
+        assert!(heap.get(new).is_ok());
+        assert_eq!(attempt.handle, handle(&new));
+    } else {
+        assert_eq!(result.unwrap_err().code, "RUN004");
+        assert_eq!(attempt.after, attempt.after_collection);
+        assert_eq!(heap.last_failure, Some(AllocationFailure::Capacity));
+    }
+    let id = |h| nodes.iter().position(|v| handle(v) == Some(h)).unwrap();
+    let temporary: Vec<_> = e.temporary.iter().copied().map(id).collect();
+    let mut edges = vec![];
+    for (h, children) in &e.graph {
+        for c in children {
+            edges.push((id(*h), id(*c)));
+        }
+    }
+    edges.sort_unstable();
+    let mut live: Vec<_> = e.survivors.iter().copied().map(id).collect();
+    live.sort_unstable();
+    println!(
+        "ISOLATED {depth} {garbage} {limit} {} | {temporary:?} | {edges:?} | {live:?}",
+        attempt.handle.is_some()
+    );
 }
