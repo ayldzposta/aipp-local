@@ -1,5 +1,7 @@
-//! Verification-only composition for complete histories without allocation failure.
+//! Verification-only composition for completed histories and capacity failures.
+//! Use failure::check for rejected allocations and check for completed histories.
 //! A panic or double fault after committed allocations is in scope.
+pub use crate::p2_cost::failure;
 use crate::{
     exceptional_machine::TraceStep,
     mir::{accounting_layout, Mir},

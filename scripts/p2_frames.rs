@@ -85,7 +85,9 @@ fn frame_case(n: usize, dispatch: usize, mode: usize) {
     let layout = accounting_layout();
     let budget = 20_000_000;
     let report = prc_check(&m, &t, &out, layout, budget).unwrap();
-    if report.rejected.is_none() {
+    if let Some(cause) = report.rejected {
+        crate::p2_joint::failure::verify(&m, &t, &out, cause);
+    } else {
         crate::p2_joint::verify(&m, &t, &out);
     }
     let i = dispatch - 1;

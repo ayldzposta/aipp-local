@@ -100,6 +100,7 @@ fn retry_case(n: usize, mask: usize, primary: usize, mode: usize, combined: bool
     let layout = accounting_layout();
     let check = |trace: &[_]| prc_check(&m, trace, &out, layout, 20_000_000);
     let report = check(&t).unwrap();
+    crate::p2_joint::failure::verify(&m, &t, &out, report.rejected.unwrap());
     let cause = match report.rejected.unwrap() {
         PressureCause::ObjectLimit => 1,
         PressureCause::ByteLimit => 2,

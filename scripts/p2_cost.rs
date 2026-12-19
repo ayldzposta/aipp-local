@@ -10,6 +10,9 @@ use crate::{
 };
 use std::mem::{size_of, MaybeUninit};
 
+#[path = "p2_failure_cost.rs"]
+pub mod failure;
+
 pub const MISMATCH: &str = "allocation disagrees with independent MIR cost";
 
 fn mismatch() -> Diagnostic {

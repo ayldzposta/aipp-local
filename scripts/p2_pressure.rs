@@ -80,7 +80,9 @@ fn observe(depth: usize, mode: usize) {
     }
     let budget = 10_000_000;
     let report = prc_check(&m, &t, &out, layout, budget).unwrap();
-    if report.rejected.is_none() {
+    if let Some(cause) = report.rejected {
+        crate::p2_joint::failure::verify(&m, &t, &out, cause);
+    } else {
         crate::p2_joint::verify(&m, &t, &out);
     }
     assert_eq!(report.rejected, cause);
@@ -192,6 +194,7 @@ fn observe(depth: usize, mode: usize) {
 
 #[test]
 fn pressure_replay() {
+    failure_cost_controls();
     for depth in [1, 2, 4] {
         for garbage in [false, true] {
             temporary_only(depth, garbage);
@@ -276,4 +279,74 @@ fn temporary_only(depth: usize, garbage: bool) {
         "ISOLATED {depth} {garbage} {limit} {} | {temporary:?} | {edges:?} | {live:?}",
         attempt.handle.is_some()
     );
+}
+
+// Exercise failure recipes not covered by the list matrix. Keep the same
+// MIR instruction and change only the two independent capacity limits.
+fn failure_cost_controls() {
+    use crate::p2_joint::failure;
+    let base = accounting_layout().object_bytes;
+    let run = |slots, instructions, objects, bytes, cause| {
+        let m = Mir {
+            slots,
+            blocks: vec![Block {
+                instructions,
+                term: Some(Term::Return),
+            }],
+        };
+        verify(&m).unwrap();
+        let _guard = FrsLimits::set(objects, bytes);
+        let (mut trace, mut out) = (vec![], vec![]);
+        assert_eq!(
+            run_exceptional_trace(&m, &mut out, &mut trace)
+                .unwrap_err()
+                .code,
+            "RUN004"
+        );
+        failure::verify(&m, &trace, &out, cause);
+        trace
+    };
+    let text = "çığ";
+    let first = run(
+        vec![Type::String],
+        vec![Inst::Text(0, text.into())],
+        1,
+        Some(base + text.len() - 1),
+        PressureCause::ByteLimit,
+    );
+    assert_eq!(first.len(), 1);
+    for (objects, bytes, cause) in [
+        (1, None, PressureCause::ObjectLimit),
+        (2, Some(base + 1), PressureCause::ByteLimit),
+        (1, Some(base + 1), PressureCause::Both),
+    ] {
+        run(
+            vec![Type::String, Type::Optional(Box::new(Type::String))],
+            vec![
+                Inst::Text(0, "a".into()),
+                Inst::Wrap(1, "Some".into(), Some(0)),
+            ],
+            objects,
+            bytes,
+            cause,
+        );
+    }
+    let earlier = run(
+        vec![Type::String, Type::String],
+        vec![
+            Inst::Text(0, "a".into()),
+            Inst::Text(1, "b".into()),
+            Inst::Text(0, text.into()),
+            Inst::Print(1),
+        ],
+        1,
+        None,
+        PressureCause::ObjectLimit,
+    );
+    assert!(
+        earlier[1].allocation_attempts[0].pressure
+            && earlier[1].allocation_attempts[0].handle.is_some()
+    );
+    let rollback = earlier.last().unwrap().rollback.unwrap();
+    assert_eq!((rollback.before, rollback.after), (None, None));
 }

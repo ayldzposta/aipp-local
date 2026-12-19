@@ -29,6 +29,7 @@ def run(*args, cwd=None, reject=False):
 
 
 def install_joint(tree):
+    shutil.copyfile(SCRIPTS / "p2_failure_cost.rs", tree / "src/p2_failure_cost.rs")
     shutil.copyfile(SCRIPTS / "p2_cost.rs", tree / "src/p2_cost.rs")
     shutil.copyfile(SCRIPTS / "p2_joint.rs", tree / "src/p2_joint.rs")
     with (tree / "src/lib.rs").open("a") as lib:
@@ -76,6 +77,11 @@ def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=Fa
                     "fit_replay": 8, "retry_replay": 0, "combined_replay": 0}
         if sum(line.startswith("JOINT ") for line in log.splitlines()) != expected[test]:
             raise ValueError(f"incomplete joint audit for {test}")
+        failures = {"pressure_replay": 20, "dual_replay": 30, "frame_replay": 18,
+                    "mixed_replay": 24, "interrupt_replay": 0, "unwind_replay": 0,
+                    "fit_replay": 8, "retry_replay": 32, "combined_replay": 32}
+        if sum(line.startswith("REJECT_COST ") for line in log.splitlines()) != failures[test]:
+            raise ValueError(f"incomplete failure cost audit for {test}")
         if observer is not None:
             if not (frames or mixed or unwind or retry):
                 raise ValueError("frame observer requires frame replay")
