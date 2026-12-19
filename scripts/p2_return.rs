@@ -7,6 +7,9 @@ use aiplus::{
 };
 
 fn check(name: &str, src: &str, mode: &str, payload: i64) {
+    let propagation = matches!(mode, "err" | "errCall");
+    let nested = matches!(mode, "errCall" | "okCall");
+    let result_case = propagation || matches!(mode, "ok" | "okCall");
     let mut program = mir::lower(src.as_bytes()).unwrap();
     let mut destinations = Vec::new();
     for block in &mut program.blocks {
@@ -25,9 +28,8 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
             }
         }
     }
-    let [dest] = destinations[..] else {
-        panic!("single call required")
-    };
+    assert_eq!(destinations.len(), if nested { 2 } else { 1 });
+    let dest = destinations[0];
     let prepared = mir::PreparedMir::new(&program).unwrap();
     let mut out = Vec::new();
     #[cfg(observe_frames)]
@@ -47,14 +49,27 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
     assert_eq!(traced, out);
     let ledger = cleanup_audit::audit(&program, &trace, 2_000_000).unwrap();
     cleanup_audit::validate_terminal(&ledger, &mut 2_000_000).unwrap();
-    semantic_correspondence::tac_check(&program, &trace, &out, 2_000_000).unwrap();
+    // TAC excludes an exceptional trace containing a prior successful call.
+    // Require the full semantic and lifecycle oracles even on that path.
+    let tac = semantic_correspondence::tac_check(&program, &trace, &out, 2_000_000);
+    let prior_fault = nested && result.is_err();
+    if prior_fault {
+        assert!(matches!(
+            tac,
+            Err(semantic_correspondence::Failure::Unsupported(_))
+        ));
+        semantic_correspondence::audit(&program, &trace, &out, 2_000_000).unwrap();
+        cleanup_audit::dlc_check(&program, &trace, &out, 2_000_000).unwrap();
+    } else {
+        tac.unwrap();
+    }
     let saved = trace
         .iter()
         .flat_map(|s| &s.payload_values)
         .next()
         .unwrap()
         .3;
-    if mode == "managed" {
+    if mode == "managed" || result_case {
         assert!(matches!(saved, Value::Managed(_)));
     } else {
         assert_eq!(saved, Value::Int(payload));
@@ -66,8 +81,12 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
     };
     let mut interrupted = None;
     let mut transfers = 0;
+    let mut inner = None;
     let mut active = None;
     println!("begin {name}");
+    if result_case {
+        println!("TAC {}", if prior_fault { "Unsupported" } else { "PASS" });
+    }
     println!("saved {saved:?}");
     for (i, step) in trace.iter().enumerate() {
         if let Some((id, slot)) = active {
@@ -77,11 +96,23 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
         }
         for e in &step.lifecycle_events {
             let id = e.registration;
-            let phase = match (e.event.to, e.event.reason) {
+            let reason = match e.event.reason {
+                Some(Reason::ResultPropagation(slot)) => {
+                    assert!(propagation);
+                    Some(Reason::Return(Some(slot)))
+                }
+                Some(Reason::Return(_)) if propagation => panic!("wrong return reason"),
+                reason => reason,
+            };
+            let phase = match (e.event.to, reason) {
                 (L::Registered, _) => continue,
                 (L::Executing, Some(Reason::Return(Some(slot)))) => {
                     assert!(active.replace((id, slot)).is_none());
-                    "returning"
+                    if propagation {
+                        "propagating"
+                    } else {
+                        "returning"
+                    }
                 }
                 (L::Completed, Some(Reason::Return(Some(slot)))) => {
                     assert_eq!(active.take(), Some((id, slot)));
@@ -102,6 +133,15 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
             println!("{phase} {id}");
         }
         if let Some(transfer) = step.return_transfer {
+            if nested && transfer.0 == 2 {
+                assert!(i > 0 && active.is_none() && interrupted.is_none() && transfers == 0);
+                assert_eq!(transfer, (2, 1, destinations[1], None, transfer.4));
+                assert!(matches!(transfer.4, Value::Managed(_)));
+                assert_ne!(transfer.4, saved);
+                assert!(inner.replace(i).is_none());
+                println!("producer");
+                continue;
+            }
             assert_eq!(transfer, (1, 0, dest, old, saved));
             assert!(interrupted.is_none() && active.is_none() && result.is_ok());
             transfers += 1;
@@ -109,12 +149,29 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
         }
     }
     assert!(active.is_none());
+    assert_eq!(inner.is_some(), nested);
+    if let Some(i) = inner {
+        assert!(
+            i < trace
+                .iter()
+                .position(|s| !s.payload_values.is_empty())
+                .unwrap()
+        );
+        let mut missing = trace.clone();
+        missing[i].return_transfer = None;
+        assert!(semantic_correspondence::audit(&program, &missing, &out, 2_000_000).is_err());
+    }
     assert_eq!(transfers, usize::from(result.is_ok()));
     assert_eq!(interrupted.is_some(), result.is_err());
     if let Some(i) = interrupted {
         let mut forged = trace.clone();
         forged[i].return_transfer = Some((1, 0, dest, old, saved));
-        assert!(semantic_correspondence::tac_check(&program, &forged, &out, 2_000_000).is_err());
+        assert!(semantic_correspondence::audit(&program, &forged, &out, 2_000_000).is_err());
+        if !prior_fault {
+            assert!(
+                semantic_correspondence::tac_check(&program, &forged, &out, 2_000_000).is_err()
+            );
+        }
         let mut stale = trace.clone();
         stale[i + 1].payload_values = trace[i].payload_values.clone();
         assert!(semantic_correspondence::audit(&program, &stale, &out, 2_000_000).is_err());

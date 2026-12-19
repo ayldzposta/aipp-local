@@ -23,7 +23,31 @@ def run(args, directory):
     return result.stdout, result.stderr
 
 
-def observe(probe=PROBE, *, capture_stdout=False, cases=(), unwind=False, cleanup=False, returns=False):
+def observe_propagation(path):
+    """Observe pending interpreter state in the temporary build only."""
+    source = path.read_bytes()
+    if hashlib.sha256(source).hexdigest() != "ee853f5400181fca91e478caa23a56ce68a69b03df70a52f512cae471703881a":
+        raise ValueError("unexpected interpreter source")
+    for site, hook in [
+        (b"self.propagated=Some(V::Err(v));", b'eprintln!("vm pending");'),
+        (b"let pending=self.propagated.take();", b'if pending.is_some(){eprintln!("vm suspend");}'),
+        (b"self.propagated=None;result=Err(e);",
+         b'if pending.is_some(){eprintln!("vm cancel {}",self.propagated.is_none());}'),
+        (b"self.propagated=pending;",
+         b'if self.propagated.is_some(){eprintln!("vm restore");}'),
+    ]:
+        if source.count(site) != 1:
+            raise ValueError("ambiguous interpreter site")
+        source = source.replace(site, site + hook)
+    commit = b'=>self.propagated.take().ok_or_else(||error(n,"RUN003","missing propagated value"))'
+    if source.count(commit) != 1:
+        raise ValueError("interpreter commit site")
+    source = source.replace(commit, b'=>{eprintln!("vm commit");' + commit[2:] + b'}')
+    print("observed interpreter SHA256", hashlib.sha256(source).hexdigest())
+    path.write_bytes(source)
+
+
+def observe(probe=PROBE, *, capture_stdout=False, cases=(), unwind=False, cleanup=False, returns=False, propagation=False):
     os.environ.update(RUSTUP_TOOLCHAIN="1.75.0", CARGO_NET_OFFLINE="true")
     os.environ.pop("CARGO_TARGET_DIR", None)
     source = MIR.read_bytes()
@@ -56,16 +80,39 @@ def observe(probe=PROBE, *, capture_stdout=False, cases=(), unwind=False, cleanu
             commit = b'parent.slots[d]=Some(v);if let Some(s)'
             if source.count(invoke) != 1 or source.count(commit) != 1:
                 raise ValueError("transfer observation sites")
-            old = b'if trace.is_none(){eprintln!("before {:?}",f.slots[ret_dst]);}'
-            write = b'if trace.is_none(){eprintln!("write {:?}",parent.slots[d]);}'
+            old = b'if trace.is_none() && f.id==0{eprintln!("before {:?}",f.slots[ret_dst]);}'
+            write = b'if trace.is_none() && parent.id==0{eprintln!("write {:?}",parent.slots[d]);}'
             instrumented = instrumented.replace(invoke, invoke.replace(b'let mut', old + b'let mut'))
             instrumented = instrumented.replace(commit, commit.replace(b'if let', write + b'if let'))
             enter = b'f.resumes.push(CleanupContinuation{cleanup_id:*t,resume:Some'
             if source.count(enter) != 1:
                 raise ValueError("return payload observation site")
             saved = b'if trace.is_none(){if let CleanupReason::Return(Some(i))=reason{eprintln!("saved {:?}",f.slots[i]);}}'
+            if propagation:
+                prior = b'if trace.is_none() && parent.id==1{eprintln!("producer {:?}",parent.slots[d]);}'
+                if instrumented.count(write) != 1:
+                    raise ValueError("inner transfer site")
+                instrumented = instrumented.replace(write, write + prior)
+                observe_propagation(folder / "src/runtime.rs")
+                # Observe the operand before IsOk and the rewrapped value before each cleanup.
+                test = b'Inst::IsOk(d,a)=>{let Payload::Wrap(k,_)=heap.get'
+                if source.count(test) != 1:
+                    raise ValueError("missing Result branch")
+                inspect = b'if trace.is_none(){let Payload::Wrap(k,Some(Value::Int(x)))=heap.get(get(&f.slots,*a)?)? else{panic!("bad operand")};eprintln!("operand {} {} {:?}",k,x,f.slots[*a]);}'
+                instrumented = instrumented.replace(test, test.replace(b'=>{', b'=>{' + inspect))
+                saved = b"""if trace.is_none(){
+                    let (kind,i)=match reason{
+                        CleanupReason::ResultPropagation(i)=>("propagation",Some(i)),
+                        CleanupReason::Return(Some(i))=>("return",Some(i)),
+                        _=>("other",None)};
+                    if let Some(i)=i{
+                        let Payload::Wrap(k,Some(Value::Int(x)))=heap.get(get(&f.slots,i)?)? else{panic!("bad result")};
+                        eprintln!("pending {} {} {}",kind,k,x);
+                        eprintln!("saved {:?}",f.slots[i]);
+                    }
+                }"""
             instrumented = instrumented.replace(enter, saved + enter)
-            before = b'let cancel=f.resumes.iter().any(|c|matches!(c.reason,CleanupReason::Return(Some(_))));'
+            before = b'let cancel=f.resumes.iter().any(|c|matches!(c.reason,CleanupReason::Return(Some(_))|CleanupReason::ResultPropagation(_)));'
             after = b'if trace.is_none(){if cancel{eprintln!("cancel {} {}",f.id,f.resumes.len());}if f.id==0{eprintln!("slot {:?}",f.slots[ret_dst]);}}'
             instrumented = instrumented.replace(clear, before + clear + after)
         if unwind:
