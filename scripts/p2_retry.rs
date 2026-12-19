@@ -2,16 +2,25 @@
 // fresh slot one frame later, after the deepest frame has been popped.
 #[test]
 fn retry_replay() {
+    retry_matrix(false);
+}
+
+#[test]
+fn combined_replay() {
+    retry_matrix(true);
+}
+
+fn retry_matrix(combined: bool) {
     for (n, mask) in [(3, 2), (3, 5), (4, 5), (4, 10)] {
         for primary in [2, 6] {
             for mode in 0..4 {
-                retry_case(n, mask, primary, mode);
+                retry_case(n, mask, primary, mode, combined);
             }
         }
     }
 }
 
-fn retry_case(n: usize, mask: usize, primary: usize, mode: usize) {
+fn retry_case(n: usize, mask: usize, primary: usize, mode: usize, combined: bool) {
     use crate::resource_accounting::{Ledger, Rollback};
     let mut m = interrupted_program(n, mask, 0, primary);
     let mut base = vec![];
@@ -66,6 +75,16 @@ fn retry_case(n: usize, mask: usize, primary: usize, mode: usize) {
     let bytes = costs[..kept_count].iter().sum::<usize>() + cost - usize::from(mode != 0);
     assert!(bytes >= costs.iter().sum());
     let objects = count + usize::from(mode == 1);
+    if combined {
+        // Pad only the fallback, preserving the pre-fault allocation ordinals.
+        let pad = m.slots.len();
+        m.slots.push(Type::Int);
+        let count = 255 - target.sequence - usize::from(mode == 3);
+        m.blocks[target.block]
+            .instructions
+            .splice(0..0, vec![Inst::Const(pad, Value::Int(0)); count]);
+        verify(&m).unwrap();
+    }
     let _guard = FrsLimits::set(objects, Some(bytes));
     let (mut t, mut out) = (vec![], vec![]);
     assert_eq!(
@@ -95,8 +114,31 @@ fn retry_case(n: usize, mask: usize, primary: usize, mode: usize) {
     let [a] = s.allocation_attempts.as_slice() else {
         panic!()
     };
-    let [e] = s.safepoints.as_slice() else {
-        panic!()
+    let e = match (combined, s.safepoints.as_slice()) {
+        (false, [pressure]) => pressure,
+        (true, [periodic, pressure]) => {
+            assert_eq!(s.sequence, 255);
+            assert!(t[..255].iter().all(|x| x.safepoints.is_empty()));
+            assert!(!periodic.pressure && periodic.temporary.is_empty());
+            assert!(pressure
+                .temporary
+                .iter()
+                .all(|h| periodic.roots.contains(h)));
+            assert!(pressure
+                .roots
+                .iter()
+                .eq(periodic.roots.iter().chain(&pressure.temporary)));
+            // Temporary roots change visit order. Preserve each ordered child list.
+            let mut graph = periodic.graph.clone();
+            for node in &pressure.graph {
+                let i = graph.iter().position(|v| v == node).unwrap();
+                graph.swap_remove(i);
+            }
+            assert!(graph.is_empty());
+            assert_eq!(pressure.temporary, a.edges);
+            pressure
+        }
+        _ => panic!("wrong collection count"),
     };
     assert!(
         e.pressure
@@ -167,7 +209,17 @@ fn retry_case(n: usize, mask: usize, primary: usize, mode: usize) {
         .lines()
         .map(|x| x.parse().unwrap())
         .collect();
-    for mutation in 0..7 {
+    if combined {
+        let mut first_live: Vec<_> = s.safepoints[0].survivors.iter().copied().map(id).collect();
+        first_live.sort_unstable();
+        let phases: Vec<_> = s
+            .safepoints
+            .iter()
+            .map(|x| usize::from(x.pressure))
+            .collect();
+        println!("PAIR {} | {phases:?} | {first_live:?}", s.sequence);
+    }
+    for mutation in 0..if combined { 12 } else { 7 } {
         let mut bad = t.clone();
         let last = bad.last_mut().unwrap();
         match mutation {
@@ -179,7 +231,18 @@ fn retry_case(n: usize, mask: usize, primary: usize, mode: usize) {
                 .survivors
                 .retain(|h| *h != handle(&s.payload_values[0].3).unwrap()),
             5 => last.return_transfer = Some((1, 0, 0, None, s.payload_values[0].3)),
-            _ => last.ownership_events.last_mut().unwrap().state = Ownership::Committed(ids[0]),
+            6 => last.ownership_events.last_mut().unwrap().state = Ownership::Committed(ids[0]),
+            7 => last.safepoints.swap(0, 1),
+            8 => {
+                last.safepoints.remove(0);
+            }
+            9 => {
+                last.safepoints.pop();
+            }
+            10 => last.safepoints[1]
+                .survivors
+                .retain(|h| *h != handle(&s.payload_values[0].3).unwrap()),
+            _ => last.allocation_attempts[0].before += 1,
         }
         assert!(check(&bad).is_err(), "mutation {mutation}");
     }

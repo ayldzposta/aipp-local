@@ -28,7 +28,8 @@ def run(*args, cwd=None, reject=False):
     return result.stdout
 
 
-def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=False, retry=False, observer=None):
+def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=False, retry=False,
+            combined=False, observer=None):
     with tempfile.TemporaryDirectory() as tmp:
         tree = Path(tmp)
         shutil.copytree("src", tree / "src")
@@ -38,6 +39,8 @@ def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=Fa
         if sha256(mir.read_bytes()).hexdigest() != "ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9":
             raise ValueError("MIR source drift")
         shutil.copyfile(SCRIPTS / "p2_pressure.rs", tree / "src/pressure_fixture.rs")
+        if combined and not retry:
+            raise ValueError("combined scheduling requires retry replay")
         if sum((dual, frames, mixed, interrupt, unwind, retry)) > 1:
             raise ValueError("select one replay")
         test = "pressure_replay"
@@ -48,6 +51,8 @@ def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=Fa
                 test = "frame_replay" if frames else name + "_replay"
                 with (tree / "src/pressure_fixture.rs").open("a") as fixture:
                     fixture.write("\n" + (SCRIPTS / f"p2_{name}.rs").read_text())
+        if combined:
+            test = "combined_replay"
         with mir.open("a") as source:
             source.write('\n#[cfg(test)] mod pressure_fixture { include!("pressure_fixture.rs"); }\n')
         log = run("cargo", "test", "--locked", "--offline", "--lib",
