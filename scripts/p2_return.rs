@@ -6,7 +6,7 @@ use aiplus::{
     runtime, semantic_correspondence,
 };
 
-fn check(name: &str, src: &str, mode: &str) {
+fn check(name: &str, src: &str, mode: &str, payload: i64) {
     let mut program = mir::lower(src.as_bytes()).unwrap();
     let mut destinations = Vec::new();
     for block in &mut program.blocks {
@@ -57,7 +57,7 @@ fn check(name: &str, src: &str, mode: &str) {
     if mode == "managed" {
         assert!(matches!(saved, Value::Managed(_)));
     } else {
-        assert_eq!(saved, Value::Int(42));
+        assert_eq!(saved, Value::Int(payload));
     }
     let old = if mode == "seed" {
         Some(Value::Int(99))
@@ -131,8 +131,8 @@ fn check(name: &str, src: &str, mode: &str) {
 
 fn main() {
     let args: Vec<_> = std::env::args().skip(1).collect();
-    assert!(!args.is_empty() && args.len() % 3 == 0);
-    for case in args.chunks_exact(3) {
-        check(&case[0], &case[1], &case[2]);
+    assert!(!args.is_empty() && args.len() % 4 == 0);
+    for case in args.chunks_exact(4) {
+        check(&case[0], &case[1], &case[2], case[3].parse().unwrap());
     }
 }

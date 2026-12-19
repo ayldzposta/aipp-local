@@ -112,6 +112,32 @@ theorem interruptedCancels (old : Option α) (saved : α) (actions : List Action
           intro e
           cases e with | tail _ e => cases e with | tail _ e => exact noEvent e
 
+-- This projection contains the destination, transfer, lifecycle and disposition.
+-- It makes no claim about values printed by the cleanup itself.
+theorem cancelledPayloadIndependent (old : Option α) (x y : α)
+    (before after : List Action) (i code : Nat) :
+    execute old x (before ++ .fault i code :: after) =
+    execute old y (before ++ .fault i code :: after) := by
+  induction before with
+  | nil => rfl
+  | cons action rest ih =>
+    cases action with
+    | fault _ _ => rfl
+    | clean k => exact congrArg (prepend [.returning k, .completed k]) ih
+
+def writes : List Event → Nat
+  | [] => 0
+  | .transfer :: rest => writes rest + 1
+  | _ :: rest => writes rest
+
+theorem cleanTransfersOnce (old : Option α) (saved : α) (ids : List Nat) :
+    writes (execute old saved (ids.map Action.clean)).events = 1 := by
+  induction ids with
+  | nil => rfl
+  | cons _ _ ih => exact ih
+
+#print axioms cancelledPayloadIndependent
+#print axioms cleanTransfersOnce
 #print axioms interruptedCancels
 #print axioms unwindSafe
 #print axioms faultCancels
