@@ -1,0 +1,107 @@
+"""Replay scalar arguments with a single observation point in a temporary source copy."""
+import hashlib
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import tempfile
+
+ROOT = Path.cwd()
+MIR = ROOT / "src/mir.rs"
+PROBE = ROOT / "evidence/p1-scalar-argument-visibility/probe.rs"
+HOOK = """ if trace.is_none() {
+   eprintln!("state {:?}", stack.iter().map(|f| (f.id,f.pc,f.ip,f.dest,&f.slots)).collect::<Vec<_>>());
+ }
+"""
+
+
+def run(args, directory):
+    print("+", *args, flush=True)
+    result = subprocess.run(args, cwd=directory, capture_output=True, text=True, timeout=180)
+    print(result.stdout, result.stderr, "exit", result.returncode, flush=True)
+    result.check_returncode()
+    return result.stdout, result.stderr
+
+
+def observe():
+    os.environ.update(RUSTUP_TOOLCHAIN="1.75.0", CARGO_NET_OFFLINE="true")
+    os.environ.pop("CARGO_TARGET_DIR", None)
+    source = MIR.read_bytes()
+    if hashlib.sha256(source).hexdigest() != "ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9":
+        raise ValueError("unexpected MIR source")
+    run(["git", "rev-parse", "HEAD"], ROOT)
+    run(["rustc", "-V"], ROOT)
+    run(["cargo", "-V"], ROOT)
+    with tempfile.TemporaryDirectory() as tmp:
+        folder = Path(tmp)
+        shutil.copytree(ROOT / "src", folder / "src")
+        for name in ("Cargo.toml", "Cargo.lock"):
+            shutil.copyfile(ROOT / name, folder / name)
+        marker = b" loop {\n if let Some(trace)=trace.as_deref_mut(){"
+        if source.count(marker) != 1:
+            raise ValueError("observation site")
+        instrumented = source.replace(marker, b" loop {\n" + HOOK.encode() + marker.removeprefix(b" loop {\n"))
+        print("instrumented SHA256", hashlib.sha256(instrumented).hexdigest())
+        outputs = []
+        for tree in (ROOT, folder):
+            if tree == folder:
+                (tree / "src/mir.rs").write_bytes(instrumented)
+            run(["cargo", "build", "--locked", "--offline", "--lib"], tree)
+            run(["rustc", "--edition=2021", PROBE, "--extern", "aiplus=target/debug/libaiplus.rlib",
+                 "-L", "dependency=target/debug/deps", "-o", folder / "probe"], tree)
+            outputs.append(run([folder / "probe"], tree))
+        if outputs[0][1] or outputs[0][0] != outputs[1][0]:
+            raise ValueError("production probe mismatch")
+        return outputs[1][1].splitlines()
+
+
+def expected(argument, constant):
+    """Independent expectations for the two fixed lowerings in the P1 probe."""
+    dest = 5 if constant else 4
+    caller = [None] * (dest + 1)
+    callee = caller.copy()
+
+    def frame(index, ip, slots):
+        values = ", ".join("None" if v is None else f"Some(Int({v}))" for v in slots)
+        target = f"Some({dest})" if index else "None"
+        return f"({index}, {index}, {ip}, {target}, [{values}])"
+
+    yield f"state [{frame(0, 0, caller)}]"
+    caller[0] = argument
+    yield f"state [{frame(0, 1, caller)}]"
+    caller[1] = argument
+    yield f"state [{frame(0, 2, caller)}]"
+    suspended = frame(0, 3, caller)
+    callee[2] = argument
+    yield f"state [{suspended}, {frame(1, 0, callee)}]"
+    callee[3] = 3 if constant else argument
+    yield f"state [{suspended}, {frame(1, 1, callee)}]"
+    if constant:
+        callee[4] = 3
+        yield f"state [{suspended}, {frame(1, 2, callee)}]"
+    caller[dest] = 3 if constant else argument
+    yield f"state [{frame(0, 3, caller)}]"
+    yield f"state [{frame(0, 4, caller)}]"
+
+
+def check(rows):
+    reference = [row for constant in (True, False) for value in (17, 29)
+                 for row in expected(value, constant)]
+    if rows != reference:
+        raise ValueError("scalar frame mismatch")
+
+
+if __name__ == "__main__":
+    actual = observe()
+    check(actual)
+    # Swap only the unused parameter in the first callee entry.
+    swapped = actual.copy()
+    caller, _, _ = actual[3].partition("(1, 1,")
+    _, _, other = actual[11].partition("(1, 1,")
+    swapped[3] = caller + "(1, 1," + other
+    try:
+        check(swapped)
+    except ValueError:
+        print("30 scalar frame snapshots matched, swapped unused argument rejected")
+    else:
+        raise ValueError("undetected argument exchange")
