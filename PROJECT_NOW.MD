@@ -33,6 +33,7 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topi
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [FR-018-B lexical rejection replay](evidence/p1-fr018-lexical-rejection/README.md) passed 28 CLI observations, two coverage controls and 22 Rust tests. Portable packet verification passed. The criterion remains unsigned PARTIAL. Reproduce with `bash evidence/p1-fr018-lexical-rejection/verify.sh`. Next assess FR-032-A against its registered fixtures and existing Decimal evidence before adding any new cases. Signed review remains deferred.
 The [FR-018-A UTF-8 trial](evidence/p1-fr018-utf8-coverage/README.md) confirms the registered two-byte example, exact rejection after corrupting its continuation byte, and the one-to-four-byte width boundaries. Six CLI outcomes, six removal controls and 22 Rust tests passed. The local mapping remains unsigned PARTIAL.
 
 The [FR-016 index coverage trial](evidence/p1-fr016-index-coverage/README.md) verifies the exact singleton fixtures, adjacent and empty boundaries, and cleanup after index panic. Both local mappings remain unsigned PARTIAL. Eighteen CLI outcomes, sixteen removal controls and twenty-eight Rust tests passed.

@@ -1,0 +1,84 @@
++ export RUSTUP_TOOLCHAIN=1.75.0 PYTHONDONTWRITEBYTECODE=1
++ RUSTUP_TOOLCHAIN=1.75.0
++ PYTHONDONTWRITEBYTECODE=1
++ git rev-parse HEAD
+29079182217b7a07f29ee05b9ccd447f1217d354
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
++ cargo -V
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ python3 -V
+Python 3.12.3
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ python3 -u evidence/p1-fr018-lexical-rejection/replay.py target/debug/aiplus evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/gate
+binary_sha256 1574844d5e33bec41402d347b93879a73e6fc685a5f0eb69a381f1d346cb9f2d
+binding 01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691 exit 2
+bound {'source:frc_invalid_utf8': 'PASS'}
+registered run (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+registered run-mir (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+isolated run (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+isolated run-mir (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+overlong run (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+overlong run-mir (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+surrogate run (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+surrogate run-mir (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+above-max run (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+above-max run-mir (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+bad-third run (1, b'', b'<source>:17..19: LEX001: invalid UTF-8\n')
+bad-third run-mir (1, b'', b'<source>:17..19: LEX001: invalid UTF-8\n')
+bad-fourth run (1, b'', b'<source>:17..20: LEX001: invalid UTF-8\n')
+bad-fourth run-mir (1, b'', b'<source>:17..20: LEX001: invalid UTF-8\n')
+eof-1 run (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+eof-1 run-mir (1, b'', b'<source>:17..18: LEX001: invalid UTF-8\n')
+eof-2 run (1, b'', b'<source>:17..19: LEX001: invalid UTF-8\n')
+eof-2 run-mir (1, b'', b'<source>:17..19: LEX001: invalid UTF-8\n')
+eof-3 run (1, b'', b'<source>:17..20: LEX001: invalid UTF-8\n')
+eof-3 run-mir (1, b'', b'<source>:17..20: LEX001: invalid UTF-8\n')
+valid-80 run (0, b'\xc2\x80\n', b'')
+valid-80 run-mir (0, b'\xc2\x80\n', b'')
+valid-D7FF run (0, b'\xed\x9f\xbf\n', b'')
+valid-D7FF run-mir (0, b'\xed\x9f\xbf\n', b'')
+valid-E000 run (0, b'\xee\x80\x80\n', b'')
+valid-E000 run-mir (0, b'\xee\x80\x80\n', b'')
+valid-10FFFF run (0, b'\xf4\x8f\xbf\xbf\n', b'')
+valid-10FFFF run-mir (0, b'\xf4\x8f\xbf\xbf\n', b'')
+FR-018-B unsigned=PARTIAL controls=2 outcomes= 28
++ cargo test --locked --offline --test lexer --test stdlib
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-2907918)
+    Finished test [unoptimized + debuginfo] target(s) in 1.62s
+     Running tests/lexer.rs (target/debug/deps/lexer-d2a452aedaceda6a)
+
+running 15 tests
+test bad_escape ... ok
+test bad_string ... ok
+test comments ... ok
+test block ... ok
+test continuation ... ok
+test empty ... ok
+test crlf ... ok
+test explicit ... ok
+test invalid_utf8 ... ok
+test keywords ... ok
+test grouping ... ok
+test longest ... ok
+test numeric_kinds ... ok
+test unicode ... ok
+test unicode_id ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stdlib.rs (target/debug/deps/stdlib-d7ab222ccc5c3da7)
+
+running 7 tests
+test assertion ... ok
+test panic ... ok
+test bad_types ... ok
+test math ... ok
+test lists ... ok
+test strings ... ok
+test example ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+verification_exit=0
