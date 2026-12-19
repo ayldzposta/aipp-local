@@ -35,6 +35,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topi
 
 ## Local MIR candidate
 
+The [offline review](evidence/mir-expression-review/README.md) reproduced candidate 58bcae2 from a clean local checkout. Both evidence manifests, 62 members, 67 tracked differences, six rejection controls, the blocked atomic report and both 4,202-row Rust witnesses were verified. Run `python3 -B evidence/mir-expression-review/verify.py "$ACCEPTED_ARCHIVE"` with the accepted .119 ZIP. Independent review of the candidate baseline remains pending. The historical Full Gate remains blocked.
+
 The [candidate correspondence review](evidence/mir-expression-correspondence/README.md) at de80de7 checked all 15 Phase A inputs, 148 public records and 4,202 exact model rows on each of two candidate execution paths using the same inputs. Six altered witnesses were rejected. The unchanged P1 parent separately passed the original 4,458 historical replay and 169-record extended audit. Candidate Full Gate remains blocked by the historical source binding. Recheck with `python3 evidence/mir-expression-correspondence/review.py "$BASE" evidence/mir-expression-correspondence` where BASE points to the clean 69c1ed0 parent. No closure or promotion.
 
 [Candidate evidence](evidence/mir-expression-candidate/README.md) records 785 passing Rust tests per configuration across all five builds, 298 functional checks, 78 matching CLI observations and 45 matching parser observations. The candidate atomic gate validated 853 sources and remains APPROVAL BLOCKED at exit 2. CTR Fix1 and freeze verification passed. The 12 original discrepancies and three parser parity failures no longer reproduce on the candidate. The accepted P1 checkout remains separate.

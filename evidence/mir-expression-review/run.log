@@ -1,0 +1,221 @@
++ git --no-replace-objects archive --format=tar -o /tmp/mir-snapshot-review-cfsiyl4d/parent.tar 69c1ed0bf3ed2da537991595547f4d0a5b94d03a
+exit 0
++ tar -xf /tmp/mir-snapshot-review-cfsiyl4d/parent.tar
+exit 0
++ git --no-replace-objects archive --format=tar -o /tmp/mir-snapshot-review-cfsiyl4d/candidate.tar 58bcae2b38dfe95baf5f3bfe180eaa44eff151f9
+exit 0
++ tar -xf /tmp/mir-snapshot-review-cfsiyl4d/candidate.tar
+exit 0
+mir-expression-candidate verified files 47
+mir-expression-correspondence verified files 15
+tracked changes 67 parent 69c1ed0bf3ed2da537991595547f4d0a5b94d03a candidate 58bcae2b38dfe95baf5f3bfe180eaa44eff151f9
++ /usr/bin/python3 evidence/p1-portable-full-gate/check.py --accepted-archive /media/dual/6854aba9-7c86-48b5-992f-faf06b678bc0/VipeKodProjeler/aipp-lokal/audit-history/aiplus-evidence-29725119.zip
+{
+  "full_gate_exit_code": 0,
+  "atomic_gate_exit_code": 2,
+  "atomic_gate": "APPROVAL BLOCKED",
+  "binding": "01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691",
+  "binary_sha256": "5dba169a89dc6603910d5fca4ecff6f6488c16c08788495d38baa2d4553993a2",
+  "archive_sha256": "eae82076a342587e0adf2b4ae1eca7905fb335b9609693a99005167c6994d212",
+  "manifest_entries": 303,
+  "source_hashes": 852,
+  "functional_checks": 298,
+  "source_fixtures": 15,
+  "rust_test_counts": {
+    "default": 780,
+    "arena": 780,
+    "reserve": 780,
+    "all_dead": 780,
+    "combined": 780
+  },
+  "public_axioms": 148,
+  "extended_axioms": 169,
+  "phase_a_bindings": 15,
+  "production_replay": 4202,
+  "historical_replay": 4458,
+  "open_blockers": 10,
+  "evidence_ready_count": 11,
+  "signed_criteria": 0
+}
+exit 0
++ /usr/bin/python3 evidence/mir-expression-correspondence/review.py /tmp/mir-snapshot-review-cfsiyl4d/parent evidence/mir-expression-correspondence
+parent_sources=852 candidate_sources=853 changed=src/mir.rs added=tests/mir_expression_statements.rs
+identical_phase_a_inputs=15 parent_extended=169 parent_historical=4458
+candidate_public=148 candidate_production=4202 candidate_discard=4202
+candidate_full_gate=BLOCKED universal_rust_proof=OPEN production_approval=BLOCKED
+exit 0
++ /usr/bin/python3 conformance/stb_check.py
+GC freeze and feature isolation: PASS
+exit 0
++ /usr/bin/python3 conformance/atomic_gate.py --evidence evidence/mir-expression-candidate/gate --out /tmp/mir-snapshot-review-cfsiyl4d/atomic.json
+{'BLOCKED': 22, 'PARTIAL': 43, 'SCOPE REVIEW': 380, 'NOT RUN': 5}
+APPROVAL BLOCKED
+exit 2
++ /usr/bin/python3 conformance/ctr_fix1.py evidence/mir-expression-candidate 1 2
+CTR Fix1 verification PASS; source inventory=853; production BLOCKED
+exit 0
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit 0
++ cargo -V
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
+exit 0
++ cargo test --locked --offline --test mir_expression_statements
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/mir-snapshot-review-cfsiyl4d/candidate)
+    Finished test [unoptimized + debuginfo] target(s) in 12.27s
+     Running tests/mir_expression_statements.rs (target/debug/deps/mir_expression_statements-f0f1862a13e7dec1)
+
+running 5 tests
+test unsupported_expression_remains_rejected ... ok
+test discard_without_binding_copy ... ok
+test preserve_traps_and_cleanup ... ok
+test evaluate_once_only_on_taken_paths ... ok
+test discarded_list_dies_while_cleanup_root_survives ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+exit 0
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit 0
++ /usr/bin/python3 evidence/p1-mir-expression-statements/replay.py target/debug/aiplus
+binary_sha256 fe456ca0c9ea2b129c01a8edda738b3b56ff5e7c3495f992e7e324b0fb39bdb0
+bare 1 check (0, b'semantic OK\n', b'')
+bare 1 run (0, b'3\n9\n7\n', b'')
+bare 1 run-mir (0, b'3\n9\n7\n', b'')
+bound 1 check (0, b'semantic OK\n', b'')
+bound 1 run (0, b'3\n9\n7\n', b'')
+bound 1 run-mir (0, b'3\n9\n7\n', b'')
+bare true check (0, b'semantic OK\n', b'')
+bare true run (0, b'3\n9\n7\n', b'')
+bare true run-mir (0, b'3\n9\n7\n', b'')
+bound true check (0, b'semantic OK\n', b'')
+bound true run (0, b'3\n9\n7\n', b'')
+bound true run-mir (0, b'3\n9\n7\n', b'')
+bare "x" check (0, b'semantic OK\n', b'')
+bare "x" run (0, b'3\n9\n7\n', b'')
+bare "x" run-mir (0, b'3\n9\n7\n', b'')
+bound "x" check (0, b'semantic OK\n', b'')
+bound "x" run (0, b'3\n9\n7\n', b'')
+bound "x" run-mir (0, b'3\n9\n7\n', b'')
+bare 1d check (0, b'semantic OK\n', b'')
+bare 1d run (0, b'3\n9\n7\n', b'')
+bare 1d run-mir (0, b'3\n9\n7\n', b'')
+bound 1d check (0, b'semantic OK\n', b'')
+bound 1d run (0, b'3\n9\n7\n', b'')
+bound 1d run-mir (0, b'3\n9\n7\n', b'')
+bare 1+2 check (0, b'semantic OK\n', b'')
+bare 1+2 run (0, b'3\n9\n7\n', b'')
+bare 1+2 run-mir (0, b'3\n9\n7\n', b'')
+bound 1+2 check (0, b'semantic OK\n', b'')
+bound 1+2 run (0, b'3\n9\n7\n', b'')
+bound 1+2 run-mir (0, b'3\n9\n7\n', b'')
+bare [1] check (0, b'semantic OK\n', b'')
+bare [1] run (0, b'3\n9\n7\n', b'')
+bare [1] run-mir (0, b'3\n9\n7\n', b'')
+bound [1] check (0, b'semantic OK\n', b'')
+bound [1] run (0, b'3\n9\n7\n', b'')
+bound [1] run-mir (0, b'3\n9\n7\n', b'')
+bare [1][0] check (0, b'semantic OK\n', b'')
+bare [1][0] run (0, b'3\n9\n7\n', b'')
+bare [1][0] run-mir (0, b'3\n9\n7\n', b'')
+bound [1][0] check (0, b'semantic OK\n', b'')
+bound [1][0] run (0, b'3\n9\n7\n', b'')
+bound [1][0] run-mir (0, b'3\n9\n7\n', b'')
+bare tap() check (0, b'semantic OK\n', b'')
+bare tap() run (0, b'3\n4\n9\n7\n', b'')
+bare tap() run-mir (0, b'3\n4\n9\n7\n', b'')
+bound tap() check (0, b'semantic OK\n', b'')
+bound tap() run (0, b'3\n4\n9\n7\n', b'')
+bound tap() run-mir (0, b'3\n4\n9\n7\n', b'')
+bare tap()+1 check (0, b'semantic OK\n', b'')
+bare tap()+1 run (0, b'3\n4\n9\n7\n', b'')
+bare tap()+1 run-mir (0, b'3\n4\n9\n7\n', b'')
+bound tap()+1 check (0, b'semantic OK\n', b'')
+bound tap()+1 run (0, b'3\n4\n9\n7\n', b'')
+bound tap()+1 run-mir (0, b'3\n4\n9\n7\n', b'')
+bare 1/0 check (0, b'semantic OK\n', b'')
+bare 1/0 run (1, b'3\n7\n', b'<source>:68..71: RUN002: integer overflow or division by zero\n')
+bare 1/0 run-mir (1, b'3\n7\n', b'<source>:68..71: RUN002: integer overflow or division by zero\n')
+bound 1/0 check (0, b'semantic OK\n', b'')
+bound 1/0 run (1, b'3\n7\n', b'<source>:74..77: RUN002: integer overflow or division by zero\n')
+bound 1/0 run-mir (1, b'3\n7\n', b'<source>:74..77: RUN002: integer overflow or division by zero\n')
+bare [1][1] check (0, b'semantic OK\n', b'')
+bare [1][1] run (1, b'3\n7\n', b'<source>:68..74: RUN002: index out of bounds\n')
+bare [1][1] run-mir (1, b'3\n7\n', b'<source>:68..74: RUN002: index out of bounds\n')
+bound [1][1] check (0, b'semantic OK\n', b'')
+bound [1][1] run (1, b'3\n7\n', b'<source>:74..80: RUN002: index out of bounds\n')
+bound [1][1] run-mir (1, b'3\n7\n', b'<source>:74..80: RUN002: index out of bounds\n')
+untaken-bare tap()+1 check (0, b'semantic OK\n', b'')
+untaken-bare tap()+1 run (0, b'3\n9\n7\n', b'')
+untaken-bare tap()+1 run-mir (0, b'3\n9\n7\n', b'')
+untaken-bound tap()+1 check (0, b'semantic OK\n', b'')
+untaken-bound tap()+1 run (0, b'3\n9\n7\n', b'')
+untaken-bound tap()+1 run-mir (0, b'3\n9\n7\n', b'')
+untaken-bare 1/0 check (0, b'semantic OK\n', b'')
+untaken-bare 1/0 run (0, b'3\n9\n7\n', b'')
+untaken-bare 1/0 run-mir (0, b'3\n9\n7\n', b'')
+untaken-bound 1/0 check (0, b'semantic OK\n', b'')
+untaken-bound 1/0 run (0, b'3\n9\n7\n', b'')
+untaken-bound 1/0 run-mir (0, b'3\n9\n7\n', b'')
+mismatches 0 []
+exit 0
++ /usr/bin/python3 evidence/p1-nfr019-parser-replay/replay.py target/debug/aiplus evidence/mir-expression-candidate/gate
+binary_sha256 fe456ca0c9ea2b129c01a8edda738b3b56ff5e7c3495f992e7e324b0fb39bdb0
+gate 0cc6e4051eab471f7b0d0fa5b9ec98788c5d89ce2acd1e946eba81fa51f9a8a1 2
+invalid-0 check (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-0 run (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-0 run-mir (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-1 check (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-1 run (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-1 run-mir (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-2 check (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-2 run (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-2 run-mir (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-3 check (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-3 run (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-3 run-mir (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-4 check (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-4 run (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-4 run-mir (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-5 check (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-5 run (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-5 run-mir (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-6 check (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-6 run (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-6 run-mir (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-7 check (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+invalid-7 run (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+invalid-7 run-mir (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+bare-0 check (0, b'semantic OK\n', b'')
+bare-0 run (0, b'', b'')
+bare-0 run-mir (0, b'', b'')
+bare-1 check (0, b'semantic OK\n', b'')
+bare-1 run (0, b'', b'')
+bare-1 run-mir (0, b'', b'')
+bare-62 check (0, b'semantic OK\n', b'')
+bare-62 run (0, b'', b'')
+bare-62 run-mir (0, b'', b'')
+bare-63 check (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-63 run (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-63 run-mir (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 check (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 run (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 run-mir (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+print-61 check (0, b'semantic OK\n', b'')
+print-61 run (0, b'1\n', b'')
+print-61 run-mir (0, b'1\n', b'')
+print-62 check (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+print-62 run (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+print-62 run-mir (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+execution parity failures []
+isolated sys.exit(1) MATCH
+isolated sys.exit(0) ORACLE_MISMATCH
+isolated print(1); sys.exit(1) ORACLE_MISMATCH
+isolated sys.exit(101) UNEXPECTED_EXIT
+isolated sys.stderr.write('ICE001: internal compiler panic\n'); sys.exit(101) COMPILER_CRASH
+isolated import signal; signal.raise_signal(signal.SIGTERM) SIGNAL
+isolated import time; time.sleep(5) TIMEOUT
+exit 0
+review checks complete, candidate Full Gate unresolved, production BLOCKED
+exit=0

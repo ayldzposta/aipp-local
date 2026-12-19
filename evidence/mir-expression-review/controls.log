@@ -1,0 +1,28 @@
++ git --no-replace-objects archive --format=tar -o /tmp/mir-negative-review-373j1059/candidate.tar 58bcae2b38dfe95baf5f3bfe180eaa44eff151f9
+exit 0
++ tar -xf /tmp/mir-negative-review-373j1059/candidate.tar
+exit 0
+mir-expression-correspondence verified files 15
+mir-expression-candidate verified files 47
+rejected packet digest discard.tsv
+rejected manifest identity
+rejected packet membership
+rejected packet membership
++ git --no-replace-objects archive --format=tar -o /tmp/mir-negative-review-373j1059/sources.tar 58bcae2b38dfe95baf5f3bfe180eaa44eff151f9
+exit 0
++ tar -xf /tmp/mir-negative-review-373j1059/sources.tar
+exit 0
++ /usr/bin/python3 conformance/atomic_gate.py --evidence evidence/mir-expression-candidate/gate --out /tmp/mir-negative-review-373j1059/result.json
+{'BLOCKED': 22, 'PARTIAL': 43, 'SCOPE REVIEW': 380, 'NOT RUN': 5}
+APPROVAL BLOCKED
+exit 2
++ /usr/bin/python3 conformance/atomic_gate.py --evidence evidence/mir-expression-candidate/gate --out /tmp/mir-negative-review-373j1059/result.json
+{}
+INVALID EVIDENCE
+exit 3
++ /usr/bin/python3 conformance/atomic_gate.py --evidence evidence/mir-expression-candidate/gate --out /tmp/mir-negative-review-373j1059/result.json
+{}
+INVALID EVIDENCE
+exit 3
+packet_rejections=4 source_rejections=2
+exit=0
