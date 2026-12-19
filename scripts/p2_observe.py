@@ -23,7 +23,7 @@ def run(args, directory):
     return result.stdout, result.stderr
 
 
-def observe(probe=PROBE, *, capture_stdout=False, cases=()):
+def observe(probe=PROBE, *, capture_stdout=False, cases=(), unwind=False):
     os.environ.update(RUSTUP_TOOLCHAIN="1.75.0", CARGO_NET_OFFLINE="true")
     os.environ.pop("CARGO_TARGET_DIR", None)
     source = MIR.read_bytes()
@@ -41,6 +41,12 @@ def observe(probe=PROBE, *, capture_stdout=False, cases=()):
         if source.count(marker) != 1:
             raise ValueError("observation site")
         instrumented = source.replace(marker, b" loop {\n" + HOOK.encode() + marker.removeprefix(b" loop {\n"))
+        if unwind:
+            pop = b"stack.pop();}else{trace_terminal"
+            if instrumented.count(pop) != 1:
+                raise ValueError("unwind observation site")
+            hook = b'if trace.is_none(){eprintln!("pop {:?}",(f.id,f.pc,f.ip,f.dest,&f.slots));}'
+            instrumented = instrumented.replace(pop, hook + pop)
         print("instrumented SHA256", hashlib.sha256(instrumented).hexdigest())
         outputs = []
         for tree in (ROOT, folder):

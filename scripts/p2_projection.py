@@ -30,7 +30,19 @@ def operation(text, rules):
     raise ValueError("unsupported MIR operation " + text)
 
 
-def decode(dump):
+def instruction(text, spans):
+    if spans and text.startswith("Binary"):
+        binary = re.fullmatch(
+            r'BinaryAt\((\d+), "([-+*/%])", (\d+), (\d+), \((\d+), (\d+)\)\)', text, re.ASCII)
+        if not binary:
+            raise ValueError("missing or unsupported arithmetic span")
+        d, op, a, b, lo, hi = binary.groups()
+        kind = {"+": "plus", "-": "minus", "*": "times", "/": "quotient", "%": "remainder"}[op]
+        return f".arithmetic .{kind} {d} {a} {b} {lo} {hi}"
+    return operation(text, INSTRUCTIONS)
+
+
+def decode(dump, *, spans=False):
     match = re.fullmatch(r"Mir \{ slots: \[(.*?)\], blocks: \[(.+)\] \}", dump)
     if not match:
         raise ValueError("invalid MIR header")
@@ -43,7 +55,7 @@ def decode(dump):
         if not fields:
             raise ValueError("invalid block")
         instructions = re.split(r"(?<=\)), (?=[A-Z])", fields[1]) if fields[1] else []
-        ops = [operation(i, INSTRUCTIONS) for i in instructions]
+        ops = [instruction(i, spans) for i in instructions]
         ops.append(operation(fields[2], TERMS))
         blocks.append("[" + ", ".join(ops) + "]")
     return len(slots), "[" + ", ".join(blocks) + "]"

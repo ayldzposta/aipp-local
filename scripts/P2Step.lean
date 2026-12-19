@@ -4,7 +4,30 @@ inductive V where
   | int (n : Int)
   | bool (b : Bool)
 
+inductive Arithmetic where
+  | plus | minus | times | quotient | remainder
+
+inductive Fault where
+  | overflow | zeroDivisor
+
+-- Rust checked division and remainder both reject min / -1.
+def checked (op : Arithmetic) (x y : Int) : Except Fault Int := do
+  let bound := fun z : Int =>
+    if -9223372036854775808 ≤ z ∧ z ≤ 9223372036854775807 then
+      Except.ok z else Except.error Fault.overflow
+  match op with
+  | .plus => bound (x + y)
+  | .minus => bound (x - y)
+  | .times => bound (x * y)
+  | .quotient | .remainder =>
+    if y = 0 then throw .zeroDivisor
+    if x = -9223372036854775808 ∧ y = -1 then throw .overflow
+    match op with
+    | .quotient => return x.tdiv y
+    | _ => return x.tmod y
+
 inductive Op where
+  | arithmetic (op : Arithmetic) (d a b first last : Nat)
   | lit (d : Nat) (v : V)
   | copy (d a : Nat)
   | add (d a b : Nat)
@@ -52,8 +75,13 @@ def step (p : Program) (s : State) : Option State := do
   | .add d a b =>
     let .int x ← readSlot f a | none
     let .int y ← readSlot f b | none
-    guard (-9223372036854775808 ≤ x+y ∧ x+y ≤ 9223372036854775807)
-    return advance (← put resume d (.int (x+y)))
+    let .ok z := checked .plus x y | none
+    return advance (← put resume d (.int z))
+  | .arithmetic op d a b _ _ =>
+    let .int x ← readSlot f a | none
+    let .int y ← readSlot f b | none
+    let .ok z := checked op x y | none
+    return advance (← put resume d (.int z))
   | .call dest target param arg =>
     guard (s.stack.length < 64)
     let fresh : Frame := ⟨s.next, target, 0, dest, List.replicate f.slots.length none⟩
@@ -84,5 +112,30 @@ def replay (p : Program) : Nat → State → Option (List Stack × List Nat)
 
 def start (width : Nat) : State :=
   ⟨[⟨0,0,0,none,List.replicate width none⟩], 1, []⟩
+
+-- Only the scalar fragment without cleanup handlers is admitted here.
+structure Unhandled where
+  code : String
+  reason : Fault
+  first : Nat
+  last : Nat
+  popped : Stack
+  output : List Nat
+
+def failure (p : Program) (s : State) : Option Unhandled := do
+  let f :: rest := s.stack | none
+  let .arithmetic op _ a b first last ← (← p[f.pc]?)[f.ip]? | none
+  let .int x ← readSlot f a | none
+  let .int y ← readSlot f b | none
+  let .error e := checked op x y | none
+  -- Dispatch increments ip before evaluation. No destination write on failure.
+  return ⟨"RUN002", e, first, last, {f with ip := f.ip + 1} :: rest, s.output⟩
+
+def replayError (p : Program) : Nat → State → Option (List Stack × Unhandled)
+  | 0, _ => none
+  | 1, s => do return ([s.stack.reverse], ← failure p s)
+  | n+2, s => do
+    let (tail, err) ← replayError p (n+1) (← step p s)
+    return (s.stack.reverse :: tail, err)
 
 end Scalar

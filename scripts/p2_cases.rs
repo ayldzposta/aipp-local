@@ -18,7 +18,7 @@ fn main() {
 fn execute(name: &str, source: &str, expected: &str) {
     let m = mir::lower(source.as_bytes()).unwrap();
     println!("{name} {m:?}");
-    println!("projection {}", p2_project::project(&m).unwrap());
+    println!("projection {}", p2_project::project(&m, false).unwrap());
     let mut out = Vec::new();
     #[cfg(observe_frames)]
     eprintln!("begin {name}");

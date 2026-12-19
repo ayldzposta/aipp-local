@@ -4,11 +4,23 @@ use aiplus::{
     semantic::Type,
 };
 
-fn instruction(i: &Inst) -> Result<String, &'static str> {
+fn instruction(i: &Inst, spans: bool) -> Result<String, &'static str> {
     Ok(match i {
         Inst::Const(d, Value::Int(x)) => format!(".lit {d} (.int ({x}))"),
         Inst::Const(d, Value::Bool(b)) => format!(".lit {d} (.bool {b})"),
         Inst::Copy(d, a) => format!(".copy {d} {a}"),
+        Inst::BinaryAt(d, op, a, b, (lo, hi)) if spans => {
+            let kind = match op.as_str() {
+                "+" => "plus",
+                "-" => "minus",
+                "*" => "times",
+                "/" => "quotient",
+                "%" => "remainder",
+                _ => return Err("unsupported arithmetic"),
+            };
+            format!(".arithmetic .{kind} {d} {a} {b} {lo} {hi}")
+        }
+        Inst::Binary(..) if spans => return Err("missing arithmetic span"),
         Inst::BinaryAt(d, op, a, b, _) | Inst::Binary(d, op, a, b) if op == "+" => {
             format!(".add {d} {a} {b}")
         }
@@ -24,7 +36,7 @@ fn instruction(i: &Inst) -> Result<String, &'static str> {
     })
 }
 
-pub fn project(m: &Mir) -> Result<String, &'static str> {
+pub fn project(m: &Mir, spans: bool) -> Result<String, &'static str> {
     mir::verify(m).map_err(|_| "invalid MIR")?;
     if !m.slots.iter().all(|t| matches!(t, Type::Int | Type::Bool)) {
         return Err("unsupported slot type");
@@ -34,7 +46,7 @@ pub fn project(m: &Mir) -> Result<String, &'static str> {
         let mut ops = block
             .instructions
             .iter()
-            .map(instruction)
+            .map(|i| instruction(i, spans))
             .collect::<Result<Vec<_>, _>>()?;
         ops.push(match block.term {
             Some(Term::Jump(b)) => format!(".jump {b}"),
@@ -54,7 +66,7 @@ mod tests {
 
     #[test]
     fn reject_outside_slice() {
-        assert!(project(&Mir::default()).is_err());
+        assert!(project(&Mir::default(), false).is_err());
         for source in [
             "fn main(){print(4-1)}",
             "fn f()->Int{return 1}\nfn main(){print(f())}",
@@ -62,7 +74,7 @@ mod tests {
         ] {
             let m = mir::lower(source.as_bytes()).unwrap();
             mir::verify(&m).unwrap();
-            assert!(project(&m).is_err());
+            assert!(project(&m, false).is_err());
         }
     }
 }
