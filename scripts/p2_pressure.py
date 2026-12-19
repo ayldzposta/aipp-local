@@ -29,9 +29,10 @@ def run(*args, cwd=None, reject=False):
 
 
 def install_joint(tree):
+    shutil.copyfile(SCRIPTS / "p2_cost.rs", tree / "src/p2_cost.rs")
     shutil.copyfile(SCRIPTS / "p2_joint.rs", tree / "src/p2_joint.rs")
     with (tree / "src/lib.rs").open("a") as lib:
-        lib.write("\npub mod p2_joint;\n")
+        lib.write("\nmod p2_cost;\npub mod p2_joint;\n")
 
 
 def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=False, retry=False,

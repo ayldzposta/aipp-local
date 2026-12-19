@@ -14,6 +14,11 @@ def replay(tree, folder):
     for name in ("Cargo.toml", "Cargo.lock"):
         shutil.copyfile(name, tree / name)
     install_joint(tree)
+    cost = run("cargo", "test", "--locked", "--offline", "--lib",
+               "p2_cost::coordinated", "--", "--exact", "--nocapture", cwd=tree)
+    if "test result: ok. 1 passed; 0 failed;" not in cost or "COST payload=" not in cost:
+        raise ValueError("missing coordinated cost regression")
+    (folder / "cost.log").write_text(cost)
     (tree / "tests").mkdir()
     (tree / "src/bin").mkdir(exist_ok=True)
     specs = [

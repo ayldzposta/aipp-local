@@ -19,6 +19,7 @@ pub struct Report {
 /// can substitute for a complete TAC history or mask a later rejection.
 pub fn check(m: &Mir, t: &[TraceStep], out: &[u8], limit: usize) -> Result<Report, Failure> {
     let mut remaining = limit.min(CAP);
+    crate::p2_cost::audit(m, t, &mut remaining)?;
     let attempts = audit_attempts(t, accounting_layout(), &mut remaining)?;
     audit_tokens(m, t, &mut remaining)?;
     remaining = tac_check_history(m, t, out, remaining)?;
@@ -74,6 +75,16 @@ pub fn verify(m: &Mir, t: &[TraceStep], out: &[u8]) -> Report {
         );
         forged[i] = t[i].clone();
     }
+    // Alter the last request and all its matching byte fields together.
+    // Require the MIR comparison itself to reject even at a tight limit.
+    let a = forged[i].allocation_attempts.last_mut().unwrap();
+    a.request.payload_bytes += 1;
+    *a.after.as_mut().unwrap() += 1;
+    let event = forged[i].resource_events.last_mut().unwrap();
+    event.payload_bytes += 1;
+    event.charge += 1;
+    assert!(matches!(check(m,&forged,out,CAP),
+        Err(Failure::SemanticMismatch(d)) if d.message==crate::p2_cost::MISMATCH));
     // Changing only the output leaves both resource audits valid.
     let mut wrong = out.to_vec();
     wrong.push(b'!');
