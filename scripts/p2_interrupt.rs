@@ -68,6 +68,7 @@ fn interrupt_case(n: usize, mask: usize, second: usize, primary: usize, dispatch
     let mut token_budget = budget;
     crate::resource_accounting::audit_tokens(&m, &t, &mut token_budget).unwrap();
     let report = crate::resource_accounting::audit_runtime_attempts(&t, budget).unwrap();
+    crate::p2_joint::verify(&m, &t, &out);
     assert_eq!(
         (report.committed, report.rejected, report.bytes),
         (costs.len(), 0, costs.iter().sum())

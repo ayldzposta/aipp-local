@@ -28,6 +28,12 @@ def run(*args, cwd=None, reject=False):
     return result.stdout
 
 
+def install_joint(tree):
+    shutil.copyfile(SCRIPTS / "p2_joint.rs", tree / "src/p2_joint.rs")
+    with (tree / "src/lib.rs").open("a") as lib:
+        lib.write("\npub mod p2_joint;\n")
+
+
 def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=False, retry=False,
             combined=False, fit=False, observer=None):
     with tempfile.TemporaryDirectory() as tmp:
@@ -35,6 +41,7 @@ def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=Fa
         shutil.copytree("src", tree / "src")
         for name in ("Cargo.toml", "Cargo.lock"):
             shutil.copyfile(name, tree / name)
+        install_joint(tree)
         mir = tree / "src/mir.rs"
         if sha256(mir.read_bytes()).hexdigest() != "ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9":
             raise ValueError("MIR source drift")
@@ -62,6 +69,12 @@ def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=Fa
                   cwd=tree)
         if "test result: ok. 1 passed; 0 failed;" not in log:
             raise ValueError("missing Rust test")
+        # Completed histories only. Failed allocations have a separate PRC contract.
+        expected = {"pressure_replay": 9, "dual_replay": 18, "frame_replay": 6,
+                    "mixed_replay": 8, "interrupt_replay": 56, "unwind_replay": 32,
+                    "fit_replay": 8, "retry_replay": 0, "combined_replay": 0}
+        if sum(line.startswith("JOINT ") for line in log.splitlines()) != expected[test]:
+            raise ValueError(f"incomplete joint audit for {test}")
         if observer is not None:
             if not (frames or mixed or unwind or retry):
                 raise ValueError("frame observer requires frame replay")

@@ -284,6 +284,7 @@ fn check_fit(
     let mut budget = 20_000_000;
     crate::resource_accounting::audit_tokens(m, &t, &mut budget).unwrap();
     let report = crate::resource_accounting::audit_runtime_attempts(&t, 20_000_000).unwrap();
+    assert_eq!(crate::p2_joint::verify(m, &t, &out).attempts, report);
     assert_eq!(
         (report.committed, report.rejected, report.bytes),
         (costs.len() + 1, 0, limit)

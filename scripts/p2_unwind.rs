@@ -64,6 +64,7 @@ fn unwind_case(n: usize, mask: usize, second: usize, primary: usize, pressure: b
     let mut b = budget;
     crate::resource_accounting::audit_tokens(&m, &t, &mut b).unwrap();
     crate::resource_accounting::audit_runtime_attempts(&t, budget).unwrap();
+    crate::p2_joint::verify(&m, &t, &out);
     let last = t.last().unwrap();
     assert!(last.payload_values.is_empty() && last.frame_handles.is_empty());
     assert!(t.iter().all(|s| s.return_transfer.is_none()));

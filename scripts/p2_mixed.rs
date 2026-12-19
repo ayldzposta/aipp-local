@@ -65,6 +65,9 @@ fn mixed_case(mask: usize, n: usize, dispatch: usize, mode: usize) {
     let layout = accounting_layout();
     let budget = 20_000_000;
     let report = prc_check(&m, &t, &out, layout, budget).unwrap();
+    if report.rejected.is_none() {
+        crate::p2_joint::verify(&m, &t, &out);
+    }
     let i = dispatch - 1;
     let s = &t[i];
     assert_eq!(s.depth, n + 1);

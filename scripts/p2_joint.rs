@@ -1,0 +1,92 @@
+//! Verification-only composition for complete histories without allocation failure.
+//! A panic or double fault after committed allocations is in scope.
+use crate::{
+    exceptional_machine::TraceStep,
+    mir::{accounting_layout, Mir},
+    resource_accounting::{audit_attempts, audit_tokens, AttemptReport, Ownership},
+    semantic_correspondence::{tac_check_history, Failure},
+};
+
+const CAP: usize = 20_000_000;
+
+#[derive(Debug)]
+pub struct Report {
+    pub attempts: AttemptReport,
+    pub remaining: usize,
+}
+
+/// Each layer consumes the previous layer's remainder. No successful prefix
+/// can substitute for a complete TAC history or mask a later rejection.
+pub fn check(m: &Mir, t: &[TraceStep], out: &[u8], limit: usize) -> Result<Report, Failure> {
+    let mut remaining = limit.min(CAP);
+    let attempts = audit_attempts(t, accounting_layout(), &mut remaining)?;
+    audit_tokens(m, t, &mut remaining)?;
+    remaining = tac_check_history(m, t, out, remaining)?;
+    Ok(Report {
+        attempts,
+        remaining,
+    })
+}
+
+/// Run on the original execution while its thread-local limits still apply.
+pub fn verify(m: &Mir, t: &[TraceStep], out: &[u8]) -> Report {
+    let report = check(m, t, out, CAP).unwrap();
+    let used = CAP - report.remaining;
+    assert_eq!(report.attempts.rejected, 0);
+    assert_eq!(
+        report.attempts.committed,
+        t.iter().map(|s| s.allocations.len()).sum::<usize>()
+    );
+    let Some(i) = t.iter().rposition(|s| !s.allocation_attempts.is_empty()) else {
+        assert_eq!(report.attempts.committed, 0);
+        println!("\nSCALAR {}", t.len());
+        return report;
+    };
+    // Check exact exhaustion on small histories, including successful retries.
+    if t.len() < 128 {
+        assert_eq!(check(m, t, out, used).unwrap().remaining, 0);
+        assert!(matches!(
+            check(m, t, out, used - 1),
+            Err(Failure::BudgetExceeded(_))
+        ));
+    }
+    let mut forged = t.to_vec();
+    for mutation in 0..6 {
+        let step = &mut forged[i];
+        let a = step.allocation_attempts.last_mut().unwrap();
+        match mutation {
+            0 => a.after = Some(a.after.unwrap() ^ 1),
+            1 => a.after_collection = None,
+            2 => step.resource_events.last_mut().unwrap().charge ^= 1,
+            3 => step.ownership_events.last_mut().unwrap().state = Ownership::Aborted,
+            4 => step.ownership_events[0].frame ^= 1,
+            _ => {
+                a.after = Some(a.after.unwrap() ^ 1);
+                step.ownership_events.clear();
+            }
+        }
+        assert!(
+            matches!(
+                check(m, &forged, out, CAP),
+                Err(Failure::SemanticMismatch(_))
+            ),
+            "mutation {mutation}"
+        );
+        forged[i] = t[i].clone();
+    }
+    // Changing only the output leaves both resource audits valid.
+    let mut wrong = out.to_vec();
+    wrong.push(b'!');
+    assert!(matches!(
+        check(m, t, &wrong, CAP),
+        Err(Failure::SemanticMismatch(_))
+    ));
+    println!(
+        "\nJOINT {} {} {} {}",
+        t.len(),
+        report.attempts.committed,
+        report.attempts.bytes,
+        used
+    );
+    report
+}

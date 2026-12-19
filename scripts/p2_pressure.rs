@@ -80,6 +80,9 @@ fn observe(depth: usize, mode: usize) {
     }
     let budget = 10_000_000;
     let report = prc_check(&m, &t, &out, layout, budget).unwrap();
+    if report.rejected.is_none() {
+        crate::p2_joint::verify(&m, &t, &out);
+    }
     assert_eq!(report.rejected, cause);
     let i = t.iter().position(|s| !s.safepoints.is_empty()).unwrap();
     let s = &t[i];
