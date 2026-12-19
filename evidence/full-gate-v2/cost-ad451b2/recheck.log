@@ -1,0 +1,56 @@
+CTR Fix1 verification PASS; source inventory=855; production BLOCKED
+verified ad451b261f51cec8bdd75262d2e47c6e381aaa73 binding ec2c01797a2b78258bcfd4be2f5913754fb53fa0ad06b16d9174e5b024d548e2 production BLOCKED
+matched fit/Fit.lean
+matched fit/axioms.txt
+matched fit/observations.txt
+matched combined/Combined.lean
+matched combined/axioms.txt
+matched combined/observations.txt
+matched retry/Retry.lean
+matched retry/axioms.txt
+matched retry/observations.txt
+matched unwind/Unwind.lean
+matched unwind/axioms.txt
+matched unwind/observations.txt
+matched interrupt/Interrupt.lean
+matched interrupt/axioms.txt
+matched interrupt/observations.txt
+matched mixed/Mixed.lean
+matched mixed/axioms.txt
+matched mixed/observations.txt
+matched frames/Frames.lean
+matched frames/axioms.txt
+matched frames/observations.txt
+matched dual/Dual.lean
+matched dual/axioms.txt
+matched dual/observations.txt
+matched pressure/Pressure.lean
+matched pressure/axioms.txt
+matched pressure/observations.txt
+rejection causes Counter({2: 16, 1: 8, 3: 8})
+outer entries per phase 72
+periodic reclamation Counter({0: 24, 485: 4, 616: 4}) 4404
+retained destinations 24
+fit 3 2 2 reclaimed 485 committed 2835 pending 1
+fit 3 2 6 reclaimed 485 committed 2835 pending 1
+fit 3 5 2 reclaimed 616 committed 2835 pending 1
+fit 3 5 6 reclaimed 616 committed 2835 pending 1
+fit 4 5 2 reclaimed 485 committed 3195 pending 2
+fit 4 5 6 reclaimed 485 committed 3195 pending 2
+fit 4 10 2 reclaimed 616 committed 3064 pending 2
+fit 4 10 6 reclaimed 616 committed 3064 pending 2
+pressure {'histories': 9, 'scalar': 0, 'committed': 48, 'exact_budget': 9, 'mutations': 72}
+dual {'histories': 18, 'scalar': 0, 'committed': 96, 'exact_budget': 0, 'mutations': 144}
+frames {'histories': 6, 'scalar': 0, 'committed': 40, 'exact_budget': 0, 'mutations': 48}
+mixed {'histories': 8, 'scalar': 0, 'committed': 66, 'exact_budget': 0, 'mutations': 64}
+unwind {'histories': 32, 'scalar': 0, 'committed': 360, 'exact_budget': 0, 'mutations': 256}
+interrupt {'histories': 56, 'scalar': 0, 'committed': 472, 'exact_budget': 0, 'mutations': 448}
+fit {'histories': 8, 'scalar': 0, 'committed': 94, 'exact_budget': 0, 'mutations': 64}
+combined {'histories': 0, 'scalar': 0, 'committed': 0, 'exact_budget': 0, 'mutations': 0}
+retry {'histories': 0, 'scalar': 0, 'committed': 0, 'exact_budget': 0, 'mutations': 0}
+tac_prior_transfer {'histories': 3, 'scalar': 1, 'committed': 6, 'exact_budget': 3, 'mutations': 24}
+tac_graph {'histories': 24, 'scalar': 0, 'committed': 128, 'exact_budget': 0, 'mutations': 192}
+p2_return {'histories': 21, 'scalar': 11, 'committed': 44, 'exact_budget': 21, 'mutations': 168}
+p2_overwrite {'histories': 16, 'scalar': 8, 'committed': 32, 'exact_budget': 0, 'mutations': 128}
+total {'histories': 201, 'scalar': 20, 'committed': 1386, 'exact_budget': 33, 'mutations': 1608}
+COST payload=19 edges=19 unchanged_total=5
