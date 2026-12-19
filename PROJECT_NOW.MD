@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `formal/combined-unwind` from `ccea9e1` |
+| Active branch | `formal/unwind-exact-fit` from `d332051` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -66,7 +66,9 @@ Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR
 
 [Failed unwind retries](evidence/full-gate-v2/retry-37719fa/README.md) at 37719fa verified 32 RUN004 failures with 72 suspended outer entries. Both builds checked 24 retained lists and eight empty slots. Lean checked 141 axiom-free records and rejected seven controls. Technical G4 passed with 790 tests per mode. Production remains BLOCKED and independent acceptance is pending.
 
-[Combined unwind collections](evidence/full-gate-v2/combined-31b8f1d/README.md) at 31b8f1d verified 32 failed list allocations at dispatch 256 with both scans on the same instruction. All 72 suspended entries per phase survived through rollback. Lean checked 142 axiom-free records and rejected eight controls. Technical G4 passed with 790 tests per mode. Production remains BLOCKED and independent acceptance is pending. Next add an exact-fit control to scripts/p2_retry.rs where periodic reclamation prevents the pressure scan during unwind. PO-01, PO-02, PO-09 and GAP-11 remain open.
+[Combined unwind collections](evidence/full-gate-v2/combined-31b8f1d/README.md) at 31b8f1d verified 32 failed list allocations at dispatch 256 with both scans on the same instruction. All 72 suspended entries per phase survived through rollback. Lean checked 142 axiom-free records and rejected eight controls. Technical G4 passed with 790 tests per mode. Production remains BLOCKED and independent acceptance is pending.
+
+[Exact-fit unwind allocation](evidence/full-gate-v2/fit-cd37442/README.md) at cd37442 verified eight periodic-only successes and eight one-byte-short controls. The successful attempts preserved 12 suspended exits. Lean checked 87 axiom-free records and rejected six controls. Technical G4 passed with 790 tests per mode. Production remains BLOCKED and independent acceptance is pending. TAC alone accepted a forged final byte count. The resource ledger rejected it. Next extend the verification harness to check successful allocation histories with a shared TAC, ledger and ownership audit across earlier suites. PO-01, PO-02, PO-09 and GAP-11 remain open.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.
