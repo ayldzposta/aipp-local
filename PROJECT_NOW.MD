@@ -33,6 +33,8 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topi
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
 ## Recovery actions
+The [expression statement assessment](evidence/p1-mir-expression-statements/README.md) records 12 MIR discrepancies across 26 programs, including two untaken branches. All 57 existing Rust tests passed. Replay with `bash evidence/p1-mir-expression-statements/verify.sh` (exit 1). Owner authorization for a separate correction package is pending. Preserve the original parser failure and the R1 scope decision boundary.
+
 The [NFR-019 replay](evidence/p1-nfr019-parser-replay/README.md) matched 33 rejection outcomes, seven isolated controls and 39 Rust tests. Execution parity FAIL for bare integer statements at depths 0, 1 and 62. Reproduce with `bash evidence/p1-nfr019-parser-replay/verify.sh` (exit 1). Review MIR scope before a protected source correction. NFR-019-B still requires an approved classifier binding.
 
 The [FR-040 observability replay](evidence/p1-fr040-observability/README.md) reproduced identical output for a missing file and the registered closed read. State markers distinguish the paths in both modes. All 16 CLI outcomes and 17 Rust tests matched. Reproduce with `bash evidence/p1-fr040-observability/verify.sh`. Review the required error observable before binding new fixtures.
