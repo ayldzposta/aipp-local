@@ -1,0 +1,184 @@
+{
+  "normal": {
+    "interruptions": 0,
+    "transfers": 1,
+    "writes": [
+      "Some(Int(42))"
+    ],
+    "cancellations": 0,
+    "terminal": "Finished",
+    "code": null,
+    "destination": "Some(Int(42))",
+    "original": "None",
+    "payload": "Some(Int(42))"
+  },
+  "panicExit": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN006",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Int(42))"
+  },
+  "divideExit": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN002",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Int(42))"
+  },
+  "lastExit": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN006",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Int(42))"
+  },
+  "soleExit": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN002",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Int(42))"
+  },
+  "abortExit": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Aborted",
+    "code": "RUN002",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Int(42))"
+  },
+  "cancelA": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN006",
+    "destination": "Some(Int(99))",
+    "original": "Some(Int(99))",
+    "payload": "Some(Int(17))"
+  },
+  "cancelB": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN006",
+    "destination": "Some(Int(99))",
+    "original": "Some(Int(99))",
+    "payload": "Some(Int(29))"
+  },
+  "seedSuccess": {
+    "interruptions": 0,
+    "transfers": 1,
+    "writes": [
+      "Some(Int(42))"
+    ],
+    "cancellations": 0,
+    "terminal": "Finished",
+    "code": null,
+    "destination": "Some(Int(42))",
+    "original": "Some(Int(99))",
+    "payload": "Some(Int(42))"
+  },
+  "seedPanic": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN006",
+    "destination": "Some(Int(99))",
+    "original": "Some(Int(99))",
+    "payload": "Some(Int(42))"
+  },
+  "seedAbort": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Aborted",
+    "code": "RUN006",
+    "destination": "Some(Int(99))",
+    "original": "Some(Int(99))",
+    "payload": "Some(Int(42))"
+  },
+  "listSuccess": {
+    "interruptions": 0,
+    "transfers": 1,
+    "writes": [
+      "Some(Managed(Handle(1)))"
+    ],
+    "cancellations": 0,
+    "terminal": "Finished",
+    "code": null,
+    "destination": "Some(Managed(Handle(1)))",
+    "original": "None",
+    "payload": "Some(Managed(Handle(1)))"
+  },
+  "listPanic": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN006",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Managed(Handle(7)))"
+  },
+  "listDivide": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN002",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Managed(Handle(13)))"
+  },
+  "listLate": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Unhandled",
+    "code": "RUN002",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Managed(Handle(19)))"
+  },
+  "listAbort": {
+    "interruptions": 1,
+    "transfers": 0,
+    "writes": [],
+    "cancellations": 1,
+    "terminal": "Aborted",
+    "code": "RUN002",
+    "destination": "None",
+    "original": "None",
+    "payload": "Some(Managed(Handle(28)))"
+  }
+}
