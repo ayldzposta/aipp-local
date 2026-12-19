@@ -62,19 +62,22 @@ def delta(old, new):
 
 
 TAC_SOURCE = "src/semantic_correspondence.rs"
+GRAPH_TEST = "tests/tac_graph.rs"
 TAC_TEST = "tests/tac_prior_transfer.rs"
 OLD_TAC = "7103bcb41d528b01ab7449d79286d3123b2ca089123f2229afe0fd29c2ef04a0"
-NEW_TAC = "11dc7fdf718ab4325e5431219dbe74e2546f8b4530f19e2eba85890d73cf09b7"
+NEW_TAC = "80d8bed1ffae9bb7324a4a94cc2c5e885386427522a33a735dce547f5abc3072"
 TAC_CASES = {(TAC_TEST, name) for name in (
     "inner_panic", "inner_late", "inner_double", "claimed_empty_cannot_hide_overwrite")}
+TAC_CASES.add((GRAPH_TEST, "nested_exceptional_transfers"))
 TEST_COUNT = 785 + len(TAC_CASES)
 
 
 def candidate_sources():
     original = read(PROFILE / "gate/report.json")["source_sha256"]
     delta(read(HISTORY / "gate/report.json")["source_sha256"], original)
-    require(original[TAC_SOURCE] == OLD_TAC and TAC_TEST not in original, "TAC baseline")
+    require(original[TAC_SOURCE] == OLD_TAC and TAC_TEST not in original and GRAPH_TEST not in original, "TAC baseline")
     return {**original, TAC_SOURCE: NEW_TAC,
+            GRAPH_TEST: "2abf587512e10846b60e4297cffc4813d1b88cc528dc3a8a3dcf8ef01d9fbaff",
             TAC_TEST: "eaf27e7b3abf4d27bd3008a93eca9895249b2a9cee78db63efbb44676c21816d"}
 
 
@@ -116,7 +119,7 @@ def check_inputs():
     git("merge-base", "--is-ancestor", CANDIDATE, "HEAD")
     changes = git("diff", "--name-only", CANDIDATE, "HEAD").splitlines()
     require(all(p.startswith(("scripts/", "docs/", "evidence/full-gate-v2/"))
-                or p in (TAC_SOURCE, TAC_TEST, "PROJECT_NOW.MD", "FINAL_ROADMAP.md") for p in changes),
+                or p in (TAC_SOURCE, TAC_TEST, GRAPH_TEST, "PROJECT_NOW.MD", "FINAL_ROADMAP.md") for p in changes),
             "unprofiled candidate changes")
     for folder, pin in verify.PINS.items():
         verify.verify_packet(ROOT / folder, pin)

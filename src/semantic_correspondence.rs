@@ -262,6 +262,15 @@ fn prediction_collect(l:&mut crate::resource_accounting::PredictionLedger,g:&mut
  charge(b,g.len()+keep.len())?;l.collect(&keep.iter().copied().collect::<Vec<_>>())?;g.retain(|id,_|keep.contains(id));let mut survivors:Vec<_>=keep.into_iter().collect();survivors.sort_unstable();Ok((roots,survivors))
 }
 fn predict_inner(m:&Mir,layout:crate::resource_accounting::Layout,b:&mut usize,multi:bool,exceptional:bool,history:&mut Vec<CollectionPrediction>,outcome:&mut Option<oracle::Outcome>)->Result<Option<Prediction>,Diagnostic>{
+ let predicted=replay_history(m,layout,b,multi,exceptional,history,outcome)?;
+ // Existing predictors reserve None for successful completion.
+ if predicted.is_none() && outcome.as_ref().ok_or_else(mismatch)?.terminal!=PanicState::Finished {
+  return Err(prediction_unsupported())
+ }
+ Ok(predicted)
+}
+
+fn replay_history(m:&Mir,layout:crate::resource_accounting::Layout,b:&mut usize,multi:bool,exceptional:bool,history:&mut Vec<CollectionPrediction>,outcome:&mut Option<oracle::Outcome>)->Result<Option<Prediction>,Diagnostic>{
  // Reject unsupported instructions even on untaken branches; verify before indexing.
  charge(b,m.blocks.len())?;
  for block in &m.blocks {
@@ -296,7 +305,7 @@ fn predict_inner(m:&Mir,layout:crate::resource_accounting::Layout,b:&mut usize,m
   if let Some(cause)=ledger.pressure_cause(request)?{prediction=Some(Prediction{frame_id:*frame_ids.last().ok_or_else(mismatch)?,depth:step.depth,sequence,block:step.block,instruction:step.instruction,request,cause,committed,bytes:ledger.bytes()});return Ok(true)}
   ledger.allocate(committed,request)?;graph.insert(committed,edges);committed+=1;Ok(false)
  })?;
- if prediction.is_none()&&result.terminal!=PanicState::Finished{return Err(prediction_unsupported())}*outcome=Some(result);Ok(prediction)
+ *outcome=Some(result);Ok(prediction)
 }
 /// None means successful completion in the supported scope, not an unknown result.
 pub fn predict_first_failure(m:&Mir,layout:crate::resource_accounting::Layout,limit:usize)->Result<(Option<Prediction>,usize),Failure>{
@@ -366,9 +375,19 @@ pub fn audit_collection_failure(m:&Mir,t:&[TraceStep],output:&[u8],layout:crate:
 /// HDA: exact destination authentication for supported successful executions.
 /// Legacy APIs retain their diagnostic compatibility; this API fails closed.
 pub fn audit_historical_success(m:&Mir,t:&[TraceStep],output:&[u8],layout:crate::resource_accounting::Layout,limit:usize)->Result<Report,Failure>{
+ audit_exact_history(m,t,output,layout,limit,false)
+}
+
+// The independent replay determines both pruning and terminal state. Never
+// infer a missing prior from the trace, even when another alias survives.
+fn audit_exact_history(m:&Mir,t:&[TraceStep],output:&[u8],layout:crate::resource_accounting::Layout,
+                       limit:usize,allow_fault:bool)->Result<Report,Failure>{
  if layout!=mir::accounting_layout(){return Err(prediction_unsupported().into())}
  let mut b=limit.min(20_000_000);let mut history=Vec::new();let mut outcome=None;
- if predict_inner(m,layout,&mut b,true,true,&mut history,&mut outcome)?.is_some(){return Err(mismatch().into())}
+ if replay_history(m,layout,&mut b,true,true,&mut history,&mut outcome)?.is_some(){return Err(mismatch().into())}
+ if !allow_fault && outcome.as_ref().ok_or_else(mismatch)?.terminal!=PanicState::Finished {
+  return Err(prediction_unsupported().into())
+ }
  let r=outcome.ok_or_else(mismatch)?;oracle::compare(&r,t,output)?;
  let mut forward=HashMap::<usize,Handle>::new();let mut reverse=HashSet::new();let mut events=history.iter();
  for (sequence,(a,s)) in r.steps.iter().zip(t).enumerate(){
@@ -540,4 +559,19 @@ pub fn tac_check(m:&Mir,t:&[TraceStep],output:&[u8],limit:usize)->Result<usize,F
  }
  b=crate::cleanup_audit::dlc_check(m,t,output,b)?;
  Ok(b)
+}
+
+/// Exact-history TAC for completed writes, including a later panic or double fault.
+/// The legacy tac_check retains its restricted exceptional contract.
+pub fn tac_check_history(m:&Mir,t:&[TraceStep],output:&[u8],limit:usize)->Result<usize,Failure>{
+ let mut b=limit.min(20_000_000);
+ for step in t {
+  charge(&mut b,1)?;
+  if step.resource_failure.is_some() || step.allocation_failure.is_some() ||
+     step.rollback.is_some() || (step.pending && step.return_transfer.is_some()) {
+   return Err(prediction_unsupported().into())
+  }
+ }
+ let report=audit_exact_history(m,t,output,mir::accounting_layout(),b,true)?;
+ Ok(crate::cleanup_audit::dlc_check(m,t,output,report.remaining_budget)?)
 }

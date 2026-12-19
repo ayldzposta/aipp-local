@@ -13,8 +13,8 @@ class GateControls(unittest.TestCase):
     def test_tac_profile(self):
         self.assertEqual(gate.candidate_sources(), gate.source_hashes(gate.ROOT))
         old = (gate.PROFILE / "msrv-default.txt").read_text()
-        extra = f"\nRunning {gate.TAC_TEST} (test)\n" + "".join(
-            f"test {name} ... ok\n" for _, name in sorted(gate.TAC_CASES))
+        extra = "".join(f"\nRunning {suite} (test)\ntest {name} ... ok\n"
+                        for suite, name in sorted(gate.TAC_CASES))
         self.assertEqual(gate.test_ids(old + extra, gate.TEST_COUNT),
                          gate.test_ids(old) | gate.TAC_CASES)
         with self.assertRaises(ValueError):

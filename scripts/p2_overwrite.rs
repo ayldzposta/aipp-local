@@ -3,7 +3,7 @@ use aiplus::{
     exceptional_machine::PanicState,
     mir::{self, Block, Inst, Mir, Term, Value},
     semantic::Type,
-    semantic_correspondence::{tac_check, Failure},
+    semantic_correspondence::{tac_check, tac_check_history, Failure},
 };
 const LIMIT: usize = 10_000_000;
 
@@ -107,11 +107,20 @@ fn replay(managed: bool, before: bool, read: bool, alias: bool, panic: bool) {
     }
     if !panic {
         tac_check(&m, &t, &out, LIMIT).unwrap();
+    }
+    tac_check_history(&m, &t, &out, LIMIT).unwrap();
+    {
         let mut forged = t.clone();
         forged[i].return_transfer.as_mut().unwrap().3 =
             if prior.is_some() { None } else { Some(old) };
+        if !panic {
+            assert!(matches!(
+                tac_check(&m, &forged, &out, LIMIT),
+                Err(Failure::SemanticMismatch(_))
+            ));
+        }
         assert!(matches!(
-            tac_check(&m, &forged, &out, LIMIT),
+            tac_check_history(&m, &forged, &out, LIMIT),
             Err(Failure::SemanticMismatch(_))
         ));
     }
