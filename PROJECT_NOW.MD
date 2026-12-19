@@ -4,12 +4,12 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `fix/mir-expression-statements` from P1 `69c1ed0` |
+| Active branch | `verification/full-gate-v2` from `2d5771e` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
-| Approved objective | P1 assessment of R1 applicability, API contracts, ADRs and proof, safety and performance scope |
+| Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
 | P1 technical dossier | Independently ACCEPTED_SCOPED for dossier commit `ab38ae1`, recorded at `9323bec` |
-| P1 closure | BLOCKED pending signed reviews and the scope decisions below |
+| P1 closure | Independent acceptance deferred to final production review. Open scope decisions remain tracked below. |
 | Migration Full Gate | Recorded exit 0, with 852 source hashes, 15 Phase A bindings and 303 manifest entries verified |
 | Fresh P1 Full Gate replay | PASS, exit 0, against protected source at `ea50ca4`. Verified 303 manifest entries, 852 source hashes, 298 functional checks, and 780 tests per Rust configuration. The fresh atomic gate remains BLOCKED at exit 2. See the [fresh Full Gate report](evidence/p1-full-gate.fMvNkx7g/README.md). |
 | Historical PRP audits and replays | 148 public and 169 extended axiom-free records, 4,202 production and 4,458 historical cases |
@@ -21,6 +21,10 @@
 | GC Freeze and Feature Freeze | ACTIVE |
 | Universal Rust proof | OPEN |
 | Production approval | BLOCKED |
+
+## Full Gate v2
+
+Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR candidate separately. Independent review is deferred to P9. Technical work proceeds without intermediate signature requirements. No production closure or release approval is implied.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.

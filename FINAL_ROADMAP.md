@@ -4,7 +4,7 @@
 
 - Baseline `0.1.29.7.2.5.119-Fix1`, root commit `9bec66887555cf2b536c910904c1181c0298b27e`.
 - PRP Phases A and B ACCEPTED_SCOPED. The migration and Full Gate evidence verify 852/852 source entries, 15/15 Phase A bindings, 303/303 evidence entries, 148 public and 169 extended axiom-free records, 4,202 production cases and 4,458 historical cases.
-- Local migration and .120 FCA received independent scoped acceptance. The owner's conditional authorization opened P1, and the P1 technical dossier received scoped technical acceptance. Signed P1 closure remains blocked.
+- Local migration and .120 FCA received independent scoped acceptance. The owner's conditional authorization opened P1, and the P1 technical dossier received scoped technical acceptance. Independent acceptance is deferred to P9 under the [owner decision](docs/FULL_GATE_V2_DECISION.md).
 - GC Freeze and Feature Freeze ACTIVE. Production approval BLOCKED, with 12 GAPs, 12 production POs and 10 blockers open.
 
 [Independent migration decision](evidence/fca-29725120/independent-migration-review.md) · [FCA assessment](docs/FCA29725120.md)
@@ -25,7 +25,7 @@ Effort is in engineer-weeks. Estimates cover the currently identified R1 closure
 | P8 Prospective performance | Ratify measurable gate and registry binding. Calibrate and reproduce approved candidate/reference benchmarks, including required Loop MIR and platform scope, and retain raw results. | P1 calibration scope. Final measurements follow P3/P4/P6/P5/P7 stabilization. | 2–5 |
 | P9 Integrated verification and acceptance | Complete FR-035-A/B and the rest of the approved profile requirements, run Full Gate and independently verify all proof manifests and source bindings. Obtain exact required technical, QA, security, owner and release signatures. | P1–P8 evidence complete | 2–4 |
 
-P1 is active on `assessment/29725120-p1`. P2 depends on ratified P1 scope and separate authorization. [Current checkpoint](PROJECT_NOW.MD) · [Independent FCA review](evidence/p1-start/INDEPENDENT_FCA_REVIEW.md) · [P1 technical review](evidence/p1-independent-review/DECISION.md) P2 is the critical technical feasibility checkpoint. A failure to bind real executor transitions is reported before more model-only work is commissioned.
+The owner authorized technical work on existing GAPs, POs and blockers. Full Gate v2 is active on `verification/full-gate-v2`. P2 can proceed on defined inputs while unresolved profile decisions stay open. [Current checkpoint](PROJECT_NOW.MD) · [Independent FCA review](evidence/p1-start/INDEPENDENT_FCA_REVIEW.md) · [P1 technical review](evidence/p1-independent-review/DECISION.md) P2 is the critical technical feasibility checkpoint. A failure to bind real executor transitions is reported before more model-only work is commissioned.
 
 ## Dependency graph
 
@@ -51,7 +51,7 @@ The preliminary critical chain is P1 → P2 → P3 → P5 → P6 → P8 → P9. 
 
 ## Accelerated schedule and completion estimate
 
-1. **Complete P1 review.** Obtain signed decisions against the reviewed evidence and resolve the remaining scope and oracle decisions. The original 2–4 engineer-week estimate describes the package effort. Preserve both freezes until specifically approved otherwise.
+1. **Complete P1 review.** Prepare evidence for final signed review and resolve the remaining scope and oracle decisions. The original 2–4 engineer-week estimate describes the package effort. Preserve both freezes until specifically approved otherwise.
 2. **Prove the first production slice.** P2 requires an estimated 5–9 engineer-weeks after P1. Reuse accepted proofs where the inputs and assumptions match. In parallel, P7 can review and exercise the actual R1 security controls, and P8 can design and calibrate its measurement lane once applicability and measurement criteria are approved.
 3. **Close the dependent proof lanes.** P3 and P4 can progress in parallel after the transition relation stabilizes. Sequence P5 after root/collection effects and finish P6 after its failure contract. Use separate worktrees and follow each proof addition with targeted checks.
 4. **Freeze a candidate and verify it.** Run approved prospective P8 measurements on the pinned candidate. P9 runs G4 and prepares G5 evidence and signed review. Apply exact source and evidence bindings to the approved release scope.
@@ -60,4 +60,4 @@ The identified workload totals **30–59 engineer-weeks**. With two available en
 
 ## Acceptance boundaries
 
-Individual packages need exact scoped proof statements, supported runtime mappings, applicable positive/negative/boundary checks, source and evidence manifests and independent acceptance. Run the mandatory Full Gate against the source identity being accepted at implementation boundaries. The production gate authorizes release only with approved mandatory requirements, closed blockers and bound independent approvals. [R1 checklist](docs/R1_APPROVAL_CHECKLIST.md) · [Atomic gate](conformance/atomic_gate.py)
+Individual packages need exact scoped proof statements, supported runtime mappings, applicable positive/negative/boundary checks, source and evidence manifests. Independent acceptance is required at P9. Run the mandatory Full Gate against the source identity being accepted at implementation boundaries. The production gate authorizes release only with approved mandatory requirements, closed blockers and bound independent approvals. [R1 checklist](docs/R1_APPROVAL_CHECKLIST.md) · [Atomic gate](conformance/atomic_gate.py)
