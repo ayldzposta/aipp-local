@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `formal/unwind-collections` from `a0e2437` |
+| Active branch | `formal/unwind-rollback` from `d218950` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -62,7 +62,9 @@ Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR
 
 [Mixed cleanup interruption](evidence/full-gate-v2/interrupt-5118306/README.md) at 5118306 verified 16 single faults and 40 double faults after a committed list allocation. The inventory has 211 axiom-free records. All ten negative Lean controls were rejected and technical G4 passed with 790 tests per mode. Production remains BLOCKED.
 
-[Repeated GC during unwind](evidence/full-gate-v2/unwind-cf4171f/README.md) at cf4171f verified 64 periodic and 16 pressure scans in 32 executions with 144 suspended outer entries. Both builds passed. Lean checked 140 axiom-free records and rejected five controls. Technical G4 passed with 790 tests per mode. Independent acceptance remains pending and production remains BLOCKED. Next extend scripts/p2_unwind.rs with a failed pressure retry and check rollback while an outer exit remains pending. PO-01, PO-02, PO-09 and GAP-11 remain open.
+[Repeated GC during unwind](evidence/full-gate-v2/unwind-cf4171f/README.md) at cf4171f verified 64 periodic and 16 pressure scans in 32 executions with 144 suspended outer entries. Both builds passed. Lean checked 140 axiom-free records and rejected five controls. Technical G4 passed with 790 tests per mode. Independent acceptance remains pending and production remains BLOCKED.
+
+[Failed unwind retries](evidence/full-gate-v2/retry-37719fa/README.md) at 37719fa verified 32 RUN004 failures with 72 suspended outer entries. Both builds checked 24 retained lists and eight empty slots. Lean checked 141 axiom-free records and rejected seven controls. Technical G4 passed with 790 tests per mode. Production remains BLOCKED and independent acceptance is pending. Next schedule the failing list allocation in scripts/p2_retry.rs on a periodic dispatch and check both scans before rollback. PO-01, PO-02, PO-09 and GAP-11 remain open.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.
