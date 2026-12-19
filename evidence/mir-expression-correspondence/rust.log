@@ -1,0 +1,40 @@
++ export RUSTUP_TOOLCHAIN=1.75.0 CARGO_NET_OFFLINE=true
++ RUSTUP_TOOLCHAIN=1.75.0
++ CARGO_NET_OFFLINE=true
+++ realpath evidence/mir-expression-correspondence
++ out=/tmp/aipp-mir-69c1ed0/evidence/mir-expression-correspondence
+++ dirname evidence/mir-expression-correspondence/rust.sh
++ here=evidence/mir-expression-correspondence
++ git rev-parse HEAD
+de80de7d6abe039b03ed662f9a09aaf0e68dc247
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
++ cargo -V
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ sha256sum src/mir.rs tests/prp29725119.rs evidence/mir-expression-correspondence/discard.rs
+ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9  src/mir.rs
+9de441bad05a968dd42af3a38a9aebb339fe67b65d3f403d20581fa33eb70669  tests/prp29725119.rs
+f36db750c8d9db6b34ad0cdc3823aaa917bb0e8e116bc885e6e69cb852d2bd10  evidence/mir-expression-correspondence/discard.rs
++ PRP_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-expression-correspondence/production.tsv
++ cargo test --locked --offline --test prp29725119
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/prp29725119.rs (target/debug/deps/prp29725119-993ca489208e564f)
+
+running 1 test
+test production_paths ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.07s
+
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ build=target/debug
+++ mktemp -d
++ scratch=/tmp/tmp.itFthGyTVz
++ rustc --edition=2021 evidence/mir-expression-correspondence/discard.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp.itFthGyTVz/discard
++ /tmp/tmp.itFthGyTVz/discard
++ wc -l /tmp/aipp-mir-69c1ed0/evidence/mir-expression-correspondence/production.tsv /tmp/aipp-mir-69c1ed0/evidence/mir-expression-correspondence/discard.tsv
+  4202 /tmp/aipp-mir-69c1ed0/evidence/mir-expression-correspondence/production.tsv
+  4202 /tmp/aipp-mir-69c1ed0/evidence/mir-expression-correspondence/discard.tsv
+  8404 total
++ cmp /tmp/aipp-mir-69c1ed0/evidence/mir-expression-correspondence/production.tsv /tmp/aipp-mir-69c1ed0/evidence/mir-expression-correspondence/discard.tsv
+exit=0

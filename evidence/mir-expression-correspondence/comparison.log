@@ -1,0 +1,8 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release) phase_a=15 candidate_sources=853
+lean_exit 0 stderr ''
+production exact_rows 4202
+production rejected_controls=3
+discard exact_rows 4202
+discard rejected_controls=3
+public_axiom_records=148 production_approval=BLOCKED universal_rust_proof=OPEN
+exit=0
