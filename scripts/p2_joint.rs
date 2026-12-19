@@ -9,6 +9,10 @@ use crate::{
     semantic_correspondence::{tac_check_history, Failure},
 };
 
+#[cfg(test)]
+#[path = "p2_gc_balance.rs"]
+pub(crate) mod gc_balance;
+
 const CAP: usize = 20_000_000;
 
 #[derive(Debug)]
@@ -40,6 +44,8 @@ pub fn verify(m: &Mir, t: &[TraceStep], out: &[u8]) -> Report {
         report.attempts.committed,
         t.iter().map(|s| s.allocations.len()).sum::<usize>()
     );
+    #[cfg(test)]
+    gc_balance::verify(m, t, out, &report.attempts);
     let Some(i) = t.iter().rposition(|s| !s.allocation_attempts.is_empty()) else {
         assert_eq!(report.attempts.committed, 0);
         println!("\nSCALAR {}", t.len());

@@ -50,6 +50,7 @@ def observe_failure_budget(tree):
 
 def install_joint(tree):
     observe_failure_budget(tree)
+    shutil.copyfile(SCRIPTS / "p2_gc_balance.rs", tree / "src/p2_gc_balance.rs")
     shutil.copyfile(SCRIPTS / "p2_failure_cost.rs", tree / "src/p2_failure_cost.rs")
     shutil.copyfile(SCRIPTS / "p2_cost.rs", tree / "src/p2_cost.rs")
     shutil.copyfile(SCRIPTS / "p2_joint.rs", tree / "src/p2_joint.rs")
@@ -93,21 +94,48 @@ def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=Fa
         if "test result: ok. 1 passed; 0 failed;" not in log:
             raise ValueError("missing Rust test")
         # Completed histories only. Failed allocations have a separate PRC contract.
-        expected = {"pressure_replay": 9, "dual_replay": 18, "frame_replay": 6,
+        expected = {"pressure_replay": 12, "dual_replay": 18, "frame_replay": 6,
                     "mixed_replay": 8, "interrupt_replay": 56, "unwind_replay": 32,
                     "fit_replay": 8, "retry_replay": 0, "combined_replay": 0}
         if sum(line.startswith("JOINT ") for line in log.splitlines()) != expected[test]:
             raise ValueError(f"incomplete joint audit for {test}")
-        failures = {"pressure_replay": 20, "dual_replay": 30, "frame_replay": 18,
+        failures = {"pressure_replay": 23, "dual_replay": 30, "frame_replay": 18,
                     "mixed_replay": 24, "interrupt_replay": 0, "unwind_replay": 0,
                     "fit_replay": 8, "retry_replay": 32, "combined_replay": 32}
         if sum(line.startswith("REJECT_COST ") for line in log.splitlines()) != failures[test]:
             raise ValueError(f"incomplete failure cost audit for {test}")
+        check_balances(log, test == "pressure_replay")
         if observer is not None:
             if not (frames or mixed or unwind or retry):
                 raise ValueError("frame observer requires frame replay")
             observer(tree, mir, log)
         return log
+
+
+def check_balances(log, pressure):
+    lines = log.splitlines()
+    rows = [tuple(map(int, line.split()[1:])) for line in lines if line.startswith("GC_BALANCE ")]
+    histories = [line.split() for line in lines if line.startswith(("JOINT ", "REJECT_COST "))]
+    for row, history in zip(rows, histories, strict=True):
+        failed, commits, edits, kept, periodic, dropped, delayed, lowered, widened, fields = row
+        if (failed, commits) != (int(history[0] == "REJECT_COST"), int(history[2])):
+            raise ValueError("balance control attached to wrong history")
+        if (not 0 <= lowered + widened <= edits <= commits or (failed and edits != commits)
+                or edits != kept + periodic + dropped or delayed > periodic + dropped
+                or min(row) < 0):
+            raise ValueError("incomplete GC balance controls")
+    if not any(row[2] for row in rows):
+        raise ValueError("missing coordinated balance edits")
+    if pressure:
+        cases = [tuple(map(int, line.split()[1:])) for line in lines if line.startswith("BALANCE_CASE ")]
+        if cases != list(product(range(3), range(2))):
+            raise ValueError("missing multi-collection histories")
+        for (phase, failed), row in zip(cases, rows[-6:], strict=True):
+            periodic = 2 if phase else 0
+            expected = (failed, 9 - failed, 8, 3 + failed, periodic, 5 - failed - periodic,
+                        1, 8, 0, 62 + 2 * failed - periodic)
+            if row != expected:
+                raise ValueError("wrong balance propagation across successive collections")
 
 
 @dataclass(frozen=True)

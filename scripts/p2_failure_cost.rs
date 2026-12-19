@@ -236,6 +236,17 @@ pub fn verify(m: &Mir, t: &[TraceStep], out: &[u8], cause: PressureCause) {
     let cap = 20_000_000;
     let r = check(m, t, out, cap).unwrap();
     assert_eq!(r.cause, cause);
+    crate::p2_joint::gc_balance::verify(
+        m,
+        t,
+        out,
+        &crate::resource_accounting::AttemptReport {
+            committed: r.committed,
+            rejected: 1,
+            bytes: r.kept,
+            cause: Some(r.cause),
+        },
+    );
     let used = cap - r.remaining;
     if t.len() < 128 {
         assert_eq!(check(m, t, out, used).unwrap().remaining, 0);

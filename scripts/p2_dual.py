@@ -106,6 +106,15 @@ def verify(folder, log):
     if inventory.splitlines() != [f"'{n}' does not depend on any axioms" for n in names]:
         raise ValueError("dual axiom inventory drift")
     (folder / "axioms.txt").write_text(inventory)
+    # Check the general ledger laws separately from the historical case inventory.
+    base, base_names = generate([])
+    balance = folder / "Balance.lean"
+    balance.write_text(base + (SCRIPTS / "P2Balance.lean").read_text())
+    names = base_names + [PREFIX + "editBalance", PREFIX + "hiddenEdit"]
+    inventory = run("lean", balance)
+    if inventory.splitlines() != [f"'{n}' does not depend on any axioms" for n in names]:
+        raise ValueError("balance axiom inventory drift")
+    (folder / "balance-axioms.txt").write_text(inventory)
     rows = {r.mode: r for r in cases if r.seq == 255 and r.depth == 2}
     a, b = rows[3].events
     for label, mode, change in [

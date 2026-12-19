@@ -203,6 +203,7 @@ fn pressure_replay() {
             observe(depth, mode);
         }
     }
+    balance_cases();
 }
 
 // At the allocator boundary the scan supplies no frame roots. Only the
@@ -349,4 +350,80 @@ fn failure_cost_controls() {
     );
     let rollback = earlier.last().unwrap().rollback.unwrap();
     assert_eq!((rollback.before, rollback.after), (None, None));
+}
+
+// Keep object 0 across all scans. Object 1 survives the first, then dies
+// before the second. Allocations after its death must see the original totals.
+fn balance_cases() {
+    for phase in 0..3 {
+        for reject in [false, true] {
+            let text = |i| Inst::Text(i, format!("value{i}"));
+            let mut ops: Vec<_> = (0..5).map(text).collect();
+            ops.extend([Inst::Print(1), text(5)]);
+            // Trigger the second sweep on pressure, before an allocation,
+            // or one dispatch earlier on a non-allocating instruction.
+            if phase != 0 {
+                ops.resize(254 + phase, Inst::Const(9, Value::Int(0)));
+            }
+            ops.extend([text(6), text(7)]);
+            let mut inputs = vec![0, 4, 6];
+            if reject {
+                inputs.push(7);
+            }
+            ops.push(Inst::List(8, inputs));
+            let mut slots = vec![Type::String; 8];
+            slots.extend([Type::List(Box::new(Type::String)), Type::Int]);
+            let m = Mir {
+                slots,
+                blocks: vec![Block {
+                    instructions: ops,
+                    term: Some(Term::Return),
+                }],
+            };
+            verify(&m).unwrap();
+            let _guard = FrsLimits::set(4, None);
+            let (mut t, mut out) = (vec![], vec![]);
+            let result = run_exceptional_trace(&m, &mut out, &mut t);
+            assert_eq!(out, b"value1\n");
+            let ids: Vec<_> = t
+                .iter()
+                .flat_map(|s| &s.allocations)
+                .map(|a| a.handle)
+                .collect();
+            let scans: Vec<_> = t.iter().flat_map(|s| &s.safepoints).collect();
+            assert_eq!(scans.len(), 3);
+            assert_eq!(
+                [scans[0].pressure, scans[1].pressure, scans[2].pressure],
+                [true, phase == 0, true]
+            );
+            for (scan, expected) in scans.iter().zip([
+                vec![0, 1],
+                vec![0, 4],
+                if reject {
+                    vec![0, 4, 6, 7]
+                } else {
+                    vec![0, 4, 6]
+                },
+            ]) {
+                let mut live: Vec<_> = scan
+                    .survivors
+                    .iter()
+                    .map(|h| ids.iter().position(|k| k == h).unwrap())
+                    .collect();
+                live.sort_unstable();
+                assert_eq!(live, expected);
+            }
+            if phase > 0 {
+                assert_eq!(t[255].allocation_attempts.len(), usize::from(phase == 1));
+            }
+            if reject {
+                assert_eq!(result.unwrap_err().code, "RUN004");
+                crate::p2_joint::failure::verify(&m, &t, &out, PressureCause::ObjectLimit);
+            } else {
+                result.unwrap();
+                crate::p2_joint::verify(&m, &t, &out);
+            }
+            println!("BALANCE_CASE {phase} {}", usize::from(reject));
+        }
+    }
 }
