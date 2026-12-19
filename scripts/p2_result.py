@@ -149,7 +149,7 @@ def compare(name, mode, actions, payload, lines, rows):
         start = source(mode, actions, payload).encode().index(expr.encode())
         expected = ["Aborted" if len(faults) > 1 else "Unhandled",
                     f"RUN{code:03}", str(start), str(start + len(expr))]
-    if terminal != expected or tac != ("TAC Unsupported" if nested and faults else "TAC PASS"):
+    if terminal != expected or tac != "TAC PASS":
         raise ValueError((terminal, expected, tac))
     reason, value, signals, (dest, sent) = snapshot(name, rows, bool(faults), len(routes), producer)
     if set(routes) != {"propagating" if reason == "propagation" else "returning"}:

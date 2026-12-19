@@ -501,8 +501,9 @@ pub fn prc_check(m:&Mir,t:&[TraceStep],output:&[u8],layout:crate::resource_accou
 }
 
 /// TAC: exact transfer authentication on successful precise executions.
-/// Panic paths are supported only without collections or any return transfers:
-/// historical pruning of an old managed destination is not inferred on those paths.
+/// Before a panic, permit completed transfers into independently empty slots.
+/// Collections, in-flight unwind transfers and overwrites remain outside this
+/// slice. In particular an old managed value may have been pruned.
 /// Capacity failures remain outside this API.
 pub fn tac_check(m:&Mir,t:&[TraceStep],output:&[u8],limit:usize)->Result<usize,Failure>{
  let mut b=limit.min(20_000_000);
@@ -513,9 +514,28 @@ pub fn tac_check(m:&Mir,t:&[TraceStep],output:&[u8],limit:usize)->Result<usize,F
  if r.terminal==PanicState::Finished{
   b=audit_historical_success(m,t,output,mir::accounting_layout(),b)?.remaining_budget;
  }else{
-  for s in t{charge(&mut b,1+s.safepoints.len())?;
-   if !s.safepoints.is_empty()||s.resource_failure.is_some()||s.return_transfer.is_some(){return Err(prediction_unsupported().into())}
+  for s in t {
+   charge(&mut b,1+s.safepoints.len())?;
+   if !s.safepoints.is_empty() || s.resource_failure.is_some() {
+    return Err(prediction_unsupported().into());
+   }
   }
+  // compare established the step alignment and the extra terminal row.
+  // Classify eligibility from the oracle, never from a claimed empty slot.
+  for (expected, observed) in r.steps.iter().zip(t) {
+   charge(&mut b,1)?;
+   match (expected.return_transfer, observed.return_transfer) {
+    (None,None) => {}
+    (Some((_,_,_,prior,_)),Some(_)) => {
+     if expected.pending || !matches!(prior,oracle::Prior::Empty) {
+      return Err(prediction_unsupported().into());
+     }
+    }
+    _ => return Err(mismatch().into()),
+   }
+  }
+  // audit authenticates source, caller, destination, prior and returned value
+  // against the allocation bijection. Its managed-prior exception cannot apply.
   b=audit(m,t,output,b)?.remaining_budget;
  }
  b=crate::cleanup_audit::dlc_check(m,t,output,b)?;

@@ -49,19 +49,10 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
     assert_eq!(traced, out);
     let ledger = cleanup_audit::audit(&program, &trace, 2_000_000).unwrap();
     cleanup_audit::validate_terminal(&ledger, &mut 2_000_000).unwrap();
-    // TAC excludes an exceptional trace containing a prior successful call.
-    // Require the full semantic and lifecycle oracles even on that path.
-    let tac = semantic_correspondence::tac_check(&program, &trace, &out, 2_000_000);
-    let prior_fault = nested && result.is_err();
-    if prior_fault {
-        assert!(matches!(
-            tac,
-            Err(semantic_correspondence::Failure::Unsupported(_))
-        ));
+    semantic_correspondence::tac_check(&program, &trace, &out, 2_000_000).unwrap();
+    if nested && result.is_err() {
         semantic_correspondence::audit(&program, &trace, &out, 2_000_000).unwrap();
         cleanup_audit::dlc_check(&program, &trace, &out, 2_000_000).unwrap();
-    } else {
-        tac.unwrap();
     }
     let saved = trace
         .iter()
@@ -85,7 +76,7 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
     let mut active = None;
     println!("begin {name}");
     if result_case {
-        println!("TAC {}", if prior_fault { "Unsupported" } else { "PASS" });
+        println!("TAC PASS");
     }
     println!("saved {saved:?}");
     for (i, step) in trace.iter().enumerate() {
@@ -157,6 +148,22 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
                 .position(|s| !s.payload_values.is_empty())
                 .unwrap()
         );
+        let transfer = trace[i].return_transfer.unwrap();
+        for changed in [
+            None,
+            Some((1, 1, transfer.2, None, transfer.4)),
+            Some((2, 0, transfer.2, None, transfer.4)),
+            Some((2, 1, dest, None, transfer.4)),
+            Some((2, 1, transfer.2, Some(Value::Int(99)), transfer.4)),
+            Some((2, 1, transfer.2, None, saved)),
+        ] {
+            let mut altered = trace.clone();
+            altered[i].return_transfer = changed;
+            assert!(matches!(
+                semantic_correspondence::tac_check(&program, &altered, &out, 2_000_000),
+                Err(semantic_correspondence::Failure::SemanticMismatch(_))
+            ));
+        }
         let mut missing = trace.clone();
         missing[i].return_transfer = None;
         assert!(semantic_correspondence::audit(&program, &missing, &out, 2_000_000).is_err());
@@ -167,13 +174,10 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
         let mut forged = trace.clone();
         forged[i].return_transfer = Some((1, 0, dest, old, saved));
         assert!(semantic_correspondence::audit(&program, &forged, &out, 2_000_000).is_err());
-        if !prior_fault {
-            assert!(
-                semantic_correspondence::tac_check(&program, &forged, &out, 2_000_000).is_err()
-            );
-        }
+        assert!(semantic_correspondence::tac_check(&program, &forged, &out, 2_000_000).is_err());
         let mut stale = trace.clone();
         stale[i + 1].payload_values = trace[i].payload_values.clone();
+        assert!(semantic_correspondence::tac_check(&program, &stale, &out, 2_000_000).is_err());
         assert!(semantic_correspondence::audit(&program, &stale, &out, 2_000_000).is_err());
     }
     let terminal = trace.last().unwrap().terminal.unwrap();
