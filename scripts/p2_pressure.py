@@ -28,7 +28,7 @@ def run(*args, cwd=None, reject=False):
     return result.stdout
 
 
-def collect(*, dual=False, frames=False, mixed=False, observer=None):
+def collect(*, dual=False, frames=False, mixed=False, interrupt=False, observer=None):
     with tempfile.TemporaryDirectory() as tmp:
         tree = Path(tmp)
         shutil.copytree("src", tree / "src")
@@ -38,10 +38,11 @@ def collect(*, dual=False, frames=False, mixed=False, observer=None):
         if sha256(mir.read_bytes()).hexdigest() != "ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9":
             raise ValueError("MIR source drift")
         shutil.copyfile(SCRIPTS / "p2_pressure.rs", tree / "src/pressure_fixture.rs")
-        if sum((dual, frames, mixed)) > 1:
+        if sum((dual, frames, mixed, interrupt)) > 1:
             raise ValueError("select one replay")
         test = "pressure_replay"
-        for enabled, name in ((dual, "dual"), (frames, "frames"), (mixed, "mixed")):
+        for enabled, name in ((dual, "dual"), (frames, "frames"), (mixed, "mixed"),
+                              (interrupt, "interrupt")):
             if enabled:
                 test = "frame_replay" if frames else name + "_replay"
                 with (tree / "src/pressure_fixture.rs").open("a") as fixture:
