@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 import re
 import sys
+from tempfile import TemporaryDirectory
 
 from p2_observe import ROOT, observe, run
 from p2_steps import reject
@@ -112,6 +113,11 @@ def {name}Observed : Result :=
    {popped}, {retained}, {output}, {str(bool(closes)).lower()}, .{terminal.lower()}, {int(code[3:])}⟩
 theorem {name}Replay : run {primary} (schedule {name}Frames) false = {name}Observed := by rfl
 #print axioms {name}Replay
+theorem {name}Unique :
+    (run {primary} (schedule {name}Frames) false).started.Nodup ∧
+    (run {primary} (schedule {name}Frames) false).popped.Nodup :=
+  ⟨noRedispatch _ _ _ (by decide), noDoublePop _ _ _ (by decide)⟩
+#print axioms {name}Unique
 """
 
 
@@ -120,13 +126,13 @@ def verify(folder, rows, stdout):
     proofs = {name: compare(name, *case, lines, events) for name, case in CASES.items()}
     if next(lines, None) is not None or next(events, None) is not None:
         raise ValueError("trailing records")
-    model = (ROOT / "scripts/P2Cleanup.lean").read_text() + "\nopen Cleanup\n"
+    model = Path(__file__).with_name("P2Cleanup.lean").read_text() + "\nopen Cleanup\n"
     path = folder / "Cleanup.lean"
     path.write_text(model + "".join(proofs.values()))
     out, err = run(["lean", path], ROOT)
     names = ["Cleanup." + n for n in ("dispatchPrefix", "unhandledDrains", "registrationsAccounted", "stackAccounted",
-                                      "doubleFaultStops", "staysClosed")]
-    names += [name + "Replay" for name in proofs]
+                                      "doubleFaultStops", "staysClosed", "noRedispatch", "noDoublePop")]
+    names += [name + suffix for name in proofs for suffix in ("Replay", "Unique")]
     if err or out.splitlines() != [f"'{n}' does not depend on any axioms" for n in names]:
         raise ValueError("axiom inventory")
     for label, case, old, new in [
@@ -157,3 +163,13 @@ if __name__ == "__main__":
     (folder / "events.txt").write_text("\n".join(rows) + "\n")
     (folder / "audit.txt").write_text(stdout)
     verify(folder, rows, stdout)
+    # observe() built the unmodified library in ROOT as well as the temporary copy.
+    with TemporaryDirectory() as tmp:
+        binary = Path(tmp) / "resources"
+        run(["rustc", "--edition=2021", Path(__file__).with_name("p2_resources.rs"),
+             "--extern", "aiplus=target/debug/libaiplus.rlib",
+             "-L", "dependency=target/debug/deps", "-o", binary], ROOT)
+        counts, errors = run([binary], ROOT)
+        if errors:
+            raise ValueError("unexpected resource diagnostic")
+        (folder / "resources.txt").write_text(counts)

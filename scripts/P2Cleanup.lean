@@ -171,3 +171,27 @@ theorem unhandledDrains (code : Nat) (tasks : List Task) (closed : Bool)
 #print axioms doubleFaultStops
 #print axioms staysClosed
 end Cleanup
+namespace Cleanup
+
+private theorem prefixUnique {α : Type} (xs ys : List α)
+    (h : (xs ++ ys).Nodup) : xs.Nodup := by
+  induction xs with
+  | nil => exact .nil
+  | cons x xs ih =>
+    cases h with
+    | cons hne tail =>
+      exact .cons (fun y hy => hne y (List.mem_append_left ys hy)) (ih tail)
+
+theorem noRedispatch (code : Nat) (tasks : List Task) (closed : Bool)
+    (unique : (ids tasks).Nodup) : (run code tasks closed).started.Nodup := by
+  obtain ⟨suffix, h⟩ := dispatchPrefix code tasks closed
+  exact prefixUnique _ suffix (h.symm ▸ unique)
+
+theorem noDoublePop (code : Nat) (tasks : List Task) (closed : Bool)
+    (unique : (frames tasks).Nodup) : (run code tasks closed).popped.Nodup := by
+  exact prefixUnique _ (run code tasks closed).atAbort
+    ((stackAccounted code tasks closed).symm ▸ unique)
+
+#print axioms noRedispatch
+#print axioms noDoublePop
+end Cleanup
