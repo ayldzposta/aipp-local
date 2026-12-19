@@ -1,0 +1,188 @@
+// The final attempt either targets the interrupted list or targets a
+// fresh slot one frame later, after the deepest frame has been popped.
+#[test]
+fn retry_replay() {
+    for (n, mask) in [(3, 2), (3, 5), (4, 5), (4, 10)] {
+        for primary in [2, 6] {
+            for mode in 0..4 {
+                retry_case(n, mask, primary, mode);
+            }
+        }
+    }
+}
+
+fn retry_case(n: usize, mask: usize, primary: usize, mode: usize) {
+    use crate::resource_accounting::{Ledger, Rollback};
+    let mut m = interrupted_program(n, mask, 0, primary);
+    let mut base = vec![];
+    run_exceptional_trace(&m, &mut vec![], &mut base).unwrap_err();
+    let init = base.iter().rfind(|s| !s.allocations.is_empty()).unwrap();
+    let f = n - usize::from(mode == 3);
+    let target = base
+        .iter()
+        .find(|s| {
+            s.pending
+                && s.frame_ids.last() == Some(&f)
+                && matches!(s.continuations.last(), Some((_, CleanupReason::Unwind)))
+        })
+        .unwrap();
+    assert_eq!(target.instruction, 0);
+    let dst = if mode == 3 {
+        let i = m.slots.len();
+        m.slots.extend([Type::Int, Type::List(Box::new(Type::Int))]);
+        m.blocks[target.block].instructions.splice(
+            0..0,
+            [
+                Inst::Const(i, Value::Int(0)),
+                Inst::List(i + 1, vec![i; 64]),
+            ],
+        );
+        i + 1
+    } else {
+        let op = m.blocks[init.block].instructions[init.instruction].clone();
+        let Inst::List(d, _) = op else { panic!() };
+        m.blocks[target.block].instructions.insert(0, op);
+        d
+    };
+    verify(&m).unwrap();
+    // Calibrate the request using an unrestricted execution on this ABI.
+    let mut reference = vec![];
+    let original = run_exceptional_trace(&m, &mut vec![], &mut reference).unwrap_err();
+    assert_eq!(
+        original.code,
+        if primary == 2 { "RUN002" } else { "RUN006" }
+    );
+    let mut costs: Vec<_> = reference
+        .iter()
+        .flat_map(|s| s.resource_events.iter().map(|r| r.charge))
+        .collect();
+    let cost = costs.pop().unwrap();
+    let count = costs.len();
+    let kept_count = if mode == 3 {
+        count - 3 - ((mask >> (n - 1)) & 1)
+    } else {
+        count
+    };
+    let bytes = costs[..kept_count].iter().sum::<usize>() + cost - usize::from(mode != 0);
+    assert!(bytes >= costs.iter().sum());
+    let objects = count + usize::from(mode == 1);
+    let _guard = FrsLimits::set(objects, Some(bytes));
+    let (mut t, mut out) = (vec![], vec![]);
+    assert_eq!(
+        run_exceptional_trace(&m, &mut out, &mut t)
+            .unwrap_err()
+            .code,
+        "RUN004"
+    );
+    let layout = accounting_layout();
+    let check = |trace: &[_]| prc_check(&m, trace, &out, layout, 20_000_000);
+    let report = check(&t).unwrap();
+    let cause = match report.rejected.unwrap() {
+        PressureCause::ObjectLimit => 1,
+        PressureCause::ByteLimit => 2,
+        PressureCause::Both => 3,
+    };
+    let s = t.last().unwrap();
+    assert!(
+        s.pending
+            && s.terminal.is_none()
+            && matches!(s.continuations.last(), Some((_, CleanupReason::Unwind)))
+    );
+    assert_eq!(s.frame_ids.last(), Some(&f));
+    assert_eq!(s.resource_failure, Some("RUN004"));
+    assert_eq!(s.allocation_failure, Some(AllocationFailure::Capacity));
+    assert!(t.iter().all(|x| x.return_transfer.is_none()));
+    let [a] = s.allocation_attempts.as_slice() else {
+        panic!()
+    };
+    let [e] = s.safepoints.as_slice() else {
+        panic!()
+    };
+    assert!(
+        e.pressure
+            && a.pressure
+            && a.handle.is_none()
+            && s.allocations.is_empty()
+            && s.resource_events.is_empty()
+    );
+    assert_eq!(Ledger::new(layout).charge(a.request).unwrap(), cost);
+    assert_eq!(
+        s.ownership_events
+            .iter()
+            .map(|v| v.state)
+            .collect::<Vec<_>>(),
+        [Ownership::Created, Ownership::Protected, Ownership::Aborted]
+    );
+    let ids: Vec<_> = t
+        .iter()
+        .flat_map(|x| x.allocations.iter().map(|a| a.handle))
+        .collect();
+    assert_eq!(ids.len(), count);
+    let id = |h| ids.iter().position(|x| *x == h).unwrap();
+    let old = (mode != 3).then_some(Value::Managed(ids[count - 1]));
+    assert_eq!(
+        s.rollback,
+        Some(Rollback {
+            destination: dst,
+            before: old,
+            after: old
+        })
+    );
+    let slot = |x: Option<Value>| x.map_or(0, |v| 1 + id(handle(&v).unwrap()));
+    let r = s.rollback.unwrap();
+    let first = &t[init.sequence];
+    assert_eq!(first.payload_values.len(), n);
+    assert_eq!(s.payload_values, first.payload_values[..f - 1]);
+    let mut pending = vec![];
+    for &(frame, reg, v, x) in &s.payload_values {
+        let active = t[..=init.sequence]
+            .iter()
+            .rev()
+            .find(|x| x.frame_ids.last() == Some(&frame))
+            .unwrap();
+        let kind = match active.continuations.last().unwrap().1 {
+            CleanupReason::Return(Some(slot)) if slot == v => 0,
+            CleanupReason::ResultPropagation(slot) if slot == v => 1,
+            _ => panic!(),
+        };
+        let h = handle(&x).unwrap();
+        assert!(s.frame_handles[frame].contains(&(v, h)));
+        pending.push((frame, reg, id(h), kind));
+    }
+    let mut roots: Vec<_> = e.roots.iter().copied().map(id).collect();
+    roots.sort_unstable();
+    roots.dedup();
+    let mut live: Vec<_> = e.survivors.iter().copied().map(id).collect();
+    live.sort_unstable();
+    let temp: Vec<_> = e.temporary.iter().copied().map(id).collect();
+    let mut edges = vec![];
+    for (h, cs) in &e.graph {
+        for c in cs {
+            edges.push((id(*h), id(*c)));
+        }
+    }
+    edges.sort_unstable();
+    let printed: Vec<usize> = std::str::from_utf8(&out)
+        .unwrap()
+        .lines()
+        .map(|x| x.parse().unwrap())
+        .collect();
+    for mutation in 0..7 {
+        let mut bad = t.clone();
+        let last = bad.last_mut().unwrap();
+        match mutation {
+            0 => last.rollback = None,
+            1 => last.rollback.as_mut().unwrap().after = Some(s.payload_values[0].3),
+            2 => last.allocation_attempts[0].after = Some(a.after.unwrap() + cost),
+            3 => last.payload_values.clear(),
+            4 => last.safepoints[0]
+                .survivors
+                .retain(|h| *h != handle(&s.payload_values[0].3).unwrap()),
+            5 => last.return_transfer = Some((1, 0, 0, None, s.payload_values[0].3)),
+            _ => last.ownership_events.last_mut().unwrap().state = Ownership::Committed(ids[0]),
+        }
+        assert!(check(&bad).is_err(), "mutation {mutation}");
+    }
+    let sequence = s.sequence;
+    println!("RETRY {n} {mask} {primary} {mode} {f} {sequence} {objects} {bytes} {cost} {cause} {} {} {} {} {} | {pending:?} | {roots:?} | {edges:?} | {live:?} | {temp:?} | {costs:?} | {printed:?}",a.before,a.after_collection.unwrap(),a.after.unwrap(),slot(r.before),slot(r.after));
+}
