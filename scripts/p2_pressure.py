@@ -28,7 +28,7 @@ def run(*args, cwd=None, reject=False):
     return result.stdout
 
 
-def collect():
+def collect(*, dual=False):
     with tempfile.TemporaryDirectory() as tmp:
         tree = Path(tmp)
         shutil.copytree("src", tree / "src")
@@ -38,10 +38,14 @@ def collect():
         if sha256(mir.read_bytes()).hexdigest() != "ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9":
             raise ValueError("MIR source drift")
         shutil.copyfile(SCRIPTS / "p2_pressure.rs", tree / "src/pressure_fixture.rs")
+        test = "dual_replay" if dual else "pressure_replay"
+        if dual:
+            with (tree / "src/pressure_fixture.rs").open("a") as fixture:
+                fixture.write("\n" + (SCRIPTS / "p2_dual.rs").read_text())
         with mir.open("a") as source:
             source.write('\n#[cfg(test)] mod pressure_fixture { include!("pressure_fixture.rs"); }\n')
         log = run("cargo", "test", "--locked", "--offline", "--lib",
-                  "mir::pressure_fixture::pressure_replay", "--", "--exact", "--nocapture",
+                  f"mir::pressure_fixture::{test}", "--", "--exact", "--nocapture",
                   cwd=tree)
         if "test result: ok. 1 passed; 0 failed;" not in log:
             raise ValueError("missing Rust test")
