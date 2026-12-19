@@ -28,7 +28,7 @@ def run(*args, cwd=None, reject=False):
     return result.stdout
 
 
-def collect(*, dual=False, frames=False, mixed=False, interrupt=False, observer=None):
+def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=False, observer=None):
     with tempfile.TemporaryDirectory() as tmp:
         tree = Path(tmp)
         shutil.copytree("src", tree / "src")
@@ -38,11 +38,11 @@ def collect(*, dual=False, frames=False, mixed=False, interrupt=False, observer=
         if sha256(mir.read_bytes()).hexdigest() != "ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9":
             raise ValueError("MIR source drift")
         shutil.copyfile(SCRIPTS / "p2_pressure.rs", tree / "src/pressure_fixture.rs")
-        if sum((dual, frames, mixed, interrupt)) > 1:
+        if sum((dual, frames, mixed, interrupt, unwind)) > 1:
             raise ValueError("select one replay")
         test = "pressure_replay"
         for enabled, name in ((dual, "dual"), (frames, "frames"), (mixed, "mixed"),
-                              (interrupt, "interrupt")):
+                              (interrupt or unwind, "interrupt"), (unwind, "unwind")):
             if enabled:
                 test = "frame_replay" if frames else name + "_replay"
                 with (tree / "src/pressure_fixture.rs").open("a") as fixture:
@@ -55,7 +55,7 @@ def collect(*, dual=False, frames=False, mixed=False, interrupt=False, observer=
         if "test result: ok. 1 passed; 0 failed;" not in log:
             raise ValueError("missing Rust test")
         if observer is not None:
-            if not (frames or mixed):
+            if not (frames or mixed or unwind):
                 raise ValueError("frame observer requires frame replay")
             observer(tree, mir, log)
         return log
