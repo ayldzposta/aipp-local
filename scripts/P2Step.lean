@@ -79,15 +79,4 @@ def replay (p : Program) : Nat → State → Option (List Stack × List Nat)
 def start (width : Nat) : State :=
   ⟨[⟨0,0,0,none,List.replicate width none⟩], 1, []⟩
 
-def addCase : Program :=
-  [[.lit 0 (.int 2), .copy 1 0, .call (some 6) 1 2 1, .print 6, .ret none],
-   [.lit 3 (.int 1), .add 4 2 3, .copy 5 4, .ret (some 5)]]
-
-def nestedCase : Program :=
-  [[.lit 0 (.bool false), .copy 1 0, .call none 1 2 1,
-    .lit 7 (.bool true), .copy 8 7, .call none 1 2 8, .ret none],
-   [.copy 3 2, .call none 2 4 3, .ret none],
-   [.branch 4 3 4], [.lit 5 (.int 4), .print 5, .ret none],
-   [.jump 5], [.lit 6 (.int 3), .print 6, .ret none]]
-
 end Scalar

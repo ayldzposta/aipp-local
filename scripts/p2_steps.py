@@ -5,6 +5,7 @@ import re
 import sys
 import subprocess
 
+from p2_projection import checked
 from p2_observe import ROOT, observe, run
 
 SCRIPTS = ROOT / "scripts"
@@ -32,14 +33,17 @@ def stack(line):
     return "[" + ", ".join(result) + "]"
 
 
-def certificate(rows):
+def certificate(rows, programs):
     if len(rows) != 31:
         raise ValueError("trace length")
     text = (SCRIPTS / "P2Step.lean").read_text() + "\nopen Scalar\n"
-    for name, width, trace, output in (("add", 7, rows[:9], [51, 10]),
-                                       ("nested", 9, rows[9:], [51, 10, 52, 10])):
+    for name, trace, output in (("add", rows[:9], [51, 10]),
+                               ("nested", rows[9:], [51, 10, 52, 10])):
+        width, body = programs[name]
         states = ",\n  ".join(map(stack, trace))
         text += f"""
+def {name}Case : Program := {body}
+
 def {name}Observed : List Stack := [
   {states}]
 
@@ -50,8 +54,8 @@ theorem {name}Replay : replay {name}Case {len(trace)} (start {width}) =
     return text
 
 
-def verify(folder, rows):
-    source = certificate(rows)
+def verify(folder, rows, programs):
+    source = certificate(rows, programs)
     path = folder / "Replay.lean"
     path.write_text(source)
     stdout, stderr = run(["lean", path], ROOT)
@@ -64,6 +68,7 @@ def verify(folder, rows):
         ("branch", "⟨2, 4, 0,", "⟨2, 3, 0,"),
         ("resume", "⟨3, 1, 2,", "⟨3, 1, 1,"),
         ("output", "[51, 10, 52, 10]", "[52, 10, 51, 10]"),
+        ("omitted", "[.jump 5]", "[]"),
     ]:
         if old not in source:
             raise ValueError(label)
@@ -83,6 +88,8 @@ if __name__ == "__main__":
         raise ValueError(version)
     out = Path(sys.argv[1]).resolve()
     out.mkdir()
-    observed = observe(SCRIPTS / "p2_cases.rs")
+    observed, stdout = observe(SCRIPTS / "p2_cases.rs", capture_stdout=True)
+    (out / "programs.txt").write_text(stdout)
+    programs = checked(stdout, (SCRIPTS / "p2_cases.expected").read_text())
     (out / "states.txt").write_text("\n".join(observed) + "\n")
-    verify(out, observed)
+    verify(out, observed, programs)

@@ -1,3 +1,4 @@
+mod p2_project;
 use aiplus::{mir, runtime};
 
 fn main() {
@@ -7,6 +8,7 @@ fn main() {
     ] {
         let m = mir::lower(source.as_bytes()).unwrap();
         println!("{name} {m:?}");
+        println!("projection {}", p2_project::project(&m).unwrap());
         let mut out = Vec::new();
         mir::PreparedMir::new(&m).unwrap().run_general(&mut out).unwrap();
         let mut reference = Vec::new();
