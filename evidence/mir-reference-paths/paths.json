@@ -1,0 +1,539 @@
+[
+  {
+    "owner": "mir::execute",
+    "theorem": "AIpp.RTR.conservation",
+    "lean": "formal/RTR.lean",
+    "declaration_line": 18,
+    "test": "tests/rtr2972581.rs",
+    "route": [
+      "fuel_instruction_boundary",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn fuel_instruction_boundary(",
+    "operation": "fn execute<W:Write,const PROFILE:bool>",
+    "candidate_line": 210,
+    "excluded_lines": [],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "run_exceptional_trace",
+    "theorem": "AIpp.RTR.rejectBudget",
+    "lean": "formal/RTR.lean",
+    "declaration_line": 37,
+    "test": "tests/rtr2972581.rs",
+    "route": [
+      "fuel_terminator_boundary",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn fuel_terminator_boundary(",
+    "operation": "pub fn run_exceptional_trace<W:Write>",
+    "candidate_line": 343,
+    "excluded_lines": [],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "run_exceptional_trace",
+    "theorem": "AIpp.PLR.historyRank",
+    "lean": "formal/PLR.lean",
+    "declaration_line": 40,
+    "test": "tests/plr2972576.rs",
+    "route": [
+      "countdown_progress",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn countdown_progress(",
+    "operation": "pub fn run_exceptional_trace<W:Write>",
+    "candidate_line": 343,
+    "excluded_lines": [],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "run_exceptional_trace",
+    "theorem": "AIpp.PRB.simulation",
+    "lean": "formal/PRB.lean",
+    "declaration_line": 16,
+    "test": "tests/prb2972578.rs",
+    "route": [
+      "initial_and_scalar",
+      "check",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn initial_and_scalar(",
+    "operation": "pub fn run_exceptional_trace<W:Write>",
+    "candidate_line": 343,
+    "excluded_lines": [],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute",
+    "theorem": "AIpp.MIO.copyIdentity",
+    "lean": "formal/MIO.lean",
+    "declaration_line": 19,
+    "test": "tests/mio2972579.rs",
+    "route": [
+      "alias_copy",
+      "run",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn alias_copy(",
+    "operation": "fn execute<W:Write,const PROFILE:bool>",
+    "candidate_line": 210,
+    "excluded_lines": [],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute",
+    "theorem": "AIpp.ECFR.lifo",
+    "lean": "formal/ECFR.lean",
+    "declaration_line": 53,
+    "test": "tests/ecfr2972580.rs",
+    "route": [
+      "nested_unwind",
+      "nested",
+      "fixture",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn nested_unwind(",
+    "operation": "fn execute<W:Write,const PROFILE:bool>",
+    "candidate_line": 210,
+    "excluded_lines": [],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute",
+    "theorem": "AIpp.ECFR.abortWitness",
+    "lean": "formal/ECFR.lean",
+    "declaration_line": 63,
+    "test": "tests/ecfr2972580.rs",
+    "route": [
+      "double_panic",
+      "fixture",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn double_panic(",
+    "operation": "fn execute<W:Write,const PROFILE:bool>",
+    "candidate_line": 210,
+    "excluded_lines": [],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute",
+    "theorem": "AIpp.TCR.interruptedNoCommit",
+    "lean": "formal/TCR.lean",
+    "declaration_line": 36,
+    "test": "tests/tcr2972575.rs",
+    "route": [
+      "interrupted_return_transfer",
+      "source",
+      "execute",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn interrupted_return_transfer(",
+    "operation": "fn execute<W:Write,const PROFILE:bool>",
+    "candidate_line": 210,
+    "excluded_lines": [],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "lifecycle_event",
+    "theorem": "AIpp.EWR.stepPreserve",
+    "lean": "formal/ewr/EWR.lean",
+    "declaration_line": 26,
+    "test": "tests/ewr2972595.rs",
+    "route": [
+      "export_ewr_witness",
+      "fixture",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_ewr_witness",
+    "operation": "s.lifecycle_events.push(RuntimeLifecycleEvent",
+    "candidate_line": 205,
+    "excluded_lines": [
+      208,
+      220,
+      426,
+      428,
+      538,
+      540,
+      796,
+      878,
+      961,
+      978,
+      1033,
+      1072,
+      1082
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "lifecycle_event",
+    "theorem": "AIpp.EWR.runPreserve",
+    "lean": "formal/ewr/EWR.lean",
+    "declaration_line": 28,
+    "test": "tests/ewr2972595.rs",
+    "route": [
+      "export_ewr_witness",
+      "fixture",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_ewr_witness",
+    "operation": "s.lifecycle_events.push(RuntimeLifecycleEvent",
+    "candidate_line": 205,
+    "excluded_lines": [
+      208,
+      220,
+      426,
+      428,
+      538,
+      540,
+      796,
+      878,
+      961,
+      978,
+      1033,
+      1072,
+      1082
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "lifecycle_event",
+    "theorem": "AIpp.EWR.terminalAccounting",
+    "lean": "formal/ewr/EWR.lean",
+    "declaration_line": 32,
+    "test": "tests/ewr2972595.rs",
+    "route": [
+      "export_ewr_witness",
+      "fixture",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_ewr_witness",
+    "operation": "s.lifecycle_events.push(RuntimeLifecycleEvent",
+    "candidate_line": 205,
+    "excluded_lines": [
+      208,
+      220,
+      426,
+      428,
+      538,
+      540,
+      796,
+      878,
+      961,
+      978,
+      1033,
+      1072,
+      1082
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "lifecycle_event",
+    "theorem": "AIpp.EWR.dispatchLifo",
+    "lean": "formal/ewr/EWR.lean",
+    "declaration_line": 36,
+    "test": "tests/ewr2972595.rs",
+    "route": [
+      "export_ewr_witness",
+      "fixture",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_ewr_witness",
+    "operation": "s.lifecycle_events.push(RuntimeLifecycleEvent",
+    "candidate_line": 205,
+    "excluded_lines": [
+      208,
+      220,
+      426,
+      428,
+      538,
+      540,
+      796,
+      878,
+      961,
+      978,
+      1033,
+      1072,
+      1082
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "lifecycle_event",
+    "theorem": "AIpp.EWR.registrationFresh",
+    "lean": "formal/ewr/EWR.lean",
+    "declaration_line": 37,
+    "test": "tests/ewr2972595.rs",
+    "route": [
+      "export_ewr_witness",
+      "fixture",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_ewr_witness",
+    "operation": "s.lifecycle_events.push(RuntimeLifecycleEvent",
+    "candidate_line": 205,
+    "excluded_lines": [
+      208,
+      220,
+      426,
+      428,
+      538,
+      540,
+      796,
+      878,
+      961,
+      978,
+      1033,
+      1072,
+      1082
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute",
+    "theorem": "AIpp.MIT.stepPreserve",
+    "lean": "formal/mit/MIT.lean",
+    "declaration_line": 18,
+    "test": "tests/mit2972596.rs",
+    "route": [
+      "export_identity_witness",
+      "run",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn audit",
+    "operation": "frame_handles:stack.iter().map",
+    "candidate_line": 220,
+    "excluded_lines": [
+      208,
+      549,
+      551,
+      856,
+      861,
+      891,
+      894
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute",
+    "theorem": "AIpp.MIT.runPreserve",
+    "lean": "formal/mit/MIT.lean",
+    "declaration_line": 22,
+    "test": "tests/mit2972596.rs",
+    "route": [
+      "export_identity_witness",
+      "run",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn audit",
+    "operation": "frame_handles:stack.iter().map",
+    "candidate_line": 220,
+    "excluded_lines": [
+      208,
+      549,
+      551,
+      856,
+      861,
+      891,
+      894
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute",
+    "theorem": "AIpp.MIT.allocationFresh",
+    "lean": "formal/mit/MIT.lean",
+    "declaration_line": 26,
+    "test": "tests/mit2972596.rs",
+    "route": [
+      "export_identity_witness",
+      "run",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "fn audit",
+    "operation": "frame_handles:stack.iter().map",
+    "candidate_line": 220,
+    "excluded_lines": [
+      208,
+      549,
+      551,
+      856,
+      861,
+      891,
+      894
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute::{closure#8}",
+    "theorem": "AIpp.FTC.rowSound",
+    "lean": "formal/ftc/FTC.lean",
+    "declaration_line": 13,
+    "test": "tests/mcb2972587.rs",
+    "route": [
+      "export_mcb_witnesses",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_mcb_witnesses",
+    "operation": "*fuel=fuel.checked_sub(1)",
+    "candidate_line": 231,
+    "excluded_lines": [
+      173,
+      178,
+      185
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute::{closure#8}",
+    "theorem": "AIpp.FTC.tickSound",
+    "lean": "formal/ftc/FTC.lean",
+    "declaration_line": 16,
+    "test": "tests/mcb2972587.rs",
+    "route": [
+      "export_mcb_witnesses",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_mcb_witnesses",
+    "operation": "*fuel=fuel.checked_sub(1)",
+    "candidate_line": 231,
+    "excluded_lines": [
+      173,
+      178,
+      185
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute::{closure#8}",
+    "theorem": "AIpp.FTC.rejectSound",
+    "lean": "formal/ftc/FTC.lean",
+    "declaration_line": 18,
+    "test": "tests/mcb2972587.rs",
+    "route": [
+      "export_mcb_witnesses",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_mcb_witnesses",
+    "operation": "*fuel=fuel.checked_sub(1)",
+    "candidate_line": 231,
+    "excluded_lines": [
+      173,
+      178,
+      185
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute::{closure#8}",
+    "theorem": "AIpp.FTS.sound",
+    "lean": "formal/fts/FTS.lean",
+    "declaration_line": 22,
+    "test": "tests/mcb2972587.rs",
+    "route": [
+      "export_mcb_witnesses",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_mcb_witnesses",
+    "operation": "*fuel=fuel.checked_sub(1)",
+    "candidate_line": 231,
+    "excluded_lines": [
+      173,
+      178,
+      185
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute::{closure#8}",
+    "theorem": "AIpp.FTS.complete",
+    "lean": "formal/fts/FTS.lean",
+    "declaration_line": 45,
+    "test": "tests/mcb2972587.rs",
+    "route": [
+      "export_mcb_witnesses",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_mcb_witnesses",
+    "operation": "*fuel=fuel.checked_sub(1)",
+    "candidate_line": 231,
+    "excluded_lines": [
+      173,
+      178,
+      185
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute::{closure#8}",
+    "theorem": "AIpp.FTS.canonicalLength",
+    "lean": "formal/fts/FTS.lean",
+    "declaration_line": 56,
+    "test": "tests/mcb2972587.rs",
+    "route": [
+      "export_mcb_witnesses",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_mcb_witnesses",
+    "operation": "*fuel=fuel.checked_sub(1)",
+    "candidate_line": 231,
+    "excluded_lines": [
+      173,
+      178,
+      185
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute::{closure#8}",
+    "theorem": "AIpp.FTS.lengthSound",
+    "lean": "formal/fts/FTS.lean",
+    "declaration_line": 61,
+    "test": "tests/mcb2972587.rs",
+    "route": [
+      "export_mcb_witnesses",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_mcb_witnesses",
+    "operation": "*fuel=fuel.checked_sub(1)",
+    "candidate_line": 231,
+    "excluded_lines": [
+      173,
+      178,
+      185
+    ],
+    "status": "PARTIAL_MAPPING"
+  },
+  {
+    "owner": "mir::execute::{closure#8}",
+    "theorem": "AIpp.FTS.runSound",
+    "lean": "formal/fts/FTS.lean",
+    "declaration_line": 66,
+    "test": "tests/mcb2972587.rs",
+    "route": [
+      "export_mcb_witnesses",
+      "observed",
+      "run_exceptional_trace"
+    ],
+    "original_test_anchor": "export_mcb_witnesses",
+    "operation": "*fuel=fuel.checked_sub(1)",
+    "candidate_line": 231,
+    "excluded_lines": [
+      173,
+      178,
+      185
+    ],
+    "status": "PARTIAL_MAPPING"
+  }
+]

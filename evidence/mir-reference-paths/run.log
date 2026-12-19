@@ -1,0 +1,141 @@
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+c5e0cbdf4c3c8b431beaf447e19c087b9c3a148a
+exit=0
++ cargo build --offline --locked --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 --emit=mir --crate-name aiplus --crate-type lib -o /tmp/tmp5kvk_6q6/lib.mir src/lib.rs
+
+exit=0
+general fuel closure mir::execute::{closure#8}
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/rtr2972581.mir tests/rtr2972581.rs
+
+exit=0
++ cargo test --locked --offline --test rtr2972581 fuel_instruction_boundary -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/rtr2972581.rs (target/debug/deps/rtr2972581-2737a6a11c5eebef)
+
+running 1 test
+test fuel_instruction_boundary ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.43s
+exit=0
++ cargo test --locked --offline --test rtr2972581 fuel_terminator_boundary -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/rtr2972581.rs (target/debug/deps/rtr2972581-2737a6a11c5eebef)
+
+running 1 test
+test fuel_terminator_boundary ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.41s
+exit=0
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/plr2972576.mir tests/plr2972576.rs
+
+exit=0
++ cargo test --locked --offline --test plr2972576 countdown_progress -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/plr2972576.rs (target/debug/deps/plr2972576-966fbd39c142ef53)
+
+running 1 test
+test countdown_progress ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.04s
+exit=0
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/prb2972578.mir tests/prb2972578.rs
+
+exit=0
++ cargo test --locked --offline --test prb2972578 initial_and_scalar -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/prb2972578.rs (target/debug/deps/prb2972578-018d42d6eec65bb0)
+
+running 1 test
+test initial_and_scalar ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 0.02s
+exit=0
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/mio2972579.mir tests/mio2972579.rs
+
+exit=0
++ cargo test --locked --offline --test mio2972579 alias_copy -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/mio2972579.rs (target/debug/deps/mio2972579-096688b4352b27d3)
+
+running 1 test
+test alias_copy ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.00s
+exit=0
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/ecfr2972580.mir tests/ecfr2972580.rs
+
+exit=0
++ cargo test --locked --offline --test ecfr2972580 nested_unwind -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/ecfr2972580.rs (target/debug/deps/ecfr2972580-534851623397e275)
+
+running 1 test
+test nested_unwind ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.01s
+exit=0
++ cargo test --locked --offline --test ecfr2972580 double_panic -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/ecfr2972580.rs (target/debug/deps/ecfr2972580-534851623397e275)
+
+running 1 test
+test double_panic ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 15 filtered out; finished in 0.00s
+exit=0
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/tcr2972575.mir tests/tcr2972575.rs
+
+exit=0
++ cargo test --locked --offline --test tcr2972575 interrupted_return_transfer -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/tcr2972575.rs (target/debug/deps/tcr2972575-ce8c36a965e912f7)
+
+running 1 test
+test interrupted_return_transfer ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 9 filtered out; finished in 0.00s
+exit=0
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/ewr2972595.mir tests/ewr2972595.rs
+
+exit=0
++ cargo test --locked --offline --test ewr2972595 export_ewr_witness -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/ewr2972595.rs (target/debug/deps/ewr2972595-21468d88e97863c6)
+
+running 1 test
+test export_ewr_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+exit=0
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/mit2972596.mir tests/mit2972596.rs
+
+exit=0
++ cargo test --locked --offline --test mit2972596 export_identity_witness -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/mit2972596.rs (target/debug/deps/mit2972596-a745a721666c857c)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+exit=0
++ rustc --edition=2021 --emit=mir --test --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/tmp5kvk_6q6/mcb2972587.mir tests/mcb2972587.rs
+
+exit=0
++ cargo test --locked --offline --test mcb2972587 export_mcb_witnesses -- --exact
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/mcb2972587.rs (target/debug/deps/mcb2972587-9834f2527b13ddb0)
+
+running 1 test
+test export_mcb_witnesses ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.26s
+exit=0
+mappings 24 tests 11 suites 9
+exit=0
