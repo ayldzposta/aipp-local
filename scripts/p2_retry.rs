@@ -14,13 +14,13 @@ fn retry_matrix(combined: bool) {
     for (n, mask) in [(3, 2), (3, 5), (4, 5), (4, 10)] {
         for primary in [2, 6] {
             for mode in 0..4 {
-                retry_case(n, mask, primary, mode, combined);
+                retry_case(n, mask, primary, mode, combined, false);
             }
         }
     }
 }
 
-fn retry_case(n: usize, mask: usize, primary: usize, mode: usize, combined: bool) {
+fn retry_case(n: usize, mask: usize, primary: usize, mode: usize, combined: bool, paired: bool) {
     use crate::resource_accounting::{Ledger, Rollback};
     let mut m = interrupted_program(n, mask, 0, primary);
     let mut base = vec![];
@@ -84,6 +84,10 @@ fn retry_case(n: usize, mask: usize, primary: usize, mode: usize, combined: bool
             .instructions
             .splice(0..0, vec![Inst::Const(pad, Value::Int(0)); count]);
         verify(&m).unwrap();
+    }
+    // The identical MIR runs again below with a one-byte shortfall.
+    if paired {
+        check_fit(&m, n, mask, primary, dst, &costs, bytes + 1, cost);
     }
     let _guard = FrsLimits::set(objects, Some(bytes));
     let (mut t, mut out) = (vec![], vec![]);
@@ -248,4 +252,148 @@ fn retry_case(n: usize, mask: usize, primary: usize, mode: usize, combined: bool
     }
     let sequence = s.sequence;
     println!("RETRY {n} {mask} {primary} {mode} {f} {sequence} {objects} {bytes} {cost} {cause} {} {} {} {} {} | {pending:?} | {roots:?} | {edges:?} | {live:?} | {temp:?} | {costs:?} | {printed:?}",a.before,a.after_collection.unwrap(),a.after.unwrap(),slot(r.before),slot(r.after));
+}
+
+#[test]
+fn fit_replay() {
+    for (n, mask) in [(3, 2), (3, 5), (4, 5), (4, 10)] {
+        for primary in [2, 6] {
+            retry_case(n, mask, primary, 3, true, true);
+        }
+    }
+}
+
+fn check_fit(
+    m: &Mir,
+    n: usize,
+    mask: usize,
+    primary: usize,
+    dst: usize,
+    costs: &[usize],
+    limit: usize,
+    cost: usize,
+) {
+    use crate::exceptional_machine::PanicState;
+    let _limits = FrsLimits::set(costs.len(), Some(limit));
+    let (mut t, mut out) = (vec![], vec![]);
+    let err = run_exceptional_trace(m, &mut out, &mut t).unwrap_err();
+    assert_eq!(err.code, if primary == 2 { "RUN002" } else { "RUN006" });
+    let check =
+        |trace: &[_]| crate::semantic_correspondence::tac_check_history(m, trace, &out, 20_000_000);
+    check(&t).unwrap();
+    let mut budget = 20_000_000;
+    crate::resource_accounting::audit_tokens(m, &t, &mut budget).unwrap();
+    let report = crate::resource_accounting::audit_runtime_attempts(&t, 20_000_000).unwrap();
+    assert_eq!(
+        (report.committed, report.rejected, report.bytes),
+        (costs.len() + 1, 0, limit)
+    );
+    assert!(t
+        .iter()
+        .all(|s| s.return_transfer.is_none() && s.rollback.is_none()));
+    let last = t.last().unwrap();
+    assert_eq!(last.terminal, Some(PanicState::Unhandled));
+    assert!(last.frame_handles.is_empty() && last.payload_values.is_empty());
+    let i = 255;
+    let s = &t[i];
+    assert!(s.pending && matches!(s.continuations.last(), Some((_, CleanupReason::Unwind))));
+    assert_eq!(s.frame_ids.last(), Some(&(n - 1)));
+    assert_eq!(t.iter().map(|x| x.safepoints.len()).sum::<usize>(), 1);
+    let [e] = s.safepoints.as_slice() else {
+        panic!()
+    };
+    let [a] = s.allocation_attempts.as_slice() else {
+        panic!()
+    };
+    assert!(!e.pressure && !a.pressure && e.temporary.is_empty());
+    assert!(s.resource_failure.is_none() && s.allocation_failure.is_none());
+    let h = a.handle.unwrap();
+    assert_eq!(s.resource_events[0].charge, cost);
+    assert_eq!(a.before + cost, limit);
+    assert_eq!(a.after_collection, Some(a.before));
+    assert_eq!(a.after, Some(limit));
+    assert_eq!(
+        s.ownership_events
+            .iter()
+            .map(|x| x.state)
+            .collect::<Vec<_>>(),
+        [
+            Ownership::Created,
+            Ownership::Committed(h),
+            Ownership::Transferred {
+                handle: h,
+                destination: dst
+            }
+        ]
+    );
+    let next = &t[i + 1];
+    assert!(next.frame_handles[n - 1].contains(&(dst, h)));
+    let init = t[..i].iter().rfind(|x| !x.allocations.is_empty()).unwrap();
+    assert_eq!(init.payload_values.len(), n);
+    assert_eq!(s.payload_values, init.payload_values[..n - 2]);
+    assert_eq!(next.payload_values, s.payload_values);
+    let ids: Vec<_> = t[..i]
+        .iter()
+        .flat_map(|x| x.allocations.iter().map(|a| a.handle))
+        .collect();
+    assert_eq!(ids.len(), costs.len());
+    assert!(!ids.contains(&h));
+    let id = |x| ids.iter().position(|v| *v == x).unwrap();
+    let mut pending = vec![];
+    for &(frame, reg, slot, v) in &s.payload_values {
+        let obj = handle(&v).unwrap();
+        assert!(next.frame_handles[frame].contains(&(slot, obj)));
+        assert!(e.roots.contains(&obj) && e.survivors.contains(&obj));
+        pending.push((frame, reg, id(obj)));
+    }
+    let mut roots: Vec<_> = e.roots.iter().copied().map(id).collect();
+    roots.sort_unstable();
+    roots.dedup();
+    let mut live: Vec<_> = e.survivors.iter().copied().map(id).collect();
+    live.sort_unstable();
+    let mut edges = vec![];
+    for (x, cs) in &e.graph {
+        for c in cs {
+            edges.push((id(*x), id(*c)));
+        }
+    }
+    edges.sort_unstable();
+    let printed: Vec<usize> = std::str::from_utf8(&out)
+        .unwrap()
+        .lines()
+        .map(|x| x.parse().unwrap())
+        .collect();
+    for mutation in 0..7 {
+        let mut bad = t.clone();
+        match mutation {
+            0 => {
+                let mut fake = e.clone();
+                fake.pressure = true;
+                bad[i].safepoints.push(fake);
+            }
+            1 => bad[i].allocation_attempts[0].after = Some(limit - 1),
+            2 => bad[i + 1].payload_values.clear(),
+            3 => {
+                bad[i].rollback = Some(crate::resource_accounting::Rollback {
+                    destination: dst,
+                    before: None,
+                    after: None,
+                })
+            }
+            4 => bad[i].ownership_events.last_mut().unwrap().state = Ownership::Aborted,
+            5 => bad[i].return_transfer = Some((1, 0, 0, None, s.payload_values[0].3)),
+            _ => bad[i].safepoints.clear(),
+        }
+        match mutation {
+            1 => assert!(
+                crate::resource_accounting::audit_runtime_attempts(&bad, 20_000_000).is_err()
+            ),
+            4 => {
+                let mut b = 20_000_000;
+                assert!(crate::resource_accounting::audit_tokens(m, &bad, &mut b).is_err());
+            }
+            _ => assert!(check(&bad).is_err(), "mutation {mutation}"),
+        }
+    }
+    println!("FIT {n} {mask} {primary} {} {limit} {cost} {} {} {} | {pending:?} | {roots:?} | {edges:?} | {live:?} | {costs:?} | {printed:?}",s.sequence,a.before,a.after_collection.unwrap(),a.after.unwrap());
 }

@@ -38,9 +38,9 @@ class Row:
     printed: list
 
 
-def parse(log):
+def parse(log, *, modes=range(4)):
     expected = {(n, mask, fault, mode) for (n, mask), fault, mode in product(
-        [(3, 2), (3, 5), (4, 5), (4, 10)], (2, 6), range(4))}
+        [(3, 2), (3, 5), (4, 5), (4, 10)], (2, 6), modes)}
     for line in lines(log, "RETRY "):
         header, *parts = line.split(" | ")
         r = Row(*map(int, header.split()[1:]), *map(ast.literal_eval, parts))

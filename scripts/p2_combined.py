@@ -11,9 +11,9 @@ from p2_pressure import CAUSES, SCRIPTS, collect, run
 from p2_unwind import lines
 
 
-def parse(log):
+def parse(log, *, modes=range(4)):
     pairs = lines(log, "PAIR ")
-    for row, line in zip(p2_retry.parse(log), pairs, strict=True):
+    for row, line in zip(p2_retry.parse(log, modes=modes), pairs, strict=True):
         header, phases, survivors = line.split(" | ")
         if header != f"PAIR {row.index}" or row.index != 255:
             raise ValueError("misaligned dual dispatch")
