@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `formal/mixed-interruption` from `69622bc` |
+| Active branch | `formal/unwind-collections` from `a0e2437` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -60,7 +60,9 @@ Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR
 
 [Mixed return and Result propagation](evidence/full-gate-v2/mixed-2b2bce1/README.md) at 2b2bce1 verified 24 consecutive collections and eight exact-fit controls. The observer checked 56 post-event states. The corrected positive inventory has 294 axiom-free records. Technical G4 passed with 790 tests per mode. Production remains BLOCKED.
 
-[Mixed cleanup interruption](evidence/full-gate-v2/interrupt-5118306/README.md) at 5118306 verified 16 single faults and 40 double faults after a committed list allocation. The inventory has 211 axiom-free records. All ten negative Lean controls were rejected and technical G4 passed with 790 tests per mode. Production remains BLOCKED. Next extend scripts/p2_interrupt.rs to check a further collection during active unwind while outer exits remain suspended. PO-01, PO-02, PO-09 and GAP-11 remain open.
+[Mixed cleanup interruption](evidence/full-gate-v2/interrupt-5118306/README.md) at 5118306 verified 16 single faults and 40 double faults after a committed list allocation. The inventory has 211 axiom-free records. All ten negative Lean controls were rejected and technical G4 passed with 790 tests per mode. Production remains BLOCKED.
+
+[Repeated GC during unwind](evidence/full-gate-v2/unwind-cf4171f/README.md) at cf4171f verified 64 periodic and 16 pressure scans in 32 executions with 144 suspended outer entries. Both builds passed. Lean checked 140 axiom-free records and rejected five controls. Technical G4 passed with 790 tests per mode. Independent acceptance remains pending and production remains BLOCKED. Next extend scripts/p2_unwind.rs with a failed pressure retry and check rollback while an outer exit remains pending. PO-01, PO-02, PO-09 and GAP-11 remain open.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.
