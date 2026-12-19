@@ -78,6 +78,32 @@ theorem cleanPropagates (nested : Bool) (old : Option (Except α α)) (e : α) (
   ⟨rfl, (cleanCommit old (.error e) ids).1, (cleanCommit old (.error e) ids).2.1,
     cleanTransfersOnce old (.error e) ids⟩
 
+
+-- Link the interpreter trace to the MIR interruption, without assuming a fault index.
+theorem interruptedSignals (nested : Bool) (old : Option (Except α α)) (e : α)
+    (actions : List Action) (i : Nat)
+    (h : Event.interrupted i ∈ (question nested old (.error e) actions).outer.events) :
+    let r := question nested old (.error e) actions
+    Signal.cancel ∈ r.signals ∧ Signal.commit ∉ r.signals ∧ Cancelled old r.outer := by
+  have evidence : Signal.cancel ∈ resume actions ∧ Signal.commit ∉ resume actions := by
+    change Event.interrupted i ∈ (execute old (.error e) actions).events at h
+    induction actions with
+    | nil => cases h with | tail _ h => cases h
+    | cons a rest ih =>
+      cases a with
+      | fault k code =>
+        exact ⟨List.Mem.tail _ (List.Mem.head _), noCommitAfterFault [] rest k code⟩
+      | clean k =>
+        cases h with | tail _ h => cases h with | tail _ h =>
+          obtain ⟨yes, no⟩ := ih h
+          refine ⟨List.Mem.tail _ (List.Mem.tail _ yes), ?_⟩
+          intro m
+          cases m with | tail _ m => cases m with | tail _ m => exact no m
+  refine ⟨List.Mem.tail _ evidence.1, ?_, (interrupted nested old e actions i h).2.2⟩
+  intro m
+  cases m with | tail _ m => exact evidence.2 m
+
+#print axioms interruptedSignals
 #print axioms noCommitAfterFault
 #print axioms cancellationAtFirstFault
 #print axioms interrupted

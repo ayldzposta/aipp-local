@@ -175,7 +175,7 @@ def verify(folder, rows, stdout):
     proofs = {name: compare(name, *case, records, slots) for name, case in CASES.items()}
     if next(records, None) is not None or next(slots, None) is not None:
         raise ValueError("unexpected trailing records")
-    model = "".join((ROOT / "scripts" / file).read_text() for file in ("P2Return.lean", "P2Result.lean"))
+    model = "".join(Path(__file__).with_name(file).read_text() for file in ("P2Return.lean", "P2Result.lean"))
     model += "\nopen ReturnPath Propagation\n"
     path = folder / "Result.lean"
     path.write_text(model + "".join(proofs.values()) + """
@@ -185,7 +185,8 @@ theorem cancelledPair : pairAObserved.outer = pairBObserved.outer := by rfl
     out, err = run(["lean", path], ROOT)
     names = ["ReturnPath." + n for n in ("cancelledPayloadIndependent", "cleanTransfersOnce",
              "interruptedCancels", "unwindSafe", "faultCancels", "cleanCommit")]
-    names += ["Propagation." + n for n in ("noCommitAfterFault", "cancellationAtFirstFault", "interrupted", "priorTransfer", "noOuterLeak", "cleanPropagates")]
+    names += ["Propagation." + n for n in ("interruptedSignals", "noCommitAfterFault",
+             "cancellationAtFirstFault", "interrupted", "priorTransfer", "noOuterLeak", "cleanPropagates")]
     names += [name + "Replay" for name in CASES] + ["cancelledPair"]
     if err or out.splitlines() != [f"'{n}' does not depend on any axioms" for n in names]:
         raise ValueError("axiom inventory")
