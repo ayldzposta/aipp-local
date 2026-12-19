@@ -1,0 +1,28 @@
+CTR Fix1 verification PASS; source inventory=855; production BLOCKED
+verified 6125335e89f49549f0b73cd4a02e059bf705086a binding 179cfa42a8b8ab73aa506ca9929aed74429312e792275d0ef7146993503c3d0f production BLOCKED
+reference evidence/full-gate-v2/failure-cost-a45beee/replay.zip 4bc5b6cde806cd676bbc36f4dec6fc45f9b579d242b215b3938bc954d0fe7f6d
+matched pressure Lean, axiom inventory and 59 prior records {'histories': 35, 'with_edits': 34, 'commits': 160, 'edits': 148, 'retained': 108, 'periodic': 8, 'pressure': 32, 'survived_then_dropped': 6, 'lower_payload': 93, 'higher_payload': 27, 'higher_edge_capacity': 28, 'subsequent_fields': 1130}
+matched dual Lean, axiom inventory and 96 prior records {'histories': 48, 'with_edits': 48, 'commits': 208, 'edits': 190, 'retained': 166, 'periodic': 24, 'pressure': 0, 'survived_then_dropped': 0, 'lower_payload': 80, 'higher_payload': 54, 'higher_edge_capacity': 56, 'subsequent_fields': 1470}
+matched frames Lean, axiom inventory and 48 prior records {'histories': 24, 'with_edits': 24, 'commits': 142, 'edits': 136, 'retained': 136, 'periodic': 0, 'pressure': 0, 'survived_then_dropped': 0, 'lower_payload': 68, 'higher_payload': 40, 'higher_edge_capacity': 28, 'subsequent_fields': 1584}
+matched mixed Lean, axiom inventory and 64 prior records {'histories': 32, 'with_edits': 32, 'commits': 240, 'edits': 232, 'retained': 232, 'periodic': 0, 'pressure': 0, 'survived_then_dropped': 0, 'lower_payload': 116, 'higher_payload': 56, 'higher_edge_capacity': 60, 'subsequent_fields': 2952}
+matched interrupt Lean, axiom inventory and 112 prior records {'histories': 56, 'with_edits': 56, 'commits': 472, 'edits': 416, 'retained': 416, 'periodic': 0, 'pressure': 0, 'survived_then_dropped': 0, 'lower_payload': 416, 'higher_payload': 0, 'higher_edge_capacity': 0, 'subsequent_fields': 5400}
+matched unwind Lean, axiom inventory and 112 prior records {'histories': 32, 'with_edits': 32, 'commits': 360, 'edits': 352, 'retained': 192, 'periodic': 104, 'pressure': 56, 'survived_then_dropped': 152, 'lower_payload': 344, 'higher_payload': 8, 'higher_edge_capacity': 0, 'subsequent_fields': 5516}
+matched retry Lean, axiom inventory and 64 prior records {'histories': 32, 'with_edits': 32, 'commits': 344, 'edits': 344, 'retained': 316, 'periodic': 0, 'pressure': 28, 'survived_then_dropped': 0, 'lower_payload': 86, 'higher_payload': 108, 'higher_edge_capacity': 150, 'subsequent_fields': 6088}
+matched combined Lean, axiom inventory and 96 prior records {'histories': 32, 'with_edits': 32, 'commits': 344, 'edits': 344, 'retained': 316, 'periodic': 28, 'pressure': 0, 'survived_then_dropped': 0, 'lower_payload': 86, 'higher_payload': 108, 'higher_edge_capacity': 150, 'subsequent_fields': 6060}
+matched fit Lean, axiom inventory and 40 prior records {'histories': 16, 'with_edits': 16, 'commits': 180, 'edits': 172, 'retained': 116, 'periodic': 56, 'pressure': 0, 'survived_then_dropped': 0, 'lower_payload': 86, 'higher_payload': 36, 'higher_edge_capacity': 50, 'subsequent_fields': 2904}
+matched joint/cost.log 1 prior records
+matched joint/p2_overwrite.log 24 prior records
+matched joint/p2_return.log 80 prior records
+matched joint/tac_graph.log 48 prior records
+matched joint/tac_prior_transfer.log 4 prior records
+prior axiom rows 1708 new laws 'Graph.Pressure.Dual.editBalance' does not depend on any axioms 'Graph.Pressure.Dual.hiddenEdit' does not depend on any axioms
+history controls {'rejected': 167, 'before_rejection': 1247, 'rejection_mutations': 1502, 'completed': 204, 'committed': 1413, 'completed_mutations': 1632, 'scalar': 20}
+completed allocations {'histories': 140, 'with_edits': 140, 'commits': 1203, 'edits': 1087, 'retained': 857, 'periodic': 154, 'pressure': 76, 'survived_then_dropped': 155, 'lower_payload': 1052, 'higher_payload': 35, 'higher_edge_capacity': 0, 'subsequent_fields': 14611}
+capacity failures {'histories': 167, 'with_edits': 166, 'commits': 1247, 'edits': 1247, 'retained': 1141, 'periodic': 66, 'pressure': 40, 'survived_then_dropped': 3, 'lower_payload': 323, 'higher_payload': 402, 'higher_edge_capacity': 522, 'subsequent_fields': 18493}
+all GC controls {'histories': 307, 'with_edits': 306, 'commits': 2450, 'edits': 2334, 'retained': 1998, 'periodic': 220, 'pressure': 116, 'survived_then_dropped': 158, 'lower_payload': 1375, 'higher_payload': 437, 'higher_edge_capacity': 522, 'subsequent_fields': 33104}
+rejected missing row
+rejected duplicate row
+rejected missing delayed death
+rejected wrong later fields
+rejected wrong phase
+verified new theorem sources and exact axiom inventory

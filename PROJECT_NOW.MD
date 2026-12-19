@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `verification/failure-cost` from `8d44ed6` |
+| Active branch | `verification/gc-balance` from `fc9514d` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -74,7 +74,9 @@ Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR
 
 [Independent MIR cost audit](evidence/full-gate-v2/cost-ad451b2/README.md) at ad451b2 rejected all 43 coordinated edits accepted by the previous composition, including five with unchanged byte totals. The shared replay checked 1386 allocations over 201 histories and rejected 1608 edits. Technical G4 passed with 790 tests per mode. Production remains BLOCKED and independent acceptance is pending. PO-01, PO-02, PO-09 and GAP-11 remain open.
 
-[Capacity failure cost replay](evidence/full-gate-v2/failure-cost-a45beee/README.md) at a45beee checked 164 RUN004 executions including eight repeats, 1223 prior allocations, 148 periodic and 165 pressure collections. All 1475 corruptions were rejected. The initial retry replay exposed order-dependent PRC budget usage. The joint verifier now charges all final candidate headers in the disposable build. Production PRC remains unchanged. The ten supplemental suites and technical G4 passed. Independent acceptance is pending. PO-01, PO-02, PO-09 and GAP-11 remain open. Next extend the controls in `scripts/p2_failure_cost.rs` to propagate a forged earlier charge through all subsequent balances until the object's collection or the final rollback.
+[Capacity failure cost replay](evidence/full-gate-v2/failure-cost-a45beee/README.md) at a45beee checked 164 RUN004 executions including eight repeats, 1223 prior allocations, 148 periodic and 165 pressure collections. All 1475 corruptions were rejected. The initial retry replay exposed order-dependent PRC budget usage. The joint verifier now charges all final candidate headers in the disposable build. Production PRC remains unchanged. The ten supplemental suites and technical G4 passed. Independent acceptance is pending. PO-01, PO-02, PO-09 and GAP-11 remain open.
+
+[Coordinated allocation balances across GC](evidence/full-gate-v2/gc-balance-6125335/README.md) at 6125335 rejected all 2334 coordinated edits after the byte and token audits accepted them. Across 307 executions, 1998 edits targeted retained objects, 220 targeted objects reclaimed by periodic GC and 116 by pressure GC. In 158 cases an earlier collection had preserved the object. Two axiom-free Lean laws establish the effect on the live ledger and distinguish histories with equal final totals. Technical G4 and ten supplemental suites passed. PO-01, PO-02, PO-09 and GAP-11 remain open. Independent acceptance is pending and production is BLOCKED. Next test equal and opposite charge changes on two allocations in `scripts/p2_gc_balance.rs` where only one survives a later scan.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.
