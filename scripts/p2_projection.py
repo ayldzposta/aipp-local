@@ -49,17 +49,29 @@ def decode(dump):
     return len(slots), "[" + ", ".join(blocks) + "]"
 
 
-def checked(stdout, pin):
+def checked(stdout, pin, cases=()):
     lines = stdout.splitlines()
-    if len(lines) != 6 or lines[::3] != pin.splitlines()[::2] or lines[2::3] != pin.splitlines()[1::2]:
+    baseline = pin.splitlines()
+    count = len(baseline) // 2
+    pinned = lines[:3*count]
+    if not count or pinned[::3] != baseline[::2] or pinned[2::3] != baseline[1::2]:
         raise ValueError("fixture lowering or output drift")
+    names = [line.split(" ", 1)[0] for line in baseline[::2]]
+    names.extend(name for name, _, _ in cases)
+    if len(lines) != 3*len(names) or len(set(names)) != len(names):
+        raise ValueError("case inventory")
     programs = {}
-    for header, emitted in zip(lines[::3], lines[1::3]):
-        name, dump = header.split(" ", 1)
+    for index, name in enumerate(names):
+        header, emitted, output = lines[3*index:3*index+3]
+        label, dump = header.split(" ", 1)
+        if label != name or not re.fullmatch("[a-zA-Z][a-zA-Z0-9]*", name):
+            raise ValueError("case identity")
         width, body = decode(dump)
         if emitted != f"projection {width} {body}":
             raise ValueError("projection mismatch " + name)
-        programs[name] = width, body
-    if list(programs) != ["add", "nested"]:
-        raise ValueError("case inventory")
+        if index >= count and output != f"output {list(cases[index-count][2].encode())}":
+            raise ValueError("scenario output " + name)
+        if not re.fullmatch(r"output \[(?:[0-9]+(?:, [0-9]+)*)?\]", output):
+            raise ValueError("invalid output")
+        programs[name] = width, body, output.removeprefix("output ")
     return programs

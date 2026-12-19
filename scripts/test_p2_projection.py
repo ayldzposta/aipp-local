@@ -3,6 +3,8 @@ from pathlib import Path
 import tempfile
 import unittest
 
+from p2_steps import traces
+from p2_scenarios import scenarios
 from p2_projection import checked, decode
 from p2_observe import ROOT, run
 
@@ -41,6 +43,28 @@ class ProjectionTests(unittest.TestCase):
                 self.assertIn(old, self.stdout)
                 with self.assertRaisesRegex(ValueError, "projection mismatch"):
                     checked(self.stdout.replace(old, new, 1), self.pin)
+
+    def test_trace_boundaries(self):
+        first = ["begin a", "state x", "end a"]
+        second = ["begin b", "state y", "state z", "end b"]
+        names = ["a", "b"]
+        self.assertEqual(traces(first + second, names),
+                         {"a": ["state x"], "b": ["state y", "state z"]})
+        for invalid in (first, second + first, first + first, first + second[:-1],
+                        first[:-1] + second, first + ["begin b", "end b"],
+                        first + second + ["state extra"], first + ["begin c"]):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                traces(invalid, names)
+
+    def test_generated_inventory(self):
+        cases = list(scenarios([123, 123, 0]))
+        self.assertEqual(len(cases), len(list(scenarios())) + 1)
+        self.assertIn(("increment123", "124\n"), [(n, out) for n, _, out in cases])
+        for n in (-1, 2**63-1):
+            with self.assertRaises(ValueError):
+                list(scenarios([n]))
+        with self.assertRaisesRegex(ValueError, "inventory"):
+            checked(self.stdout, self.pin, cases)
 
     def test_pin(self):
         with self.assertRaisesRegex(ValueError, "fixture lowering"):

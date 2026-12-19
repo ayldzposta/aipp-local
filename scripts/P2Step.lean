@@ -35,6 +35,12 @@ def put (f : Frame) (i : Nat) (v : V) : Option Frame := do
   guard (i < f.slots.length)
   return { f with slots := f.slots.set i (some v) }
 
+-- Nonnegative i64 output fits in 19 decimal digits.
+def digits : Nat → Nat → List Nat
+  | 0, _ => []
+  | fuel+1, n =>
+    (if n < 10 then [] else digits fuel (n / 10)) ++ [48 + n % 10]
+
 def step (p : Program) (s : State) : Option State := do
   let f :: rest := s.stack | none
   let op ← (← p[f.pc]?)[f.ip]?
@@ -66,8 +72,8 @@ def step (p : Program) (s : State) : Option State := do
     | _, _, _ => none
   | .print i =>
     let .int x ← readSlot f i | none
-    guard (0 ≤ x ∧ x ≤ 9)
-    return { (advance resume) with output := s.output ++ [48+x.toNat, 10] }
+    guard (0 ≤ x ∧ x ≤ 9223372036854775807)
+    return { (advance resume) with output := s.output ++ digits 19 x.toNat ++ [10] }
 
 -- The observer records the caller first, immediately before each operation.
 def replay (p : Program) : Nat → State → Option (List Stack × List Nat)
