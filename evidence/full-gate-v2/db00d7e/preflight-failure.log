@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/aipp-mir-69c1ed0/scripts/full_gate.py", line 222, in <module>
+    main()
+  File "/tmp/aipp-mir-69c1ed0/scripts/full_gate.py", line 202, in main
+    require(shutil.disk_usage(tempfile.gettempdir()).free >= 25 * 1024**3, "insufficient space")
+                              ^^^^^^^^
+NameError: name 'tempfile' is not defined. Did you mean: 'compile'? Or did you forget to import 'tempfile'?
+exit=1

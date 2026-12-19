@@ -1,0 +1,10 @@
+test_approval_boundary (__main__.GateControls.test_approval_boundary) ... ok
+test_formal_replay (__main__.GateControls.test_formal_replay) ... ok
+test_manifest (__main__.GateControls.test_manifest) ... ok
+test_rust_inventory (__main__.GateControls.test_rust_inventory) ... ok
+test_source_delta (__main__.GateControls.test_source_delta) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.059s
+
+OK

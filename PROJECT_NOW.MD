@@ -24,6 +24,8 @@
 
 ## Full Gate v2
 
+[Technical replay](evidence/full-gate-v2/db00d7e/README.md) PASS at db00d7e. Historical and candidate inventories were checked separately. G5 remains pending. Next technical task is the P2 structural admission filter for PO-01, normal PO-02 and GAP-11.
+
 Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR candidate separately. Independent review is deferred to P9. Technical work proceeds without intermediate signature requirements. No production closure or release approval is implied.
 
 ## Pending dependencies
