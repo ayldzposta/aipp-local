@@ -1,0 +1,135 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+3677c73e1a56e84d1a3561bceb4951cf0ebbda4f
+exit=0
+config=default
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-cleanup-pressure/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+exit=0
++ /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+panic=false reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+panic=false reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+pending=false roots=[Handle(260), Handle(260), Handle(261), Handle(261)] survivors=[Handle(261), Handle(260)] kept=Handle(261)
+missing cleanup survivor rejected
+panic=true reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+panic=true reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+pending=true roots=[Handle(587), Handle(587), Handle(588), Handle(588)] survivors=[Handle(588), Handle(587)] kept=Handle(588)
+missing cleanup survivor rejected
+exit=0
+config=arena
++ cargo build --locked --offline --features arena-backend --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-cleanup-pressure/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+exit=0
++ /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+panic=false reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+panic=false reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+pending=false roots=[Handle(Key { owner: 5, index: 62, generation: 1 }), Handle(Key { owner: 5, index: 62, generation: 1 }), Handle(Key { owner: 5, index: 63, generation: 1 }), Handle(Key { owner: 5, index: 63, generation: 1 })] survivors=[Handle(Key { owner: 5, index: 63, generation: 1 }), Handle(Key { owner: 5, index: 62, generation: 1 })] kept=Handle(Key { owner: 5, index: 63, generation: 1 })
+missing cleanup survivor rejected
+panic=true reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+panic=true reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+pending=true roots=[Handle(Key { owner: 11, index: 62, generation: 1 }), Handle(Key { owner: 11, index: 62, generation: 1 }), Handle(Key { owner: 11, index: 63, generation: 1 }), Handle(Key { owner: 11, index: 63, generation: 1 })] survivors=[Handle(Key { owner: 11, index: 63, generation: 1 }), Handle(Key { owner: 11, index: 62, generation: 1 })] kept=Handle(Key { owner: 11, index: 63, generation: 1 })
+missing cleanup survivor rejected
+exit=0
+config=reserve
++ cargo build --locked --offline --features experimental-reserve --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-cleanup-pressure/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+exit=0
++ /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+panic=false reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+panic=false reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+pending=false roots=[Handle(Key { owner: 5, index: 62, generation: 1 }), Handle(Key { owner: 5, index: 62, generation: 1 }), Handle(Key { owner: 5, index: 63, generation: 1 }), Handle(Key { owner: 5, index: 63, generation: 1 })] survivors=[Handle(Key { owner: 5, index: 63, generation: 1 }), Handle(Key { owner: 5, index: 62, generation: 1 })] kept=Handle(Key { owner: 5, index: 63, generation: 1 })
+missing cleanup survivor rejected
+panic=true reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+panic=true reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+pending=true roots=[Handle(Key { owner: 11, index: 62, generation: 1 }), Handle(Key { owner: 11, index: 62, generation: 1 }), Handle(Key { owner: 11, index: 63, generation: 1 }), Handle(Key { owner: 11, index: 63, generation: 1 })] survivors=[Handle(Key { owner: 11, index: 63, generation: 1 }), Handle(Key { owner: 11, index: 62, generation: 1 })] kept=Handle(Key { owner: 11, index: 63, generation: 1 })
+missing cleanup survivor rejected
+exit=0
+config=all_dead
++ cargo build --locked --offline --features experimental-all-dead --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-cleanup-pressure/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+exit=0
++ /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+panic=false reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+panic=false reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+pending=false roots=[Handle(Key { owner: 5, index: 62, generation: 1 }), Handle(Key { owner: 5, index: 62, generation: 1 }), Handle(Key { owner: 5, index: 63, generation: 1 }), Handle(Key { owner: 5, index: 63, generation: 1 })] survivors=[Handle(Key { owner: 5, index: 63, generation: 1 }), Handle(Key { owner: 5, index: 62, generation: 1 })] kept=Handle(Key { owner: 5, index: 63, generation: 1 })
+missing cleanup survivor rejected
+panic=true reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+panic=true reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+pending=true roots=[Handle(Key { owner: 11, index: 62, generation: 1 }), Handle(Key { owner: 11, index: 62, generation: 1 }), Handle(Key { owner: 11, index: 63, generation: 1 }), Handle(Key { owner: 11, index: 63, generation: 1 })] survivors=[Handle(Key { owner: 11, index: 63, generation: 1 }), Handle(Key { owner: 11, index: 62, generation: 1 })] kept=Handle(Key { owner: 11, index: 63, generation: 1 })
+missing cleanup survivor rejected
+exit=0
+config=combined
++ cargo build --locked --offline --features experimental-reserve,experimental-all-dead --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-cleanup-pressure/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+exit=0
++ /tmp/p1-cleanup-pressure-rdw4k3t5/probe
+panic=false reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+panic=false reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Ok(())
+pending=false roots=[Handle(Key { owner: 5, index: 62, generation: 1 }), Handle(Key { owner: 5, index: 62, generation: 1 }), Handle(Key { owner: 5, index: 63, generation: 1 }), Handle(Key { owner: 5, index: 63, generation: 1 })] survivors=[Handle(Key { owner: 5, index: 63, generation: 1 }), Handle(Key { owner: 5, index: 62, generation: 1 })] kept=Handle(Key { owner: 5, index: 63, generation: 1 })
+missing cleanup survivor rejected
+panic=true reserved=1042336 sweeps=0 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+panic=true reserved=1042337 sweeps=1 output=[51, 10, 57, 10, 52, 50, 10] result=Err(Diagnostic { code: "RUN002", start: 108, end: 111, message: "integer overflow or division by zero" })
+pending=true roots=[Handle(Key { owner: 11, index: 62, generation: 1 }), Handle(Key { owner: 11, index: 62, generation: 1 }), Handle(Key { owner: 11, index: 63, generation: 1 }), Handle(Key { owner: 11, index: 63, generation: 1 })] survivors=[Handle(Key { owner: 11, index: 63, generation: 1 }), Handle(Key { owner: 11, index: 62, generation: 1 })] kept=Handle(Key { owner: 11, index: 63, generation: 1 })
+missing cleanup survivor rejected
+exit=0
++ cargo test --locked --offline --test uro2972572 --test mir_cleanup --test mir_unwind
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test defer_capture ... ok
+test defer_loop ... ok
+test defer_lifo ... ok
+test defer_scope ... ok
+test defer_return ... ok
+test invalid_field_layout ... ok
+test invalid_enum_layout ... ok
+test invalid_record_layout ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running tests/mir_unwind.rs (target/debug/deps/mir_unwind-b29bde602884f026)
+
+running 7 tests
+test cleanup_underflow_rejected ... ok
+test assert_cleanup ... ok
+test panic_defer ... ok
+test panic_normal_defer ... ok
+test panic_double ... ok
+test panic_frames ... ok
+test panic_gc_roots ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/uro2972572.rs (target/debug/deps/uro2972572-cddd796e68ad8bbe)
+
+running 10 tests
+test cyclic_heap_matrix ... ok
+test dangling_and_stale ... ok
+test coordinated_payload_substitution ... ok
+test same_length_frame_substitution ... ok
+test suspended_payload_cleanup ... ok
+test coordinated_root_graph ... ok
+test edge_omission ... ok
+test exact_periodic ... ok
+test temporary_contract ... ok
+test duplicate_graph ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+exit=0
+verification_exit=0

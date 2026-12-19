@@ -1,0 +1,9 @@
+# Pressure during normal and exceptional cleanup
+
+From the P1 root run `RUSTUP_TOOLCHAIN=1.75.0 PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-mir-cleanup-pressure/replay.py`. The [log](verification.log) records exit 0 at 3677c73 across default, arena, reserve, all_dead and combined builds.
+
+The [probe](probe.rs) obtains output and diagnostics from two source programs. One returns normally and one divides by zero. Both print 3, then run deferred actions printing 9 and 42. The latter preserves RUN002 at bytes 108..111. Following the [pressure fixture](../p1-fr015-pressure-roots/README.md), the probe replaces one padding instruction in memory with 63 one-MiB text allocations to the same slot. The prepared executor verifies this MIR variant. The interpreter runs the original source without this padding.
+
+For each build and exit path, calibration measures the final charge. At exact fit there is no collection. Reserving one more byte triggers a single pressure collection while allocating the first cleanup's list. Traced execution and prepared general execution matched output and diagnostics at both budgets. All 20 budget cases passed. All ten traces with the deferred list removed from the survivor record were rejected. The three default Rust suites passed 27 tests.
+
+In each pressure event the first 62 overwritten texts were absent from roots and survivors. The last padding text and the list needed by the second cleanup both survived. This matches the [conditional root pruning](../../src/mir.rs#L243) during cleanup. It does not establish retention beyond the event. The [periodic collection observation](../p1-mir-discarded-roots/README.md) covers a different execution point. The twelve unsupported statement discrepancies remain open. No production source, collector setting or gate binding changed.
