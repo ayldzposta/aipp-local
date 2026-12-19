@@ -65,7 +65,7 @@ TAC_SOURCE = "src/semantic_correspondence.rs"
 GRAPH_TEST = "tests/tac_graph.rs"
 TAC_TEST = "tests/tac_prior_transfer.rs"
 OLD_TAC = "7103bcb41d528b01ab7449d79286d3123b2ca089123f2229afe0fd29c2ef04a0"
-NEW_TAC = "80d8bed1ffae9bb7324a4a94cc2c5e885386427522a33a735dce547f5abc3072"
+NEW_TAC = "e02eb300f8a1019531e9ac5b8c77337afcda71b6dc712c0752477ee60deee400"
 TAC_CASES = {(TAC_TEST, name) for name in (
     "inner_panic", "inner_late", "inner_double", "claimed_empty_cannot_hide_overwrite")}
 TAC_CASES.add((GRAPH_TEST, "nested_exceptional_transfers"))

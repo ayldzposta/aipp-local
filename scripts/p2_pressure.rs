@@ -1,0 +1,184 @@
+// Included as a test module in a temporary copy of mir.rs. Only FrsLimits
+// changes the limits. The allocator and all observation sites are unchanged.
+use super::*;
+use crate::resource_accounting::{AllocationFailure, Ownership, PressureCause};
+use crate::semantic_correspondence::prc_check;
+
+fn program(depth: usize, old: bool, cleanup: bool) -> Mir {
+    let mut slots = vec![Type::String];
+    let mut init = vec![Inst::Text(0, "leaf".into())];
+    for i in 1..=depth + 1 {
+        slots.push(Type::List(Box::new(slots[i - 1].clone())));
+        if i <= depth {
+            init.push(Inst::List(i, vec![i - 1, i - 1]));
+        }
+    }
+    if old {
+        init.push(Inst::List(depth + 1, vec![]));
+    }
+    let allocate = Inst::List(depth + 1, vec![depth, depth]);
+    let blocks = if cleanup {
+        init.push(Inst::PushCleanup(1));
+        vec![
+            Block {
+                instructions: init,
+                term: Some(Term::Jump(2)),
+            },
+            Block {
+                instructions: vec![allocate],
+                term: Some(Term::CleanupEnd),
+            },
+            Block {
+                instructions: vec![Inst::RunCleanup(1)],
+                term: Some(Term::Return),
+            },
+        ]
+    } else {
+        init.push(allocate);
+        vec![Block {
+            instructions: init,
+            term: Some(Term::Return),
+        }]
+    };
+    Mir { slots, blocks }
+}
+
+fn observe(depth: usize, mode: usize) {
+    let old = mode >= 3;
+    let cleanup = mode == 4;
+    let m = program(depth, old, cleanup);
+    verify(&m).unwrap();
+    let mut base = vec![];
+    run_exceptional_trace(&m, &mut vec![], &mut base).unwrap();
+    let costs: Vec<_> = base
+        .iter()
+        .flat_map(|s| s.resource_events.iter().map(|r| r.charge))
+        .collect();
+    let count = depth + 1 + usize::from(old);
+    assert_eq!(costs.len(), count + 1);
+    let chain: usize = costs[..=depth].iter().sum();
+    let exact = chain + costs[count];
+    // With the dead destination removed the retry fits exactly, or misses by one.
+    let (objects, bytes, cause) = match mode {
+        0 => (count, exact, Some(PressureCause::ObjectLimit)),
+        1 => (count + 1, exact - 1, Some(PressureCause::ByteLimit)),
+        2 | 4 => (count, exact - 1, Some(PressureCause::Both)),
+        3 => (count + 1, exact - 1, Some(PressureCause::ByteLimit)),
+        5 => (count, exact, None),
+        6 => (count + 1, exact, None),
+        7 => (count, costs.iter().sum(), None),
+        _ => unreachable!(),
+    };
+    let _limits = FrsLimits::set(objects, Some(bytes));
+    let layout = accounting_layout();
+    let (mut t, mut out) = (vec![], vec![]);
+    let result = run_exceptional_trace(&m, &mut out, &mut t);
+    if cause.is_some() {
+        assert_eq!(result.unwrap_err().code, "RUN004");
+    } else {
+        result.unwrap();
+    }
+    let budget = 10_000_000;
+    let report = prc_check(&m, &t, &out, layout, budget).unwrap();
+    assert_eq!(report.rejected, cause);
+    let i = t.iter().position(|s| !s.safepoints.is_empty()).unwrap();
+    let s = &t[i];
+    assert_eq!(t.iter().map(|s| s.safepoints.len()).sum::<usize>(), 1);
+    let e = &s.safepoints[0];
+    let a = &s.allocation_attempts[0];
+    assert!(e.pressure && a.pressure);
+    let ids: Vec<_> = t[..i]
+        .iter()
+        .flat_map(|s| s.allocations.iter().map(|a| a.handle))
+        .collect();
+    assert_eq!(ids.len(), count);
+    let id = |h| ids.iter().position(|k| *k == h).unwrap();
+    let mut roots: Vec<_> = e.roots.iter().copied().map(id).collect();
+    roots.sort_unstable();
+    roots.dedup();
+    let temp: Vec<_> = e.temporary.iter().copied().map(id).collect();
+    let mut live: Vec<_> = e.survivors.iter().copied().map(id).collect();
+    live.sort_unstable();
+    let mut edges = vec![];
+    for (h, children) in &e.graph {
+        for c in children {
+            edges.push((id(*h), id(*c)));
+        }
+    }
+    edges.sort_unstable();
+    let states: Vec<_> = s.ownership_events.iter().map(|event| event.state).collect();
+    assert_eq!(&states[..2], &[Ownership::Created, Ownership::Protected]);
+    let (before, after) = if cause.is_some() {
+        assert_eq!(s.allocation_failure, Some(AllocationFailure::Capacity));
+        assert_eq!(states[2..], [Ownership::Aborted]);
+        assert!(s.allocations.is_empty() && s.resource_events.is_empty() && a.handle.is_none());
+        let r = s.rollback.unwrap();
+        assert_eq!(r.destination, depth + 1);
+        let slot = |v| match v {
+            None => 0,
+            Some(Value::Managed(h)) => id(h) + 1,
+            _ => panic!("unexpected scalar"),
+        };
+        (slot(r.before), slot(r.after))
+    } else {
+        assert!(s.rollback.is_none() && s.allocation_failure.is_none());
+        assert_eq!(states[2], Ownership::Committed(a.handle.unwrap()));
+        (0, 0)
+    };
+    let used = budget - report.remaining_budget;
+    assert_eq!(
+        prc_check(&m, &t, &out, layout, used)
+            .unwrap()
+            .remaining_budget,
+        0
+    );
+    assert!(matches!(
+        prc_check(&m, &t, &out, layout, used - 1),
+        Err(crate::semantic_correspondence::Failure::BudgetExceeded(_))
+    ));
+    let reject = |trace: &[_]| assert!(prc_check(&m, trace, &out, layout, budget).is_err());
+    let mut bad = t.clone();
+    bad[i].ownership_events.remove(1);
+    reject(&bad);
+    let mut bad = t.clone();
+    bad[i].safepoints[0].temporary.pop();
+    reject(&bad);
+    let mut bad = t.clone();
+    bad[i].safepoints[0].survivors.retain(|h| *h != ids[0]);
+    reject(&bad);
+    let mut bad = t.clone();
+    bad[i].allocation_attempts[0].after = Some(0);
+    reject(&bad);
+    if cause.is_some() {
+        let mut bad = t.clone();
+        bad[i].rollback = None;
+        reject(&bad);
+        let mut bad = t.clone();
+        bad[i].rollback.as_mut().unwrap().after = Some(Value::Managed(ids[0]));
+        reject(&bad);
+    } else {
+        let mut bad = t.clone();
+        bad[i].rollback = Some(crate::resource_accounting::Rollback {
+            destination: depth + 1,
+            before: None,
+            after: None,
+        });
+        reject(&bad);
+    }
+    let cause_id = match report.rejected {
+        None => 0,
+        Some(PressureCause::ObjectLimit) => 1,
+        Some(PressureCause::ByteLimit) => 2,
+        Some(PressureCause::Both) => 3,
+    };
+    println!("PRESSURE {depth} {mode} {objects} {bytes} {} {} {} {} {} {cause_id} {before} {after} | {costs:?} | {roots:?} | {temp:?} | {edges:?} | {live:?}",a.before,a.after_collection.unwrap(),a.after.unwrap(),a.handle.is_some(),s.rollback.is_some());
+}
+
+#[test]
+fn pressure_replay() {
+    for depth in [1, 2, 4] {
+        for mode in 0..8 {
+            observe(depth, mode);
+        }
+    }
+}

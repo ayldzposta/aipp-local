@@ -493,7 +493,20 @@ pub fn prc_check(m:&Mir,t:&[TraceStep],output:&[u8],layout:crate::resource_accou
  if layout!=mir::accounting_layout(){return Err(prediction_unsupported().into())}
  let mut b=limit.min(20_000_000);let mut history=Vec::new();let mut outcome=None;
  let prediction=predict_inner(m,layout,&mut b,true,true,&mut history,&mut outcome)?;
- if prediction.is_some(){let (_,left)=audit_collection_failure(m,t,output,layout,b)?;b=left;}else{b=audit_historical_success(m,t,output,layout,b)?.remaining_budget;}
+ if prediction.is_some(){
+  let (_,left)=audit_collection_failure(m,t,output,layout,b)?;
+  b=left;
+ }else{
+  b=audit_historical_success(m,t,output,layout,b)?.remaining_budget;
+  // Portable conservation alone cannot authenticate the host byte ledger.
+  // Check successful retries with the same attempt and ownership records.
+  crate::resource_accounting::audit_attempts(t,layout,&mut b)?;
+  crate::resource_accounting::audit_tokens(m,t,&mut b)?;
+  charge(&mut b,t.len())?;
+  if t.iter().any(|s|s.rollback.is_some()||s.allocation_failure.is_some()||s.resource_failure.is_some()){
+   return Err(mismatch().into())
+  }
+ }
  let r=outcome.ok_or_else(mismatch)?;
  let mut live=HashMap::<usize,u64>::new();let mut committed=0u64;let mut reclaimed=0u64;let mut events=history.iter().peekable();
  for (i,a) in r.steps.iter().enumerate(){
