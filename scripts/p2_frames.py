@@ -92,7 +92,7 @@ def generate(rows):
     return source + "end Frames\nend Dual\nend Pressure\nend Graph\n", names
 
 
-def observe(tree, mir, baseline):
+def observe(tree, mir, baseline, *, mixed=False):
     # The historical trace snapshots precede dispatch. Check the actual
     # slots after each collection in a second, disposable instrumented build.
     code = mir.read_text()
@@ -116,18 +116,20 @@ def observe(tree, mir, baseline):
             raise ValueError("ambiguous frame observation site")
         code = code.replace(marker, hook + marker)
     mir.write_text(code)
+    test, marker = ("mixed_replay", "MIX ") if mixed else ("frame_replay", "FRAME ")
     observed = run("cargo", "test", "--locked", "--offline", "--lib",
-                   "mir::pressure_fixture::frame_replay", "--", "--exact", "--nocapture",
+                   f"mir::pressure_fixture::{test}", "--", "--exact", "--nocapture",
                    cwd=tree)
     if "test result: ok. 1 passed; 0 failed;" not in observed:
         raise ValueError("missing observed frame test")
-    actual = [line for line in observed.splitlines() if line.startswith(("POST ", "FRAME "))]
+    actual = [line for line in observed.splitlines() if line.startswith(("POST ", marker))]
     expected = []
     for line in baseline.splitlines():
-        if line.startswith("FRAME "):
-            _, n, seq, mode, *_ = line.split()
+        if line.startswith(marker):
+            _, n, seq, mode, *rest = line.split()
+            suffix = " " + rest[0] if mixed else ""
             for phase in (["false"] if mode == "3" else ["false", "true"]):
-                expected.append(f"POST {seq} {phase} {int(n)+1} {n}")
+                expected.append(f"POST {seq} {phase} {int(n)+1} {n}{suffix}")
             expected.append(line)
     if actual != expected:
         raise ValueError("post-collection observation drift")

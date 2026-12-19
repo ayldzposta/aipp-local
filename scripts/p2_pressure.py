@@ -28,7 +28,7 @@ def run(*args, cwd=None, reject=False):
     return result.stdout
 
 
-def collect(*, dual=False, frames=False, observer=None):
+def collect(*, dual=False, frames=False, mixed=False, observer=None):
     with tempfile.TemporaryDirectory() as tmp:
         tree = Path(tmp)
         shutil.copytree("src", tree / "src")
@@ -38,16 +38,14 @@ def collect(*, dual=False, frames=False, observer=None):
         if sha256(mir.read_bytes()).hexdigest() != "ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9":
             raise ValueError("MIR source drift")
         shutil.copyfile(SCRIPTS / "p2_pressure.rs", tree / "src/pressure_fixture.rs")
-        if dual and frames:
+        if sum((dual, frames, mixed)) > 1:
             raise ValueError("select one replay")
-        test = "dual_replay" if dual else "pressure_replay"
-        if frames:
-            test = "frame_replay"
-            with (tree / "src/pressure_fixture.rs").open("a") as fixture:
-                fixture.write("\n" + (SCRIPTS / "p2_frames.rs").read_text())
-        if dual:
-            with (tree / "src/pressure_fixture.rs").open("a") as fixture:
-                fixture.write("\n" + (SCRIPTS / "p2_dual.rs").read_text())
+        test = "pressure_replay"
+        for enabled, name in ((dual, "dual"), (frames, "frames"), (mixed, "mixed")):
+            if enabled:
+                test = "frame_replay" if frames else name + "_replay"
+                with (tree / "src/pressure_fixture.rs").open("a") as fixture:
+                    fixture.write("\n" + (SCRIPTS / f"p2_{name}.rs").read_text())
         with mir.open("a") as source:
             source.write('\n#[cfg(test)] mod pressure_fixture { include!("pressure_fixture.rs"); }\n')
         log = run("cargo", "test", "--locked", "--offline", "--lib",
@@ -56,7 +54,7 @@ def collect(*, dual=False, frames=False, observer=None):
         if "test result: ok. 1 passed; 0 failed;" not in log:
             raise ValueError("missing Rust test")
         if observer is not None:
-            if not frames:
+            if not (frames or mixed):
                 raise ValueError("frame observer requires frame replay")
             observer(tree, mir, log)
         return log
