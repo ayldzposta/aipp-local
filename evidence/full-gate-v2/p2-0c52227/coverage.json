@@ -1,0 +1,203 @@
+{
+  "addHigh": {
+    "dispatches": 5,
+    "pops": 1,
+    "cause": "overflow",
+    "span": [
+      25,
+      46
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "addLow": {
+    "dispatches": 11,
+    "pops": 1,
+    "cause": "overflow",
+    "span": [
+      25,
+      56
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "subLow": {
+    "dispatches": 7,
+    "pops": 1,
+    "cause": "overflow",
+    "span": [
+      25,
+      48
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "subHigh": {
+    "dispatches": 7,
+    "pops": 1,
+    "cause": "overflow",
+    "span": [
+      25,
+      50
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "mulHigh": {
+    "dispatches": 5,
+    "pops": 1,
+    "cause": "overflow",
+    "span": [
+      25,
+      46
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "mulLow": {
+    "dispatches": 9,
+    "pops": 1,
+    "cause": "overflow",
+    "span": [
+      25,
+      52
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "divHigh": {
+    "dispatches": 11,
+    "pops": 1,
+    "cause": "overflow",
+    "span": [
+      25,
+      56
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "remHigh": {
+    "dispatches": 11,
+    "pops": 1,
+    "cause": "overflow",
+    "span": [
+      25,
+      56
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "divZero": {
+    "dispatches": 5,
+    "pops": 1,
+    "cause": "zeroDivisor",
+    "span": [
+      25,
+      28
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "remZero": {
+    "dispatches": 5,
+    "pops": 1,
+    "cause": "zeroDivisor",
+    "span": [
+      25,
+      28
+    ],
+    "output": [
+      55,
+      10
+    ]
+  },
+  "firstFault": {
+    "dispatches": 3,
+    "pops": 1,
+    "cause": "zeroDivisor",
+    "span": [
+      16,
+      19
+    ],
+    "output": []
+  },
+  "untakenFault": {
+    "dispatches": 7,
+    "pops": 1,
+    "cause": "zeroDivisor",
+    "span": [
+      50,
+      53
+    ],
+    "output": [
+      50,
+      10
+    ]
+  },
+  "signedPrefix": {
+    "dispatches": 23,
+    "pops": 1,
+    "cause": "zeroDivisor",
+    "span": [
+      61,
+      64
+    ],
+    "output": [
+      51,
+      10,
+      52,
+      10,
+      49,
+      50,
+      10
+    ]
+  },
+  "nestedAdd": {
+    "dispatches": 11,
+    "pops": 3,
+    "cause": "overflow",
+    "span": [
+      36,
+      39
+    ],
+    "output": [
+      55,
+      10,
+      54,
+      10
+    ]
+  },
+  "nestedDiv": {
+    "dispatches": 11,
+    "pops": 3,
+    "cause": "zeroDivisor",
+    "span": [
+      36,
+      39
+    ],
+    "output": [
+      55,
+      10,
+      54,
+      10
+    ]
+  }
+}
