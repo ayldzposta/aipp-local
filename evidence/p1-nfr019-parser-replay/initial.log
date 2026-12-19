@@ -1,0 +1,51 @@
++ export RUSTUP_TOOLCHAIN=1.75.0 PYTHONDONTWRITEBYTECODE=1
++ RUSTUP_TOOLCHAIN=1.75.0
++ PYTHONDONTWRITEBYTECODE=1
++ git rev-parse HEAD
+48ce99a86455a581bdfa8aaeabc8386120f33152
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
++ cargo -V
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ python3 -V
+Python 3.12.3
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ python3 -u evidence/p1-nfr019-parser-replay/replay.py target/debug/aiplus evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/gate
+binary_sha256 1574844d5e33bec41402d347b93879a73e6fc685a5f0eb69a381f1d346cb9f2d
+gate 01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691 2
+invalid-0 check (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-0 run (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-0 run-mir (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-1 check (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-1 run (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-1 run-mir (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-2 check (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-2 run (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-2 run-mir (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-3 check (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-3 run (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-3 run-mir (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-4 check (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-4 run (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-4 run-mir (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-5 check (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-5 run (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-5 run-mir (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-6 check (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-6 run (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-6 run-mir (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-7 check (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+invalid-7 run (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+invalid-7 run-mir (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+bare-62 check (0, b'semantic OK\n', b'')
+bare-62 run (0, b'', b'')
+bare-62 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+Traceback (most recent call last):
+  File "/tmp/aipp-p1-2907918/evidence/p1-nfr019-parser-replay/replay.py", line 100, in <module>
+    main(Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve())
+  File "/tmp/aipp-p1-2907918/evidence/p1-nfr019-parser-replay/replay.py", line 95, in main
+    assert actual == expected, (name, mode, expected, actual)
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: ('bare-62', 'run-mir', (0, b'', b''), (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n'))
+verification_exit=1

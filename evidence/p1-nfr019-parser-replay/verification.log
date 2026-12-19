@@ -1,0 +1,134 @@
++ export RUSTUP_TOOLCHAIN=1.75.0 PYTHONDONTWRITEBYTECODE=1
++ RUSTUP_TOOLCHAIN=1.75.0
++ PYTHONDONTWRITEBYTECODE=1
++ git rev-parse HEAD
+48ce99a86455a581bdfa8aaeabc8386120f33152
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
++ cargo -V
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ python3 -V
+Python 3.12.3
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ status=0
++ python3 -u evidence/p1-nfr019-parser-replay/replay.py target/debug/aiplus evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/gate
+binary_sha256 1574844d5e33bec41402d347b93879a73e6fc685a5f0eb69a381f1d346cb9f2d
+gate 01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691 2
+invalid-0 check (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-0 run (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-0 run-mir (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-1 check (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-1 run (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-1 run-mir (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-2 check (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-2 run (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-2 run-mir (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-3 check (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-3 run (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-3 run-mir (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-4 check (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-4 run (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-4 run-mir (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-5 check (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-5 run (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-5 run-mir (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-6 check (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-6 run (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-6 run-mir (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-7 check (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+invalid-7 run (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+invalid-7 run-mir (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+bare-0 check (0, b'semantic OK\n', b'')
+bare-0 run (0, b'', b'')
+bare-0 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+bare-1 check (0, b'semantic OK\n', b'')
+bare-1 run (0, b'', b'')
+bare-1 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+bare-62 check (0, b'semantic OK\n', b'')
+bare-62 run (0, b'', b'')
+bare-62 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+bare-63 check (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-63 run (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-63 run-mir (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 check (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 run (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 run-mir (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+print-61 check (0, b'semantic OK\n', b'')
+print-61 run (0, b'1\n', b'')
+print-61 run-mir (0, b'1\n', b'')
+print-62 check (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+print-62 run (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+print-62 run-mir (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+execution parity failures [('bare-0', 'run-mir', (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')), ('bare-1', 'run-mir', (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')), ('bare-62', 'run-mir', (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n'))]
+isolated sys.exit(1) MATCH
+isolated sys.exit(0) ORACLE_MISMATCH
+isolated print(1); sys.exit(1) ORACLE_MISMATCH
+isolated sys.exit(101) UNEXPECTED_EXIT
+isolated sys.stderr.write('ICE001: internal compiler panic\n'); sys.exit(101) COMPILER_CRASH
+isolated import signal; signal.raise_signal(signal.SIGTERM) SIGNAL
+isolated import time; time.sleep(5) TIMEOUT
+FAIL: interpreter and MIR execution differ on bare expressions
++ status=1
++ cargo test --locked --offline --test parser --test lexer --test mir
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-2907918)
+    Finished test [unoptimized + debuginfo] target(s) in 2.55s
+     Running tests/lexer.rs (target/debug/deps/lexer-d2a452aedaceda6a)
+
+running 15 tests
+test bad_string ... ok
+test continuation ... ok
+test block ... ok
+test bad_escape ... ok
+test crlf ... ok
+test comments ... ok
+test empty ... ok
+test explicit ... ok
+test invalid_utf8 ... ok
+test keywords ... ok
+test longest ... ok
+test numeric_kinds ... ok
+test unicode ... ok
+test unicode_id ... ok
+test grouping ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir.rs (target/debug/deps/mir-a1e307087561033a)
+
+running 18 tests
+test bad_target ... ok
+test bad_type ... ok
+test invalid_call_target ... ok
+test missing_terminator ... ok
+test invalid_return_type ... ok
+test explicit_unit ... ok
+test overflow ... ok
+test recursive_depth_limit ... ok
+test factorial ... ok
+test uninitialized_join ... ok
+test scalar_calls ... ok
+test unsupported ... ok
+test scalar_generic ... ok
+test source_span ... ok
+test verifier_limit ... ok
+test mutual_recursion ... ok
+test equivalence ... ok
+test short_circuit ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/parser.rs (target/debug/deps/parser-bc83611cb019d259)
+
+running 6 tests
+test precedence ... ok
+test right_assoc ... ok
+test invalid ... ok
+test syntax_not_types ... ok
+test valid ... ok
+test nesting_limit ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ exit 1
+verification_exit=1
