@@ -1,0 +1,34 @@
+CTR Fix1 verification PASS; source inventory=854; production BLOCKED
+verified 0ab2642985f4b745249919af6f672ef5f00564ef binding ede6610330cd7e585a473579ecca90d90e7d2c5ace95c5ae78824d12b3351822 production BLOCKED
+'emptyStable' does not depend on any axioms
+'scalarStable' does not depend on any axioms
+'objectHistory' does not depend on any axioms
+'overwrite' does not depend on any axioms
+'prunedRoot' does not depend on any axioms
+'liveAlias' does not depend on any axioms
+'aliasSurvives' does not depend on any axioms
+'sweepOrder' does not depend on any axioms
+'observed0' does not depend on any axioms
+'observed1' does not depend on any axioms
+'observed2' does not depend on any axioms
+'observed3' does not depend on any axioms
+'observed4' does not depend on any axioms
+'observed5' does not depend on any axioms
+'observed6' does not depend on any axioms
+'observed7' does not depend on any axioms
+'observed8' does not depend on any axioms
+'observed9' does not depend on any axioms
+'observed10' does not depend on any axioms
+'observed11' does not depend on any axioms
+'observed12' does not depend on any axioms
+'observed13' does not depend on any axioms
+'observed14' does not depend on any axioms
+'observed15' does not depend on any axioms
+'observed16' does not depend on any axioms
+'observed17' does not depend on any axioms
+'observed18' does not depend on any axioms
+'observed19' does not depend on any axioms
+'observed20' does not depend on any axioms
+'observed21' does not depend on any axioms
+'observed22' does not depend on any axioms
+'observed23' does not depend on any axioms
