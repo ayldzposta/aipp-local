@@ -9,7 +9,7 @@ import re
 import shutil
 import subprocess
 import sys
-from tempfile import TemporaryDirectory
+from tempfile import TemporaryDirectory, gettempdir
 
 ROOT = Path(__file__).resolve().parents[1]
 E = ROOT / "evidence"
@@ -199,7 +199,7 @@ def main():
                       ELAN_TOOLCHAIN="leanprover/lean4:v4.19.0", PYTHONDONTWRITEBYTECODE="1")
     for key in ("CARGO_TARGET_DIR", "PYTHONOPTIMIZE", "PYTHONPATH"):
         os.environ.pop(key, None)
-    require(shutil.disk_usage(tempfile.gettempdir()).free >= 25 * 1024**3, "insufficient space")
+    require(shutil.disk_usage(gettempdir()).free >= 25 * 1024**3, "insufficient space")
     out.mkdir()
     gate = Gate(out)
     summary = dict(technical="FAIL", production="BLOCKED", independent_acceptance="PENDING",
