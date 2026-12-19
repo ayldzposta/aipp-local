@@ -1,0 +1,35 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+45c2414683bf595559381d0dbf631a24df997b94
+exit=0
+config=default
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-discard-feasibility/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-discard-feasibility-qj68di55/probe
+exit=0
++ /tmp/p1-discard-feasibility-qj68di55/probe
+direct_lower=MIR001 variant_match=true source="fn tap()->Int{print(4);return 2}\nfn main(){defer{print(7)};print(3);let v=1;print(9)}" output=[51, 10, 57, 10, 55, 10] result=Ok(())
+direct_lower=MIR001 variant_match=true source="fn tap()->Int{print(4);return 2}\nfn main(){defer{print(7)};print(3);let v=true;print(9)}" output=[51, 10, 57, 10, 55, 10] result=Ok(())
+direct_lower=MIR001 variant_match=true source="fn tap()->Int{print(4);return 2}\nfn main(){defer{print(7)};print(3);let v=\"x\";print(9)}" output=[51, 10, 57, 10, 55, 10] result=Ok(())
+direct_lower=MIR001 variant_match=true source="fn tap()->Int{print(4);return 2}\nfn main(){defer{print(7)};print(3);let v=1d;print(9)}" output=[51, 10, 57, 10, 55, 10] result=Ok(())
+direct_lower=MIR001 variant_match=true source="fn tap()->Int{print(4);return 2}\nfn main(){defer{print(7)};print(3);let v=1+2;print(9)}" output=[51, 10, 57, 10, 55, 10] result=Ok(())
+direct_lower=MIR001 variant_match=true source="fn tap()->Int{print(4);return 2}\nfn main(){defer{print(7)};print(3);let v=[1];print(9)}" output=[51, 10, 57, 10, 55, 10] result=Ok(())
+direct_lower=MIR001 variant_match=true source="fn tap()->Int{print(4);return 2}\nfn main(){defer{print(7)};print(3);let v=[1][0];print(9)}" output=[51, 10, 57, 10, 55, 10] result=Ok(())
+thread 'main' panicked at /tmp/aipp-p1-2907918/evidence/p1-mir-discard-feasibility/probe.rs:30:9:
+assertion `left == right` failed
+  left: 2
+ right: 1
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+exit=101
+Traceback (most recent call last):
+  File "/tmp/aipp-p1-2907918/evidence/p1-mir-discard-feasibility/replay.py", line 24, in <module>
+    run([binary])
+  File "/tmp/aipp-p1-2907918/evidence/p1-fr015-collector-scope/replay.py", line 23, in run
+    result.check_returncode()
+  File "/usr/lib/python3.12/subprocess.py", line 502, in check_returncode
+    raise CalledProcessError(self.returncode, self.args, self.stdout,
+subprocess.CalledProcessError: Command '[PosixPath('/tmp/p1-discard-feasibility-qj68di55/probe')]' returned non-zero exit status 101.
+verification_exit=1

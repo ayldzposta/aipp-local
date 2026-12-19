@@ -1,0 +1,205 @@
++ export RUSTUP_TOOLCHAIN=1.75.0 PYTHONDONTWRITEBYTECODE=1
++ RUSTUP_TOOLCHAIN=1.75.0
++ PYTHONDONTWRITEBYTECODE=1
++ git rev-parse HEAD
+45c2414683bf595559381d0dbf631a24df997b94
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
++ cargo -V
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ python3 -V
+Python 3.12.3
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ status=0
++ python3 -u evidence/p1-mir-expression-statements/replay.py target/debug/aiplus
+binary_sha256 1574844d5e33bec41402d347b93879a73e6fc685a5f0eb69a381f1d346cb9f2d
+bare 1 check (0, b'semantic OK\n', b'')
+bare 1 run (0, b'3\n9\n7\n', b'')
+bare 1 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+bound 1 check (0, b'semantic OK\n', b'')
+bound 1 run (0, b'3\n9\n7\n', b'')
+bound 1 run-mir (0, b'3\n9\n7\n', b'')
+bare true check (0, b'semantic OK\n', b'')
+bare true run (0, b'3\n9\n7\n', b'')
+bare true run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+bound true check (0, b'semantic OK\n', b'')
+bound true run (0, b'3\n9\n7\n', b'')
+bound true run-mir (0, b'3\n9\n7\n', b'')
+bare "x" check (0, b'semantic OK\n', b'')
+bare "x" run (0, b'3\n9\n7\n', b'')
+bare "x" run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+bound "x" check (0, b'semantic OK\n', b'')
+bound "x" run (0, b'3\n9\n7\n', b'')
+bound "x" run-mir (0, b'3\n9\n7\n', b'')
+bare 1d check (0, b'semantic OK\n', b'')
+bare 1d run (0, b'3\n9\n7\n', b'')
+bare 1d run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+bound 1d check (0, b'semantic OK\n', b'')
+bound 1d run (0, b'3\n9\n7\n', b'')
+bound 1d run-mir (0, b'3\n9\n7\n', b'')
+bare 1+2 check (0, b'semantic OK\n', b'')
+bare 1+2 run (0, b'3\n9\n7\n', b'')
+bare 1+2 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+bound 1+2 check (0, b'semantic OK\n', b'')
+bound 1+2 run (0, b'3\n9\n7\n', b'')
+bound 1+2 run-mir (0, b'3\n9\n7\n', b'')
+bare [1] check (0, b'semantic OK\n', b'')
+bare [1] run (0, b'3\n9\n7\n', b'')
+bare [1] run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+bound [1] check (0, b'semantic OK\n', b'')
+bound [1] run (0, b'3\n9\n7\n', b'')
+bound [1] run-mir (0, b'3\n9\n7\n', b'')
+bare [1][0] check (0, b'semantic OK\n', b'')
+bare [1][0] run (0, b'3\n9\n7\n', b'')
+bare [1][0] run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+bound [1][0] check (0, b'semantic OK\n', b'')
+bound [1][0] run (0, b'3\n9\n7\n', b'')
+bound [1][0] run-mir (0, b'3\n9\n7\n', b'')
+bare tap() check (0, b'semantic OK\n', b'')
+bare tap() run (0, b'3\n4\n9\n7\n', b'')
+bare tap() run-mir (0, b'3\n4\n9\n7\n', b'')
+bound tap() check (0, b'semantic OK\n', b'')
+bound tap() run (0, b'3\n4\n9\n7\n', b'')
+bound tap() run-mir (0, b'3\n4\n9\n7\n', b'')
+bare tap()+1 check (0, b'semantic OK\n', b'')
+bare tap()+1 run (0, b'3\n4\n9\n7\n', b'')
+bare tap()+1 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n4\n9\n7\n', b'')
+bound tap()+1 check (0, b'semantic OK\n', b'')
+bound tap()+1 run (0, b'3\n4\n9\n7\n', b'')
+bound tap()+1 run-mir (0, b'3\n4\n9\n7\n', b'')
+bare 1/0 check (0, b'semantic OK\n', b'')
+bare 1/0 run (1, b'3\n7\n', b'<source>:68..71: RUN002: integer overflow or division by zero\n')
+bare 1/0 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (1, b'3\n7\n', b'<source>:68..71: RUN002: integer overflow or division by zero\n')
+bound 1/0 check (0, b'semantic OK\n', b'')
+bound 1/0 run (1, b'3\n7\n', b'<source>:74..77: RUN002: integer overflow or division by zero\n')
+bound 1/0 run-mir (1, b'3\n7\n', b'<source>:74..77: RUN002: integer overflow or division by zero\n')
+bare [1][1] check (0, b'semantic OK\n', b'')
+bare [1][1] run (1, b'3\n7\n', b'<source>:68..74: RUN002: index out of bounds\n')
+bare [1][1] run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (1, b'3\n7\n', b'<source>:68..74: RUN002: index out of bounds\n')
+bound [1][1] check (0, b'semantic OK\n', b'')
+bound [1][1] run (1, b'3\n7\n', b'<source>:74..80: RUN002: index out of bounds\n')
+bound [1][1] run-mir (1, b'3\n7\n', b'<source>:74..80: RUN002: index out of bounds\n')
+untaken-bare tap()+1 check (0, b'semantic OK\n', b'')
+untaken-bare tap()+1 run (0, b'3\n9\n7\n', b'')
+untaken-bare tap()+1 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+untaken-bound tap()+1 check (0, b'semantic OK\n', b'')
+untaken-bound tap()+1 run (0, b'3\n9\n7\n', b'')
+untaken-bound tap()+1 run-mir (0, b'3\n9\n7\n', b'')
+untaken-bare 1/0 check (0, b'semantic OK\n', b'')
+untaken-bare 1/0 run (0, b'3\n9\n7\n', b'')
+untaken-bare 1/0 run-mir (1, b'', b'<source>:0..0: MIR001: unsupported MIR construct\n')
+FAIL expected (0, b'3\n9\n7\n', b'')
+untaken-bound 1/0 check (0, b'semantic OK\n', b'')
+untaken-bound 1/0 run (0, b'3\n9\n7\n', b'')
+untaken-bound 1/0 run-mir (0, b'3\n9\n7\n', b'')
+mismatches 12 [('bare', '1', 'run-mir'), ('bare', 'true', 'run-mir'), ('bare', '"x"', 'run-mir'), ('bare', '1d', 'run-mir'), ('bare', '1+2', 'run-mir'), ('bare', '[1]', 'run-mir'), ('bare', '[1][0]', 'run-mir'), ('bare', 'tap()+1', 'run-mir'), ('bare', '1/0', 'run-mir'), ('bare', '[1][1]', 'run-mir'), ('untaken-bare', 'tap()+1', 'run-mir'), ('untaken-bare', '1/0', 'run-mir')]
++ status=1
++ cargo test --locked --offline --test runtime --test semantic --test mir --test mir_cleanup --test mir_unwind --test mir_managed
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+     Running tests/mir.rs (target/debug/deps/mir-a1e307087561033a)
+
+running 18 tests
+test bad_type ... ok
+test bad_target ... ok
+test invalid_call_target ... ok
+test explicit_unit ... ok
+test invalid_return_type ... ok
+test missing_terminator ... ok
+test overflow ... ok
+test recursive_depth_limit ... ok
+test factorial ... ok
+test uninitialized_join ... ok
+test unsupported ... ok
+test scalar_generic ... ok
+test mutual_recursion ... ok
+test source_span ... ok
+test scalar_calls ... ok
+test equivalence ... ok
+test short_circuit ... ok
+test verifier_limit ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test defer_capture ... ok
+test invalid_enum_layout ... ok
+test defer_lifo ... ok
+test defer_scope ... ok
+test defer_loop ... ok
+test defer_return ... ok
+test invalid_field_layout ... ok
+test invalid_record_layout ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/mir_managed.rs (target/debug/deps/mir_managed-e3a1cb3d65f0a344)
+
+running 8 tests
+test invalid_list ... ok
+test invalid_wrap ... ok
+test bounds ... ok
+test list ... ok
+test nested ... ok
+test result_construction ... ok
+test optional ... ok
+test generic_list ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_unwind.rs (target/debug/deps/mir_unwind-b29bde602884f026)
+
+running 7 tests
+test cleanup_underflow_rejected ... ok
+test assert_cleanup ... ok
+test panic_defer ... ok
+test panic_normal_defer ... ok
+test panic_double ... ok
+test panic_frames ... ok
+test panic_gc_roots ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/runtime.rs (target/debug/deps/runtime-f4df578b2a0adf68)
+
+running 12 tests
+test arithmetic ... ok
+test bounds ... ok
+test cleanup ... ok
+test float32_supported ... ok
+test hello ... ok
+test double_panic_stops_outer_cleanup ... ok
+test function ... ok
+test list ... ok
+test loops ... ok
+test panic_cleanup ... ok
+test short_circuit ... ok
+test limits ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/semantic.rs (target/debug/deps/semantic-e6e212d5ec80bf71)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++ exit 1
+verification_exit=1
