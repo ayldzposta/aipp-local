@@ -1,0 +1,130 @@
+{
+  "localClean": {
+    "route": "propagation",
+    "terminal": "Finished",
+    "producer": false,
+    "outer_transfer": true,
+    "tac": "PASS",
+    "interrupted": false
+  },
+  "localPanic": {
+    "route": "propagation",
+    "terminal": "Unhandled RUN006 85 98",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "localDivide": {
+    "route": "propagation",
+    "terminal": "Unhandled RUN002 91 94",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "localLate": {
+    "route": "propagation",
+    "terminal": "Unhandled RUN006 69 82",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "localSole": {
+    "route": "propagation",
+    "terminal": "Unhandled RUN002 75 78",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "localDouble": {
+    "route": "propagation",
+    "terminal": "Aborted RUN002 91 94",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "localReverse": {
+    "route": "propagation",
+    "terminal": "Aborted RUN006 69 82",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "pairA": {
+    "route": "propagation",
+    "terminal": "Unhandled RUN006 85 98",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "pairB": {
+    "route": "propagation",
+    "terminal": "Unhandled RUN006 85 98",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "innerClean": {
+    "route": "propagation",
+    "terminal": "Finished",
+    "producer": true,
+    "outer_transfer": true,
+    "tac": "PASS",
+    "interrupted": false
+  },
+  "innerPanic": {
+    "route": "propagation",
+    "terminal": "Unhandled RUN006 95 108",
+    "producer": true,
+    "outer_transfer": false,
+    "tac": "Unsupported",
+    "interrupted": true
+  },
+  "innerLate": {
+    "route": "propagation",
+    "terminal": "Unhandled RUN002 85 88",
+    "producer": true,
+    "outer_transfer": false,
+    "tac": "Unsupported",
+    "interrupted": true
+  },
+  "innerDouble": {
+    "route": "propagation",
+    "terminal": "Aborted RUN002 101 104",
+    "producer": true,
+    "outer_transfer": false,
+    "tac": "Unsupported",
+    "interrupted": true
+  },
+  "okClean": {
+    "route": "ordinary",
+    "terminal": "Finished",
+    "producer": false,
+    "outer_transfer": true,
+    "tac": "PASS",
+    "interrupted": false
+  },
+  "okPanic": {
+    "route": "ordinary",
+    "terminal": "Unhandled RUN006 84 97",
+    "producer": false,
+    "outer_transfer": false,
+    "tac": "PASS",
+    "interrupted": true
+  },
+  "okNested": {
+    "route": "ordinary",
+    "terminal": "Finished",
+    "producer": true,
+    "outer_transfer": true,
+    "tac": "PASS",
+    "interrupted": false
+  }
+}
