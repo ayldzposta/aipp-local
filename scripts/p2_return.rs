@@ -1,0 +1,138 @@
+//! Bind the saved return payload, transfer site and interruption to production traces.
+use aiplus::{
+    cleanup_audit::{self, Lifecycle as L},
+    exceptional_machine::PanicState,
+    mir::{self, CleanupReason as Reason, Inst, Value},
+    runtime, semantic_correspondence,
+};
+
+fn check(name: &str, src: &str, mode: &str) {
+    let mut program = mir::lower(src.as_bytes()).unwrap();
+    let mut destinations = Vec::new();
+    for block in &mut program.blocks {
+        if let Some((pos, dest)) = block.instructions.iter().enumerate().find_map(|(i, ins)| {
+            if let Inst::Invoke(Some(d), ..) = ins {
+                Some((i, *d))
+            } else {
+                None
+            }
+        }) {
+            destinations.push(dest);
+            if mode == "seed" {
+                block
+                    .instructions
+                    .insert(pos, Inst::Const(dest, Value::Int(99)));
+            }
+        }
+    }
+    let [dest] = destinations[..] else {
+        panic!("single call required")
+    };
+    let prepared = mir::PreparedMir::new(&program).unwrap();
+    let mut out = Vec::new();
+    #[cfg(observe_frames)]
+    eprintln!("begin {name}");
+    let result = prepared.run_general(&mut out);
+    #[cfg(observe_frames)]
+    eprintln!("end {name}");
+    let mut interpreted = Vec::new();
+    assert_eq!(runtime::run(src.as_bytes(), &mut interpreted), result);
+    assert_eq!(interpreted, out);
+    let mut traced = Vec::new();
+    let mut trace = Vec::new();
+    assert_eq!(
+        mir::run_exceptional_trace(&program, &mut traced, &mut trace),
+        result
+    );
+    assert_eq!(traced, out);
+    let ledger = cleanup_audit::audit(&program, &trace, 2_000_000).unwrap();
+    cleanup_audit::validate_terminal(&ledger, &mut 2_000_000).unwrap();
+    semantic_correspondence::tac_check(&program, &trace, &out, 2_000_000).unwrap();
+    let saved = trace
+        .iter()
+        .flat_map(|s| &s.payload_values)
+        .next()
+        .unwrap()
+        .3;
+    if mode == "managed" {
+        assert!(matches!(saved, Value::Managed(_)));
+    } else {
+        assert_eq!(saved, Value::Int(42));
+    }
+    let old = if mode == "seed" {
+        Some(Value::Int(99))
+    } else {
+        None
+    };
+    let mut interrupted = None;
+    let mut transfers = 0;
+    let mut active = None;
+    println!("begin {name}");
+    println!("saved {saved:?}");
+    for (i, step) in trace.iter().enumerate() {
+        if let Some((id, slot)) = active {
+            assert_eq!(step.payload_values, [(1, id, slot, saved)]);
+        } else {
+            assert!(step.payload_values.is_empty());
+        }
+        for e in &step.lifecycle_events {
+            let id = e.registration;
+            let phase = match (e.event.to, e.event.reason) {
+                (L::Registered, _) => continue,
+                (L::Executing, Some(Reason::Return(Some(slot)))) => {
+                    assert!(active.replace((id, slot)).is_none());
+                    "returning"
+                }
+                (L::Completed, Some(Reason::Return(Some(slot)))) => {
+                    assert_eq!(active.take(), Some((id, slot)));
+                    "completed"
+                }
+                (L::Interrupted, None) => {
+                    assert_eq!(active.take().unwrap().0, id);
+                    assert!(interrupted.replace(i).is_none());
+                    "interrupted"
+                }
+                (L::Executing, Some(Reason::Unwind)) => "unwind",
+                (L::Completed, Some(Reason::Unwind)) => "completed",
+                (L::Aborted, None) => "aborted",
+                (_, Some(Reason::Normal)) if e.frame == 0 && result.is_ok() => continue,
+                _ => panic!("unexpected lifecycle {e:?}"),
+            };
+            assert_eq!(e.frame, usize::from(id != 0));
+            println!("{phase} {id}");
+        }
+        if let Some(transfer) = step.return_transfer {
+            assert_eq!(transfer, (1, 0, dest, old, saved));
+            assert!(interrupted.is_none() && active.is_none() && result.is_ok());
+            transfers += 1;
+            println!("transfer");
+        }
+    }
+    assert!(active.is_none());
+    assert_eq!(transfers, usize::from(result.is_ok()));
+    assert_eq!(interrupted.is_some(), result.is_err());
+    if let Some(i) = interrupted {
+        let mut forged = trace.clone();
+        forged[i].return_transfer = Some((1, 0, dest, old, saved));
+        assert!(semantic_correspondence::tac_check(&program, &forged, &out, 2_000_000).is_err());
+        let mut stale = trace.clone();
+        stale[i + 1].payload_values = trace[i].payload_values.clone();
+        assert!(semantic_correspondence::audit(&program, &stale, &out, 2_000_000).is_err());
+    }
+    let terminal = trace.last().unwrap().terminal.unwrap();
+    assert_eq!(terminal == PanicState::Finished, result.is_ok());
+    println!("output {out:?}");
+    if let Err(e) = result {
+        println!("{terminal:?} {} {} {}", e.code, e.start, e.end);
+    } else {
+        println!("Finished");
+    }
+}
+
+fn main() {
+    let args: Vec<_> = std::env::args().skip(1).collect();
+    assert!(!args.is_empty() && args.len() % 3 == 0);
+    for case in args.chunks_exact(3) {
+        check(&case[0], &case[1], &case[2]);
+    }
+}

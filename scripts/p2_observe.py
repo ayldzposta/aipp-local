@@ -23,7 +23,7 @@ def run(args, directory):
     return result.stdout, result.stderr
 
 
-def observe(probe=PROBE, *, capture_stdout=False, cases=(), unwind=False, cleanup=False):
+def observe(probe=PROBE, *, capture_stdout=False, cases=(), unwind=False, cleanup=False, returns=False):
     os.environ.update(RUSTUP_TOOLCHAIN="1.75.0", CARGO_NET_OFFLINE="true")
     os.environ.pop("CARGO_TARGET_DIR", None)
     source = MIR.read_bytes()
@@ -41,6 +41,33 @@ def observe(probe=PROBE, *, capture_stdout=False, cases=(), unwind=False, cleanu
         if source.count(marker) != 1:
             raise ValueError("observation site")
         instrumented = source.replace(marker, b" loop {\n" + HOOK.encode() + marker.removeprefix(b" loop {\n"))
+        if returns:
+            # The return probe admits one invoke and observes the caller at every
+            # dispatch, just before abort and before the caller is unwound.
+            slot = b'if trace.is_none(){eprintln!("slot {:?}",stack[0].slots[ret_dst]);}'
+            find = b'let ret_dst=m.blocks.iter().flat_map(|b| &b.instructions).find_map(|i| if let Inst::Invoke(Some(d),..)=i{Some(*d)}else{None}).unwrap();'
+            clear = b'f.resumes.clear();f.resume_ids.clear();'
+            abort = b'trace_terminal(&mut trace,crate::exceptional_machine::PanicState::Aborted)'
+            if source.count(clear) != 1 or source.count(abort) != 1:
+                raise ValueError("return observation sites")
+            instrumented = source.replace(marker, find + b' loop {\n' + slot + marker.removeprefix(b" loop {\n"))
+            instrumented = instrumented.replace(abort, slot + abort)
+            invoke = b'Inst::Invoke(d,target,args,span)=>{let mut slots=free_slots'
+            commit = b'parent.slots[d]=Some(v);if let Some(s)'
+            if source.count(invoke) != 1 or source.count(commit) != 1:
+                raise ValueError("transfer observation sites")
+            old = b'if trace.is_none(){eprintln!("before {:?}",f.slots[ret_dst]);}'
+            write = b'if trace.is_none(){eprintln!("write {:?}",parent.slots[d]);}'
+            instrumented = instrumented.replace(invoke, invoke.replace(b'let mut', old + b'let mut'))
+            instrumented = instrumented.replace(commit, commit.replace(b'if let', write + b'if let'))
+            enter = b'f.resumes.push(CleanupContinuation{cleanup_id:*t,resume:Some'
+            if source.count(enter) != 1:
+                raise ValueError("return payload observation site")
+            saved = b'if trace.is_none(){if let CleanupReason::Return(Some(i))=reason{eprintln!("saved {:?}",f.slots[i]);}}'
+            instrumented = instrumented.replace(enter, saved + enter)
+            before = b'let cancel=f.resumes.iter().any(|c|matches!(c.reason,CleanupReason::Return(Some(_))));'
+            after = b'if trace.is_none(){if cancel{eprintln!("cancel {} {}",f.id,f.resumes.len());}if f.id==0{eprintln!("slot {:?}",f.slots[ret_dst]);}}'
+            instrumented = instrumented.replace(clear, before + clear + after)
         if unwind:
             pop = b"stack.pop();}else{trace_terminal"
             if instrumented.count(pop) != 1:
