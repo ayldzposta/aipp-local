@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `formal/p2-step-replay` from `0e1aba0` |
+| Active branch | `formal/p2-automatic-projection` from `9fcaca4` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -32,7 +32,9 @@ Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR
 
 [Structural admission and observed frames](evidence/full-gate-v2/p2-b0033cf/README.md) are PARTIAL for PO-01, normal PO-02 and GAP-11. Three Lean graph certificates and 43 Rust tests passed. All 30 observed frame snapshots matched in a temporary build. Production state correspondence remains OPEN.
 
-[Bounded transition replay](evidence/full-gate-v2/p2-a4a43d4/README.md) at a4a43d4 checked 31 pre-dispatch stacks and final bytes with two axiom-free Lean equalities. Six negative controls rejected. Next replace manual program transcription with a checked MIR projection and rerun python3 -B scripts/p2_steps.py with a fresh output path.
+[Bounded transition replay](evidence/full-gate-v2/p2-a4a43d4/README.md) at a4a43d4 checked 31 pre-dispatch stacks and final bytes with two axiom-free Lean equalities. Six negative controls rejected.
+
+[Automatic projection](evidence/full-gate-v2/p2-b7ac36e/README.md) at b7ac36e replaces both handwritten programs. Typed MIR and independent dump projections agreed across eight blocks. Two replay and two migration equalities are axiom-free. Next extend the fixture runner to derive per-program observation boundaries and test additional scalar inputs with scripts/p2_steps.py.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.
