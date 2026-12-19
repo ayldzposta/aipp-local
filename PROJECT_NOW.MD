@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `formal/p2-arithmetic-errors` from `9a5b5a1` |
+| Active branch | `formal/p2-cleanup-unwind` from `3896762` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -38,7 +38,9 @@ Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR
 
 [Generated scalar scenarios](evidence/full-gate-v2/p2-7c9fac3/README.md) at 7c9fac3 checked 18 programs, 56 blocks and 244 states with automatic trace boundaries. Eight malformed certificates were rejected.
 
-[Arithmetic fault replay](evidence/full-gate-v2/p2-0c52227/README.md) verified 15 unhandled RUN002 executions, 131 dispatch states, 19 frame removals and a general Lean exclusion theorem. PO-01, PO-02 and GAP-11 remain partial. Next investigate RUN002 with registered cleanup and compare the exceptional trace against the handler-free replay in scripts/p2_errors.py.
+[Arithmetic fault replay](evidence/full-gate-v2/p2-0c52227/README.md) verified 15 unhandled RUN002 executions, 131 dispatch states, 19 frame removals and a general Lean exclusion theorem. PO-01, PO-02 and GAP-11 remain partial.
+
+[Cleanup and double-fault replay](evidence/full-gate-v2/p2-e577268/README.md) verified eight general Lean properties and twelve fixture pairs. All 42 registrations were accounted for. The 576 resource runs ended with zero open files and shared states. G4 passed at 7b6e170, rechecked after the dedicated e577268 proofs and probes. Next examine Interrupted when an initial fault occurs inside normal-return cleanup using scripts/p2_cleanup.py. Universal production refinement remains OPEN.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.

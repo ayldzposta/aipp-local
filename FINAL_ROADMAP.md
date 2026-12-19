@@ -16,6 +16,7 @@
 [Automatic MIR projection](evidence/full-gate-v2/p2-b7ac36e/README.md) removes manual Lean program transcription for the supported scalar subset. Projection correctness for arbitrary verified MIR remains open.
 [Generated scenarios](evidence/full-gate-v2/p2-7c9fac3/README.md) extend bounded normal replay to repeated calls, silent branches and multi-digit output up to the i64 maximum.
 [Scalar arithmetic faults](evidence/full-gate-v2/p2-0c52227/README.md) cover unhandled RUN002 without cleanup. Registered cleanup, secondary faults and general refinement remain open.
+[Registered cleanup and double faults](evidence/full-gate-v2/p2-e577268/README.md) cover bounded unwind, abort and file-handle release. Normal-return interruption and general production refinement remain open.
 
 Effort is in engineer-weeks. Estimates cover the currently identified R1 closure work and assume access to Lean and Rust expertise plus independent reviewers. They reflect the complexity of the gaps, the scope of existing bounded evidence and verification effort. Owner-approved changes in R1 applicability, tooling work or backend scope require re-estimation. [GAP register](requirements/GAP_CLOSURE.md) · [PO register](requirements/PRODUCTION_PO_CLOSURE.md) · [Blocker register](requirements/PRODUCTION_BLOCKERS.md)
 
