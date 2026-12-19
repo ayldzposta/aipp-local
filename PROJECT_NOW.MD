@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `formal/p2-result-interruption` from `6c320ec` |
+| Active branch | `verification/tac-prior-transfer` from `866b775` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -44,7 +44,9 @@ Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR
 
 [Interrupted return](evidence/full-gate-v2/p2-662b1a5/README.md) verified six general Lean results, 16 replays and one paired observation. Thirteen interrupted returns preserved their destinations. Three successful controls transferred the snapshot once. Fresh G4 passed at 5d47aa0 and was revalidated after the 662b1a5 proof extensions.
 
-[Interrupted Result propagation](evidence/full-gate-v2/p2-e51b1dd/README.md) verified 11 cancelled Err paths, two successful propagations and three Ok controls. The interpreter signals and MIR replay matched. Fresh G4 passed at 5ac63e5 and was revalidated after e51b1dd. TAC reports Unsupported for three exceptional traces with prior transfers. Next isolate the exact-transfer obligations for these three cases using scripts/p2_result.py and the archived observations. PO-01, PO-02, PO-09 and GAP-11 remain open.
+[Interrupted Result propagation](evidence/full-gate-v2/p2-e51b1dd/README.md) verified 11 cancelled Err paths, two successful propagations and three Ok controls. The interpreter signals and MIR replay matched. Fresh G4 passed at 5ac63e5 and was revalidated after e51b1dd.
+
+[Prior transfer authentication](evidence/full-gate-v2/tac-4fe6fcf/README.md) at 3d2c7cd verified all 16 TAC traces including innerPanic, innerLate and innerDouble. Only the three previous Unsupported decisions changed. Technical G4 passed at 4fe6fcf with 789 tests per mode and 854 source hashes. Production remains BLOCKED. Next inspect managed destination overwrites and pruning in src/semantic_correspondence.rs using tests/tac_prior_transfer.rs as the rejection control. PO-01, PO-02, PO-09 and GAP-11 remain open.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.
