@@ -50,6 +50,7 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
     let ledger = cleanup_audit::audit(&program, &trace, 2_000_000).unwrap();
     cleanup_audit::validate_terminal(&ledger, &mut 2_000_000).unwrap();
     semantic_correspondence::tac_check(&program, &trace, &out, 2_000_000).unwrap();
+    semantic_correspondence::tac_check_history(&program, &trace, &out, 2_000_000).unwrap();
     if nested && result.is_err() {
         semantic_correspondence::audit(&program, &trace, &out, 2_000_000).unwrap();
         cleanup_audit::dlc_check(&program, &trace, &out, 2_000_000).unwrap();
@@ -163,6 +164,10 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
                 semantic_correspondence::tac_check(&program, &altered, &out, 2_000_000),
                 Err(semantic_correspondence::Failure::SemanticMismatch(_))
             ));
+            assert!(matches!(
+                semantic_correspondence::tac_check_history(&program, &altered, &out, 2_000_000),
+                Err(semantic_correspondence::Failure::SemanticMismatch(_))
+            ));
         }
         let mut missing = trace.clone();
         missing[i].return_transfer = None;
@@ -175,9 +180,11 @@ fn check(name: &str, src: &str, mode: &str, payload: i64) {
         forged[i].return_transfer = Some((1, 0, dest, old, saved));
         assert!(semantic_correspondence::audit(&program, &forged, &out, 2_000_000).is_err());
         assert!(semantic_correspondence::tac_check(&program, &forged, &out, 2_000_000).is_err());
+        assert!(semantic_correspondence::tac_check_history(&program, &forged, &out, 2_000_000).is_err());
         let mut stale = trace.clone();
         stale[i + 1].payload_values = trace[i].payload_values.clone();
         assert!(semantic_correspondence::tac_check(&program, &stale, &out, 2_000_000).is_err());
+        assert!(semantic_correspondence::tac_check_history(&program, &stale, &out, 2_000_000).is_err());
         assert!(semantic_correspondence::audit(&program, &stale, &out, 2_000_000).is_err());
     }
     let terminal = trace.last().unwrap().terminal.unwrap();
