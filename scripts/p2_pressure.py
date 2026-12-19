@@ -50,6 +50,14 @@ def observe_failure_budget(tree):
 
 def install_joint(tree):
     observe_failure_budget(tree)
+    # In the disposable build only, let the diagnostic call the private
+    # MIR history predictor, including its exceptional terminal outcomes.
+    sc = tree / "src/semantic_correspondence.rs"
+    if sha256(sc.read_bytes()).hexdigest() != "e02eb300f8a1019531e9ac5b8c77337afcda71b6dc712c0752477ee60deee400":
+        raise ValueError("semantic correspondence drift")
+    shutil.copyfile(SCRIPTS / "p2_offsets.rs", tree / "src/p2_offsets.rs")
+    with sc.open("a") as source:
+        source.write('\n#[path = "p2_offsets.rs"] pub mod offsets;\n')
     shutil.copyfile(SCRIPTS / "p2_gc_balance.rs", tree / "src/p2_gc_balance.rs")
     shutil.copyfile(SCRIPTS / "p2_failure_cost.rs", tree / "src/p2_failure_cost.rs")
     shutil.copyfile(SCRIPTS / "p2_cost.rs", tree / "src/p2_cost.rs")
@@ -105,11 +113,55 @@ def collect(*, dual=False, frames=False, mixed=False, unwind=False, interrupt=Fa
         if sum(line.startswith("REJECT_COST ") for line in log.splitlines()) != failures[test]:
             raise ValueError(f"incomplete failure cost audit for {test}")
         check_balances(log, test == "pressure_replay")
+        check_offsets(log, test)
         if observer is not None:
             if not (frames or mixed or unwind or retry):
                 raise ValueError("frame observer requires frame replay")
             observer(tree, mir, log)
         return log
+
+
+def check_offsets(log, test):
+    """Derive split witnesses from the fixture schedules and the original costs."""
+    lines = log.splitlines()
+    actual = [line for line in lines if line.startswith("OFFSET ")]
+    expected = []
+    if test == "pressure_replay":
+        pairs = [(0, 1), (0, 2), (1, 3), (2, 3), (0, 4), (0, 5), (1, 4), (4, 7)]
+        base = next(int(s.split(" | ")[0].split()[-2]) for s in lines if s.startswith("PRESSURE "))
+        for phase, fail, (a, b), delta in product(range(3), range(2), pairs, (-6, -1, 1, 6)):
+            last = {0, 4, 6, 7} if fail else {0, 4, 6}
+            scans = [(4, 1, {0, 1}), (255 if phase else 7, int(not phase), {0, 4}),
+                     ((9, 257, 258)[phase], 1, last)]
+            detail = "none"
+            # At the first scan only allocations 0..3 have committed, at
+            # the second only 0..5. A collection precedes its own commit.
+            for count, (seq, pressure, live) in zip((4, 6, 8), scans):
+                if b < count and (a in live) != (b in live):
+                    survivor = a if a in live else b
+                    real = len(live) * (base + 6)
+                    claim = real + (delta if a in live else -delta)
+                    detail = f"{seq} {pressure} {survivor} {real} {claim}"
+                    break
+            final = delta * ((a in last) - (b in last))
+            expected.append(f"OFFSET {phase} {fail} {a} {b} {delta} {final} {detail}")
+    elif test in ("retry_replay", "combined_replay", "fit_replay"):
+        for line in lines:
+            if not line.startswith("RETRY "):
+                continue
+            fields = list(map(int, line.split(" | ")[0].split()[1:]))
+            if fields[3] != 3:
+                continue
+            seq, second, kept = fields[5], fields[6] - 1, fields[11]
+            if test == "fit_replay":
+                expected.append(f"OFFSET 5 0 0 {second} -1 -1 {seq} 0 0 {kept} {kept-1}")
+            pressure = int(test == "retry_replay")
+            # The dead list relinquishes one u64 handle of spare capacity.
+            expected.append(f"OFFSET {4-pressure} 1 0 {second} 8 8 {seq} {pressure} 0 {kept} {kept+8}")
+        if len(expected) != (16 if test == "fit_replay" else 8):
+            raise ValueError("missing unwind offset scenarios")
+    if actual != expected:
+        raise ValueError(f"offset witness drift for {test}")
 
 
 def check_balances(log, pressure):

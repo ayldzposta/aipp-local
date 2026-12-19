@@ -24,7 +24,7 @@ fn mismatch() -> Diagnostic {
     }
 }
 
-fn spend(b: &mut usize, n: usize) -> Result<(), Diagnostic> {
+pub(crate) fn spend(b: &mut usize, n: usize) -> Result<(), Diagnostic> {
     *b = b.checked_sub(n).ok_or(Diagnostic {
         code: "SRA001",
         start: 0,
@@ -36,7 +36,11 @@ fn spend(b: &mut usize, n: usize) -> Result<(), Diagnostic> {
 
 // Reproduce the pinned Rust collection strategies, including inline singleton
 // lists. Only the layout of a handle matters. No handle is fabricated or read.
-fn recipe(inst: &Inst, edges: &[usize], b: &mut usize) -> Result<Observation, Diagnostic> {
+pub(crate) fn recipe(
+    inst: &Inst,
+    edges: &[usize],
+    b: &mut usize,
+) -> Result<Observation, Diagnostic> {
     let marker = |_: &usize| MaybeUninit::<Handle>::uninit();
     let (payload_bytes, edge_capacity) = match inst {
         Inst::Text(_, text) if edges.is_empty() => {

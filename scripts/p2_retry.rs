@@ -101,6 +101,19 @@ fn retry_case(n: usize, mask: usize, primary: usize, mode: usize, combined: bool
     let check = |trace: &[_]| prc_check(&m, trace, &out, layout, 20_000_000);
     let report = check(&t).unwrap();
     crate::p2_joint::failure::verify(&m, &t, &out, report.rejected.unwrap());
+    if mode == 3 {
+        // Increase the retained caller payload by one handle width. Reduce
+        // the dead list's spare edge capacity by exactly one slot.
+        crate::p2_joint::gc_balance::offset_case(
+            &m,
+            &t,
+            &out,
+            3 + usize::from(combined),
+            (0, count - 1),
+            layout.handle_bytes as isize,
+            true,
+        );
+    }
     let cause = match report.rejected.unwrap() {
         PressureCause::ObjectLimit => 1,
         PressureCause::ByteLimit => 2,
@@ -286,6 +299,7 @@ fn check_fit(
     crate::resource_accounting::audit_tokens(m, &t, &mut budget).unwrap();
     let report = crate::resource_accounting::audit_runtime_attempts(&t, 20_000_000).unwrap();
     assert_eq!(crate::p2_joint::verify(m, &t, &out).attempts, report);
+    crate::p2_joint::gc_balance::offset_case(m, &t, &out, 5, (0, costs.len() - 1), -1, false);
     assert_eq!(
         (report.committed, report.rejected, report.bytes),
         (costs.len() + 1, 0, limit)

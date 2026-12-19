@@ -2,6 +2,7 @@
 //! Use failure::check for rejected allocations and check for completed histories.
 //! A panic or double fault after committed allocations is in scope.
 pub use crate::p2_cost::failure;
+pub use crate::semantic_correspondence::offsets;
 use crate::{
     exceptional_machine::TraceStep,
     mir::{accounting_layout, Mir},

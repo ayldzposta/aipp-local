@@ -115,6 +115,13 @@ def verify(folder, log):
     if inventory.splitlines() != [f"'{n}' does not depend on any axioms" for n in names]:
         raise ValueError("balance axiom inventory drift")
     (folder / "balance-axioms.txt").write_text(inventory)
+    offsets = folder / "Offsets.lean"
+    offsets.write_text(balance.read_text() + (SCRIPTS / "P2Offsets.lean").read_text())
+    inventory = run("lean", offsets)
+    if inventory.splitlines() != [f"'{n}' does not depend on any axioms"
+                                  for n in names + [PREFIX + "offsetVisibility"]]:
+        raise ValueError("offset axiom inventory drift")
+    (folder / "offset-axioms.txt").write_text(inventory)
     rows = {r.mode: r for r in cases if r.seq == 255 and r.depth == 2}
     a, b = rows[3].events
     for label, mode, change in [

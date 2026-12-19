@@ -423,6 +423,7 @@ fn balance_cases() {
                 result.unwrap();
                 crate::p2_joint::verify(&m, &t, &out);
             }
+            crate::p2_joint::gc_balance::offsets(&m, &t, &out, phase);
             println!("BALANCE_CASE {phase} {}", usize::from(reject));
         }
     }
