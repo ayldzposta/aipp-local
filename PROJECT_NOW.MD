@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `formal/pressure-rollback` from `cea40a9` |
+| Active branch | `formal/dual-collection` from `1230435` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -52,7 +52,9 @@ Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR
 
 [Exceptional TAC and graph closure](evidence/full-gate-v2/graph-fe014a3/README.md) passed G4 at fe014a3 with 790 tests per mode. The additional harness at 067dc69 verified 24 nested graphs, 24 overwrite traces and unchanged Result and Return replays. Use tac_check_history for exceptional overwrites with independently reconstructed collections. Legacy tac_check retains its restricted contract.
 
-[Pressure, temporary roots and rollback](evidence/full-gate-v2/pressure-d875f42/README.md) passed G4 at d875f42 with 790 tests per mode. Successful retries now require consistent byte and ownership records. The supplementary replay at 5deb866 verified 24 MIR cases, six isolated allocator cases, 180 axiom-free records and ten rejected Lean controls. Production remains BLOCKED. Next extend scripts/p2_pressure.py to model a periodic sweep immediately followed by pressure in the same instruction, using the afc_periodic_rollback regression. PO-01, PO-02, PO-09 and GAP-11 remain open.
+[Pressure, temporary roots and rollback](evidence/full-gate-v2/pressure-d875f42/README.md) passed G4 at d875f42 with 790 tests per mode. Successful retries now require consistent byte and ownership records. The supplementary replay at 5deb866 verified 24 MIR cases, six isolated allocator cases, 180 axiom-free records and ten rejected Lean controls. Production remains BLOCKED.
+
+[Same-instruction GC composition](evidence/full-gate-v2/dual-32751a6/README.md) at 32751a6 verified 30 dual collections and 18 periodic-only controls with 311 axiom-free entries. Full Gate v2 passed with 790 tests per mode. Production remains BLOCKED. Next extend scripts/p2_dual.rs to cover suspended caller roots and pending return payloads at the collection boundary. PO-01, PO-02, PO-09 and GAP-11 remain open.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.

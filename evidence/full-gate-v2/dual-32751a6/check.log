@@ -1,0 +1,4 @@
+CTR Fix1 verification PASS; source inventory=855; production BLOCKED
+verified 32751a669888673dba9d5f01b286617f2d2a2f04 binding 6a472c6ab2b70a414ca9644ea31ebebc7bedfbd8e0e3033a6998ae969f81308a production BLOCKED
+311 /tmp/aipp-dual-1230435/dual.ax
+180 /tmp/aipp-dual-1230435/pressure.ax
