@@ -1,0 +1,4 @@
+add Mir { slots: [Int, Int, Int, Int, Int, Int, Int], blocks: [Block { instructions: [Const(0, Int(2)), Copy(1, 0), Invoke(Some(6), 1, [(2, 1)], (46, 51)), Print(6)], term: Some(Return) }, Block { instructions: [Const(3, Int(1)), BinaryAt(4, "+", 2, 3, (25, 28)), Copy(5, 4)], term: Some(ReturnValue(5)) }] }
+output [51, 10]
+nested Mir { slots: [Bool, Bool, Bool, Bool, Bool, Int, Int, Bool, Bool], blocks: [Block { instructions: [Const(0, Bool(false)), Copy(1, 0), Invoke(None, 1, [(2, 1)], (96, 108)), Const(7, Bool(true)), Copy(8, 7), Invoke(None, 1, [(2, 8)], (109, 120))], term: Some(Return) }, Block { instructions: [Copy(3, 2), Invoke(None, 2, [(4, 3)], (77, 84))], term: Some(Return) }, Block { instructions: [], term: Some(Branch(4, 3, 4)) }, Block { instructions: [Const(5, Int(4)), Print(5)], term: Some(Return) }, Block { instructions: [], term: Some(Jump(5)) }, Block { instructions: [Const(6, Int(3)), Print(6)], term: Some(Return) }] }
+output [51, 10, 52, 10]

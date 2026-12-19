@@ -23,7 +23,7 @@ def run(args, directory):
     return result.stdout, result.stderr
 
 
-def observe():
+def observe(probe=PROBE):
     os.environ.update(RUSTUP_TOOLCHAIN="1.75.0", CARGO_NET_OFFLINE="true")
     os.environ.pop("CARGO_TARGET_DIR", None)
     source = MIR.read_bytes()
@@ -47,9 +47,11 @@ def observe():
             if tree == folder:
                 (tree / "src/mir.rs").write_bytes(instrumented)
             run(["cargo", "build", "--locked", "--offline", "--lib"], tree)
-            run(["rustc", "--edition=2021", PROBE, "--extern", "aiplus=target/debug/libaiplus.rlib",
+            run(["rustc", "--edition=2021", probe, "--extern", "aiplus=target/debug/libaiplus.rlib",
                  "-L", "dependency=target/debug/deps", "-o", folder / "probe"], tree)
             outputs.append(run([folder / "probe"], tree))
+        if probe != PROBE and outputs[0][0] != probe.with_suffix(".expected").read_text():
+            raise ValueError("fixture lowering or output drift")
         if outputs[0][1] or outputs[0][0] != outputs[1][0]:
             raise ValueError("production probe mismatch")
         return outputs[1][1].splitlines()
