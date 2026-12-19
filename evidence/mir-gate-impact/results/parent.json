@@ -1,0 +1,806 @@
+{
+  "conformance/vih.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "conformance",
+      "vih"
+    ],
+    "exit": 0,
+    "stdout": "VIH baseline integrity PASS; 236 hashes; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 43,
+    "scope": "baseline"
+  },
+  "conformance/ecr12_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr12_assessment.py",
+      "../parent-ecr12_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "ECR12 consolidation PASS; 227 static theorem / 185 axiom-free; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 44,
+    "scope": "assessment"
+  },
+  "conformance/fcr2_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/fcr2_assessment.py",
+      "../parent-fcr2_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "FCR2 scoped review PASS; 227 inventoried; 43 partial mappings; 184 unreviewed; mechanized linkage OPEN\n",
+    "stderr": "",
+    "gate_line": 45,
+    "scope": "assessment"
+  },
+  "conformance/ecr11_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr11_assessment.py",
+      "../parent-ecr11_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "ECR11 consolidation PASS; 227 static theorem / 185 axiom-free; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 46,
+    "scope": "assessment"
+  },
+  "formal/kdg2_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "kdg2_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 49,
+    "scope": "baseline"
+  },
+  "formal/kdg3_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "kdg3_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 50,
+    "scope": "baseline"
+  },
+  "formal/fnr3_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "fnr3_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 51,
+    "scope": "baseline"
+  },
+  "formal/fnr2_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "fnr2_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 52,
+    "scope": "baseline"
+  },
+  "conformance/ecr10_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr10_assessment.py",
+      "../parent-ecr10_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\nFCR review PASS; 187 inventoried; 12 partial mappings; 175 unreviewed; mechanized linkage OPEN\nECR9 consolidation PASS; 187 roots; 15 FNR classified; 12 FCR partial; production BLOCKED\nMCB baseline integrity PASS; universal correspondence OPEN\nFTC baseline integrity PASS; universal correspondence OPEN\nFTS baseline integrity PASS; universal correspondence OPEN\nMCB-MIO baseline integrity PASS\nMCB-ECFR baseline integrity PASS\nECR10 consolidation PASS; 202 theorem / 163 axiom-free; historical atomic binding recomputed; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 55,
+    "scope": "assessment"
+  },
+  "conformance/mcb_ecfr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/mcb_ecfr_assessment.py",
+      "../parent-mcb_ecfr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\nFCR review PASS; 187 inventoried; 12 partial mappings; 175 unreviewed; mechanized linkage OPEN\nECR9 consolidation PASS; 187 roots; 15 FNR classified; 12 FCR partial; production BLOCKED\nMCB baseline integrity PASS; universal correspondence OPEN\nFTC baseline integrity PASS; universal correspondence OPEN\nFTS baseline integrity PASS; universal correspondence OPEN\nMCB-MIO baseline integrity PASS\nMCB-ECFR baseline integrity PASS\n",
+    "stderr": "",
+    "gate_line": 57,
+    "scope": "assessment"
+  },
+  "conformance/mcb_mio_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/mcb_mio_assessment.py",
+      "../parent-mcb_mio_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\nFCR review PASS; 187 inventoried; 12 partial mappings; 175 unreviewed; mechanized linkage OPEN\nECR9 consolidation PASS; 187 roots; 15 FNR classified; 12 FCR partial; production BLOCKED\nMCB baseline integrity PASS; universal correspondence OPEN\nFTC baseline integrity PASS; universal correspondence OPEN\nFTS baseline integrity PASS; universal correspondence OPEN\nMCB-MIO baseline integrity PASS\n",
+    "stderr": "",
+    "gate_line": 59,
+    "scope": "assessment"
+  },
+  "conformance/fts_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/fts_assessment.py",
+      "../parent-fts_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\nFCR review PASS; 187 inventoried; 12 partial mappings; 175 unreviewed; mechanized linkage OPEN\nECR9 consolidation PASS; 187 roots; 15 FNR classified; 12 FCR partial; production BLOCKED\nMCB baseline integrity PASS; universal correspondence OPEN\nFTC baseline integrity PASS; universal correspondence OPEN\nFTS baseline integrity PASS; universal correspondence OPEN\n",
+    "stderr": "",
+    "gate_line": 61,
+    "scope": "assessment"
+  },
+  "conformance/ftc_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ftc_assessment.py",
+      "../parent-ftc_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\nFCR review PASS; 187 inventoried; 12 partial mappings; 175 unreviewed; mechanized linkage OPEN\nECR9 consolidation PASS; 187 roots; 15 FNR classified; 12 FCR partial; production BLOCKED\nMCB baseline integrity PASS; universal correspondence OPEN\nFTC baseline integrity PASS; universal correspondence OPEN\n",
+    "stderr": "",
+    "gate_line": 63,
+    "scope": "assessment"
+  },
+  "conformance/mcb_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/mcb_assessment.py",
+      "../parent-mcb_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\nFCR review PASS; 187 inventoried; 12 partial mappings; 175 unreviewed; mechanized linkage OPEN\nECR9 consolidation PASS; 187 roots; 15 FNR classified; 12 FCR partial; production BLOCKED\nMCB baseline integrity PASS; universal correspondence OPEN\n",
+    "stderr": "",
+    "gate_line": 65,
+    "scope": "assessment"
+  },
+  "conformance/ecr9_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr9_assessment.py",
+      "../parent-ecr9_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\nFCR review PASS; 187 inventoried; 12 partial mappings; 175 unreviewed; mechanized linkage OPEN\nECR9 consolidation PASS; 187 roots; 15 FNR classified; 12 FCR partial; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 67,
+    "scope": "assessment"
+  },
+  "conformance/fcr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/fcr_assessment.py",
+      "../parent-fcr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\nFCR review PASS; 187 inventoried; 12 partial mappings; 175 unreviewed; mechanized linkage OPEN\n",
+    "stderr": "",
+    "gate_line": 69,
+    "scope": "assessment"
+  },
+  "conformance/fnr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/fnr_assessment.py",
+      "../parent-fnr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\nFNR baseline integrity PASS; universal non-vacuity OPEN\n",
+    "stderr": "",
+    "gate_line": 71,
+    "scope": "assessment"
+  },
+  "formal/fnr_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "fnr_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 73,
+    "scope": "baseline"
+  },
+  "conformance/kdg_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/kdg_assessment.py",
+      "../parent-kdg_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\nKDG baseline integrity PASS; ECR8 bound; graph LOCAL_PENDING; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 74,
+    "scope": "assessment"
+  },
+  "conformance/ecr8_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr8_assessment.py",
+      "../parent-ecr8_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\nECR8 integrity PASS; RTR Fix1 bound; 187 theorem / 148 axiom-free; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 77,
+    "scope": "assessment"
+  },
+  "conformance/rtr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/rtr_assessment.py",
+      "../parent-rtr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\nRTR integrity PASS; ECFR Fix1 bound; ECF OPEN\n",
+    "stderr": "",
+    "gate_line": 79,
+    "scope": "assessment"
+  },
+  "conformance/ecfr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecfr_assessment.py",
+      "../parent-ecfr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\nECFR integrity PASS; MIO Fix1 bound; ECF OPEN\n",
+    "stderr": "",
+    "gate_line": 82,
+    "scope": "assessment"
+  },
+  "conformance/mio_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/mio_assessment.py",
+      "../parent-mio_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\nMIO integrity PASS; PRB bound; universal identity OPEN\n",
+    "stderr": "",
+    "gate_line": 85,
+    "scope": "assessment"
+  },
+  "conformance/prb_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/prb_assessment.py",
+      "../parent-prb_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\nPRB integrity PASS; ECR7 bound; production refinement OPEN\n",
+    "stderr": "",
+    "gate_line": 88,
+    "scope": "assessment"
+  },
+  "conformance/ecr7_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr7_assessment.py",
+      "../parent-ecr7_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\nECR7 integrity PASS; PLR Fix1 bound; 135 theorem / 96 axiom-free; GAP/PO closed=0/12 each; ECF OPEN; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 91,
+    "scope": "assessment"
+  },
+  "conformance/plr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/plr_assessment.py",
+      "../parent-plr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\nPLR integrity PASS; TCR bound; PO-12 OPEN\n",
+    "stderr": "",
+    "gate_line": 93,
+    "scope": "assessment"
+  },
+  "conformance/tcr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/tcr_assessment.py",
+      "../parent-tcr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\nTCR integrity PASS; AFR bound; GAP-01 GAP-02 GAP-03 GAP-09 GAP-10 PO-09 OPEN\n",
+    "stderr": "",
+    "gate_line": 96,
+    "scope": "assessment"
+  },
+  "conformance/afr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/afr_assessment.py",
+      "../parent-afr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\nAFR integrity PASS; ILC Fix1 bound; GAP-07 GAP-12 PO-10 PO-11 OPEN\n",
+    "stderr": "",
+    "gate_line": 99,
+    "scope": "assessment"
+  },
+  "conformance/ilc_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ilc_assessment.py",
+      "../parent-ilc_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\nILC integrity PASS; URO Fix1 bound; GAP-04 GAP-05 PO-05 PO-06 PO-07 PO-08 OPEN\n",
+    "stderr": "",
+    "gate_line": 102,
+    "scope": "assessment"
+  },
+  "conformance/uro_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/uro_assessment.py",
+      "../parent-uro_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\nURO integrity PASS; CPR bound; GAP-08 PO-03 PO-04 OPEN\n",
+    "stderr": "",
+    "gate_line": 105,
+    "scope": "assessment"
+  },
+  "conformance/cpr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/cpr_assessment.py",
+      "../parent-cpr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\nCPR integrity PASS; ECR6 bound; GAP-11 PO-01 PO-02 OPEN\n",
+    "stderr": "",
+    "gate_line": 108,
+    "scope": "assessment"
+  },
+  "conformance/ecr6_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr6_assessment.py",
+      "../parent-ecr6_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\nECR6 integrity PASS; FLP bound; 88 theorem / 49 axiom-free; gaps closed=0/12; ECF OPEN; production BLOCKED\n",
+    "stderr": "",
+    "gate_line": 111,
+    "scope": "assessment"
+  },
+  "conformance/flp_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/flp_assessment.py",
+      "../parent-flp_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\nFLP integrity PASS; ELC bound; gaps OPEN\n",
+    "stderr": "",
+    "gate_line": 113,
+    "scope": "assessment"
+  },
+  "conformance/elc_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/elc_assessment.py",
+      "../parent-elc_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\nELC integrity PASS; HAC Fix1 bound; gaps OPEN\n",
+    "stderr": "",
+    "gate_line": 116,
+    "scope": "assessment"
+  },
+  "conformance/hac_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/hac_assessment.py",
+      "../parent-hac_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\nHAC integrity PASS; IRA bound; gaps OPEN\n",
+    "stderr": "",
+    "gate_line": 119,
+    "scope": "assessment"
+  },
+  "conformance/ira_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ira_assessment.py",
+      "../parent-ira_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\nIRA integrity PASS; CTR Fix1 bound; GAP-08 GAP-11 PO-03 PO-04 OPEN\n",
+    "stderr": "",
+    "gate_line": 122,
+    "scope": "assessment"
+  },
+  "conformance/ctr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ctr_assessment.py",
+      "../parent-ctr_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\nCTR integrity PASS; ECR5 acceptance bound; GAP-11 PO-01 PO-02 OPEN\n",
+    "stderr": "",
+    "gate_line": 127,
+    "scope": "assessment"
+  },
+  "conformance/ecr5_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr5_assessment.py",
+      "../parent-ecr5_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "CFA audit: 8 exact theorem names, pinned source and Lean, exact axiom sets PASS\nECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\nECR5 review integrity PASS; archives=62; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "",
+    "gate_line": 131,
+    "scope": "assessment"
+  },
+  "conformance/ecr4_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr4_assessment.py",
+      "../parent-ecr4_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "",
+    "gate_line": 134,
+    "scope": "assessment"
+  },
+  "formal/ewr_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "ewr_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 175,
+    "scope": "baseline"
+  },
+  "formal/mit_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "mit_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 178,
+    "scope": "baseline"
+  },
+  "formal/mlr_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "mlr_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 181,
+    "scope": "baseline"
+  },
+  "formal/lcp98_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "lcp98_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 183,
+    "scope": "baseline"
+  },
+  "formal/lip99_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "lip99_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 185,
+    "scope": "baseline"
+  },
+  "formal/lrc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "lrc_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 188,
+    "scope": "baseline"
+  },
+  "formal/mlc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "mlc_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 189,
+    "scope": "baseline"
+  },
+  "formal/gld_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "gld_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 190,
+    "scope": "baseline"
+  },
+  "formal/dcp_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "dcp_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 191,
+    "scope": "baseline"
+  },
+  "formal/idg_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "idg_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 192,
+    "scope": "baseline"
+  },
+  "formal/dge_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "dge_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 193,
+    "scope": "baseline"
+  },
+  "formal/csg_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "csg_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 194,
+    "scope": "baseline"
+  },
+  "formal/cru_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "cru_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 195,
+    "scope": "baseline"
+  },
+  "formal/cre_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "cre_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 196,
+    "scope": "baseline"
+  },
+  "formal/crc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "crc_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 202,
+    "scope": "baseline"
+  },
+  "formal/urc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "urc_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 207,
+    "scope": "baseline"
+  },
+  "formal/udc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "udc_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 214,
+    "scope": "baseline"
+  },
+  "formal/prc2_extended_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "prc2_extended_audit"
+    ],
+    "exit": 0,
+    "stdout": "PRC2 Phase B baseline PASS\n",
+    "stderr": "",
+    "gate_line": 218,
+    "scope": "baseline"
+  },
+  "formal/prp_extended_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "prp_extended_audit"
+    ],
+    "exit": 0,
+    "stdout": "PRC2 Phase B baseline PASS\nPRP Phase B baseline PASS\n",
+    "stderr": "",
+    "gate_line": 223,
+    "scope": "baseline"
+  }
+}

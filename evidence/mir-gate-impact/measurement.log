@@ -1,0 +1,132 @@
++ git --no-replace-objects archive --format=tar -o /tmp/mir-impact-_apwxall/parent.tar 69c1ed0bf3ed2da537991595547f4d0a5b94d03a
+exit 0
++ tar -xf /tmp/mir-impact-_apwxall/parent.tar
+exit 0
++ git --no-replace-objects archive --format=tar -o /tmp/mir-impact-_apwxall/candidate.tar 58bcae2b38dfe95baf5f3bfe180eaa44eff151f9
+exit 0
++ tar -xf /tmp/mir-impact-_apwxall/candidate.tar
+exit 0
+audit-history 55 identical
+conformance 248 identical
+formal 200 identical
+parent Counter({'assessment': 33, 'baseline': 25})
+parent conformance/vih.py baseline 0
+parent conformance/ecr12_assessment.py assessment 0
+parent conformance/fcr2_assessment.py assessment 0
+parent conformance/ecr11_assessment.py assessment 0
+parent formal/kdg2_audit.py baseline 0
+parent formal/kdg3_audit.py baseline 0
+parent formal/fnr3_audit.py baseline 0
+parent formal/fnr2_audit.py baseline 0
+parent conformance/ecr10_assessment.py assessment 0
+parent conformance/mcb_ecfr_assessment.py assessment 0
+parent conformance/mcb_mio_assessment.py assessment 0
+parent conformance/fts_assessment.py assessment 0
+parent conformance/ftc_assessment.py assessment 0
+parent conformance/mcb_assessment.py assessment 0
+parent conformance/ecr9_assessment.py assessment 0
+parent conformance/fcr_assessment.py assessment 0
+parent conformance/fnr_assessment.py assessment 0
+parent formal/fnr_audit.py baseline 0
+parent conformance/kdg_assessment.py assessment 0
+parent conformance/ecr8_assessment.py assessment 0
+parent conformance/rtr_assessment.py assessment 0
+parent conformance/ecfr_assessment.py assessment 0
+parent conformance/mio_assessment.py assessment 0
+parent conformance/prb_assessment.py assessment 0
+parent conformance/ecr7_assessment.py assessment 0
+parent conformance/plr_assessment.py assessment 0
+parent conformance/tcr_assessment.py assessment 0
+parent conformance/afr_assessment.py assessment 0
+parent conformance/ilc_assessment.py assessment 0
+parent conformance/uro_assessment.py assessment 0
+parent conformance/cpr_assessment.py assessment 0
+parent conformance/ecr6_assessment.py assessment 0
+parent conformance/flp_assessment.py assessment 0
+parent conformance/elc_assessment.py assessment 0
+parent conformance/hac_assessment.py assessment 0
+parent conformance/ira_assessment.py assessment 0
+parent conformance/ctr_assessment.py assessment 0
+parent conformance/ecr5_assessment.py assessment 0
+parent conformance/ecr4_assessment.py assessment 0
+parent formal/ewr_audit.py baseline 0
+parent formal/mit_audit.py baseline 0
+parent formal/mlr_audit.py baseline 0
+parent formal/lcp98_audit.py baseline 0
+parent formal/lip99_audit.py baseline 0
+parent formal/lrc_audit.py baseline 0
+parent formal/mlc_audit.py baseline 0
+parent formal/gld_audit.py baseline 0
+parent formal/dcp_audit.py baseline 0
+parent formal/idg_audit.py baseline 0
+parent formal/dge_audit.py baseline 0
+parent formal/csg_audit.py baseline 0
+parent formal/cru_audit.py baseline 0
+parent formal/cre_audit.py baseline 0
+parent formal/crc_audit.py baseline 0
+parent formal/urc_audit.py baseline 0
+parent formal/udc_audit.py baseline 0
+parent formal/prc2_extended_audit.py baseline 0
+parent formal/prp_extended_audit.py baseline 0
+candidate Counter({'assessment': 33, 'baseline': 25})
+candidate conformance/vih.py baseline 1 ValueError: source src/mir.rs
+candidate conformance/ecr12_assessment.py assessment 1 ValueError: source src/mir.rs
+candidate conformance/fcr2_assessment.py assessment 1 ValueError: source drift src/mir.rs
+candidate conformance/ecr11_assessment.py assessment 1 ValueError: source src/mir.rs
+candidate formal/kdg2_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/kdg3_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/fnr3_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/fnr2_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate conformance/ecr10_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/mcb_ecfr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/mcb_mio_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/fts_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ftc_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/mcb_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ecr9_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/fcr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/fnr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate formal/fnr_audit.py baseline 0
+candidate conformance/kdg_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ecr8_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/rtr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ecfr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/mio_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/prb_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ecr7_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/plr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/tcr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/afr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ilc_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/uro_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/cpr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ecr6_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/flp_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/elc_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/hac_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ira_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ctr_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ecr5_assessment.py assessment 1 ValueError: baseline drift src/mir.rs
+candidate conformance/ecr4_assessment.py assessment 0
+candidate formal/ewr_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/mit_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/mlr_audit.py baseline 1 ValueError: drift src/mir.rs
+candidate formal/lcp98_audit.py baseline 1 ValueError: drift src/mir.rs
+candidate formal/lip99_audit.py baseline 1 ValueError: drift src/mir.rs
+candidate formal/lrc_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/mlc_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/gld_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/dcp_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/idg_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/dge_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/csg_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/cru_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/cre_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/crc_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/urc_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/udc_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/prc2_extended_audit.py baseline 1 ValueError: source drift src/mir.rs
+candidate formal/prp_extended_audit.py baseline 1 ValueError: source drift src/mir.rs
+Counter({('assessment', 0): 33, ('baseline', 0): 25})
+Counter({('assessment', 1): 32, ('baseline', 1): 24, ('baseline', 0): 1, ('assessment', 0): 1})
+exit=1

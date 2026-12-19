@@ -1,0 +1,267 @@
++ export PATH=/home/dual/.elan/bin:/home/dual/.elan/bin:/home/dual/.elan/bin:/home/dual/.local/bin:/home/dual/.codex/tmp/arg0-linux/codex-arg0IvP4FP:/home/dual/.elan/bin:/home/dual/.local/bin:/home/dual/.elan/bin:/home/dual/.nvm/versions/node/v22.23.2/bin:/home/dual/.elan/bin:/home/dual/.cargo/bin:/home/dual/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/dual/.vscode-insiders/extensions/openai.chatgpt-26.1215.41732-linux-x64/bin/linux-x86_64 ELAN_TOOLCHAIN=leanprover/lean4:v4.19.0
++ PATH=/home/dual/.elan/bin:/home/dual/.elan/bin:/home/dual/.elan/bin:/home/dual/.local/bin:/home/dual/.codex/tmp/arg0-linux/codex-arg0IvP4FP:/home/dual/.elan/bin:/home/dual/.local/bin:/home/dual/.elan/bin:/home/dual/.nvm/versions/node/v22.23.2/bin:/home/dual/.elan/bin:/home/dual/.cargo/bin:/home/dual/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/dual/.vscode-insiders/extensions/openai.chatgpt-26.1215.41732-linux-x64/bin/linux-x86_64
++ ELAN_TOOLCHAIN=leanprover/lean4:v4.19.0
++ export RUSTUP_TOOLCHAIN=1.75.0 CARGO_NET_OFFLINE=true PYTHONDONTWRITEBYTECODE=1
++ RUSTUP_TOOLCHAIN=1.75.0
++ CARGO_NET_OFFLINE=true
++ PYTHONDONTWRITEBYTECODE=1
+++ realpath -m evidence/mir-gate-impact/fresh
++ out=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh
++ mkdir /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh
++ prior=evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119
++ git rev-parse HEAD
+a66b33ebf70de75b72bf5e83f0bf9592e8b05a3d
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
++ lean -v
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
++ sha256sum src/mir.rs
+ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9  src/mir.rs
++ export MCB_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv
++ MCB_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv
++ export MCB_MIO_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-mio-witness.tsv
++ MCB_MIO_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-mio-witness.tsv
++ export MCB_ECFR_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-ecfr-witness.tsv
++ MCB_ECFR_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-ecfr-witness.tsv
++ export EWR_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/ewr-witness.tsv
++ EWR_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/ewr-witness.tsv
++ export MIT_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mit-witness.tsv
++ MIT_WITNESS_PATH=/tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mit-witness.tsv
++ cargo test --locked --offline --no-fail-fast --test rtr2972581 --test plr2972576 --test prb2972578 --test mio2972579 --test ecfr2972580 --test tcr2972575 --test ewr2972595 --test mit2972596 --test mcb2972587 --test mcb_mio2972590 --test mcb_ecfr2972591
+warning: unused import: `Heap`
+ --> tests/mcb_mio2972590.rs:2:81
+  |
+2 | use aiplus::{mir::{self,Mir,Block,Inst,Term,Value},semantic::Type,heap::{Handle,Heap},exceptional_machine::{TraceStep,PanicState}};
+  |                                                                                 ^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: `aiplus` (test "mcb_mio2972590") generated 1 warning (run `cargo fix --test "mcb_mio2972590"` to apply 1 suggestion)
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/ecfr2972580.rs (target/debug/deps/ecfr2972580-534851623397e275)
+
+running 16 tests
+test assert_unwind ... ok
+test double_panic ... ok
+test interrupted_return ... ok
+test missing_dispatch ... ok
+test nested_unwind ... ok
+test dynamic_registration ... ok
+test interrupted_transfer_mutation ... ok
+test coordinated_history ... ok
+test duplicate_dispatch ... ok
+test normal_cleanup_panics ... ok
+test normal ... ok
+test pending_mutation ... ok
+test non_lifo ... ok
+test terminal_mutation ... ok
+test reason_mutation ... ok
+test unsupported ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/ewr2972595.rs (target/debug/deps/ewr2972595-21468d88e97863c6)
+
+running 1 test
+test export_ewr_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/mcb2972587.rs (target/debug/deps/mcb2972587-9834f2527b13ddb0)
+
+running 1 test
+test export_mcb_witnesses ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.24s
+
+     Running tests/mcb_ecfr2972591.rs (target/debug/deps/mcb_ecfr2972591-b5228aa85a213b59)
+
+running 1 test
+test export_cleanup_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/mcb_mio2972590.rs (target/debug/deps/mcb_mio2972590-84c0e51680d805f7)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mio2972579.rs (target/debug/deps/mio2972579-096688b4352b27d3)
+
+running 14 tests
+test edge_multiplicity ... ok
+test collision ... ok
+test multiplicity ... ok
+test alias_copy ... ok
+test coordinated_mutation ... ok
+test argument_identity ... ok
+test alias_mutation ... ok
+test fresh_equal_payload ... ok
+test no_handle_reuse ... ok
+test stale_heap_handle ... ok
+test unsupported ... ok
+test overwrite ... ok
+test root_slots ... ok
+test return_identity ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mit2972596.rs (target/debug/deps/mit2972596-a745a721666c857c)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/plr2972576.rs (target/debug/deps/plr2972576-966fbd39c142ef53)
+
+running 10 tests
+test premature_terminal ... ok
+test bounded_recursion ... ok
+test stutter_rejection ... ok
+test interrupted_return_terminal ... ok
+test unsupported_rejection ... ok
+test budget_rejection ... ok
+test double_panic_terminal ... ok
+test cleanup_progress ... ok
+test countdown_progress ... ok
+test resource_exhaustion ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running tests/prb2972578.rs (target/debug/deps/prb2972578-018d42d6eec65bb0)
+
+running 12 tests
+test coordinated_mutation ... ok
+test stutter ... ok
+test budget ... ok
+test state_mutation ... ok
+test branch_paths ... ok
+test terminal ... ok
+test unsupported ... ok
+test transition_mutation ... ok
+test return_transfer ... ok
+test transfer_mutation ... ok
+test frame_creation ... ok
+test initial_and_scalar ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/rtr2972581.rs (target/debug/deps/rtr2972581-2737a6a11c5eebef)
+
+running 18 tests
+test byte_limit ... ok
+test object_limit_identity ... ok
+test overflow_rejection ... ok
+test fuel_terminator_boundary ... ok
+test duplicate_failure ... ok
+test rejected_edge_update ... ok
+test rejection_then_recovery ... ok
+test pending_mutation ... ok
+test unsupported ... ok
+test missing_failure ... ok
+test zero_objects ... ok
+test false_success ... ok
+test fuel_instruction_boundary ... ok
+test coordinated_position ... ok
+test fuel_empty_loop ... ok
+test premature_failure ... ok
+test trailing_row ... ok
+test wrong_code ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.24s
+
+     Running tests/tcr2972575.rs (target/debug/deps/tcr2972575-ce8c36a965e912f7)
+
+running 10 tests
+test nested_return_transfer ... ok
+test exact_scalar_transfer ... ok
+test destination_slot_mutation ... ok
+test source_frame_mutation ... ok
+test coordinated_transfer_mutation ... ok
+test panic_payload_transfer ... ok
+test interrupted_return_transfer ... ok
+test cleanup_transfer_isolation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
++ for name in mcb mcb-mio mcb-ecfr ewr mit
++ path=mcb-witness.tsv
++ sha256sum /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-witness.tsv
+1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82  /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv
+1ea0c72fe8a68533f05b70b65269a36b9cdfb1d9b6f09187d92d362fde955b82  evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-witness.tsv
++ cmp /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-witness.tsv
++ for name in mcb mcb-mio mcb-ecfr ewr mit
++ path=mcb-mio-witness.tsv
++ sha256sum /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-mio-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-mio-witness.tsv
+6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17  /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-mio-witness.tsv
+6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17  evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-mio-witness.tsv
++ cmp /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-mio-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-mio-witness.tsv
++ for name in mcb mcb-mio mcb-ecfr ewr mit
++ path=mcb-ecfr-witness.tsv
++ sha256sum /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-ecfr-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-ecfr-witness.tsv
+6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98  /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-ecfr-witness.tsv
+6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98  evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-ecfr-witness.tsv
++ cmp /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-ecfr-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mcb-ecfr-witness.tsv
++ for name in mcb mcb-mio mcb-ecfr ewr mit
++ path=ewr-witness.tsv
++ sha256sum /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/ewr-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/ewr-witness.tsv
+6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98  /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/ewr-witness.tsv
+6e625a990adcc83214c84020d7559fd83fcebd573c1937851f3be2d6aa253f98  evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/ewr-witness.tsv
++ cmp /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/ewr-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/ewr-witness.tsv
++ for name in mcb mcb-mio mcb-ecfr ewr mit
++ path=mit-witness.tsv
++ sha256sum /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mit-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mit-witness.tsv
+6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17  /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mit-witness.tsv
+6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17  evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mit-witness.tsv
++ cmp /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mit-witness.tsv evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/mit-witness.tsv
++ for name in mcb ftc fts mcb_mio mcb_ecfr
++ case "$name" in
++ witness=mcb
++ python3 formal/mcb_audit.py /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-review.json
+MCB scoped witness PASS; 300003 rows; 12 sampled steps; 1 compressed run
++ for name in mcb ftc fts mcb_mio mcb_ecfr
++ case "$name" in
++ witness=mcb
++ python3 formal/ftc_audit.py /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/ftc-review.json
+'AIpp.FTC.rowSound' does not depend on any axioms
+'AIpp.FTC.tickSound' does not depend on any axioms
+'AIpp.FTC.rejectSound' does not depend on any axioms
+FTC Lean full trace PASS; 300003 rows
++ for name in mcb ftc fts mcb_mio mcb_ecfr
++ case "$name" in
++ witness=mcb
++ python3 formal/fts_audit.py /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/fts-review.json
+'AIpp.FTS.sound' does not depend on any axioms
+'AIpp.FTS.complete' does not depend on any axioms
+'AIpp.FTS.canonicalLength' does not depend on any axioms
+'AIpp.FTS.lengthSound' does not depend on any axioms
+'AIpp.FTS.runSound' does not depend on any axioms
+FTS full chunk replay PASS; 300003 rows
++ for name in mcb ftc fts mcb_mio mcb_ecfr
++ case "$name" in
++ witness=mcb-mio
++ python3 formal/mcb_mio_audit.py /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-mio-witness.tsv /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb_mio-review.json
+'AIpp.MCBMIO.sound' does not depend on any axioms
+'AIpp.MCBMIO.complete' does not depend on any axioms
+'AIpp.MCBMIO.lengthSound' does not depend on any axioms
+MCB-MIO fixture equality and 12 row mutations PASS
++ for name in mcb ftc fts mcb_mio mcb_ecfr
++ case "$name" in
++ witness=mcb-ecfr
++ python3 formal/mcb_ecfr_audit.py /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-ecfr-witness.tsv /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb_ecfr-review.json
+'AIpp.MCBECFR.dispatchLifo' does not depend on any axioms
+'AIpp.MCBECFR.dispatchPush' does not depend on any axioms
+'AIpp.MCBECFR.completePop' does not depend on any axioms
+'AIpp.MCBECFR.registerFresh' does not depend on any axioms
+MCB-ECFR lifecycle replay PASS
++ python3 formal/ftc_mutations.py /tmp/aipp-mir-69c1ed0/evidence/mir-gate-impact/fresh/mcb-witness.tsv
+missing PASS
+early PASS
+coordinated PASS
+trailing PASS
+exit=0

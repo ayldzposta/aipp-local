@@ -1,0 +1,15 @@
+{
+  "mutations": 12,
+  "production_approval": "BLOCKED",
+  "rows": 18,
+  "sources": {
+    "formal/mcb_mio/MCBMIO.lean": "e6f72021e7a05df3aa300b4221815fb860255b3457d71642e058bdad3a9b7139",
+    "formal/mcb_mio_audit.py": "6ad650bc8df071edcfc6c3d607f80ee804bbd532ed1ab6b0d3c29c35dfc25d97",
+    "src/heap.rs": "ecebe6c1b55619132c8026cdebc304cc6fa6dcb2658f3ca23a83d435dfc9b61b",
+    "src/mir.rs": "ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9",
+    "tests/mcb_mio2972590.rs": "391a2bf4cd58072d68bd142da387fb3eeaf3c790550158de10c30509286f7121",
+    "tests/mio2972579.rs": "50affc9832fae348a21433e8eaa8645fb3f1a4e66cdd62e4c880097892a98a5e"
+  },
+  "universal_correspondence": "OPEN",
+  "witness_sha256": "6ea08b1eb49950f462408e7866ea988820ae621e0d1dc79c10d472baa14ccb17"
+}

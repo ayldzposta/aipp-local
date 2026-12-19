@@ -1,0 +1,59 @@
+line	scope	module	parent_exit	candidate_exit	candidate_diagnostic
+43	baseline	conformance/vih.py	0	1	ValueError: source src/mir.rs
+44	assessment	conformance/ecr12_assessment.py	0	1	ValueError: source src/mir.rs
+45	assessment	conformance/fcr2_assessment.py	0	1	ValueError: source drift src/mir.rs
+46	assessment	conformance/ecr11_assessment.py	0	1	ValueError: source src/mir.rs
+49	baseline	formal/kdg2_audit.py	0	1	ValueError: source drift src/mir.rs
+50	baseline	formal/kdg3_audit.py	0	1	ValueError: source drift src/mir.rs
+51	baseline	formal/fnr3_audit.py	0	1	ValueError: source drift src/mir.rs
+52	baseline	formal/fnr2_audit.py	0	1	ValueError: source drift src/mir.rs
+55	assessment	conformance/ecr10_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+57	assessment	conformance/mcb_ecfr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+59	assessment	conformance/mcb_mio_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+61	assessment	conformance/fts_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+63	assessment	conformance/ftc_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+65	assessment	conformance/mcb_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+67	assessment	conformance/ecr9_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+69	assessment	conformance/fcr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+71	assessment	conformance/fnr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+73	baseline	formal/fnr_audit.py	0	0	-
+74	assessment	conformance/kdg_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+77	assessment	conformance/ecr8_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+79	assessment	conformance/rtr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+82	assessment	conformance/ecfr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+85	assessment	conformance/mio_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+88	assessment	conformance/prb_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+91	assessment	conformance/ecr7_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+93	assessment	conformance/plr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+96	assessment	conformance/tcr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+99	assessment	conformance/afr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+102	assessment	conformance/ilc_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+105	assessment	conformance/uro_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+108	assessment	conformance/cpr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+111	assessment	conformance/ecr6_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+113	assessment	conformance/flp_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+116	assessment	conformance/elc_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+119	assessment	conformance/hac_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+122	assessment	conformance/ira_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+127	assessment	conformance/ctr_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+131	assessment	conformance/ecr5_assessment.py	0	1	ValueError: baseline drift src/mir.rs
+134	assessment	conformance/ecr4_assessment.py	0	0	-
+175	baseline	formal/ewr_audit.py	0	1	ValueError: source drift src/mir.rs
+178	baseline	formal/mit_audit.py	0	1	ValueError: source drift src/mir.rs
+181	baseline	formal/mlr_audit.py	0	1	ValueError: drift src/mir.rs
+183	baseline	formal/lcp98_audit.py	0	1	ValueError: drift src/mir.rs
+185	baseline	formal/lip99_audit.py	0	1	ValueError: drift src/mir.rs
+188	baseline	formal/lrc_audit.py	0	1	ValueError: source drift src/mir.rs
+189	baseline	formal/mlc_audit.py	0	1	ValueError: source drift src/mir.rs
+190	baseline	formal/gld_audit.py	0	1	ValueError: source drift src/mir.rs
+191	baseline	formal/dcp_audit.py	0	1	ValueError: source drift src/mir.rs
+192	baseline	formal/idg_audit.py	0	1	ValueError: source drift src/mir.rs
+193	baseline	formal/dge_audit.py	0	1	ValueError: source drift src/mir.rs
+194	baseline	formal/csg_audit.py	0	1	ValueError: source drift src/mir.rs
+195	baseline	formal/cru_audit.py	0	1	ValueError: source drift src/mir.rs
+196	baseline	formal/cre_audit.py	0	1	ValueError: source drift src/mir.rs
+202	baseline	formal/crc_audit.py	0	1	ValueError: source drift src/mir.rs
+207	baseline	formal/urc_audit.py	0	1	ValueError: source drift src/mir.rs
+214	baseline	formal/udc_audit.py	0	1	ValueError: source drift src/mir.rs
+218	baseline	formal/prc2_extended_audit.py	0	1	ValueError: source drift src/mir.rs
+223	baseline	formal/prp_extended_audit.py	0	1	ValueError: source drift src/mir.rs

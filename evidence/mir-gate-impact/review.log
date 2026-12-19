@@ -1,0 +1,37 @@
+historical checks parent=58/58 candidate=2/58 MIR failures=56 shared ECR5 failures=29
+MIR outside Lower::stmt change identical, parent line 69 vs candidate lines 69-70
+archives binding prior MIR 55 4654c4449ba9e3f0eafd3320c26705f069fae195ca9b9b419a6307cc9abcf196
+candidate MIR ba13571b250a9a87387927c599f0cc8c5a2ba2163e09672eb3dbcfe9663b52e9
+mcb only src/mir.rs digest changed 300003 rows
+ftc only src/mir.rs digest changed 300003 rows
+fts only src/mir.rs digest changed 300003 rows
+mcb_mio only src/mir.rs digest changed 18 rows
+mcb_ecfr only src/mir.rs digest changed 31 rows
+nonunique anchor references=16
+affected partial references 24 of 43
+theorem	anchor	occurrences	test
+AIpp.RTR.conservation	fn execute	1	tests/rtr2972581.rs
+AIpp.RTR.rejectBudget	fn run_exceptional_trace	1	tests/rtr2972581.rs
+AIpp.PLR.historyRank	fn run_exceptional_trace	1	tests/plr2972576.rs
+AIpp.PRB.simulation	fn run_exceptional_trace	1	tests/prb2972578.rs
+AIpp.MIO.copyIdentity	fn execute	1	tests/mio2972579.rs
+AIpp.ECFR.lifo	fn execute	1	tests/ecfr2972580.rs
+AIpp.ECFR.abortWitness	fn execute	1	tests/ecfr2972580.rs
+AIpp.TCR.interruptedNoCommit	fn execute	1	tests/tcr2972575.rs
+AIpp.EWR.stepPreserve	lifecycle_events	20	tests/ewr2972595.rs
+AIpp.EWR.runPreserve	lifecycle_events	20	tests/ewr2972595.rs
+AIpp.EWR.terminalAccounting	lifecycle_events	20	tests/ewr2972595.rs
+AIpp.EWR.dispatchLifo	lifecycle_events	20	tests/ewr2972595.rs
+AIpp.EWR.registrationFresh	lifecycle_events	20	tests/ewr2972595.rs
+AIpp.MIT.stepPreserve	frame_handles	9	tests/mit2972596.rs
+AIpp.MIT.runPreserve	frame_handles	9	tests/mit2972596.rs
+AIpp.MIT.allocationFresh	frame_handles	9	tests/mit2972596.rs
+AIpp.FTC.rowSound	fuel.checked_sub(1)	4	tests/mcb2972587.rs
+AIpp.FTC.tickSound	fuel.checked_sub(1)	4	tests/mcb2972587.rs
+AIpp.FTC.rejectSound	fuel.checked_sub(1)	4	tests/mcb2972587.rs
+AIpp.FTS.sound	fuel.checked_sub(1)	4	tests/mcb2972587.rs
+AIpp.FTS.complete	fuel.checked_sub(1)	4	tests/mcb2972587.rs
+AIpp.FTS.canonicalLength	fuel.checked_sub(1)	4	tests/mcb2972587.rs
+AIpp.FTS.lengthSound	fuel.checked_sub(1)	4	tests/mcb2972587.rs
+AIpp.FTS.runSound	fuel.checked_sub(1)	4	tests/mcb2972587.rs
+exit=0

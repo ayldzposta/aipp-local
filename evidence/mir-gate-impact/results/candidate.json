@@ -1,0 +1,806 @@
+{
+  "conformance/vih.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "conformance",
+      "vih"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/vih.py\", line 20, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'} and hashlib.sha256((ROOT/n).read_bytes()).hexdigest()!=h: raise ValueError('source '+n)\n                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: source src/mir.rs\n",
+    "gate_line": 43,
+    "scope": "baseline"
+  },
+  "conformance/ecr12_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr12_assessment.py",
+      "../candidate-ecr12_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr12_assessment.py\", line 67, in <module>\n    if __name__=='__main__':run(*sys.argv[1:])\n                            ^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr12_assessment.py\", line 64, in run\n    result=review(archive())\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr12_assessment.py\", line 24, in review\n    if n not in EXCEPT:require(H((ROOT/n).read_bytes())==h,'source '+n)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr12_assessment.py\", line 11, in require\n    if not x: raise ValueError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^\nValueError: source src/mir.rs\n",
+    "gate_line": 44,
+    "scope": "assessment"
+  },
+  "conformance/fcr2_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/fcr2_assessment.py",
+      "../candidate-fcr2_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr2_assessment.py\", line 42, in <module>\n    if __name__=='__main__': run(sys.argv[1])\n                             ^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr2_assessment.py\", line 41, in run\n    r=review(baseline(),mappings()); Path(out).write_text(json.dumps(r,sort_keys=True,indent=2)+'\\n'); print('FCR2 scoped review PASS; 227 inventoried; 43 partial mappings; 184 unreviewed; mechanized linkage OPEN')\n             ^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr2_assessment.py\", line 21, in baseline\n    if n not in EXCEPT: require(H((ROOT/n).read_bytes())==h,'source drift '+n)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr2_assessment.py\", line 9, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 45,
+    "scope": "assessment"
+  },
+  "conformance/ecr11_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr11_assessment.py",
+      "../candidate-ecr11_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr11_assessment.py\", line 56, in <module>\n    if __name__=='__main__':run(*sys.argv[1:])\n                            ^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr11_assessment.py\", line 53, in run\n    result=review(archive())\n           ^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr11_assessment.py\", line 24, in review\n    if n not in EXCEPT:require(H((ROOT/n).read_bytes())==h,'source '+n)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr11_assessment.py\", line 11, in require\n    if not x: raise ValueError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^\nValueError: source src/mir.rs\n",
+    "gate_line": 46,
+    "scope": "assessment"
+  },
+  "formal/kdg2_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "kdg2_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/kdg2_audit.py\", line 20, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}: k.require(k.sha((ROOT.parent/n).read_bytes())==h,'source drift '+n)\n                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/kdg_audit.py\", line 8, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 49,
+    "scope": "baseline"
+  },
+  "formal/kdg3_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "kdg3_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/kdg3_audit.py\", line 20, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}: k.require(k.sha((ROOT.parent/n).read_bytes())==h,'source drift '+n)\n                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/kdg_audit.py\", line 8, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 50,
+    "scope": "baseline"
+  },
+  "formal/fnr3_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "fnr3_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/fnr3_audit.py\", line 26, in baseline\n    if n not in f2.EXCEPT: k.require(k.sha((ROOT.parent/n).read_bytes())==h,'source drift '+n)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/kdg_audit.py\", line 8, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 51,
+    "scope": "baseline"
+  },
+  "formal/fnr2_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "fnr2_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/fnr2_audit.py\", line 18, in baseline\n    if n not in EXCEPT: k.require(k.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/kdg_audit.py\", line 8, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 52,
+    "scope": "baseline"
+  },
+  "conformance/ecr10_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr10_assessment.py",
+      "../candidate-ecr10_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr10_assessment.py\", line 58, in <module>\n    if __name__=='__main__': run(sys.argv[1] if len(sys.argv)>1 else None)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr10_assessment.py\", line 30, in run\n    prev.run(); f=archive(); load=lambda n:json.loads(f[n]); local=lambda n:json.loads((ROOT/'conformance'/n).read_text()); m=local('ECR10_2972592.json'); scope(m)\n    ^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_ecfr_assessment.py\", line 5, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_mio_assessment.py\", line 5, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fts_assessment.py\", line 8, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ftc_assessment.py\", line 7, in run\n    m.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_assessment.py\", line 7, in run\n    e.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr9_assessment.py\", line 40, in run\n    f.run(); files=archive(); load=lambda n:json.loads(files[n]); local=lambda n:json.loads((ROOT/'conformance'/n).read_text())\n    ^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 43, in run\n    previous.run(); fnr,m=load(); result=review(fnr,m)\n    ^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 55,
+    "scope": "assessment"
+  },
+  "conformance/mcb_ecfr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/mcb_ecfr_assessment.py",
+      "../candidate-mcb_ecfr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_ecfr_assessment.py\", line 21, in <module>\n    if __name__=='__main__':run()\n                            ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_ecfr_assessment.py\", line 5, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_mio_assessment.py\", line 5, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fts_assessment.py\", line 8, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ftc_assessment.py\", line 7, in run\n    m.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_assessment.py\", line 7, in run\n    e.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr9_assessment.py\", line 40, in run\n    f.run(); files=archive(); load=lambda n:json.loads(files[n]); local=lambda n:json.loads((ROOT/'conformance'/n).read_text())\n    ^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 43, in run\n    previous.run(); fnr,m=load(); result=review(fnr,m)\n    ^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 57,
+    "scope": "assessment"
+  },
+  "conformance/mcb_mio_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/mcb_mio_assessment.py",
+      "../candidate-mcb_mio_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_mio_assessment.py\", line 21, in <module>\n    if __name__=='__main__':run()\n                            ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_mio_assessment.py\", line 5, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fts_assessment.py\", line 8, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ftc_assessment.py\", line 7, in run\n    m.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_assessment.py\", line 7, in run\n    e.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr9_assessment.py\", line 40, in run\n    f.run(); files=archive(); load=lambda n:json.loads(files[n]); local=lambda n:json.loads((ROOT/'conformance'/n).read_text())\n    ^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 43, in run\n    previous.run(); fnr,m=load(); result=review(fnr,m)\n    ^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 59,
+    "scope": "assessment"
+  },
+  "conformance/fts_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/fts_assessment.py",
+      "../candidate-fts_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fts_assessment.py\", line 25, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fts_assessment.py\", line 8, in run\n    prev.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ftc_assessment.py\", line 7, in run\n    m.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_assessment.py\", line 7, in run\n    e.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr9_assessment.py\", line 40, in run\n    f.run(); files=archive(); load=lambda n:json.loads(files[n]); local=lambda n:json.loads((ROOT/'conformance'/n).read_text())\n    ^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 43, in run\n    previous.run(); fnr,m=load(); result=review(fnr,m)\n    ^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 61,
+    "scope": "assessment"
+  },
+  "conformance/ftc_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ftc_assessment.py",
+      "../candidate-ftc_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ftc_assessment.py\", line 24, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ftc_assessment.py\", line 7, in run\n    m.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_assessment.py\", line 7, in run\n    e.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr9_assessment.py\", line 40, in run\n    f.run(); files=archive(); load=lambda n:json.loads(files[n]); local=lambda n:json.loads((ROOT/'conformance'/n).read_text())\n    ^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 43, in run\n    previous.run(); fnr,m=load(); result=review(fnr,m)\n    ^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 63,
+    "scope": "assessment"
+  },
+  "conformance/mcb_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/mcb_assessment.py",
+      "../candidate-mcb_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_assessment.py\", line 26, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mcb_assessment.py\", line 7, in run\n    e.run()\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr9_assessment.py\", line 40, in run\n    f.run(); files=archive(); load=lambda n:json.loads(files[n]); local=lambda n:json.loads((ROOT/'conformance'/n).read_text())\n    ^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 43, in run\n    previous.run(); fnr,m=load(); result=review(fnr,m)\n    ^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 65,
+    "scope": "assessment"
+  },
+  "conformance/ecr9_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr9_assessment.py",
+      "../candidate-ecr9_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr9_assessment.py\", line 64, in <module>\n    if __name__=='__main__': run(sys.argv[1] if len(sys.argv)>1 else None)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr9_assessment.py\", line 40, in run\n    f.run(); files=archive(); load=lambda n:json.loads(files[n]); local=lambda n:json.loads((ROOT/'conformance'/n).read_text())\n    ^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 43, in run\n    previous.run(); fnr,m=load(); result=review(fnr,m)\n    ^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 67,
+    "scope": "assessment"
+  },
+  "conformance/fcr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/fcr_assessment.py",
+      "../candidate-fcr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 46, in <module>\n    if __name__=='__main__': run(sys.argv[1] if len(sys.argv)>1 else None)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fcr_assessment.py\", line 43, in run\n    previous.run(); fnr,m=load(); result=review(fnr,m)\n    ^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 69,
+    "scope": "assessment"
+  },
+  "conformance/fnr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/fnr_assessment.py",
+      "../candidate-fnr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 13, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/fnr_assessment.py\", line 6, in run\n    k.run(ROOT); a=json.loads((ROOT/'conformance/KDG_FIX1_ACCEPTANCE_2972583.json').read_text()); m=json.loads((ROOT/'conformance/FNR_2972584.json').read_text()); k.require(m['production_approval']=='BLOCKED' and m['gaps_closed']==m['production_po_closed']==m['normative_promotion']==0 and m['independent_approval'] is False,'scope')\n    ^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 71,
+    "scope": "assessment"
+  },
+  "formal/fnr_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "fnr_audit"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "gate_line": 73,
+    "scope": "baseline"
+  },
+  "conformance/kdg_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/kdg_assessment.py",
+      "../candidate-kdg_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 24, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/kdg_assessment.py\", line 8, in run\n    ecr8_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 74,
+    "scope": "assessment"
+  },
+  "conformance/ecr8_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr8_assessment.py",
+      "../candidate-ecr8_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 64, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr8_assessment.py\", line 20, in run\n    rtr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 77,
+    "scope": "assessment"
+  },
+  "conformance/rtr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/rtr_assessment.py",
+      "../candidate-rtr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 57, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/rtr_assessment.py\", line 19, in run\n    ecfr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 79,
+    "scope": "assessment"
+  },
+  "conformance/ecfr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecfr_assessment.py",
+      "../candidate-ecfr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 53, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecfr_assessment.py\", line 18, in run\n    mio_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 82,
+    "scope": "assessment"
+  },
+  "conformance/mio_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/mio_assessment.py",
+      "../candidate-mio_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 49, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/mio_assessment.py\", line 17, in run\n    prb_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 85,
+    "scope": "assessment"
+  },
+  "conformance/prb_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/prb_assessment.py",
+      "../candidate-prb_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 43, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/prb_assessment.py\", line 16, in run\n    ecr7_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 88,
+    "scope": "assessment"
+  },
+  "conformance/ecr7_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr7_assessment.py",
+      "../candidate-ecr7_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 57, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr7_assessment.py\", line 30, in run\n    plr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 91,
+    "scope": "assessment"
+  },
+  "conformance/plr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/plr_assessment.py",
+      "../candidate-plr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 46, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/plr_assessment.py\", line 11, in run\n    tcr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 93,
+    "scope": "assessment"
+  },
+  "conformance/tcr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/tcr_assessment.py",
+      "../candidate-tcr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 46, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/tcr_assessment.py\", line 11, in run\n    afr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 96,
+    "scope": "assessment"
+  },
+  "conformance/afr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/afr_assessment.py",
+      "../candidate-afr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 47, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/afr_assessment.py\", line 11, in run\n    ilc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 99,
+    "scope": "assessment"
+  },
+  "conformance/ilc_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ilc_assessment.py",
+      "../candidate-ilc_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 46, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ilc_assessment.py\", line 11, in run\n    uro_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 102,
+    "scope": "assessment"
+  },
+  "conformance/uro_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/uro_assessment.py",
+      "../candidate-uro_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 45, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/uro_assessment.py\", line 11, in run\n    cpr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 105,
+    "scope": "assessment"
+  },
+  "conformance/cpr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/cpr_assessment.py",
+      "../candidate-cpr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 32, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/cpr_assessment.py\", line 7, in run\n    e.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 108,
+    "scope": "assessment"
+  },
+  "conformance/ecr6_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr6_assessment.py",
+      "../candidate-ecr6_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 64, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr6_assessment.py\", line 37, in run\n    flp_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 111,
+    "scope": "assessment"
+  },
+  "conformance/flp_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/flp_assessment.py",
+      "../candidate-flp_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 33, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/flp_assessment.py\", line 12, in run\n    elc_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 113,
+    "scope": "assessment"
+  },
+  "conformance/elc_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/elc_assessment.py",
+      "../candidate-elc_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 33, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/elc_assessment.py\", line 12, in run\n    hac_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 116,
+    "scope": "assessment"
+  },
+  "conformance/hac_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/hac_assessment.py",
+      "../candidate-hac_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 31, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/hac_assessment.py\", line 12, in run\n    ira_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 119,
+    "scope": "assessment"
+  },
+  "conformance/ira_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ira_assessment.py",
+      "../candidate-ira_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 34, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ira_assessment.py\", line 12, in run\n    ctr_assessment.run(root)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 122,
+    "scope": "assessment"
+  },
+  "conformance/ctr_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ctr_assessment.py",
+      "../candidate-ctr_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 34, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ctr_assessment.py\", line 9, in run\n    old=ecr5_assessment.run(root)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 127,
+    "scope": "assessment"
+  },
+  "conformance/ecr5_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr5_assessment.py",
+      "../candidate-ecr5_assessment.json"
+    ],
+    "exit": 1,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 58, in <module>\n    if __name__=='__main__': run()\n                             ^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 40, in run\n    require(H((root/n).read_bytes())==h,'baseline drift '+n)\n  File \"/tmp/mir-impact-_apwxall/candidate/conformance/ecr5_assessment.py\", line 7, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: baseline drift src/mir.rs\n",
+    "gate_line": 131,
+    "scope": "assessment"
+  },
+  "conformance/ecr4_assessment.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "conformance/ecr4_assessment.py",
+      "../candidate-ecr4_assessment.json"
+    ],
+    "exit": 0,
+    "stdout": "ECR4 review integrity PASS; archives=55; gaps closed=0/12; ECF OPEN\n",
+    "stderr": "",
+    "gate_line": 134,
+    "scope": "assessment"
+  },
+  "formal/ewr_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "ewr_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/ewr_audit.py\", line 20, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:require(sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/ewr_audit.py\", line 9, in require\n    if not b: raise ValueError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 175,
+    "scope": "baseline"
+  },
+  "formal/mit_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "mit_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mit_audit.py\", line 18, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:require(sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mit_audit.py\", line 8, in require\n    if not b:raise ValueError(msg)\n             ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 178,
+    "scope": "baseline"
+  },
+  "formal/mlr_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "mlr_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mlr_audit.py\", line 17, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:require(sha((ROOT/n).read_bytes())==h,'drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mlr_audit.py\", line 7, in require\n    if not ok:raise ValueError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^\nValueError: drift src/mir.rs\n",
+    "gate_line": 181,
+    "scope": "baseline"
+  },
+  "formal/lcp98_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "lcp98_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/lcp98_audit.py\", line 15, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:m.require(m.sha((ROOT/n).read_bytes())==h,'drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mlr_audit.py\", line 7, in require\n    if not ok:raise ValueError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^\nValueError: drift src/mir.rs\n",
+    "gate_line": 183,
+    "scope": "baseline"
+  },
+  "formal/lip99_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "lip99_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/lip99_audit.py\", line 15, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:m.require(m.sha((ROOT/n).read_bytes())==h,'drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mlr_audit.py\", line 7, in require\n    if not ok:raise ValueError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^\nValueError: drift src/mir.rs\n",
+    "gate_line": 185,
+    "scope": "baseline"
+  },
+  "formal/lrc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "lrc_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/lrc_audit.py\", line 19, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:m.require(m.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mlr_audit.py\", line 7, in require\n    if not ok:raise ValueError(msg)\n              ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 188,
+    "scope": "baseline"
+  },
+  "formal/mlc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "mlc_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mlc_audit.py\", line 20, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:require(sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/mlc_audit.py\", line 9, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 189,
+    "scope": "baseline"
+  },
+  "formal/gld_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "gld_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/gld_audit.py\", line 19, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:require(sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/gld_audit.py\", line 8, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 190,
+    "scope": "baseline"
+  },
+  "formal/dcp_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "dcp_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/dcp_audit.py\", line 19, in baseline\n    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'}:require(sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/dcp_audit.py\", line 8, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 191,
+    "scope": "baseline"
+  },
+  "formal/idg_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "idg_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/idg_audit.py\", line 22, in baseline\n    if n not in EXCEPT: require(sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/idg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 192,
+    "scope": "baseline"
+  },
+  "formal/dge_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "dge_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/dge_audit.py\", line 22, in baseline\n    if n not in EXCEPT: require(sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/dge_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 193,
+    "scope": "baseline"
+  },
+  "formal/csg_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "csg_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 22, in baseline\n    if n not in EXCEPT: require(sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 194,
+    "scope": "baseline"
+  },
+  "formal/cru_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "cru_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/cru_audit.py\", line 19, in baseline\n    if n not in csg.EXCEPT: csg.require(csg.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 195,
+    "scope": "baseline"
+  },
+  "formal/cre_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "cre_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/cre_audit.py\", line 20, in baseline\n    if n not in csg.EXCEPT: csg.require(csg.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 196,
+    "scope": "baseline"
+  },
+  "formal/crc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "crc_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/crc_audit.py\", line 20, in baseline\n    if n not in csg.EXCEPT: csg.require(csg.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 202,
+    "scope": "baseline"
+  },
+  "formal/urc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "urc_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/urc_audit.py\", line 20, in baseline\n    if n not in csg.EXCEPT: csg.require(csg.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 207,
+    "scope": "baseline"
+  },
+  "formal/udc_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "udc_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/udc_audit.py\", line 18, in baseline\n    if n not in csg.EXCEPT: csg.require(csg.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 214,
+    "scope": "baseline"
+  },
+  "formal/prc2_extended_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "prc2_extended_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/prc2_extended_audit.py\", line 18, in baseline\n    if n not in c.EXCEPT: c.require(c.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 218,
+    "scope": "baseline"
+  },
+  "formal/prp_extended_audit.py": {
+    "command": [
+      "/usr/bin/python3",
+      "-B",
+      "-c",
+      "import importlib,sys; sys.path.insert(0,sys.argv[1]); importlib.import_module(sys.argv[2]).baseline()",
+      "formal",
+      "prp_extended_audit"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/prp_extended_audit.py\", line 34, in baseline\n    if n not in c.EXCEPT:c.require(c.sha((ROOT/n).read_bytes())==h,'source drift '+n)\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/mir-impact-_apwxall/candidate/formal/csg_audit.py\", line 11, in require\n    if not ok: raise ValueError(msg)\n               ^^^^^^^^^^^^^^^^^^^^^\nValueError: source drift src/mir.rs\n",
+    "gate_line": 223,
+    "scope": "baseline"
+  }
+}
