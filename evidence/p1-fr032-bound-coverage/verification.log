@@ -1,0 +1,92 @@
++ export RUSTUP_TOOLCHAIN=1.75.0 PYTHONDONTWRITEBYTECODE=1
++ RUSTUP_TOOLCHAIN=1.75.0
++ PYTHONDONTWRITEBYTECODE=1
++ git rev-parse HEAD
+30048cd88d3a0a4509219f7a065ccd3c9eb0b3de
++ rustc -V
+rustc 1.75.0 (82e1608df 2023-12-21)
++ cargo -V
+cargo 1.75.0 (1d8b05cdd 2023-11-20)
++ python3 -V
+Python 3.12.3
++ cargo build --locked --offline --bin aiplus
+    Finished dev [unoptimized + debuginfo] target(s) in 0.00s
++ python3 -u evidence/p1-fr032-bound-coverage/replay.py target/debug/aiplus evidence/p1-full-gate.fMvNkx7g/aiplus-evidence-29725119/gate
+binding 01ec04299c035b7dab227dd4517ef6b2816da0173a3c1ede8891076ae23c8691 exit 2
+binary_sha256 1574844d5e33bec41402d347b93879a73e6fc685a5f0eb69a381f1d346cb9f2d
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/frc_decimal_add.aipp
+exit=0 stdout=b'3.5\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/frc_decimal_add.aipp
+exit=0 stdout=b'3.5\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/decimal_zero.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..21: RUN002: decimal overflow or division by zero\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/decimal_zero.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..21: RUN002: decimal overflow or division by zero\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/mixed-add.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/mixed-add.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..24: SEM003: operand types differ\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/finite-addition-limit.aipp
+exit=0 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/finite-addition-limit.aipp
+exit=0 stdout=b'9999999999999999999999999999999999e6111\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/finite-division.aipp
+exit=0 stdout=b'1.5\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/finite-division.aipp
+exit=0 stdout=b'1.5\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/zero-at-subnormal.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..29: RUN002: decimal overflow or division by zero\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/zero-at-subnormal.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..29: RUN002: decimal overflow or division by zero\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/nonzero-at-subnormal.aipp
+exit=0 stdout=b'1\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/nonzero-at-subnormal.aipp
+exit=0 stdout=b'1\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/decimal_round.aipp
+exit=0 stdout=b'0.3333333333333333333333333333333333\n0.6666666666666666666666666666666667\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/decimal_round.aipp
+exit=0 stdout=b'0.3333333333333333333333333333333333\n0.6666666666666666666666666666666667\n' stderr=b''
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/upper-tie.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..67: RUN002: decimal overflow or division by zero\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/upper-tie.aipp
+exit=1 stdout=b'' stderr=b'<source>:16..67: RUN002: decimal overflow or division by zero\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run /tmp/tmp77kl4f4y/panic-cleanup.aipp
+exit=1 stdout=b'8\n7\n' stderr=b'<source>:48..53: RUN002: decimal overflow or division by zero\n'
++ /tmp/aipp-p1-2907918/target/debug/aiplus run-mir /tmp/tmp77kl4f4y/panic-cleanup.aipp
+exit=1 stdout=b'8\n7\n' stderr=b'<source>:48..53: RUN002: decimal overflow or division by zero\n'
+FR-032-A {'positive': ['differential:decimal_round:run', 'differential:decimal_round:run-mir', 'differential:frc_decimal_add:run', 'differential:frc_decimal_add:run-mir'], 'negative': ['trial:mixed-add:run', 'trial:mixed-add:run-mir'], 'boundary': ['trial:finite-addition-limit:run', 'trial:finite-addition-limit:run-mir', 'trial:upper-tie:run', 'trial:upper-tie:run-mir']} unsigned=PARTIAL controls= 20
+FR-032-B {'positive': ['trial:finite-division:run', 'trial:finite-division:run-mir'], 'negative': ['differential:decimal_zero:run', 'differential:decimal_zero:run-mir'], 'boundary': ['trial:zero-at-subnormal:run', 'trial:zero-at-subnormal:run-mir', 'trial:nonzero-at-subnormal:run', 'trial:nonzero-at-subnormal:run-mir']} unsigned=PARTIAL controls= 16
++ cargo test --locked --offline --test decimal --test numeric
+    Finished test [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/decimal.rs (target/debug/deps/decimal-88ed4c4c233417ba)
+
+running 14 tests
+test boundary_carry ... ok
+test exponent_bounds ... ok
+test negative_subnormal_tie ... ok
+test exponent_literal ... ok
+test exact_add ... ok
+test division ... ok
+test ties_even ... ok
+test multiply ... ok
+test subnormal ... ok
+test wide_intermediate ... ok
+test zero_rejected ... ok
+test nonterminating_rounded ... ok
+test wide_alignment ... ok
+test reference_corpus ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/numeric.rs (target/debug/deps/numeric-8bce6c18148cb645)
+
+running 5 tests
+test byte_overflow ... ok
+test byte ... ok
+test float32 ... ok
+test ieee_zero ... ok
+test float64 ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+verification_exit=0
