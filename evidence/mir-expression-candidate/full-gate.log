@@ -1,0 +1,12 @@
+Version preflight: 0.1.29-rc.7.2.5.119
+VIH free bytes: 126038564864
+VIH free bytes: 126022045696
+Traceback (most recent call last):
+  File "/tmp/aipp-mir-69c1ed0/conformance/vih.py", line 42, in <module>
+    if cmd=='baseline': baseline()
+                        ^^^^^^^^^^
+  File "/tmp/aipp-mir-69c1ed0/conformance/vih.py", line 20, in baseline
+    if n not in {'Cargo.toml','Cargo.lock','conformance/source_inventory.py'} and hashlib.sha256((ROOT/n).read_bytes()).hexdigest()!=h: raise ValueError('source '+n)
+                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: source src/mir.rs
+exit=1

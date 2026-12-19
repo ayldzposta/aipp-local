@@ -1,0 +1,15 @@
++ cargo test --locked --offline --features experimental-all-dead --test mir_expression_statements
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-mir-69c1ed0)
+    Finished test [unoptimized + debuginfo] target(s) in 14.29s
+     Running tests/mir_expression_statements.rs (target/debug/deps/mir_expression_statements-b5dfbbd62b3644b0)
+
+running 5 tests
+test unsupported_expression_remains_rejected ... ok
+test discard_without_binding_copy ... ok
+test preserve_traps_and_cleanup ... ok
+test evaluate_once_only_on_taken_paths ... ok
+test discarded_list_dies_while_cleanup_root_survives ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+exit=0

@@ -1,0 +1,5 @@
+default exit=0
+arena exit=0
+reserve exit=0
+all_dead exit=0
+combined exit=0

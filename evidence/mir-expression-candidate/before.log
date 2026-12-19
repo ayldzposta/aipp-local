@@ -1,0 +1,41 @@
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-mir-69c1ed0)
+    Finished test [unoptimized + debuginfo] target(s) in 13.77s
+     Running tests/mir_expression_statements.rs (target/debug/deps/mir_expression_statements-f0f1862a13e7dec1)
+
+running 5 tests
+test unsupported_expression_remains_rejected ... ok
+test preserve_traps_and_cleanup ... FAILED
+test discard_without_binding_copy ... FAILED
+test evaluate_once_only_on_taken_paths ... FAILED
+test discarded_list_dies_while_cleanup_root_survives ... FAILED
+
+failures:
+
+---- preserve_traps_and_cleanup stdout ----
+thread 'preserve_traps_and_cleanup' panicked at tests/mir_expression_statements.rs:17:49:
+called `Result::unwrap()` on an `Err` value: Diagnostic { code: "MIR001", start: 0, end: 0, message: "unsupported MIR construct" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- discard_without_binding_copy stdout ----
+thread 'discard_without_binding_copy' panicked at tests/mir_expression_statements.rs:17:49:
+called `Result::unwrap()` on an `Err` value: Diagnostic { code: "MIR001", start: 0, end: 0, message: "unsupported MIR construct" }
+
+---- evaluate_once_only_on_taken_paths stdout ----
+thread 'evaluate_once_only_on_taken_paths' panicked at tests/mir_expression_statements.rs:17:49:
+called `Result::unwrap()` on an `Err` value: Diagnostic { code: "MIR001", start: 0, end: 0, message: "unsupported MIR construct" }
+
+---- discarded_list_dies_while_cleanup_root_survives stdout ----
+thread 'discarded_list_dies_while_cleanup_root_survives' panicked at tests/mir_expression_statements.rs:17:49:
+called `Result::unwrap()` on an `Err` value: Diagnostic { code: "MIR001", start: 0, end: 0, message: "unsupported MIR construct" }
+
+
+failures:
+    discard_without_binding_copy
+    discarded_list_dies_while_cleanup_root_survives
+    evaluate_once_only_on_taken_paths
+    preserve_traps_and_cleanup
+
+test result: FAILED. 1 passed; 4 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `--test mir_expression_statements`
+exit=101

@@ -4,7 +4,8 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `assessment/29725120-p1` |
+| Active branch | `fix/mir-expression-statements` from P1 `69c1ed0` |
+| Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | P1 assessment of R1 applicability, API contracts, ADRs and proof, safety and performance scope |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
 | P1 technical dossier | Independently ACCEPTED_SCOPED for dossier commit `ab38ae1`, recorded at `9323bec` |
@@ -32,7 +33,16 @@ The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topi
 | QG-11, QG-15 and R1-SCOPE | P1 dossier records the [twelve ADR decision inputs](evidence/p1-adr-decision-inputs/README.md), the [QG-11 binding assessment](evidence/p1-qg11-adr-binding/README.md), a [PERF threshold reproduction](evidence/p1-perf-threshold-exactness/README.md), and bounded language, proof, safety and performance assessments. The [QG-15 oracle probes](evidence/p1-qg15-atomic-oracles/README.md) separate LF/CRLF AST equivalence, rejection, cycle retention and reclaim. The [SYN-003 replay](evidence/p1-syn003-evaluation-order/README.md) records twelve evaluation-order observations. The [Optional and Result replay](evidence/p1-option-result-oracles/README.md) supplies twelve TYP-004 and ERR-001 observations. The [TYP-006 replay](evidence/p1-typ006-list-range/README.md) records matching index behavior and a separate MIR iteration boundary. The [TYP-005 replay](evidence/p1-typ005-integer-boundaries/README.md) records checked integer agreement and a contextual Byte MIR discrepancy. | Review the applicable ADRs, clause allocations and prospective PERF criteria. |
 | P2 | The [narrow scope decision draft](docs/P2_NARROW_SCOPE_DECISION.md) proposes normal scalar calls and returns as the first feasibility checkpoint. The [call-depth replay](evidence/p1-scalar-call-depth-boundary/README.md) records the refusal and diagnostic span difference for later scope review. | Technical review, owner scope disposition and separate P2 start authorization. |
 
-## Recovery actions
+## Local MIR candidate
+
+[Candidate evidence](evidence/mir-expression-candidate/README.md) records 785 passing Rust tests per configuration across all five builds, 298 functional checks, 78 matching CLI observations and 45 matching parser observations. The candidate atomic gate validated 853 sources and remains APPROVAL BLOCKED at exit 2. CTR Fix1 and freeze verification passed. The 12 original discrepancies and three parser parity failures no longer reproduce on the candidate. The accepted P1 checkout remains separate.
+
+The historical Full Gate and PRP binding checks fail on the new src/mir.rs hash. The previous gate packet cannot bind the added test file. The source inventory changed from 852 to 853 entries. No exception or historical binding changed. Obtain a reviewed candidate verification baseline before any acceptance claim. Reproduce the behavioral comparison with `bash evidence/p1-mir-expression-statements/verify.sh`. Production approval remains BLOCKED.
+
+## Historical P1 recovery actions
+
+The following observations and pending actions describe the P1 parent at 69c1ed0. Use the candidate section above for the current expression statement status.
+
 The [MIR feasibility replay](evidence/p1-mir-discard-feasibility/README.md) matched 65 in-memory variants across five builds and rejected ten negative controls. The unmodified production comparison still fails on twelve expressions. Reproduce with `bash evidence/p1-mir-expression-statements/verify.sh`. A separate correction decision is pending for discarded expressions already supported as binding initializers.
 
 The [cleanup pressure replay](evidence/p1-mir-cleanup-pressure/README.md) passed 20 exact-fit and one-byte-short cases, ten missing-survivor controls and 27 Rust tests. The last padding text and deferred list survived each observed pressure event. Reproduce with `RUSTUP_TOOLCHAIN=1.75.0 PYTHONDONTWRITEBYTECODE=1 python3 evidence/p1-mir-cleanup-pressure/replay.py`. Review the pending expression statement scope before changing protected MIR sources.

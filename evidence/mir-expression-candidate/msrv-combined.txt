@@ -1,0 +1,1493 @@
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-mir-69c1ed0)
+warning: unused import: `Heap`
+ --> tests/mcb_mio2972590.rs:2:81
+  |
+2 | use aiplus::{mir::{self,Mir,Block,Inst,Term,Value},semantic::Type,heap::{Handle,Heap},exceptional_machine::{TraceStep,PanicState}};
+  |                                                                                 ^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: `aiplus` (test "mcb_mio2972590") generated 1 warning (run `cargo fix --test "mcb_mio2972590"` to apply 1 suggestion)
+    Finished test [unoptimized + debuginfo] target(s) in 1m 50s
+     Running unittests src/lib.rs (target/debug/deps/aiplus-a49a6ac13a31fbc8)
+
+running 80 tests
+test esl::its_exceptional_mutation_and_scope ... ok
+test heap_provenance::tests::temporary_release_and_stale_edges ... ok
+test esl::ecp_certificate_mutations ... ok
+test esl::ipv_liveness_and_scope ... ok
+test esl::ecp_liveness_certificate_mutation ... ok
+test esl::ipv_root_projection_differential ... ok
+test mir::aca_coordinated_resource_history ... ok
+test esl::its_independent_panic ... ok
+test mir::afc_infeasible_branch ... ok
+test mir::afc_coordinated_collection ... ok
+test mir::afc_scalar_destination_invalid ... ok
+test mir::afc_premature_cut ... ok
+test mir::afc_coordinated_charge ... ok
+test mir::cfp_branch_prediction ... ok
+test mir::afc_file_read_matrix ... ok
+test mir::cfp_recipe_matrix ... ok
+test mir::cfp_loop_prediction ... ok
+test mir::cfr_cleanup_failure ... ok
+test mir::cfr_concrete_failure ... ok
+test mir::dlc_interruption_and_abort ... ok
+test mir::eca_frame_history_and_budget ... ok
+test mir::eca_repeated_invocation ... ok
+test mir::cpi_managed_return_cleanup ... ok
+test mir::efp_noncapacity_scope ... ok
+test mir::fcs_pressure_causes ... ok
+test mir::efp_cleanup_prediction ... ok
+test mir::fcs_strict_failure ... ok
+test mir::dlc_recursive_conservation ... ok
+test mir::frc_fallback_reject_precise ... ok
+test mir::cfp_periodic_and_both ... ok
+test mir::afc_periodic_rollback ... ok
+test mir::efp_multiframe_abort ... ok
+test mir::frs_multiframe_cleanup ... ok
+test mir::hda_dead_destination ... ok
+test mir::frs_runtime_byte_limits ... ok
+test mir::aca_recursive_identity_and_payload ... ok
+test mir::ifp_collection_and_limits ... ok
+test mir::hda_retained_destination ... ok
+test mir::ich_pressure_history ... ok
+test mir::ifp_unsupported_scope ... ok
+test mir::lazy_pressure_tests::exact_pressure_pins_prospective_edges ... ok
+test mir::lazy_pressure_tests::observed_pressure_edges ... ok
+test mir::hsr_prior_pressure_rollback ... ok
+test mir::ifp_first_failure ... ok
+test mir::mfp_callee_failure ... ok
+test mir::mfp_managed_return ... ok
+test mir::frs_request_matrix ... ok
+test mir::mfp_suspended_caller ... ok
+test mir::mac_file_partial_rejection ... ok
+test mir::mac_cleanup_abort ... ok
+test mir::nci_nested_double_panic ... ok
+test mir::olf_failure_correspondence ... ok
+test mir::nci_nested_lifo ... ok
+test mir::pac_fallback_exact_request ... ok
+test mir::aca_successful_collection_history ... ok
+test mir::prc_failure_causes ... ok
+test mir::nci_interrupted_return ... ok
+test mir::roc_actual_abort ... ok
+test mir::pva_scalar_payloads ... ok
+test mir::pva_recursive_success ... ok
+test mir::rca_recursive_managed_return ... ok
+test mir::rta_scalar_failure ... ok
+test mir::rca_recursive_unwind_capacity ... ok
+test mir::rta_scalar_overwrite ... ok
+test mir::slr_dead_alias ... ok
+test mir::rta_recursive_scalar ... ok
+test mir::slr_managed_wrap ... ok
+test mir::slr_pruned_destination ... ok
+test mir::slr_file_read_partial ... ok
+test mir::tac_interrupted_managed_return ... ok
+test mir::tor_actual_allocation_rejection ... ok
+test mir::rrf_fallback_pressure ... ok
+test resource_accounting::pac_portable_units ... ok
+test mir::usc_actual_pressure_pair_removal ... ok
+test mir::tac_retained_destination_differential ... ok
+test mir::tac_result_propagation_identity ... ok
+test mir::ich_periodic_pressure_history ... ok
+test mir::prc_success_conservation ... ok
+test mir::rrf_root_map_budget ... ok
+test mir::frc_fallback_natural_graph ... ok
+
+test result: ok. 80 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.97s
+
+     Running unittests src/main.rs (target/debug/deps/aiplus-be9c5bd4b5af4cd6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/afr2972574.rs (target/debug/deps/afr2972574-290063d1313905b5)
+
+running 8 tests
+test byte_limit_after_reclaim ... ok
+test coordinated_alias_mutation ... ok
+test pressure_object_limit ... ok
+test portable_units ... ok
+test repeat_rejection_then_success ... ok
+test stale_edge_rejection ... ok
+test zero_capacity ... ok
+test explicit_collection_matrix ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/aggregates.rs (target/debug/deps/aggregates-43d89091a617483f)
+
+running 9 tests
+test enum_mismatch ... ok
+test enum_missing_context ... ok
+test concrete_layouts ... ok
+test mismatch ... ok
+test contextual_record ... ok
+test enum_context ... ok
+test nested_generic_function ... ok
+test repeated_parameter ... ok
+test inferred_record ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/arc2972562.rs (target/debug/deps/arc2972562-8fff456cf15f8121)
+
+running 10 tests
+test active_byte_boundary ... ok
+test active_heap_rollback_matrix ... ok
+test arena_byte_boundary ... ok
+test arena_heap_rollback_matrix ... ok
+test portable_units_matrix ... ok
+test budget_rejection ... ok
+test forged_after ... ok
+test forged_before ... ok
+test forged_pressure ... ok
+test production_success ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/arena279.rs (target/debug/deps/arena279-cd2fd4025f8fece2)
+
+running 4 tests
+test cycle ... ok
+test stale_and_foreign ... ok
+test budget_atomic ... ok
+test pressure ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/completion.rs (target/debug/deps/completion-af742572488380c4)
+
+running 5 tests
+test no_context ... ok
+test wrong_error_type ... ok
+test some ... ok
+test result_ok ... ok
+test result_err_cleanup ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/core_closure.rs (target/debug/deps/core_closure-c2d6b0af4d56e0af)
+
+running 8 tests
+test symbolic_body ... ok
+test duplicate_signature ... ok
+test wrong_argument ... ok
+test missing_rewrite ... ok
+test recursive_layout ... ok
+test layout_closure ... ok
+test wrong_return ... ok
+test nested_concrete ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cpr2972571.rs (target/debug/deps/cpr2972571-b6ade0072327af94)
+
+running 8 tests
+test wrong_terminal ... ok
+test coordinated_frame_mutation ... ok
+test transfer_mutation ... ok
+test missing_terminal ... ok
+test panic_edge ... ok
+test abort ... ok
+test nested ... ok
+test normal ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ctr2972565.rs (target/debug/deps/ctr2972565-3e4dfb3b288d15bf)
+
+running 7 tests
+test stutter_observation_only ... ok
+test initial_projection ... ok
+test scalar_mutation ... ok
+test exceptional_witness ... ok
+test scalar_output_witness ... ok
+test identity_mutation ... ok
+test managed_identity_witness ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/dcr297256.rs (target/debug/deps/dcr297256-ec2cc900b6f4142f)
+
+running 6 tests
+test unhandled_accounting ... ok
+test double_panic_accounting ... ok
+test forged_suspended_root ... ok
+test combined_root_forgery ... ok
+test small_state_oracle ... ok
+test recursive_instances ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/debt27.rs (target/debug/deps/debt27-2ee9c7ccc592d6ab)
+
+running 3 tests
+test close_alias_twice ... ok
+test repeated_quota_release ... ok
+test suspended_roots ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/decimal.rs (target/debug/deps/decimal-00004d0225ed2899)
+
+running 14 tests
+test boundary_carry ... ok
+test exponent_bounds ... ok
+test negative_subnormal_tie ... ok
+test subnormal ... ok
+test ties_even ... ok
+test exponent_literal ... ok
+test multiply ... ok
+test division ... ok
+test nonterminating_rounded ... ok
+test exact_add ... ok
+test wide_alignment ... ok
+test wide_intermediate ... ok
+test zero_rejected ... ok
+test reference_corpus ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/eam297253.rs (target/debug/deps/eam297253-0a958354b74c7238)
+
+running 7 tests
+test budget_fail_closed ... ok
+test malformed_cleanup ... ok
+test unwind_cleanup ... ok
+test normal_cleanup ... ok
+test double_panic ... ok
+test call_during_unwind ... ok
+test recursive_cutoff ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ecf284.rs (target/debug/deps/ecf284-ccbd920b182f11fd)
+
+running 6 tests
+test reject_outer_pop ... ok
+test graph_panic_edge ... ok
+test nested_cleanup ... ok
+test cleanup_calls ... ok
+test budget_end_to_end ... ok
+test recursive_unwind ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ecfr2972580.rs (target/debug/deps/ecfr2972580-f192f6e68bfc1f7a)
+
+running 16 tests
+test assert_unwind ... ok
+test double_panic ... ok
+test interrupted_transfer_mutation ... ok
+test coordinated_history ... ok
+test duplicate_dispatch ... ok
+test missing_dispatch ... ok
+test dynamic_registration ... ok
+test normal_cleanup_panics ... ok
+test normal ... ok
+test interrupted_return ... ok
+test non_lifo ... ok
+test pending_mutation ... ok
+test nested_unwind ... ok
+test unsupported ... ok
+test reason_mutation ... ok
+test terminal_mutation ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/ecs297252.rs (target/debug/deps/ecs297252-ec6abcbf226cd730)
+
+running 5 tests
+test guarded_panic ... ok
+test forged_ok_propagation ... ok
+test swapped_branch ... ok
+test canonical_propagation ... ok
+test differential_recursive ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/ecv29723.rs (target/debug/deps/ecv29723-713d7a0e88b2df42)
+
+running 4 tests
+test reject_unbalanced_cleanup_return ... ok
+test unwind_projection ... ok
+test cleanup_paths ... ok
+test managed_error_payload ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/ehp297258.rs (target/debug/deps/ehp297258-92797967711455a3)
+
+running 8 tests
+test provenance_positive ... ok
+test allocation_edge_forgery ... ok
+test moved_event ... ok
+test all_events_removed ... ok
+test graph_edge_and_survivor ... ok
+test duplicated_event ... ok
+test missing_allocation ... ok
+test stale_allocation ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+     Running tests/elc2972568.rs (target/debug/deps/elc2972568-320decd09b9316db)
+
+running 6 tests
+test double_panic ... ok
+test interrupted_return ... ok
+test nested_unwind ... ok
+test lifo ... ok
+test composed_return ... ok
+test coordinated_mutation ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/elr2972517.rs (target/debug/deps/elr2972517-32c819db9c7bfddb)
+
+running 6 tests
+test budget ... ok
+test terminal_injection ... ok
+test metadata ... ok
+test unwind_live ... ok
+test normal_root ... ok
+test suspended_root ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/erh2972551.rs (target/debug/deps/erh2972551-fd93ec65a835103b)
+
+running 5 tests
+test terminal_forgery ... ok
+test explicit_terminal ... ok
+test reference_oracle ... ok
+test resequenced_reorder ... ok
+test resequenced_duplicate ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/esl2972511.rs (target/debug/deps/esl2972511-73705a191d0d8a13)
+
+running 6 tests
+test temporary_protocol ... ok
+test budget ... ok
+test normal ... ok
+test unwind ... ok
+test managed ... ok
+test recursive ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ewr2972595.rs (target/debug/deps/ewr2972595-c11874b252bcde28)
+
+running 1 test
+test export_ewr_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/flp2972569.rs (target/debug/deps/flp2972569-a35a999742662f39)
+
+running 5 tests
+test empty_terminal ... ok
+test finite_drain ... ok
+test abort_terminal ... ok
+test nested_drain ... ok
+test truncated_trace ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/frc293.rs (target/debug/deps/frc293-08d29d8413f73a05)
+
+running 1 test
+test independent_decimal_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/fsa283.rs (target/debug/deps/fsa283-3a1f7c2eb34549d2)
+
+running 5 tests
+test invalid ... ok
+test scoped_budget ... ok
+test local_state ... ok
+test overwrite ... ok
+test join ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc2711.rs (target/debug/deps/gc2711-a72269d91d411468)
+
+running 4 tests
+test dense_swap_remove ... ok
+test invalid_root_atomic ... ok
+test repeated_cycles ... ok
+test sparse_sweep ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc2712.rs (target/debug/deps/gc2712-dc465f6416de1f2b)
+
+running 2 tests
+test profiled_cycle ... ok
+test profiled_invalid_root ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc2713.rs (target/debug/deps/gc2713-2739f989d95cf648)
+
+running 1 test
+test runtime_gc_phases ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2716.rs (target/debug/deps/gc2716-1a5801181ee97282)
+
+running 3 tests
+test payload_dropped_once ... ok
+test threshold_and_profile_equivalence ... ok
+test all_small_survival_patterns ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc2717.rs (target/debug/deps/gc2717-813ef5ec88649a59)
+
+running 1 test
+test detailed_batch_patterns ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2718.rs (target/debug/deps/gc2718-cc5e541ad5c1fccd)
+
+running 2 tests
+test transitive_and_threshold ... ok
+test mortality_patterns ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/gc2719.rs (target/debug/deps/gc2719-9e3b56f799d2eea1)
+
+running 2 tests
+test destructor_panic ... ok
+test variants ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/gc2720.rs (target/debug/deps/gc2720-7b0df01ec129cfa5)
+
+running 1 test
+test repeated_cycles ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gc274.rs (target/debug/deps/gc274-e7c8ea1cb0671eac)
+
+running 2 tests
+test lazy_scan ... ok
+test lazy_cleanup ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/gc_runtime.rs (target/debug/deps/gc_runtime-a0381ff7b3729872)
+
+running 7 tests
+test alias_survives ... ok
+test call_temporary ... ok
+test defer_root ... ok
+test nested_list ... ok
+test allocation_pressure ... ok
+test argument_survives_collection ... ok
+test return_survives_defer_collection ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/generic.rs (target/debug/deps/generic-60cbf54c3265fffa)
+
+running 4 tests
+test unsupported_operation ... ok
+test mismatch ... ok
+test list ... ok
+test identity ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hac2972567.rs (target/debug/deps/hac2972567-8845c554fd1a4c1c)
+
+running 7 tests
+test adversarial_charges ... ok
+test allocation_and_transitive_reclaim ... ok
+test exact_budget_and_zero_commit ... ok
+test overflow ... ok
+test edge_update_rollback ... ok
+test pressure_then_reject ... ok
+test portable_contract ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/hardening.rs (target/debug/deps/hardening-7e93b17859c5fde3)
+
+running 11 tests
+test invalid_quota ... ok
+test quota ... ok
+test pinned_root ... ok
+test missing_instance ... ok
+test invalid_string_op ... ok
+test nested ... ok
+test strings ... ok
+test linked_generic ... ok
+test successful_read ... ok
+test result_cleanup ... ok
+test recursive ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/heap.rs (target/debug/deps/heap-e0d3237de06f491d)
+
+running 5 tests
+test foreign_handle ... ok
+test limit ... ok
+test rooted_cycle ... ok
+test reuse_capacity ... ok
+test stale_root ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/heap278.rs (target/debug/deps/heap278-e6b2d90b54c6221f)
+
+running 3 tests
+test foreign ... ok
+test stale ... ok
+test pressure ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ies297259.rs (target/debug/deps/ies297259-83372d2b74d1c7ef)
+
+running 8 tests
+test pressure_pair_removal ... ok
+test resource_overflow ... ok
+test double_panic ... ok
+test oracle_mismatch ... ok
+test result_propagation ... ok
+test recursive_normal ... ok
+test differential_matrix ... ok
+test recursive_unwind ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ilc2972573.rs (target/debug/deps/ilc2972573-489b7d7c26445c22)
+
+running 10 tests
+test duplicate_registration ... ok
+test double_dispatch ... ok
+test non_lifo ... ok
+test normal ... ok
+test nested_unwind ... ok
+test missing_terminal ... ok
+test interrupted_return ... ok
+test coordinated_mutation ... ok
+test double_panic ... ok
+test finite_histories ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/ils297257.rs (target/debug/deps/ils297257-3934dcbaeee23871)
+
+running 6 tests
+test slot_join ... ok
+test independent_live_use ... ok
+test budget_failure ... ok
+test runtime_identity_forgery ... ok
+test scalar_oracle ... ok
+test actual_safepoint ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/ir.rs (target/debug/deps/ir-3b808a50221bc666)
+
+running 1 test
+test concrete_body ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ira2972566.rs (target/debug/deps/ira2972566-61ee8a40dafa08dd)
+
+running 9 tests
+test exceptional_cleanup ... ok
+test frame_and_payload ... ok
+test coordinated_edge_omission ... ok
+test spurious_root ... ok
+test missing_root ... ok
+test mode_mutation ... ok
+test file_fallback_no_periodic ... ok
+test unreachable_handle_substitution ... ok
+test exact_roots_and_transitive ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/lat275.rs (target/debug/deps/lat275-371eb6c84201de41)
+
+running 4 tests
+test adaptive_panic ... ok
+test adaptive_scans ... ok
+test adaptive_suspended ... ok
+test adaptive_cleanup ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/lcc2972559.rs (target/debug/deps/lcc2972559-65603901a9fc9ea6)
+
+running 12 tests
+test duplicate_registration ... ok
+test interruption ... ok
+test budget_and_output ... ok
+test nested_abort_conservation ... ok
+test missing_completion ... ok
+test wrong_dispatch_identity ... ok
+test nested_unwind_order ... ok
+test normal_nested_order ... ok
+test wrong_frame ... ok
+test missing_terminal ... ok
+test wrong_reason ... ok
+test recursive_return_order ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/lexer.rs (target/debug/deps/lexer-0fa49ce7f7e88235)
+
+running 15 tests
+test bad_string ... ok
+test bad_escape ... ok
+test block ... ok
+test comments ... ok
+test continuation ... ok
+test crlf ... ok
+test empty ... ok
+test explicit ... ok
+test grouping ... ok
+test invalid_utf8 ... ok
+test keywords ... ok
+test longest ... ok
+test numeric_kinds ... ok
+test unicode ... ok
+test unicode_id ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lifecycle26.rs (target/debug/deps/lifecycle26-85968c2d2488d66d)
+
+running 6 tests
+test alias_drop ... ok
+test orphan_cleanup_end ... ok
+test unbalanced_cleanup ... ok
+test cleanup_order ... ok
+test quota_reuse ... ok
+test loop_join ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/lpc2972515.rs (target/debug/deps/lpc2972515-1255b8a1954ce8d0)
+
+running 5 tests
+test coordinated_site ... ok
+test registration_substitution ... ok
+test event_reason ... ok
+test event_sequence ... ok
+test canonical_recursive ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/lrc29725104.rs (target/debug/deps/lrc29725104-b2ca42e7d731a1fa)
+
+running 1 test
+test runtime_lifetime_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/mac2972522.rs (target/debug/deps/mac2972522-acee50ca4c2f9da7)
+
+running 3 tests
+test wrong_wrapper ... ok
+test missing_intermediate ... ok
+test file_wrappers ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mcb2972587.rs (target/debug/deps/mcb2972587-37bfeb4540cf1a2f)
+
+running 1 test
+test export_mcb_witnesses ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s
+
+     Running tests/mcb_ecfr2972591.rs (target/debug/deps/mcb_ecfr2972591-542b6904be64f06e)
+
+running 1 test
+test export_cleanup_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/mcb_mio2972590.rs (target/debug/deps/mcb_mio2972590-7727adb390373d65)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mem277.rs (target/debug/deps/mem277-28d61206dcb5435d)
+
+running 3 tests
+test cached_managed ... ok
+test scalar_calls ... ok
+test managed_frame_reuse ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/memory_budget.rs (target/debug/deps/memory_budget-2fa9732e2ecfcbf1)
+
+running 6 tests
+test live_edges ... ok
+test oversized ... ok
+test overflow ... ok
+test edge_update_atomic ... ok
+test reclaim ... ok
+test pressure ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mio2972579.rs (target/debug/deps/mio2972579-6318f3abfeef11e0)
+
+running 14 tests
+test alias_copy ... ok
+test fresh_equal_payload ... ok
+test multiplicity ... ok
+test argument_identity ... ok
+test edge_multiplicity ... ok
+test collision ... ok
+test alias_mutation ... ok
+test coordinated_mutation ... ok
+test no_handle_reuse ... ok
+test stale_heap_handle ... ok
+test unsupported ... ok
+test overwrite ... ok
+test root_slots ... ok
+test return_identity ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir.rs (target/debug/deps/mir-762dbb5f39972ae6)
+
+running 18 tests
+test bad_type ... ok
+test invalid_call_target ... ok
+test missing_terminator ... ok
+test bad_target ... ok
+test invalid_return_type ... ok
+test explicit_unit ... ok
+test overflow ... ok
+test recursive_depth_limit ... ok
+test uninitialized_join ... ok
+test source_span ... ok
+test scalar_generic ... ok
+test unsupported ... ok
+test verifier_limit ... ok
+test short_circuit ... ok
+test scalar_calls ... ok
+test factorial ... ok
+test mutual_recursion ... ok
+test equivalence ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-6fc94a3fb80f1b43)
+
+running 10 tests
+test defer_lifo ... ok
+test defer_capture ... ok
+test defer_loop ... ok
+test defer_return ... ok
+test defer_scope ... ok
+test defer_result ... ok
+test invalid_record_layout ... ok
+test invalid_enum_layout ... ok
+test invalid_field_layout ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/mir_expression_statements.rs (target/debug/deps/mir_expression_statements-04a822ac01351654)
+
+running 5 tests
+test unsupported_expression_remains_rejected ... ok
+test discard_without_binding_copy ... ok
+test evaluate_once_only_on_taken_paths ... ok
+test preserve_traps_and_cleanup ... ok
+test discarded_list_dies_while_cleanup_root_survives ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/mir_managed.rs (target/debug/deps/mir_managed-5edbaa7f3878bd28)
+
+running 8 tests
+test invalid_wrap ... ok
+test invalid_list ... ok
+test result_construction ... ok
+test nested ... ok
+test list ... ok
+test generic_list ... ok
+test optional ... ok
+test bounds ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_nominal.rs (target/debug/deps/mir_nominal-624adf3e9466e18b)
+
+running 5 tests
+test generic_enum ... ok
+test record_field ... ok
+test generic_record ... ok
+test result_try_err ... ok
+test result_try_ok ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mir_resources.rs (target/debug/deps/mir_resources-9e244c0f983559f1)
+
+running 9 tests
+test invalid_file_close ... ok
+test linked_mir ... ok
+test file_missing ... ok
+test file_alias ... ok
+test file_defer ... ok
+test file_panic ... ok
+test file_closed_read ... ok
+test text_utf8 ... ok
+test file_gc ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/mir_unwind.rs (target/debug/deps/mir_unwind-08937278dd340d1f)
+
+running 7 tests
+test cleanup_underflow_rejected ... ok
+test assert_cleanup ... ok
+test panic_defer ... ok
+test panic_normal_defer ... ok
+test panic_double ... ok
+test panic_frames ... ok
+test panic_gc_roots ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/mit2972596.rs (target/debug/deps/mit2972596-c805ebe2f0dff5ef)
+
+running 1 test
+test export_identity_witness ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/mlr2972597.rs (target/debug/deps/mlr2972597-e7596627f0edf085)
+
+running 1 test
+test connected_lifetime ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/modules.rs (target/debug/deps/modules-4dd1b79b07b47154)
+
+running 11 tests
+test cycle ... ok
+test entry_enum_not_visible ... ok
+test escape ... ok
+test entry_type_not_visible ... ok
+test exported_factory_type ... ok
+test graph ... ok
+test missing_export ... ok
+test linked_execution ... ok
+test unknown_qualified_type ... ok
+test qualified_generic_record ... ok
+test qualified_enum ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/numeric.rs (target/debug/deps/numeric-b60b4485932b2755)
+
+running 5 tests
+test byte_overflow ... ok
+test byte ... ok
+test float64 ... ok
+test float32 ... ok
+test ieee_zero ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/olf2972520.rs (target/debug/deps/olf2972520-9bbbf207cc6c6a17)
+
+running 2 tests
+test success_not_failure ... ok
+test forged_failure ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/opt273.rs (target/debug/deps/opt273-dab9cc6a8d363281)
+
+running 2 tests
+test scalar_no_gc ... ok
+test modes_agree ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/parser.rs (target/debug/deps/parser-c8f43789aca81fae)
+
+running 6 tests
+test syntax_not_types ... ok
+test precedence ... ok
+test right_assoc ... ok
+test invalid ... ok
+test valid ... ok
+test nesting_limit ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/payload2710.rs (target/debug/deps/payload2710-edcb98aec1740348)
+
+running 6 tests
+test foreign_payload ... ok
+test payload_budget ... ok
+test payload_lifetime ... ok
+test single_operations ... ok
+test nested_single ... ok
+test mixed_single ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/pcr2972558.rs (target/debug/deps/pcr2972558-b8292700a3c9f3a0)
+
+running 10 tests
+test branch_mutation ... ok
+test output_mutation ... ok
+test old_destination_mutation ... ok
+test frame_identity_mutation ... ok
+test terminal_mutation ... ok
+test unsupported_rejected ... ok
+test exact_return_mutation ... ok
+test budget_exhaustion ... ok
+test truncated_trace ... ok
+test both_branches_and_panic ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/plr2972576.rs (target/debug/deps/plr2972576-32caf765088fd881)
+
+running 10 tests
+test double_panic_terminal ... ok
+test budget_rejection ... ok
+test unsupported_rejection ... ok
+test bounded_recursion ... ok
+test stutter_rejection ... ok
+test interrupted_return_terminal ... ok
+test premature_terminal ... ok
+test cleanup_progress ... ok
+test countdown_progress ... ok
+test resource_exhaustion ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.44s
+
+     Running tests/prb2972578.rs (target/debug/deps/prb2972578-0fabd24addd2baf3)
+
+running 12 tests
+test state_mutation ... ok
+test coordinated_mutation ... ok
+test branch_paths ... ok
+test terminal ... ok
+test unsupported ... ok
+test transition_mutation ... ok
+test return_transfer ... ok
+test stutter ... ok
+test budget ... ok
+test frame_creation ... ok
+test transfer_mutation ... ok
+test initial_and_scalar ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/prc2972560.rs (target/debug/deps/prc2972560-005e01c66bde7e10)
+
+running 8 tests
+test independent_graph_matrix ... ok
+test periodic_transitive ... ok
+test budget_rejection ... ok
+test wrong_collection_mode ... ok
+test coordinated_child_omission ... ok
+test missing_roots ... ok
+test missing_survivor ... ok
+test missing_event ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/precise_gc.rs (target/debug/deps/precise_gc-4005d9c976bc97a7)
+
+running 5 tests
+test branch_live ... ok
+test overwrite_live ... ok
+test call_live ... ok
+test cleanup_live ... ok
+test loop_live ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/prp29725119.rs (target/debug/deps/prp29725119-7cea0b080c2c01f5)
+
+running 1 test
+test production_paths ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.93s
+
+     Running tests/psv297254.rs (target/debug/deps/psv297254-7403d27d57cbc107)
+
+running 8 tests
+test budget_rejection ... ok
+test malformed_cleanup ... ok
+test malformed_trace ... ok
+test pending_context ... ok
+test recursive_no_base ... ok
+test recursive_fixed_point ... ok
+test managed_payload_trace ... ok
+test generated_small_cleanup_programs ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/r1.rs (target/debug/deps/r1-391624d975147a22)
+
+running 5 tests
+test missing_field ... ok
+test record ... ok
+test enum_values ... ok
+test optional_none ... ok
+test record_parameter ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rcs29722.rs (target/debug/deps/rcs29722-8dc7857d1a260ec7)
+
+running 6 tests
+test forged_mir_handle ... ok
+test nested_double_panic ... ok
+test stale_and_foreign_handles ... ok
+test verifier_work_limit ... ok
+test managed_return_survives_cleanup_pressure ... ok
+test propagated_managed_error_survives_cleanup ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/resource.rs (target/debug/deps/resource-367c6f08751568d4)
+
+running 1 test
+test alias_close ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/resource_language.rs (target/debug/deps/resource_language-1b632493d565c7ac)
+
+running 8 tests
+test missing_file ... ok
+test closed_error ... ok
+test defer_alias ... ok
+test result_cleanup ... ok
+test wrong_handle ... ok
+test panic_cleanup ... ok
+test read_and_alias ... ok
+test gc_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+
+     Running tests/resource_security.rs (target/debug/deps/resource_security-d8e0e1d9d91ace78)
+
+running 8 tests
+test absolute ... ok
+test default_deny ... ok
+test grant_restored ... ok
+test directory ... ok
+test traversal ... ok
+test symlink ... ok
+test both_default_deny ... ok
+test quota_alias ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rir2972518.rs (target/debug/deps/rir2972518-2b1915fb0806274b)
+
+running 6 tests
+test scalar ... ok
+test integrated ... ok
+test omission ... ok
+test identity ... ok
+test budget ... ok
+test managed_return ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rle2972516.rs (target/debug/deps/rle2972516-8050633b1cc456b2)
+
+running 7 tests
+test multi_frame_unwind ... ok
+test duplicate_event ... ok
+test double_panic_order ... ok
+test reason_mutation ... ok
+test missing_event ... ok
+test ledger_contract ... ok
+test identity_and_order ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/roc2972521.rs (target/debug/deps/roc2972521-8511f7d5c84221dc)
+
+running 6 tests
+test destination ... ok
+test identity ... ok
+test integrated ... ok
+test budget ... ok
+test missing_created ... ok
+test order_and_duplicate ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rsc281.rs (target/debug/deps/rsc281-04a31f3c76bc719b)
+
+running 6 tests
+test shared_quota_and_accounting ... ok
+test payload_exactly_once ... ok
+test double_panic_subprocess ... ok
+test panic_resource_cleanup ... ok
+test result_resource_cleanup ... ok
+test interprocedural_aggregate_alias ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/rsc294.rs (target/debug/deps/rsc294-73f74c20378abbf7)
+
+running 3 tests
+test byte_budget ... ok
+test heap_cycle_roots ... ok
+test invalid_root_atomic ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rsp29724.rs (target/debug/deps/rsp29724-b68260a51e1f00c7)
+
+running 4 tests
+test shared_budget_rejection ... ok
+test duplicate_registration_identity ... ok
+test exact_panic_target ... ok
+test valid_large_cfg ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/rss285.rs (target/debug/deps/rss285-2374cc41722014c0)
+
+running 8 tests
+test double_panic_language ... ok
+test nested_budget_escape ... ok
+test cleanup_cycles ... ok
+test heap_cycles ... ok
+test execution_limits ... ok
+test resource_cycles ... ok
+test malformed_mir ... ok
+test filesystem_stress ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.28s
+
+     Running tests/rtr2972581.rs (target/debug/deps/rtr2972581-a9f0813bfddc36e9)
+
+running 18 tests
+test byte_limit ... ok
+test object_limit_identity ... ok
+test overflow_rejection ... ok
+test fuel_instruction_boundary ... ok
+test duplicate_failure ... ok
+test rejected_edge_update ... ok
+test rejection_then_recovery ... ok
+test fuel_empty_loop ... ok
+test unsupported ... ok
+test fuel_terminator_boundary ... ok
+test zero_objects ... ok
+test missing_failure ... ok
+test false_success ... ok
+test pending_mutation ... ok
+test coordinated_position ... ok
+test premature_failure ... ok
+test trailing_row ... ok
+test wrong_code ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.30s
+
+     Running tests/rtw2972514.rs (target/debug/deps/rtw2972514-644cf3e5ba7c301e)
+
+running 5 tests
+test boundaries ... ok
+test missing_registration ... ok
+test unwind_chain ... ok
+test terminal_witness ... ok
+test recursive_chain ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/runtime.rs (target/debug/deps/runtime-cb2dec5f64791abd)
+
+running 12 tests
+test hello ... ok
+test float32_supported ... ok
+test cleanup ... ok
+test double_panic_stops_outer_cleanup ... ok
+test arithmetic ... ok
+test bounds ... ok
+test function ... ok
+test panic_cleanup ... ok
+test short_circuit ... ok
+test list ... ok
+test loops ... ok
+test limits ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/runtime_safety.rs (target/debug/deps/runtime_safety-2a07e3b38580633b)
+
+running 15 tests
+test hard_link_denied ... ok
+test bad_builtin ... ok
+test list_length ... ok
+test convert_text ... ok
+test convert_bool ... ok
+test convert_int ... ok
+test list_nested ... ok
+test list_len ... ok
+test list_pop ... ok
+test list_push ... ok
+test math_abs ... ok
+test math_min ... ok
+test math_max ... ok
+test replace_unicode ... ok
+test replace_empty ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/semantic.rs (target/debug/deps/semantic-ef7ed1e55ee47876)
+
+running 2 tests
+test invalid ... ok
+test valid ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/specialize.rs (target/debug/deps/specialize-afdcc98dffc2326a)
+
+running 3 tests
+test nested ... ok
+test dedup ... ok
+test growth ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/sra282.rs (target/debug/deps/sra282-ab4079b4727145df)
+
+running 5 tests
+test invalid_mir ... ok
+test shared_lifetime ... ok
+test call_and_aggregate ... ok
+test branch_union ... ok
+test recursive_summary ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/stb28.rs (target/debug/deps/stb28-d88c4ba321da66fe)
+
+running 7 tests
+test quota_alias_lifecycle ... ok
+test grant_unwind ... ok
+test malformed_cleanup_target ... ok
+test malformed_span ... ok
+test exhaustion_recovery ... ok
+test cleanup_result_once ... ok
+test concurrent_symlink_swap ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/stdlib.rs (target/debug/deps/stdlib-0e175839e9f34add)
+
+running 7 tests
+test assertion ... ok
+test panic ... ok
+test bad_types ... ok
+test lists ... ok
+test math ... ok
+test strings ... ok
+test example ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/tcl2972513.rs (target/debug/deps/tcl2972513-1e0422788271e87a)
+
+running 5 tests
+test skipped_transition ... ok
+test lifecycle_abort ... ok
+test lifecycle_history ... ok
+test reference_schedule ... ok
+test transition_chain ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tcr2972575.rs (target/debug/deps/tcr2972575-75102f09381822c8)
+
+running 10 tests
+test nested_return_transfer ... ok
+test exact_scalar_transfer ... ok
+test destination_slot_mutation ... ok
+test coordinated_transfer_mutation ... ok
+test panic_payload_transfer ... ok
+test source_frame_mutation ... ok
+test interrupted_return_transfer ... ok
+test cleanup_transfer_isolation ... ok
+test exact_managed_transfer ... ok
+test recursive_alias_transfer ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/tef2972512.rs (target/debug/deps/tef2972512-05ce785797a4362a)
+
+running 5 tests
+test shared_budget ... ok
+test typed_unwind ... ok
+test recursive_dependency ... ok
+test typed_return ... ok
+test typed_result ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tor2972519.rs (target/debug/deps/tor2972519-ffeefcff8e172827)
+
+running 6 tests
+test byte_mutation ... ok
+test duplicate_attempt ... ok
+test terminal_injection ... ok
+test integrated ... ok
+test budget ... ok
+test missing_attempt ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/trc2972561.rs (target/debug/deps/trc2972561-32bc3273604836dc)
+
+running 10 tests
+test interrupted_forged_commit ... ok
+test interrupted_no_commit ... ok
+test scalar_substitution ... ok
+test result_propagation ... ok
+test recursive_exact_identity ... ok
+test coordinated_frame_lifecycle ... ok
+test missing_transfer ... ok
+test coordinated_payload_return ... ok
+test same_type_return_substitution ... ok
+test exact_budget ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/tsr297255.rs (target/debug/deps/tsr297255-5fcdcb1a3c45c4d8)
+
+running 9 tests
+test recursive_worklist ... ok
+test forged_depth ... ok
+test forged_call ... ok
+test resequenced_skip ... ok
+test missing_terminal ... ok
+test empty ... ok
+test truncated ... ok
+test reordered ... ok
+test duplicated ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/uce29725.rs (target/debug/deps/uce29725-76ada0956b655db5)
+
+running 7 tests
+test direct_entry ... ok
+test canonical_body ... ok
+test duplicate_execution ... ok
+test nested_normal ... ok
+test nested_unwind ... ok
+test wrong_identity ... ok
+test continuation_root ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.14s
+
+     Running tests/ucv297251.rs (target/debug/deps/ucv297251-be9fa8f1a164daed)
+
+running 13 tests
+test illegal_region_exit ... ok
+test invalid_exit_reason ... ok
+test invalid_payload_slot ... ok
+test interior_entry ... ok
+test payload_overwrite ... ok
+test typed_error_reason ... ok
+test typed_return_and_resume ... ok
+test recursive_cleanup_during_unwind ... ok
+test recursive_double_panic ... ok
+test nested_error_payload ... ok
+test recursive_unwind_roots ... ok
+test nested_return_roots ... ok
+test suspended_caller_roots ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/uro2972572.rs (target/debug/deps/uro2972572-b85d2bcd0afd85e2)
+
+running 10 tests
+test dangling_and_stale ... ok
+test cyclic_heap_matrix ... ok
+test suspended_payload_cleanup ... ok
+test coordinated_payload_substitution ... ok
+test same_length_frame_substitution ... ok
+test edge_omission ... ok
+test coordinated_root_graph ... ok
+test exact_periodic ... ok
+test duplicate_graph ... ok
+test temporary_contract ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running tests/usc2972510.rs (target/debug/deps/usc2972510-c7983b78c6d2c345)
+
+running 8 tests
+test budget ... ok
+test arithmetic_panic ... ok
+test alias_break ... ok
+test handle_renaming ... ok
+test charge_forgery ... ok
+test edge_forgery ... ok
+test managed_return ... ok
+test periodic_removal ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running tests/vm276.rs (target/debug/deps/vm276-e04d2008eb38d3a3)
+
+running 4 tests
+test reject_invalid ... ok
+test repeated ... ok
+test managed_fallback ... ok
+test scalar_equivalence ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/wp01.rs (target/debug/deps/wp01-24b9de385b954930)
+
+running 2 tests
+test panic_cleanup ... ok
+test cleanup_profile ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Doc-tests aiplus
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+exit=0

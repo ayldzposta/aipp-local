@@ -1,0 +1,181 @@
+{
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "binary_sha256": "132a25dfd29850ad20219aac8f7fbf06531eadbeb32b643734da80b66fecdfd1",
+  "scope": "Concrete source acceptance fixtures only",
+  "results": [
+    {
+      "id": "syntax_lf",
+      "requirement": "FR-001-A",
+      "path": "source/syntax_lf.aipp",
+      "expected": "accept",
+      "status": "PASS",
+      "actual": "accept",
+      "exit": 0,
+      "stdout": "semantic OK\n",
+      "stderr": ""
+    },
+    {
+      "id": "syntax_crlf",
+      "requirement": "FR-001-A",
+      "path": "source/syntax_crlf.aipp",
+      "expected": "accept",
+      "status": "PASS",
+      "actual": "accept",
+      "exit": 0,
+      "stdout": "semantic OK\n",
+      "stderr": ""
+    },
+    {
+      "id": "missing_brace",
+      "requirement": "FR-001-B",
+      "path": "source/missing_brace.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "PAR001",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/missing_brace.aipp:25..25: PAR001: expected statement separator\n"
+    },
+    {
+      "id": "type_ok",
+      "requirement": "FR-002-A",
+      "path": "source/type_ok.aipp",
+      "expected": "accept",
+      "status": "PASS",
+      "actual": "accept",
+      "exit": 0,
+      "stdout": "semantic OK\n",
+      "stderr": ""
+    },
+    {
+      "id": "type_bad",
+      "requirement": "FR-002-B",
+      "path": "source/type_bad.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "SEM003",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/type_bad.aipp:26..29: SEM003: type mismatch\n"
+    },
+    {
+      "id": "infer_none",
+      "requirement": "FR-003-B",
+      "path": "source/infer_none.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "SEM005",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/infer_none.aipp:21..25: SEM005: none requires optional context\n"
+    },
+    {
+      "id": "let_reassign",
+      "requirement": "FR-004-B",
+      "path": "source/let_reassign.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "SEM004",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/let_reassign.aipp:24..29: SEM004: immutable binding\n"
+    },
+    {
+      "id": "record_ok",
+      "requirement": "FR-007-A",
+      "path": "source/record_ok.aipp",
+      "expected": "accept",
+      "status": "PASS",
+      "actual": "accept",
+      "exit": 0,
+      "stdout": "semantic OK\n",
+      "stderr": ""
+    },
+    {
+      "id": "record_missing",
+      "requirement": "FR-007-B",
+      "path": "source/record_missing.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "SEM007",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/record_missing.aipp:49..59: SEM007: missing record field\n"
+    },
+    {
+      "id": "record_duplicate",
+      "requirement": "FR-007-B",
+      "path": "source/record_duplicate.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "SEM002",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/record_duplicate.aipp:51..55: SEM002: duplicate record field\n"
+    },
+    {
+      "id": "enum_ok",
+      "requirement": "FR-007-3",
+      "path": "source/enum_ok.aipp",
+      "expected": "accept",
+      "status": "PASS",
+      "actual": "accept",
+      "exit": 0,
+      "stdout": "semantic OK\n",
+      "stderr": ""
+    },
+    {
+      "id": "enum_bad",
+      "requirement": "FR-007-4",
+      "path": "source/enum_bad.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "SEM003",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/enum_bad.aipp:46..49: SEM003: type mismatch\n"
+    },
+    {
+      "id": "if_block",
+      "requirement": "FR-001-A",
+      "path": "source/if_block.aipp",
+      "expected": "accept",
+      "status": "PASS",
+      "actual": "accept",
+      "exit": 0,
+      "stdout": "semantic OK\n",
+      "stderr": ""
+    },
+    {
+      "id": "field_separator",
+      "requirement": "FR-001-B",
+      "path": "source/field_separator.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "PAR001",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/field_separator.aipp:18..19: PAR001: expected member separator\n"
+    },
+    {
+      "id": "frc_invalid_utf8",
+      "requirement": "FR-018-B",
+      "path": "source/frc_invalid_utf8.aipp",
+      "expected": "reject",
+      "status": "PASS",
+      "diagnostic": "LEX001",
+      "actual": "reject",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/tmp/aipp-mir-69c1ed0/conformance/source/frc_invalid_utf8.aipp:17..18: LEX001: invalid UTF-8\n"
+    }
+  ]
+}

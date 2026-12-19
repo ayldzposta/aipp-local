@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tmp/aipp-mir-69c1ed0/formal/prp_extended_audit.py", line 54, in <module>
+    if sys.argv[1:]==['baseline']:baseline()
+                                  ^^^^^^^^^^
+  File "/tmp/aipp-mir-69c1ed0/formal/prp_extended_audit.py", line 34, in baseline
+    if n not in c.EXCEPT:c.require(c.sha((ROOT/n).read_bytes())==h,'source drift '+n)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/aipp-mir-69c1ed0/formal/csg_audit.py", line 11, in require
+    if not ok: raise ValueError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^
+ValueError: source drift src/mir.rs
+exit=1

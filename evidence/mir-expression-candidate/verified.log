@@ -1,0 +1,66 @@
+{'BLOCKED': 22, 'PARTIAL': 43, 'SCOPE REVIEW': 380, 'NOT RUN': 5}
+APPROVAL BLOCKED
+atomic exit=2
+CTR Fix1 verification PASS; source inventory=853; production BLOCKED
+binary_sha256 713db76c341731c9ad145fb3b7f3f8f8a3b52102fa198d8258f45277392e8306
+gate 0cc6e4051eab471f7b0d0fa5b9ec98788c5d89ce2acd1e946eba81fa51f9a8a1 2
+invalid-0 check (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-0 run (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-0 run-mir (1, b'', b'<source>:10..10: PAR001: expected expression\n')
+invalid-1 check (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-1 run (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-1 run-mir (1, b'', b'<source>:15..16: PAR001: expected member separator\n')
+invalid-2 check (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-2 run (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-2 run-mir (1, b'', b'<source>:8..8: PAR001: expected enum variant\n')
+invalid-3 check (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-3 run (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-3 run-mir (1, b'', b'<source>:6..7: PAR001: unexpected token\n')
+invalid-4 check (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-4 run (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-4 run-mir (1, b'', b'<source>:16..17: PAR001: expected expression\n')
+invalid-5 check (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-5 run (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-5 run-mir (1, b'', b'<source>:16..17: PAR001: chained non-associative operator\n')
+invalid-6 check (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-6 run (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-6 run-mir (1, b'', b'<source>:18..21: PAR001: expected statement separator\n')
+invalid-7 check (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+invalid-7 run (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+invalid-7 run-mir (1, b'', b'<source>:19..20: PAR001: expected record field\n')
+bare-0 check (0, b'semantic OK\n', b'')
+bare-0 run (0, b'', b'')
+bare-0 run-mir (0, b'', b'')
+bare-1 check (0, b'semantic OK\n', b'')
+bare-1 run (0, b'', b'')
+bare-1 run-mir (0, b'', b'')
+bare-62 check (0, b'semantic OK\n', b'')
+bare-62 run (0, b'', b'')
+bare-62 run-mir (0, b'', b'')
+bare-63 check (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-63 run (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-63 run-mir (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 check (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 run (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+bare-200 run-mir (1, b'', b'<source>:73..74: PAR001: syntax nesting limit exceeded\n')
+print-61 check (0, b'semantic OK\n', b'')
+print-61 run (0, b'1\n', b'')
+print-61 run-mir (0, b'1\n', b'')
+print-62 check (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+print-62 run (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+print-62 run-mir (1, b'', b'<source>:78..79: PAR001: expression nesting limit exceeded\n')
+execution parity failures []
+isolated sys.exit(1) MATCH
+isolated sys.exit(0) ORACLE_MISMATCH
+isolated print(1); sys.exit(1) ORACLE_MISMATCH
+isolated sys.exit(101) UNEXPECTED_EXIT
+isolated sys.stderr.write('ICE001: internal compiler panic\n'); sys.exit(101) COMPILER_CRASH
+isolated import signal; signal.raise_signal(signal.SIGTERM) SIGNAL
+isolated import time; time.sleep(5) TIMEOUT
+default 785
+arena 785
+reserve 785
+all_dead 785
+combined 785
+evidence ready 11 binding 0cc6e4051eab471f7b0d0fa5b9ec98788c5d89ce2acd1e946eba81fa51f9a8a1
+exit=0
