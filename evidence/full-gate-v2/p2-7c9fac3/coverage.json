@@ -1,0 +1,26 @@
+{
+  "programs": 18,
+  "blocks": 56,
+  "states": 244,
+  "max_depth": 5,
+  "per_case": {
+    "add": 9,
+    "nested": 22,
+    "increment0": 9,
+    "increment8": 9,
+    "increment9": 9,
+    "increment10": 9,
+    "increment99": 9,
+    "increment999": 9,
+    "increment9223372036854775806": 9,
+    "increment41": 9,
+    "increment65535": 9,
+    "selectfalse": 9,
+    "silentfalse": 7,
+    "selecttrue": 9,
+    "silenttrue": 8,
+    "chain1": 17,
+    "chain2": 29,
+    "chain4": 53
+  }
+}
