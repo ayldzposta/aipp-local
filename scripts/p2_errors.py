@@ -91,9 +91,11 @@ def verify(folder, cases, rows, stdout):
         raise ValueError("trace inventory")
     model = (SCRIPTS / "P2Step.lean").read_text() + "\nopen Scalar\n"
     path = folder / "Errors.lean"
-    path.write_text(model + "".join(proofs.values()))
+    lemma = (SCRIPTS / "P2Failure.lean").read_text()
+    path.write_text(model + lemma + "".join(proofs.values()))
     out, err = run(["lean", path], ROOT)
-    if err or out.splitlines() != [f"'{k}Replay' does not depend on any axioms" for k in proofs]:
+    names = ["Scalar.noNormalStep", *(f"{k}Replay" for k in proofs)]
+    if err or out.splitlines() != [f"'{k}' does not depend on any axioms" for k in names]:
         raise ValueError("axiom inventory")
     for key, old, new in [
         ("cause", ".zeroDivisor,", ".overflow,"),
