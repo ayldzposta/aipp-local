@@ -4,7 +4,7 @@
 |---|---|
 | Accepted release baseline | `0.1.29.7.2.5.119-Fix1` PRP |
 | Baseline commit | `9bec66887555cf2b536c910904c1181c0298b27e` |
-| Active branch | `verification/full-gate-v2` from `2d5771e` |
+| Active branch | `formal/p2-scalar-transition` from `7226394` |
 | Local candidate | `4515335` lowers discarded expressions through existing MIR expression handling. No release or scope promotion. |
 | Approved objective | [Full Gate v2 and technical work on existing GAPs, POs and blockers](docs/FULL_GATE_V2_DECISION.md) |
 | Migration and .120 FCA | Independently ACCEPTED_SCOPED. The owner's conditional P1 authorization is active. |
@@ -24,9 +24,13 @@
 
 ## Full Gate v2
 
-[Technical replay](evidence/full-gate-v2/db00d7e/README.md) PASS at db00d7e. Historical and candidate inventories were checked separately. G5 remains pending. Next technical task is the P2 structural admission filter for PO-01, normal PO-02 and GAP-11.
+[Technical replay](evidence/full-gate-v2/db00d7e/README.md) PASS at db00d7e. Historical and candidate inventories were checked separately. G5 remains pending.
 
 Authorized on 2026-12-19. Preserve P1 as the historical input and assess the MIR candidate separately. Independent review is deferred to P9. Technical work proceeds without intermediate signature requirements. No production closure or release approval is implied.
+
+## P2 technical checkpoint
+
+[Structural admission and observed frames](evidence/full-gate-v2/p2-b0033cf/README.md) are PARTIAL for PO-01, normal PO-02 and GAP-11. Three Lean graph certificates and 43 Rust tests passed. All 30 observed frame snapshots matched in a temporary build. Next extend scripts/p2_observe.py to branch, addition and nested Unit cases, then run python3 -B scripts/p2_observe.py. Production state correspondence remains OPEN.
 
 ## Pending dependencies
 The [owner decision form](docs/P1_OWNER_DECISIONS.md) records eight pending topics, including narrow P2 scope, the R1 API and provider profiles, parser and output-error boundaries, and PERF applicability. The [critical path decision record](evidence/p1-critical-path-decisions/README.md) links scope decisions to downstream production obligations.

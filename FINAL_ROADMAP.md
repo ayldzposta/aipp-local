@@ -11,6 +11,8 @@
 
 ## Engineering work packages
 
+[P2 technical evidence](evidence/full-gate-v2/p2-b0033cf/README.md) covers structural admission and bounded frame observations. Production correspondence and final independent acceptance remain open.
+
 Effort is in engineer-weeks. Estimates cover the currently identified R1 closure work and assume access to Lean and Rust expertise plus independent reviewers. They reflect the complexity of the gaps, the scope of existing bounded evidence and verification effort. Owner-approved changes in R1 applicability, tooling work or backend scope require re-estimation. [GAP register](requirements/GAP_CLOSURE.md) · [PO register](requirements/PRODUCTION_PO_CLOSURE.md) · [Blocker register](requirements/PRODUCTION_BLOCKERS.md)
 
 | Package | Scope and exit criteria | Dependencies | Effort estimate |
