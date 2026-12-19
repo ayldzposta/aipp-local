@@ -1,0 +1,66 @@
+CTR Fix1 verification PASS; source inventory=855; production BLOCKED
+verified a45beee78afcc8c7e224128e1a3af9a087dc6ab5 binding 7f42d1976c0c72f908a6e9be233fb8068bed43efdb7ca0590a534cb1f2080d79 production BLOCKED
+matched fit/Fit.lean
+matched fit/axioms.txt
+matched fit/observations.txt
+matched combined/Combined.lean
+matched combined/axioms.txt
+matched combined/observations.txt
+matched retry/Retry.lean
+matched retry/axioms.txt
+matched retry/observations.txt
+matched unwind/Unwind.lean
+matched unwind/axioms.txt
+matched unwind/observations.txt
+matched interrupt/Interrupt.lean
+matched interrupt/axioms.txt
+matched interrupt/observations.txt
+matched mixed/Mixed.lean
+matched mixed/axioms.txt
+matched mixed/observations.txt
+matched frames/Frames.lean
+matched frames/axioms.txt
+matched frames/observations.txt
+matched dual/Dual.lean
+matched dual/axioms.txt
+matched dual/observations.txt
+matched pressure/Pressure.lean
+matched pressure/axioms.txt
+matched pressure/observations.txt
+rejection causes Counter({2: 16, 1: 8, 3: 8})
+outer entries per phase 72
+periodic reclamation Counter({0: 24, 485: 4, 616: 4}) 4404
+retained destinations 24
+fit 3 2 2 reclaimed 485 committed 2835 pending 1
+fit 3 2 6 reclaimed 485 committed 2835 pending 1
+fit 3 5 2 reclaimed 616 committed 2835 pending 1
+fit 3 5 6 reclaimed 616 committed 2835 pending 1
+fit 4 5 2 reclaimed 485 committed 3195 pending 2
+fit 4 5 6 reclaimed 485 committed 3195 pending 2
+fit 4 10 2 reclaimed 616 committed 3064 pending 2
+fit 4 10 6 reclaimed 616 committed 3064 pending 2
+pressure {'histories': 9, 'scalar': 0, 'committed': 48, 'exact_budget': 9, 'mutations': 72}
+dual {'histories': 18, 'scalar': 0, 'committed': 96, 'exact_budget': 0, 'mutations': 144}
+frames {'histories': 6, 'scalar': 0, 'committed': 40, 'exact_budget': 0, 'mutations': 48}
+mixed {'histories': 8, 'scalar': 0, 'committed': 66, 'exact_budget': 0, 'mutations': 64}
+unwind {'histories': 32, 'scalar': 0, 'committed': 360, 'exact_budget': 0, 'mutations': 256}
+interrupt {'histories': 56, 'scalar': 0, 'committed': 472, 'exact_budget': 0, 'mutations': 448}
+fit {'histories': 8, 'scalar': 0, 'committed': 94, 'exact_budget': 0, 'mutations': 64}
+combined {'histories': 0, 'scalar': 0, 'committed': 0, 'exact_budget': 0, 'mutations': 0}
+retry {'histories': 0, 'scalar': 0, 'committed': 0, 'exact_budget': 0, 'mutations': 0}
+tac_prior_transfer {'histories': 3, 'scalar': 1, 'committed': 6, 'exact_budget': 3, 'mutations': 24}
+tac_graph {'histories': 24, 'scalar': 0, 'committed': 128, 'exact_budget': 0, 'mutations': 192}
+p2_return {'histories': 21, 'scalar': 11, 'committed': 44, 'exact_budget': 21, 'mutations': 168}
+p2_overwrite {'histories': 16, 'scalar': 8, 'committed': 32, 'exact_budget': 0, 'mutations': 128}
+total {'histories': 201, 'scalar': 20, 'committed': 1386, 'exact_budget': 33, 'mutations': 1608}
+COST payload=19 edges=19 unchanged_total=5
+pressure {'histories': 20, 'committed': 61, 'periodic': 0, 'pressure': 21, 'attempted_bytes': 4440, 'reclaimed_on_rejection': 288, 'short_budget_checks': 20, 'mutations': 179}
+dual {'histories': 30, 'committed': 112, 'periodic': 45, 'pressure': 30, 'attempted_bytes': 7680, 'reclaimed_on_rejection': 0, 'short_budget_checks': 0, 'mutations': 270}
+frames {'histories': 18, 'committed': 102, 'periodic': 27, 'pressure': 18, 'attempted_bytes': 4608, 'reclaimed_on_rejection': 0, 'short_budget_checks': 0, 'mutations': 162}
+mixed {'histories': 24, 'committed': 174, 'periodic': 36, 'pressure': 24, 'attempted_bytes': 6144, 'reclaimed_on_rejection': 0, 'short_budget_checks': 0, 'mutations': 216}
+retry {'histories': 32, 'committed': 344, 'periodic': 0, 'pressure': 32, 'attempted_bytes': 23296, 'reclaimed_on_rejection': 4404, 'short_budget_checks': 32, 'mutations': 288}
+combined {'histories': 32, 'committed': 344, 'periodic': 32, 'pressure': 32, 'attempted_bytes': 23296, 'reclaimed_on_rejection': 0, 'short_budget_checks': 0, 'mutations': 288}
+fit {'histories': 8, 'committed': 86, 'periodic': 8, 'pressure': 8, 'attempted_bytes': 17152, 'reclaimed_on_rejection': 0, 'short_budget_checks': 0, 'mutations': 72}
+failure coverage {'histories': 164, 'committed': 1223, 'periodic': 148, 'pressure': 165, 'attempted_bytes': 86616, 'reclaimed_on_rejection': 4692, 'short_budget_checks': 52, 'mutations': 1475} {'ByteLimit': 74, 'ObjectLimit': 41, 'Both': 49}
+retry budgets matched across three additional runs 32
+positive axiom inventory rows 1708
