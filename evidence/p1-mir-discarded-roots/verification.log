@@ -1,0 +1,147 @@
++ rustc --version
+rustc 1.75.0 (82e1608df 2023-12-21)
+exit=0
++ git rev-parse HEAD
+8874200e09f40133ce465e2175a3404e00224e4e
+exit=0
+config=default
++ cargo build --locked --offline --lib
+    Finished dev [unoptimized + debuginfo] target(s) in 0.01s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-discarded-roots/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-discarded-roots-aj4w_h_5/probe
+exit=0
++ /tmp/p1-discarded-roots-aj4w_h_5/probe
+source=fn make()->List[Int]{return [7]}
+fn main(){make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(3) kept=Handle(4) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(4)] survivors=[Handle(4)]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(9) kept=Handle(10) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(10)] survivors=[Handle(10)]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=[7];let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(15) kept=Handle(16) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(16)] survivors=[Handle(16)]
+missing survivor rejected
+exit=0
+config=arena
++ cargo build --locked --offline --features arena-backend --lib
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-2907918)
+    Finished dev [unoptimized + debuginfo] target(s) in 10.13s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-discarded-roots/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-discarded-roots-aj4w_h_5/probe
+exit=0
++ /tmp/p1-discarded-roots-aj4w_h_5/probe
+source=fn make()->List[Int]{return [7]}
+fn main(){make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 2, index: 0, generation: 1 }) kept=Handle(Key { owner: 2, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 2, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 2, index: 1, generation: 1 })]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 5, index: 0, generation: 1 }) kept=Handle(Key { owner: 5, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 5, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 5, index: 1, generation: 1 })]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=[7];let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 8, index: 0, generation: 1 }) kept=Handle(Key { owner: 8, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 8, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 8, index: 1, generation: 1 })]
+missing survivor rejected
+exit=0
+config=reserve
++ cargo build --locked --offline --features experimental-reserve --lib
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-2907918)
+    Finished dev [unoptimized + debuginfo] target(s) in 9.82s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-discarded-roots/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-discarded-roots-aj4w_h_5/probe
+exit=0
++ /tmp/p1-discarded-roots-aj4w_h_5/probe
+source=fn make()->List[Int]{return [7]}
+fn main(){make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 2, index: 0, generation: 1 }) kept=Handle(Key { owner: 2, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 2, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 2, index: 1, generation: 1 })]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 5, index: 0, generation: 1 }) kept=Handle(Key { owner: 5, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 5, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 5, index: 1, generation: 1 })]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=[7];let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 8, index: 0, generation: 1 }) kept=Handle(Key { owner: 8, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 8, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 8, index: 1, generation: 1 })]
+missing survivor rejected
+exit=0
+config=all_dead
++ cargo build --locked --offline --features experimental-all-dead --lib
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-2907918)
+    Finished dev [unoptimized + debuginfo] target(s) in 9.65s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-discarded-roots/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-discarded-roots-aj4w_h_5/probe
+exit=0
++ /tmp/p1-discarded-roots-aj4w_h_5/probe
+source=fn make()->List[Int]{return [7]}
+fn main(){make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 2, index: 0, generation: 1 }) kept=Handle(Key { owner: 2, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 2, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 2, index: 1, generation: 1 })]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 5, index: 0, generation: 1 }) kept=Handle(Key { owner: 5, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 5, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 5, index: 1, generation: 1 })]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=[7];let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 8, index: 0, generation: 1 }) kept=Handle(Key { owner: 8, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 8, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 8, index: 1, generation: 1 })]
+missing survivor rejected
+exit=0
+config=combined
++ cargo build --locked --offline --features experimental-reserve,experimental-all-dead --lib
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-2907918)
+    Finished dev [unoptimized + debuginfo] target(s) in 10.43s
+exit=0
++ rustc --edition=2021 /tmp/aipp-p1-2907918/evidence/p1-mir-discarded-roots/probe.rs --extern aiplus=target/debug/libaiplus.rlib -L dependency=target/debug/deps -o /tmp/p1-discarded-roots-aj4w_h_5/probe
+exit=0
++ /tmp/p1-discarded-roots-aj4w_h_5/probe
+source=fn make()->List[Int]{return [7]}
+fn main(){make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 2, index: 0, generation: 1 }) kept=Handle(Key { owner: 2, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 2, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 2, index: 1, generation: 1 })]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=make();let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 5, index: 0, generation: 1 }) kept=Handle(Key { owner: 5, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 5, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 5, index: 1, generation: 1 })]
+missing survivor rejected
+source=fn make()->List[Int]{return [7]}
+fn main(){let unused=[7];let kept=[42];defer{print(kept[0])};var i=0;while i<75{i+=1};print(i)} discarded=Handle(Key { owner: 8, index: 0, generation: 1 }) kept=Handle(Key { owner: 8, index: 1, generation: 1 }) sweeps=1 output=[55, 53, 10, 52, 50, 10]
+roots=[Handle(Key { owner: 8, index: 1, generation: 1 })] survivors=[Handle(Key { owner: 8, index: 1, generation: 1 })]
+missing survivor rejected
+exit=0
++ cargo test --locked --offline --test uro2972572 --test mir_cleanup
+   Compiling aiplus v0.1.29-rc.7.2.5.119 (/tmp/aipp-p1-2907918)
+    Finished test [unoptimized + debuginfo] target(s) in 2.29s
+     Running tests/mir_cleanup.rs (target/debug/deps/mir_cleanup-2e29f3f13afe88d4)
+
+running 10 tests
+test invalid_enum_layout ... ok
+test defer_capture ... ok
+test defer_lifo ... ok
+test defer_loop ... ok
+test defer_return ... ok
+test defer_scope ... ok
+test invalid_record_layout ... ok
+test invalid_field_layout ... ok
+test defer_result ... ok
+test mir_gc_pressure ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/uro2972572.rs (target/debug/deps/uro2972572-cddd796e68ad8bbe)
+
+running 10 tests
+test dangling_and_stale ... ok
+test cyclic_heap_matrix ... ok
+test same_length_frame_substitution ... ok
+test coordinated_payload_substitution ... ok
+test suspended_payload_cleanup ... ok
+test duplicate_graph ... ok
+test coordinated_root_graph ... ok
+test temporary_contract ... ok
+test exact_periodic ... ok
+test edge_omission ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.22s
+
+exit=0
+verification_exit=0
