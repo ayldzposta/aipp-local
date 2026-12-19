@@ -28,7 +28,28 @@ def run(*args, cwd=None, reject=False):
     return result.stdout
 
 
+def observe_failure_budget(tree):
+    # Observe the unvisited suffix of the final candidate iterator without
+    # changing PRC traversal order, state matching, charges or return values.
+    path = tree / "src/exceptional_machine.rs"
+    if sha256(path.read_bytes()).hexdigest() != "ae2df5c6afe7a48421ddb070ba04d939428498b08af0817638e83a553d1e7584":
+        raise ValueError("exceptional machine drift")
+    source = path.read_text()
+    loop = "for state in candidates {"
+    accepted = "step.allocation_attempts.last().is_some_and(|a|a.handle.is_none()){return Ok(())}"
+    if source.count(loop) != 1 or source.count(accepted) != 1:
+        raise ValueError("ambiguous final candidate observer")
+    source = source.replace(loop, """let mut states = candidates.into_iter();
+        for state in states.by_ref() {""")
+    source = source.replace(accepted, accepted.replace("return Ok(())", """
+                    crate::p2_joint::failure::observe_tail(
+                        states.as_slice().iter().map(|s| s.frames.len()));
+                    return Ok(())"""))
+    path.write_text(source)
+
+
 def install_joint(tree):
+    observe_failure_budget(tree)
     shutil.copyfile(SCRIPTS / "p2_failure_cost.rs", tree / "src/p2_failure_cost.rs")
     shutil.copyfile(SCRIPTS / "p2_cost.rs", tree / "src/p2_cost.rs")
     shutil.copyfile(SCRIPTS / "p2_joint.rs", tree / "src/p2_joint.rs")

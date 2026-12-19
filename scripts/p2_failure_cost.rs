@@ -204,15 +204,30 @@ fn reconstruct(m: &Mir, trace: &[TraceStep], limit: usize) -> Result<Rejection, 
     Err(mismatch().into())
 }
 
+// audit_projection returns on its first matching final candidate. Charge
+// the unvisited candidate headers too, so hash iteration order cannot
+// change the joint verifier's budget at a branching failure boundary.
+thread_local! {
+    static TAIL: std::cell::Cell<Option<usize>> = const { std::cell::Cell::new(None) };
+}
+
+pub(crate) fn observe_tail(mut depths: impl Iterator<Item = usize>) {
+    let skipped = depths.try_fold(0usize, |n, depth| n.checked_add(1)?.checked_add(depth));
+    TAIL.with(|v| v.set(skipped));
+}
+
 /// PRC authenticates the concrete handles, roots, ownership, control flow
 /// and output against the same program under the remaining budget.
 pub fn check(m: &Mir, t: &[TraceStep], out: &[u8], limit: usize) -> Result<Rejection, Failure> {
     let mut r = reconstruct(m, t, limit)?;
+    TAIL.with(|v| v.set(None));
     let prc = sc::prc_check(m, t, out, accounting_layout(), r.remaining)?;
     if prc.rejected != Some(r.cause) {
         return Err(mismatch().into());
     }
     r.remaining = prc.remaining_budget;
+    let skipped = TAIL.with(|v| v.take()).ok_or_else(mismatch)?;
+    spend(&mut r.remaining, skipped)?;
     Ok(r)
 }
 
