@@ -1,0 +1,13 @@
+CTR Fix1 verification PASS; source inventory=855; production BLOCKED
+verified da771c5cbd5a31e96a0104fcbe9659cc6e4ccf3b binding 6b40593e0342e0cd58f67cb627f6798ef390f741eee261152f2594159ba9fdfb production BLOCKED
+pressure prior records matched {'pairs': 192, 'completed': 96, 'lower': 66, 'pressure': 84, 'first_survives': 108, 'later_equal': 24, 'higher': 66, 'never_split': 60, 'second_survives': 24, 'rollback': 96, 'periodic': 48}
+dual prior records matched {}
+frames prior records matched {}
+mixed prior records matched {}
+interrupt prior records matched {}
+unwind prior records matched {}
+retry prior records matched {'pairs': 8, 'rollback': 8, 'higher': 8, 'pressure': 8, 'first_survives': 8, 'later_equal': 0}
+combined prior records matched {'pairs': 8, 'rollback': 8, 'higher': 8, 'periodic': 8, 'first_survives': 8, 'later_equal': 0}
+fit prior records matched {'pairs': 16, 'completed': 8, 'lower': 8, 'periodic': 16, 'first_survives': 16, 'later_equal': 0, 'rollback': 8, 'higher': 8}
+prior single edits 2334
+paired edits {'pairs': 224, 'completed': 104, 'lower': 74, 'pressure': 92, 'first_survives': 140, 'later_equal': 24, 'higher': 90, 'never_split': 60, 'second_survives': 24, 'rollback': 120, 'periodic': 72}
